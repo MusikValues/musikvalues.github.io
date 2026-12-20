@@ -1,11 +1,12 @@
 import {code,region,archive,place} from './scope'
 import {path} from './path'
+import {artistQuery} from './artist-search'
 import type {ThumbnailData} from './thumbnails'
 import type {listeningIndex} from './music'
 
 let styles=new Set<string>()
 let localArtists:Record[]=[]
-type Record = { styles?:string[]; id:string; title:string; source:string; url:string; text:string; preview?:ThumbnailData; listen?:ReturnType<typeof listeningIndex> }
+type Record = { marketCountry?:string; styles?:string[]; id:string; title:string; source:string; url:string; text:string; preview?:ThumbnailData; listen?:ReturnType<typeof listeningIndex> }
 const menu = document.getElementById('menu')!
 const nav = document.getElementById('nav')!
 function toggle(open:boolean){
@@ -123,10 +124,10 @@ window.addEventListener('pageshow',()=>{
 function normalize(value:string){return value.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/[-/]/g,' ')}
 function results(){
   if(!records){hits.textContent='Unable to load the catalog. Close and reopen search to retry.';return}
-  const q=normalize(input.value).trim()
+  const q=normalize(artistQuery(input.value)).trim()
   const words=q.split(/\s+/)
   const items=[...localArtists,...records].flatMap(row=>{
-    if(code&&!row.id.startsWith('local-')&&row.id!=='soundnews'&&row.url!==archive&&
+    if(code&&row.marketCountry!=='*'&&row.marketCountry!==code&&!row.id.startsWith('local-')&&row.id!=='soundnews'&&row.url!==archive&&
       !(row.id.startsWith('style-')&&styles.has(row.id.slice(6)))&&
       !row.styles?.some(id=>styles.has(id)))return []
     const name=normalize(row.title+' '+row.source)

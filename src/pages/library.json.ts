@@ -6,8 +6,11 @@ import {indexEntries,groups} from '../lib/genre-index'
 import {thumbnail} from '../lib/thumbnails'
 import {listeningIndex} from '../lib/music'
 import {countries} from '../lib/countries'
+import {market} from '../lib/market'
 import type {APIRoute} from 'astro'
 export const GET:APIRoute = () => Response.json([
+  {id:'market',title:'Market',source:'Music directory',url:path('market/'),marketCountry:'*',text:'Buy sell second-hand gear hire rental recording studios rehearsal rooms and venues'},
+  ...market.map(m=>({id:m.id,title:m.name,source:'Market · '+m.categoryName+' · '+m.location,url:m.url,marketCountry:m.country,text:m.kindName+' '+m.description,preview:thumbnail(m)})),
   {id:'soundnews',title:'SoundNews',source:'Sound science',url:path('soundnews/'),text:'Discoveries in acoustics, audio technology, psychoacoustics, hearing, music cognition, research and preprints'},
   ...countries.filter(c=>c.code!=='RO').map(c=>({id:'country-'+c.code.toLowerCase(),title:c.name,source:'Local scenes',url:path(c.route),text:c.profiles.map(p=>p.name).join(' ')})),
   {id:'country-romania',title:'Romania',source:'Underground scenes',url:path('romania/'),text:[...cities,...Object.values(scenes),...artists,...crews.map(c=>c.name+' '+c.text)].join(' ')},

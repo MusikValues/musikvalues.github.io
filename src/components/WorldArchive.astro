@@ -95,6 +95,7 @@ const artistUrl=(artist:string)=>path(route)+'?artist='+encodeURIComponent(artis
   sup{font-size:14px}
 </style>
 <script>
+  import {artistQuery} from '../lib/artist-search'
   const section=document.querySelector<HTMLElement>('#recordings')
   if(section){
     const form=section.querySelector('form')!
@@ -126,7 +127,7 @@ const artistUrl=(artist:string)=>path(route)+'?artist='+encodeURIComponent(artis
         else source.searchParams.delete(f.name)
       }
       history.replaceState(null,'',source)
-      const artist=get('artist'),genre=get('genre'),text=norm(get('q').trim())
+      const artist=get('artist'),genre=get('genre'),text=norm(artistQuery(get('q').trim()))
       visible=rows.filter(({data:d,text:s})=>(!artist||artist===d.artist)&&(!genre||d.genre!.split(' ').includes(genre))
         &&(!family||d.family!.split(' ').includes(family))&&s.includes(text))
       if(get('order')==='oldest')visible.sort((a,b)=>(a.data.date||'z').localeCompare(b.data.date||'z'))

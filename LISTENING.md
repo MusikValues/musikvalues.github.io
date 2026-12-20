@@ -3,12 +3,12 @@
 Run `pnpm listening` to refresh this report. A direct link points to a track, video or recorded performance on Bandcamp, SoundCloud or YouTube. One recording can be relevant to several styles. Availability may vary by country.
 
 - 2214 styles, 2208 with direct Underground links, 2213 with direct links in any category.
-- 68111 linked credits, 50245 distinct URLs and 1372 plain-text references.
+- 68129 linked credits, 50259 distinct URLs and 1372 plain-text references.
 - 18784 Romanian scene recordings across 34 named locations. Guests and collaborations are included.
 
 | Category | Styles | Styles with a link | Bandcamp | SoundCloud | YouTube |
 |---|---|---|---|---|---|
-| Underground | 2208 | 2208 | 62704 | 852 | 2012 |
+| Underground | 2208 | 2208 | 62704 | 861 | 2021 |
 | Commercial | 995 | 935 | 1 | 0 | 1772 |
 | Repertoire | 1236 | 605 | 34 | 0 | 736 |
 

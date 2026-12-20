@@ -40,7 +40,7 @@ main{min-height:77vh}
 .bar,.brand,nav,.tools,#find,#saved,footer,.dialogbar,.typebox,.ribbon,.singles a,.eyelink,.actions,.viewbar,.tabs,.topics,.listbar,.types,.filters,.related,.children{display:flex;align-items:center}
 .bar{height:78px;justify-content:space-between;gap:20px}
 .brand{font-size:clamp(22px,1.9vw,29px);white-space:nowrap;gap:8px}
-nav{gap:clamp(14px,1.52vw,28px);font-size:16px;font-weight:700;letter-spacing:normal}
+nav{gap:clamp(12px,1.12vw,22px);font-size:16px;font-weight:700;letter-spacing:normal}
 nav a,.tools a{padding:10px 0}
 [aria-current=page]{color:var(--red)}
 .live{display:inline-block;width:6px;height:6px;background:var(--red);border-radius:50%;vertical-align:top;margin:3px 0 0 4px}
@@ -188,21 +188,25 @@ dialog[open]{display:flex;flex-direction:column}
 #hits a:has(.thumb),#shelf a:has(.thumb){display:flex;align-items:center;gap:13px;overflow-wrap:anywhere}
 #hits .thumb,#shelf .thumb{width:50px}
 @media(prefers-reduced-motion:reduce){.cover{transition:none}.family:hover .cover{transform:none}}
-@media(max-width:1230px){
+@media(max-width:1360px){
   .wrap{width:92%}.bar{gap:16px}nav{gap:17px;font-size:15px}
   #find span,kbd{display:none}.brand img{width:38px}.tools{gap:15px}
+}
+@media(max-width:1230px){
   #families,#alphabet{grid-template-columns:repeat(2,minmax(0,1fr))}
   .cover{width:23%}
   .singles small{display:none}
+}
+@media(max-width:1170px){
+  .bar{height:65px}#menu{display:block}#saved{padding:0;border:0}
+  nav{display:none;position:absolute;top:100%;left:0;right:0;background:#191917;border-block:1px solid var(--rule);padding:12px 4.5% 22px}
+  nav.open{display:block;max-height:82dvh;overflow:auto}
+  nav a{display:block;padding:10px 0;font-size:17px}
 }
 @media(max-width:1090px){
   .listening{flex-wrap:wrap;gap:10px 20px}
   .listening div{flex:1}
   .listening p{order:3;flex:0 0 100%;font-size:15px}
-  .bar{height:65px}#menu{display:block}#saved{padding:0;border:0}
-  nav{display:none;position:absolute;top:100%;left:0;right:0;background:#191917;border-block:1px solid var(--rule);padding:12px 4.5% 22px}
-  nav.open{display:block;max-height:82dvh;overflow:auto}
-  nav a{display:block;padding:10px 0;font-size:17px}
   .hero{min-height:0}.intro{padding:32px 0}
   .intro p{font-size:16px}
   .record{gap:7px}.record a{grid-template-columns:26px auto 1fr 22px;gap:8px 14px;align-items:start}

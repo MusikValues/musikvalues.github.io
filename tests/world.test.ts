@@ -1,6 +1,7 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {worldTracks,sceneFor} from '../src/lib/world.ts'
+import {artistQuery} from '../src/lib/artist-search.ts'
 import {archive,combineTracks,normalize,songKey} from '../src/lib/world-archive.ts'
 import {musicFor,platform} from '../src/lib/music.ts'
 import {fullIndex} from '../src/lib/genre-index.ts'
@@ -15,6 +16,16 @@ import reviewedGenres from '../src/data/world-reviewed-genres.json' with {type:'
 import scoped from '../src/data/world-scene-credits.json' with {type:'json'}
 import guestCredits from '../src/data/world-guest-byline.json' with {type:'json'}
 
+test('Roboith appears in the Dutch techno archive under a single artist credit',()=>{
+  const nl=sceneFor('NL')
+  const artist=nl.artists.find(a=>a.artist==='Roboith')!
+  const sets=nl.tracks.filter(t=>t.member===artist.artist)
+  assert.equal(artist.count,sets.length)
+  assert.equal(artistQuery('Robotih'),artist.artist.toLowerCase())
+  assert.equal(artistQuery('Røboith'),artist.artist.toLowerCase())
+  assert.ok(sets.some(t=>t.genres.includes('techno')&&t.url==='https://soundcloud.com/roboith/roboith-vault-sessions'))
+  assert.ok(sets.some(t=>t.genres.includes('detroit-techno')&&t.genres.includes('electro')))
+})
 test('all world recordings have playable addresses, local evidence and genre destinations',()=>{
   const keys=new Set<string>(),urls=new Set<string>(),styles=new Set(fullIndex.map(g=>g.id))
   const codes=new Set(countries.map(c=>c.code))

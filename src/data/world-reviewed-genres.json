@@ -466,5 +466,29 @@
     "source": "https://daleengle.bandcamp.com/track/deep-river-2",
     "genre": "spirituals",
     "tag": "spirituals"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=Qp2h30ho72s",
+    "source": "https://vinylfarm.eu/vinyl-sessions-archive/roboith",
+    "genre": "electro",
+    "tag": "electro"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=Qp2h30ho72s",
+    "source": "https://vinylfarm.eu/vinyl-sessions-archive/roboith",
+    "genre": "detroit-techno",
+    "tag": "detroit techno"
+  },
+  {
+    "url": "https://soundcloud.com/zodiakcommune/roboith-king-s-festival-2023-philitelaan",
+    "source": "https://vinylfarm.eu/vinyl-sessions-archive/roboith",
+    "genre": "acid-techno",
+    "tag": "acid techno"
+  },
+  {
+    "url": "https://soundcloud.com/el-greco/e-troit-podcast-022-roboith",
+    "source": "https://vinylfarm.eu/vinyl-sessions-archive/roboith",
+    "genre": "electro",
+    "tag": "electro"
   }
 ]

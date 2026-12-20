@@ -7,6 +7,7 @@ import { recordings } from '../src/lib/romania.ts'
 import { countries } from '../src/lib/countries.ts'
 import {scienceFor} from '../src/lib/science.ts'
 import {sceneFor} from '../src/lib/world.ts'
+import {market} from '../src/lib/market.ts'
 
 const base = (process.env.SITE_BASE || '/').replace(/\/$/, '') + '/'
 const pages = readdirSync('dist', { recursive: true, encoding: 'utf8' }).filter(file => file.endsWith('.html'))
@@ -84,7 +85,12 @@ if(!home.includes('id="welcome"')||!home.includes('href="'+base+'genres/"'))thro
 check(base+'genres/','home')
 check(base+'soundnews/','home')
 const library: {url:string, id:string, title:string}[] = JSON.parse(readFileSync('dist/library.json', 'utf8'))
-if (library.length !== fullIndex.length + links.length + countries.length + 1) throw Error('Incomplete library index')
+if (library.length !== fullIndex.length + links.length + countries.length + market.length + 2) throw Error('Incomplete library index')
+check(base+'market/','library.json')
+const directory=readFileSync('dist/market/index.html','utf8')
+for(const row of market){
+  if(!directory.includes('data-bookmark="'+row.id+'"')||!library.some(m=>m.id===row.id&&m.url===row.url))throw Error('Missing market entry '+row.name)
+}
 for(const c of countries){
   if(!library.some(r=>r.title===c.name&&r.url===base+c.route))throw Error('Missing local scene '+c.code)
   check(base+c.route,'library.json')

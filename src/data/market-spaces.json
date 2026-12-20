@@ -1,0 +1,159 @@
+[
+  {
+    "name": "Asorte Music Academy",
+    "category": "recording",
+    "kind": "service",
+    "country": "RO",
+    "city": "Bucharest",
+    "url": "https://www.asortemusicacademy.ro/paginastudio",
+    "description": "Record an original song or cover with an engineer. Independent artists can also request mixing, mastering and video."
+  },
+  {
+    "name": "Atlantis Studio",
+    "category": "recording",
+    "kind": "rental",
+    "country": "NL",
+    "city": "Amsterdam",
+    "url": "https://www.atlantisstudio.nl/",
+    "description": "Bring a laptop to record yourself in the Neve room or use the SSL room for tracking and mixing."
+  },
+  {
+    "name": "Studio Theemsweg",
+    "category": "recording",
+    "kind": "rental",
+    "country": "NL",
+    "city": "Amsterdam",
+    "url": "https://studiotheemsweg.nl/make-a-booking/",
+    "description": "Plan a band session with an engineer, two live rooms and a vocal booth. Check the amplifier list before packing."
+  },
+  {
+    "name": "POPEI Studio",
+    "category": "recording",
+    "kind": "service",
+    "country": "NL",
+    "city": "Eindhoven",
+    "url": "https://www.popei.nl/eng/page/studio-s",
+    "description": "Listen to recordings made at the Klokgebouw and contact the studio about tracking or mixing a band."
+  },
+  {
+    "name": "Miloco Studios",
+    "category": "recording",
+    "kind": "rental",
+    "country": "*",
+    "url": "https://milocostudios.com/studios/",
+    "description": "Browse recording studios by location and room type, from residential spaces to dedicated mixing rooms."
+  },
+  {
+    "name": "Music Hub",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "RO",
+    "city": "Cluj-Napoca",
+    "url": "https://www.music-hub.ro/rooms",
+    "description": "Compare six equipped rehearsal rooms, check open time slots and reserve a room for your band."
+  },
+  {
+    "name": "POPEI Rehearsal Rooms",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "NL",
+    "city": "Eindhoven",
+    "url": "https://www.popei.nl/eng/page/rehearsal-rooms",
+    "description": "Book a band room, DJ studio or producer studio. Check which backline comes with the room and what to hire separately."
+  },
+  {
+    "name": "Pirate",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "*",
+    "url": "https://pirate.com/en/music-practice-rooms/",
+    "description": "Find a practice space in a participating city, compare room setups and book rehearsal time online."
+  },
+  {
+    "name": "The Forge",
+    "category": "venues",
+    "kind": "rental",
+    "country": "RO",
+    "city": "Bucharest",
+    "url": "https://www.theforge.live/forge-your-stage",
+    "description": "Propose a DJ set or live show. Check the minimum spend and the different terms for daytime and night events."
+  },
+  {
+    "name": "Teatrul de Artă București",
+    "category": "venues",
+    "kind": "rental",
+    "country": "RO",
+    "city": "Bucharest",
+    "url": "https://teatruldearta.ro/sala-de-spectacol/",
+    "description": "Review stage dimensions and technical facilities for a seated concert or workshop in a 90-seat theatre."
+  },
+  {
+    "name": "WORM",
+    "category": "venues",
+    "kind": "rental",
+    "country": "NL",
+    "city": "Rotterdam",
+    "url": "https://worm.org/about/hire-worm-venue-specs/",
+    "description": "Compare floor plans, request a quote and contact the technical team about staging an event."
+  },
+  {
+    "name": "EKKO",
+    "category": "venues",
+    "kind": "rental",
+    "country": "NL",
+    "city": "Utrecht",
+    "url": "https://ekko.nl/verhuurruimtes/",
+    "description": "Compare the hall and café for a workshop or party. The venue sets an 11 pm cutoff for private hire."
+  },
+  {
+    "name": "MusicWorkshop",
+    "category": "services",
+    "kind": "service",
+    "country": "RO",
+    "city": "Bucharest",
+    "url": "https://www.musicworkshop.ro/reparatii-lutier-service-chitara.html",
+    "description": "Find guitar setup and repair services alongside workshop support for amplifiers and effects pedals."
+  },
+  {
+    "name": "Alexandru Ozon",
+    "category": "services",
+    "kind": "service",
+    "country": "RO",
+    "city": "Bucharest",
+    "url": "https://www.instrumentalozon.ro/",
+    "description": "Contact a luthier about repairs and restoration for violins, violas, cellos, double basses and panpipes."
+  },
+  {
+    "name": "Keyboardcentrum",
+    "category": "services",
+    "kind": "service",
+    "country": "NL",
+    "city": "Eindhoven",
+    "url": "https://keyboardcentrum.nl/reparatie/",
+    "description": "Request repairs for keyboards or digital pianos and check the options for workshop drop-off or collection."
+  },
+  {
+    "name": "SoundBetter · Mixing engineers",
+    "category": "services",
+    "kind": "service",
+    "country": "*",
+    "url": "https://soundbetter.com/s/mixing-engineers",
+    "description": "Listen to sample mixes, compare credits and ask an engineer for a quote on a multitrack session."
+  },
+  {
+    "name": "SoundBetter · Mastering engineers",
+    "category": "services",
+    "kind": "service",
+    "country": "*",
+    "url": "https://soundbetter.com/s/mastering-engineers",
+    "description": "Compare mastering portfolios, client reviews and genre experience before sharing a final mix."
+  },
+  {
+    "name": "Musiversal",
+    "category": "services",
+    "kind": "service",
+    "country": "*",
+    "url": "https://musiversal.com/roster",
+    "description": "Find remote session musicians by instrument, including singers, drummers, string players and brass players."
+  }
+]

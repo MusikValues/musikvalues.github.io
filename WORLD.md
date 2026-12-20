@@ -2,9 +2,9 @@
 
 Romania has a [separate report](ROMANIA.md). Counts include documented collaborations and recording locations. A local connection is not a nationality claim.
 
-- 243 of 248 countries and territories have recordings. 27784 country entries, 29815 distinct playback links and 1354 of 2214 styles.
-- 229 pages have underground selections. 14 currently have only community or archival recordings. 27737 underground entries and 47 repertoire entries.
-- The underground selection has 1520 distinct artist and project names, 1350 styles and 29768 distinct direct links including alternate releases.
+- 243 of 248 countries and territories have recordings. 27798 country entries, 29829 distinct playback links and 1354 of 2214 styles.
+- 229 pages have underground selections. 14 currently have only community or archival recordings. 27751 underground entries and 47 repertoire entries.
+- The underground selection has 1521 distinct artist and project names, 1350 styles and 29782 distinct direct links including alternate releases.
 - 5442 of 14113 known release pages checked. 607 of 1204 candidate profiles or scoped sources checked through their current public listings.
 - 2 positions held for credit, format or genre review, 401 without a stream, 8 future releases, 0 unavailable release pages.
 - 13 unavailable listings, 0 unmatched owners. 478 recordings without a verified date.
@@ -171,7 +171,7 @@ Community and archival recordings are the only selections for [American Samoa](h
 | [Namibia](http://127.0.0.1:4386/scenes/na/) | 1 | 1 | 4 |  |
 | [Nauru](http://127.0.0.1:4386/scenes/nr/) | 2 | 3 | 2 |  |
 | [Nepal](http://127.0.0.1:4386/scenes/np/) | 2 | 3 | 126 | nepali-lok-geet, dohori |
-| [Netherlands](http://127.0.0.1:4386/scenes/nl/) | 31 | 41 | 264 | hardstyle, eurodance, future-bounce, indorock, jungle-terror, moombahton, palingsound, terrorcore |
+| [Netherlands](http://127.0.0.1:4386/scenes/nl/) | 32 | 44 | 278 | hardstyle, eurodance, future-bounce, indorock, jungle-terror, moombahton, palingsound, terrorcore |
 | [New Caledonia](http://127.0.0.1:4386/scenes/nc/) | 2 | 3 | 12 |  |
 | [New Zealand](http://127.0.0.1:4386/scenes/nz/) | 8 | 15 | 510 | siren-jam, pacific-reggae |
 | [Nicaragua](http://127.0.0.1:4386/scenes/ni/) | 3 | 5 | 19 | son-nica |
@@ -1851,6 +1851,7 @@ Checked counts refer to the public listings or to a specifically identified rele
 | [Orange Sunshine](http://127.0.0.1:4386/scenes/nl/?artist=Orange%20Sunshine#recordings) | [Evidence](https://orangesunshine.bandcamp.com/music) | Checked | 7 / 7 | 0 | 2 | 27 | 2001-01-01 | 2014-02-12 |
 | [Osewoudt](http://127.0.0.1:4386/scenes/nl/?artist=Osewoudt#recordings) | [Evidence](https://osewoudtnl.bandcamp.com/music) | Checked | 2 / 2 | 0 | 0 | 16 | 2011-10-14 | 2012-04-06 |
 | [Robin Noppen](http://127.0.0.1:4386/scenes/nl/?artist=Robin%20Noppen#recordings) | [Evidence](https://robinnoppen.bandcamp.com/track/let-me-feel-alright) | Partial | 1 / 23 | 0 | 0 | 1 | 2025-04-25 | 2025-04-25 |
+| [Roboith](http://127.0.0.1:4386/scenes/nl/?artist=Roboith#recordings) | [Evidence](https://vinylfarm.eu/vinyl-sessions-archive/roboith) | Selection | — | — | — | 14 | 2022-09-29 | 2026-11-03 |
 | [Rotterdam Terror Corps](http://127.0.0.1:4386/scenes/nl/?artist=Rotterdam%20Terror%20Corps#recordings) | [Evidence](https://en.wikipedia.org/wiki/Rotterdam_Terror_Corps) | Selection | — | — | — | 1 | 2020-08-24 | 2020-08-24 |
 | [Sophie Straat](http://127.0.0.1:4386/scenes/nl/?artist=Sophie%20Straat#recordings) | [Evidence](https://www.top40.nl/top40-artiesten/sophie-straat) | Selection | — | — | — | 1 | 2021-08-06 | 2021-08-06 |
 | [Stonehawk](http://127.0.0.1:4386/scenes/nl/?artist=Stonehawk#recordings) | [Evidence](https://stonehawk.bandcamp.com/music) | Checked | 3 / 3 | 0 | 0 | 7 | 2012-01-01 | 2015-03-26 |

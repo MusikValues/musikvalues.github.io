@@ -8,7 +8,7 @@ const source = 'https://github.com/MusikValues/musikvalues.github.io' +
   (revision && /^[a-f0-9]{40}$/.test(revision) ? '/tree/' + revision : '')
 interface Props { active?: string; title: string; description?: string }
 const {active='genres',title,description='Explore music genres, studio techniques, research, community discussions and DIY guides.'}=Astro.props
-const nav = {genres:'Genres',listen:'Listen',latest:'Latest',soundnews:'SoundNews',...Object.fromEntries(Object.entries(sections).map(([id,s])=>[id,s.name]))}
+const nav = {genres:'Genres',listen:'Listen',latest:'Latest',soundnews:'SoundNews',...Object.fromEntries(Object.entries(sections).map(([id,s])=>[id,s.name])),market:'Market'}
 ---
 <!doctype html>
 <html lang="en">

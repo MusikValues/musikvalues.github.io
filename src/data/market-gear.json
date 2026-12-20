@@ -1,0 +1,196 @@
+[
+  {
+    "name": "Reverb · Used guitars",
+    "category": "instruments",
+    "kind": "used",
+    "country": "*",
+    "url": "https://reverb.com/gear/used-guitars",
+    "description": "Compare second-hand acoustic and electric guitars by model, condition and seller."
+  },
+  {
+    "name": "Reverb · Sell an instrument",
+    "category": "instruments",
+    "kind": "used",
+    "country": "*",
+    "url": "https://reverb.com/sell/search",
+    "description": "Identify the model of your instrument or recording gear and start a listing on Reverb."
+  },
+  {
+    "name": "OLX România · Musical instruments",
+    "category": "instruments",
+    "kind": "used",
+    "country": "RO",
+    "url": "https://www.olx.ro/hobby-sport-turism/carti-muzica-filme/instrumente-muzicale/",
+    "description": "Browse local ads for guitars, keyboards and other instruments by town or county."
+  },
+  {
+    "name": "Marktplaats · Synthesizers",
+    "category": "instruments",
+    "kind": "used",
+    "country": "NL",
+    "url": "https://www.marktplaats.nl/l/muziek-en-instrumenten/synthesizers/",
+    "description": "Look for analogue and digital synths on the Dutch classifieds market."
+  },
+  {
+    "name": "MCMUSIC",
+    "category": "instruments",
+    "kind": "new",
+    "country": "RO",
+    "url": "https://www.mcmusic.ro/",
+    "description": "Explore guitars, basses, keys and percussion from a Romanian instrument retailer."
+  },
+  {
+    "name": "MUSIC STORE · Acoustic drums",
+    "category": "instruments",
+    "kind": "new",
+    "country": "*",
+    "url": "https://www.musicstore.com/en_OT/EUR/Drums/Acoustic-Drums/cat-DRUMS-DRUAKUSTIK",
+    "description": "Compare complete drum kits with shell packs and individual drums."
+  },
+  {
+    "name": "Guitar Center · Trade-In Trade-Up",
+    "category": "instruments",
+    "kind": "exchange",
+    "country": "US",
+    "url": "https://www.guitarcenter.com/Trade-In-Trade-Up/",
+    "description": "Check which instruments and amplifiers qualify for an in-store trade-in."
+  },
+  {
+    "name": "SoundCreation · USB audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "RO",
+    "url": "https://www.soundcreation.ro/interfete-audio-placi-de-sunet-prin-usb-cid51_3131/",
+    "description": "Compare USB interfaces for recording a single microphone or a full band."
+  },
+  {
+    "name": "MUSIC STORE · Studio monitors",
+    "category": "studio",
+    "kind": "new",
+    "country": "*",
+    "url": "https://www.musicstore.com/en_OT/EUR/Pro-Audio/Studio-Monitors/cat-RECORDING-RECMONITOR",
+    "description": "Explore nearfield monitors, studio subwoofers and speaker accessories for a mixing room."
+  },
+  {
+    "name": "Rare Moves",
+    "category": "dj",
+    "kind": "rental",
+    "country": "RO",
+    "url": "https://raremoves.ro/",
+    "description": "Request a single CDJ, a pair of players or a full setup with a mixer for a Romanian event."
+  },
+  {
+    "name": "AudioVision · DJ booth hire",
+    "category": "dj",
+    "kind": "rental",
+    "country": "NL",
+    "url": "https://audiovision.nl/en/av-verhuur/geluid/dj-booth-en-gear-huren/",
+    "description": "Plan a booth rental with DJ players and mixers from Amsterdam or Utrecht."
+  },
+  {
+    "name": "SoundCreation · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "RO",
+    "url": "https://www.soundcreation.ro/controlere-si-console-digitale-midi-usb-pentru-dj-cid319_2164/",
+    "description": "Browse MIDI and USB controllers for mixing with DJ software."
+  },
+  {
+    "name": "Bax Music · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "NL",
+    "url": "https://www.bax-shop.nl/dj-controller",
+    "description": "Compare portable controllers, multi-deck layouts and starter bundles."
+  },
+  {
+    "name": "AudioVision · Live sound hire",
+    "category": "live",
+    "kind": "rental",
+    "country": "NL",
+    "url": "https://audiovision.nl/en/av-rental/sound/",
+    "description": "Hire a PA system or select individual stage monitors, microphones and mixing desks."
+  },
+  {
+    "name": "SoundCreation · Active speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "RO",
+    "url": "https://www.soundcreation.ro/boxe-active-cid146_3406/",
+    "description": "Compare powered PA speakers for rehearsals, live shows and mobile rigs."
+  },
+  {
+    "name": "MUSIC STORE · Powered PA",
+    "category": "live",
+    "kind": "new",
+    "country": "*",
+    "url": "https://www.musicstore.com/en_OT/EUR/PA/Active-Speakers/cat-PA-PABOXAKTIV",
+    "description": "Browse live sound cabinets with built-in amplification and compare input options."
+  },
+  {
+    "name": "Thonk · Synth parts",
+    "category": "parts",
+    "kind": "new",
+    "country": "*",
+    "url": "https://www.thonk.co.uk/product-category/parts/",
+    "description": "Find potentiometers, jack sockets, knobs and switches for DIY synthesizers."
+  },
+  {
+    "name": "Bax Music · XLR connectors",
+    "category": "parts",
+    "kind": "new",
+    "country": "NL",
+    "url": "https://www.bax-shop.nl/xlr",
+    "description": "Find XLR plugs and sockets for cable repairs or custom patch panels."
+  },
+  {
+    "name": "Concerto Recordstore",
+    "category": "records",
+    "kind": "used",
+    "country": "NL",
+    "city": "Amsterdam",
+    "url": "https://concerto.nl/",
+    "description": "Visit the second-hand vinyl and CD sections or ask the shop about selling a collection."
+  },
+  {
+    "name": "Cărturești · Music",
+    "category": "records",
+    "kind": "new",
+    "country": "RO",
+    "url": "https://carturesti.ro/raft/muzica-110",
+    "description": "Browse vinyl and CD editions across jazz, rock, classical music and other styles."
+  },
+  {
+    "name": "Hard Wax · Back in stock",
+    "category": "records",
+    "kind": "new",
+    "country": "DE",
+    "city": "Berlin",
+    "url": "https://hardwax.com/back-in-stock/",
+    "description": "Follow represses and restocks of underground techno, dub and electronic records."
+  },
+  {
+    "name": "KnobCloud",
+    "category": "software",
+    "kind": "used",
+    "country": "*",
+    "url": "https://knobcloud.com/",
+    "description": "Buy or sell used audio software licenses. Check the developer’s transfer rules and fees first."
+  },
+  {
+    "name": "Ableton Live",
+    "category": "software",
+    "kind": "digital",
+    "country": "*",
+    "url": "https://www.ableton.com/en/shop/live/",
+    "description": "Compare editions of Live for recording, arranging and performing with clips."
+  },
+  {
+    "name": "iZotope",
+    "category": "software",
+    "kind": "digital",
+    "country": "*",
+    "url": "https://izotope.com/collections/all",
+    "description": "Browse mixing, mastering and audio repair plug-ins, including Ozone and RX."
+  }
+]

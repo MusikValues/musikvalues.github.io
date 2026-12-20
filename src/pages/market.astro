@@ -1,0 +1,148 @@
+---
+import Site from '../layouts/Site.astro'
+import MarketArt from '../components/MarketArt.astro'
+import Thumbnail from '../components/Thumbnail.astro'
+import Icon from '../components/Icon.astro'
+import {market,categories,kinds} from '../lib/market'
+import {contactLink} from '../lib/support'
+import {countryName} from '../lib/visitor'
+const submit=contactLink('Market suggestion')+'&body='+encodeURIComponent('Name or item:\nCategory:\nCity and country:\nPublic listing URL:\nShort description:\n')
+---
+<Site active="market" title="Market" description="Browse instruments, new and used gear, vinyl, music software, rehearsal rooms, studios and venues by country.">
+  <div class="opening">
+    <div>
+      <div class="eyebrow">Equipment, spaces & services</div>
+      <h1>Market</h1>
+      <p>Find a second-hand synth, a room for tonight’s rehearsal or an engineer to master your next record.</p>
+      <div class="actions">
+        <a href="#sell">Sell your gear <Icon name="right"/></a>
+        <a href={submit}>Suggest a listing <Icon name="out"/></a>
+      </div>
+    </div>
+    <MarketArt/>
+  </div>
+  <form role="search" aria-label="Filter market" id="market-form">
+    <label class="query"><Icon name="search"/><input type="search" name="q" placeholder="Search gear, services or cities" aria-label="Search Market"/></label>
+    <select name="kind" aria-label="Type of offer">
+      <option value="">All offers</option>
+      {Object.entries(kinds).filter(([key])=>market.some(m=>m.kind===key)).map(([key,title])=><option value={key}>{title}</option>)}
+    </select>
+    <select name="location" aria-label="Location" class="world-only">
+      <option value="">All locations</option>
+      <option value="*">International</option>
+      {[...new Set(market.map(m=>m.country))].filter(c=>c!=='*').sort().map(c=><option value={c}>{countryName(c)}</option>)}
+    </select>
+    <label class="local-only local"><input name="local" type="checkbox"/> Only <span data-place/></label>
+    <button type="reset">Clear filters</button>
+    <div class="topics" role="group" aria-label="Market categories">
+      <button type="button" value="" aria-pressed="true">All categories</button>
+      {Object.entries(categories).map(([id,title])=><button type="button" value={id} aria-pressed="false">{title}</button>)}
+    </div>
+  </form>
+  <div class="summary">
+    <strong role="status">{market.length} listings</strong>
+    <span class="local-only" id="market-scope"></span>
+    <span>Check prices and availability on the linked sites.</span>
+  </div>
+  <div id="market-list">
+    {market.map(m=><article data-country={m.country} data-category={m.category} data-kind={m.kind}>
+      <div class="meta"><span>{m.categoryName}</span><span>{m.kindName}</span></div>
+      <div class="entry">
+        <a href={m.url} target="_blank" rel="noopener noreferrer">
+          <Thumbnail item={m}/>
+          <div><h2>{m.name} <Icon name="out"/></h2><small>{m.location}</small></div>
+        </a>
+        <button data-title={m.name} data-bookmark={m.id} aria-label={'Save '+m.name}><Icon name="save"/></button>
+      </div>
+      <p>{m.description}</p>
+    </article>)}
+  </div>
+  <p id="market-empty" hidden>No matches here. Clear the filters or choose another country above.</p>
+  <aside id="sell">
+    <h2>Sell your gear or share a space</h2>
+    <p>List instruments and equipment on <a href="https://reverb.com/selling" target="_blank" rel="noopener noreferrer">Reverb ↗</a> or see how to sell records on <a href="https://support.discogs.com/hc/en-us/articles/360001562473-How-To-Sell-Music-On-Discogs" target="_blank" rel="noopener noreferrer">Discogs ↗</a>. Check the platform’s fees and country coverage before listing.</p>
+    <p>Already have a public listing for gear, a room or a service? <a href={submit}>Email it for review ↗</a> with the city and a short description. Leave out private addresses and payment details. Bookings, sales and payments take place on external sites.</p>
+  </aside>
+</Site>
+<script>
+  import {code,place} from '../lib/scope'
+  const form=document.querySelector<HTMLFormElement>('#market-form')!
+  const field=(name:string)=>form.elements.namedItem(name) as HTMLInputElement
+  const buttons=Array.from(form.querySelectorAll<HTMLButtonElement>('.topics button'))
+  const normalize=(s:string)=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/[-/]/g,' ')
+  const entries=Array.from(document.querySelectorAll<HTMLElement>('#market-list article')).map(el=>({
+    el, data:el.dataset, text:normalize(Array.from(el.querySelectorAll('.meta span,h2,small,p')).map(n=>n.textContent).join(' '))
+  }))
+  const url=new URL(location.href)
+  let category=buttons.find(b=>b.value===url.searchParams.get('category'))?.value??''
+  for(const key of ['q','kind','location'])field(key).value=url.searchParams.get(key)??''
+  field('local').checked=!!code&&url.searchParams.get('local')==='1'
+  function filter(){
+    const local=field('local').checked
+    const location=code?'':field('location').value
+    const kind=field('kind').value
+    const q=field('q').value.trim()
+    const words=normalize(q).split(/\s+/)
+    for(const button of buttons)button.setAttribute('aria-pressed',String(button.value===category))
+    let count=0, nearby=0
+    for(const {data,el,text} of entries){
+      const inArea=code?data.country===code||(!local&&data.country==='*'):!location||data.country===location
+      el.hidden=!inArea||!!category&&category!==data.category||!!kind&&kind!==data.kind||!words.every(w=>text.includes(w))
+      if(!el.hidden){count++;if(data.country===code)nearby++}
+      el.style.order=code&&data.country==='*'?'1':'0'
+    }
+    document.querySelector('.summary [role=status]')!.textContent=count+(count===1?' listing':' listings')
+    document.getElementById('market-scope')!.textContent=nearby+' in '+place+(local?'':' · '+(count-nearby)+' international')
+    document.getElementById('market-empty')!.hidden=!!count
+    for(const [key,value] of Object.entries({q,kind,category,location,local:local?'1':''})){
+      if(value)url.searchParams.set(key,value)
+      else url.searchParams.delete(key)
+    }
+    url.hash=window.location.hash
+    history.replaceState(null,'',url)
+  }
+  for(const button of buttons)button.onclick=()=>{category=button.value;filter()}
+  form.oninput=filter
+  form.onsubmit=e=>{e.preventDefault();filter()}
+  form.onreset=e=>{
+    e.preventDefault()
+    category=''
+    for(const key of ['q','kind','location'])field(key).value=''
+    field('local').checked=false
+    filter()
+  }
+  filter()
+</script>
+<style>
+  .opening{display:grid;grid-template-columns:1fr 46%;align-items:center;padding:30px 0 32px;gap:4%}
+  .opening>div>p{max-width:48ch;font-size:clamp(18px,1.4vw,22px);line-height:1.35;color:#d4d1cb}
+  .opening> :global(svg){width:100%;max-height:300px}
+  .actions,.actions a,form,.query,.summary,.entry,.entry a,.meta,.local{display:flex;align-items:center}
+  .actions{gap:12px 24px;margin-top:18px;flex-wrap:wrap}
+  .actions a{gap:6px;color:var(--mint)}
+  form{gap:12px;flex-wrap:wrap;border-block:1px solid var(--rule);padding:20px 0}
+  .query{flex:1 1 270px;gap:10px;border:1px solid #52524c;border-radius:4px;padding:8px 12px}
+  .query input{outline:none}.query:focus-within{border-color:var(--mint)}
+  select{flex:0 1 195px;height:44px}
+  .local{gap:5px}.local input{width:18px;accent-color:var(--mint)}
+  form button[type=reset]{color:var(--mint);padding:6px}
+  .topics{flex-basis:100%;gap:8px;flex-wrap:wrap;margin:5px 0 0;padding-top:0}
+  .summary{gap:8px 20px;flex-wrap:wrap;margin:16px 0;color:var(--fade);font-size:16px}
+  .summary strong{color:var(--paper)}.summary span:last-child{margin-left:auto}
+  #market-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(345px,100%),1fr));gap:4px 32px}
+  article{min-width:0;border-top:1px solid var(--rule);padding:16px 0 21px}
+  .meta,.entry{justify-content:space-between;gap:8px}
+  .meta{font-size:15px;color:var(--mint)}.meta span:last-child{color:var(--fade)}
+  .entry{margin:14px 0 11px}.entry a{gap:13px;overflow-wrap:anywhere}
+  .entry h2{font-size:23px;line-height:1.14}.entry h2 :global(svg){display:inline;width:16px;height:16px;color:var(--red)}
+  .entry button{padding:9px;align-self:start}.entry button[aria-pressed=true] :global(svg){fill:var(--red);color:var(--red)}
+  article p,aside p{color:#cecdc5;line-height:1.42}
+  aside{border-top:1px solid var(--rule);padding-top:24px;margin-top:20px}
+  aside p{max-width:76ch;margin-top:12px}aside a{color:var(--mint)}
+  #market-empty{padding-block:26px}
+  @media(max-width:740px){
+    .opening{grid-template-columns:1fr;gap:15px;padding-bottom:14px}
+    .opening> :global(svg){max-height:155px}
+    .query{flex-basis:100%}select{flex:1 1 140px;min-width:0}.summary span:last-child{margin-left:0}
+  }
+</style>

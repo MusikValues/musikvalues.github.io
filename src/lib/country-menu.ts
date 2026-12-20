@@ -15,7 +15,10 @@ const reset=document.getElementById('scope-reset')!
 const sceneLink=document.querySelector<HTMLAnchorElement>('#scope-archive')!
 function select(next?:string){
   const destination=new URL(location.href)
-  destination.search=''
+  if(route==='market/'){
+    destination.searchParams.delete('country')
+    destination.searchParams.delete('local')
+  }else destination.search=''
   destination.hash=''
   if(scene||route.startsWith('listen/')||route==='scenes/'){
     destination.pathname=next?path(countryRoute(next)):path()
