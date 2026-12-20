@@ -1,0 +1,574 @@
+[
+  {
+    "name": "Escola de Música Jordi Barceló",
+    "category": "services",
+    "kind": "service",
+    "country": "AD",
+    "city": "Andorra la Vella",
+    "url": "https://escolajordibarcelo.com/",
+    "description": "Explore lessons in singing, piano, electric guitar, drums and wind instruments."
+  },
+  {
+    "name": "Night Hawk Co. · Recording Studio",
+    "category": "recording",
+    "kind": "directory",
+    "country": "AS",
+    "city": "Tutuila",
+    "url": "https://nighthawkcompany.wordpress.com/",
+    "description": "Contact the family business about recording sessions, its live band and DJ Hawk.",
+    "also": [
+      "services"
+    ]
+  },
+  {
+    "name": "Harborlight Music Academy",
+    "category": "services",
+    "kind": "service",
+    "country": "AS",
+    "city": "Nu’uuli",
+    "url": "https://www.harborlightmusicacademy.com/",
+    "description": "Explore instrumental lessons and recital opportunities for children and adults."
+  },
+  {
+    "name": "Belcanto Åland",
+    "category": "services",
+    "kind": "service",
+    "country": "AX",
+    "url": "https://www.belcanto.ax/",
+    "description": "Apply for individual voice, cello, guitar, electric bass or piano tuition."
+  },
+  {
+    "name": "Espace Culturel Le Centre",
+    "category": "services",
+    "kind": "service",
+    "country": "BJ",
+    "url": "https://www.lecentre-benin.com/cours-de-piano-de-guitare",
+    "description": "Contact the arts centre about piano and guitar lessons for beginners and returning players."
+  },
+  {
+    "name": "G Music Studio Bhutan · Music school",
+    "category": "services",
+    "kind": "service",
+    "country": "BT",
+    "city": "Thimphu",
+    "url": "https://gadgets-thimphu.com/2022/02/25/g-music-studio-bhutan/",
+    "description": "Ask the school near Thimphu Primary about lessons in violin, guitar, drums or ukulele."
+  },
+  {
+    "name": "École nationale des arts et de la culture",
+    "category": "services",
+    "kind": "directory",
+    "country": "CF",
+    "city": "Bangui",
+    "url": "https://idmmei.isme.org/record.php?id=221",
+    "description": "Find the Bangui school’s instrumental, vocal and dance programmes in the international music education directory."
+  },
+  {
+    "name": "Paul Bob Music",
+    "category": "services",
+    "kind": "service",
+    "country": "CK",
+    "city": "Rarotonga",
+    "url": "https://islandpass.online/services/rarotonga/paul-bob-musician/",
+    "description": "Contact the R&B and soul singer for a wedding or private performance."
+  },
+  {
+    "name": "Fondation Karma · École de musique",
+    "category": "services",
+    "kind": "service",
+    "country": "CM",
+    "url": "https://www.fondationkarma.com/registrations",
+    "description": "Compare registration dates and tuition fees for music classes in Douala and Yaoundé."
+  },
+  {
+    "name": "Pentagrama · Escola de Música",
+    "category": "services",
+    "kind": "directory",
+    "country": "CV",
+    "city": "Praia",
+    "url": "https://www.baraafrika.com/listings/pentagrama-escola-de-musica-praia",
+    "description": "Find the Praia school for singing, piano, guitar, harmony and music theory."
+  },
+  {
+    "name": "6RCI Christmas Island Community Radio",
+    "category": "services",
+    "kind": "service",
+    "country": "CX",
+    "url": "https://www.christmas.net.au/radio",
+    "description": "Ask the community station about presenter training, live music activities and listening sessions."
+  },
+  {
+    "name": "DTE · Arhotabba",
+    "category": "records",
+    "kind": "directory",
+    "country": "DJ",
+    "city": "Djibouti",
+    "url": "https://www.afrisson.com/arhotabba-production-6084/",
+    "description": "Use Afrisson’s label directory to ask DTE about its catalogue of Djiboutian, Afar and Somali recordings."
+  },
+  {
+    "name": "Institut Djiboutien des Arts",
+    "category": "services",
+    "kind": "directory",
+    "country": "DJ",
+    "url": "https://www.lanation.dj/entretien-avecnabiha-moumin-waberi-directrice-de-lida/",
+    "description": "Read the director’s description of the two-year course in music theory, guitar, piano, saxophone and violin."
+  },
+  {
+    "name": "Conservatoire de Musique de Dakhla",
+    "category": "services",
+    "kind": "directory",
+    "country": "EH",
+    "city": "Dakhla",
+    "url": "https://mjcs.gov.ma/fr/departements/culture/conservatoires/",
+    "description": "Find the Dakhla conservatory in the ministry’s music and dance education directory."
+  },
+  {
+    "name": "HINTSA",
+    "category": "records",
+    "kind": "digital",
+    "country": "ER",
+    "url": "https://play.google.com/store/apps/details?id=com.hintsa.music",
+    "description": "This Norway-based Android app distributes Eritrean music to listeners in Eritrea, with access codes for selected recordings."
+  },
+  {
+    "name": "Octave Music Store · Music teaching",
+    "category": "services",
+    "kind": "service",
+    "country": "ET",
+    "city": "Addis Ababa",
+    "url": "https://octavemusicstoree.com/music-teaching-octave-music-store/",
+    "description": "Ask about individual instrument lessons tailored to your playing level."
+  },
+  {
+    "name": "PK Music",
+    "category": "services",
+    "kind": "directory",
+    "country": "FK",
+    "city": "Stanley",
+    "url": "https://falkland-islands.worldplaces.me/review/88640295-pk-music-falklands.html",
+    "description": "Find the Stanley drum tutor’s contact details and ask about lessons."
+  },
+  {
+    "name": "College of Micronesia–FSM · MU 101",
+    "category": "services",
+    "kind": "service",
+    "country": "FM",
+    "url": "https://www.comfsm.fm/?q=MU-101-Introduction-to-Music",
+    "description": "Check the introductory course outline for beginner keyboard, rhythm exercises and group performance."
+  },
+  {
+    "name": "African Music Institute",
+    "category": "services",
+    "kind": "directory",
+    "country": "GA",
+    "city": "Libreville",
+    "url": "https://idmmei.isme.org/record.php?id=2791",
+    "description": "Find the Libreville institute’s professional music programmes and contact information."
+  },
+  {
+    "name": "Conservatoire de Musique, Danse et Théâtre de Guyane",
+    "category": "services",
+    "kind": "directory",
+    "country": "GF",
+    "url": "https://cmdt-guyane.fr/equipe-pedagogique/",
+    "description": "Find teachers by instrument, including guitar and jazz piano, and review enrolment information."
+  },
+  {
+    "name": "School of Popular Music · Guernsey",
+    "category": "services",
+    "kind": "service",
+    "country": "GG",
+    "url": "https://schoolofpopularmusic.com/group-lesson/music-production/",
+    "description": "Explore music production classes and individual instrumental tuition at the Guernsey school."
+  },
+  {
+    "name": "El Pac Music",
+    "category": "records",
+    "kind": "digital",
+    "country": "GQ",
+    "url": "https://play.google.com/store/apps/details?id=gq.pacmoney.gqmusig",
+    "description": "Buy songs directly from artists in Malabo and Bata through this Spain-based Android platform for Equatorial Guinea."
+  },
+  {
+    "name": "RITMORA Music Academy",
+    "category": "services",
+    "kind": "service",
+    "country": "GQ",
+    "city": "Malabo",
+    "url": "https://www.ritmoramusicacademy.com/horarios",
+    "description": "Compare class times and prices for in-person piano and guitar lessons at Afrimall."
+  },
+  {
+    "name": "Centro Cultural Franco-Bissau-Guineense",
+    "category": "services",
+    "kind": "service",
+    "country": "GW",
+    "url": "https://www.ccfbg.net/index.php/eventos/cursos-de-musica/",
+    "description": "Explore voice, bass, guitar, piano, drums and saxophone classes with Academia Musical Som que Impacta."
+  },
+  {
+    "name": "John Gregory Guitar Lessons",
+    "category": "services",
+    "kind": "service",
+    "country": "IM",
+    "city": "Douglas",
+    "url": "https://www.johngregoryguitarlessons.com/individual-lessons/",
+    "description": "Arrange one-to-one tuition on acoustic or electric guitar."
+  },
+  {
+    "name": "آموزشگاه موسیقی علم",
+    "category": "services",
+    "kind": "service",
+    "country": "IR",
+    "city": "Tehran",
+    "url": "https://alammusic.com/musical-instrument/guitar/",
+    "description": "Explore pop and classical guitar lessons at the Shahran school in western Tehran."
+  },
+  {
+    "name": "Waiichia",
+    "category": "records",
+    "kind": "digital",
+    "country": "KM",
+    "city": "Moroni",
+    "url": "https://play.google.com/store/apps/details?gl=us&id=com.waiichia.app",
+    "description": "Explore Comorian music and artists and access the marketplace in this Moroni developer’s Android app."
+  },
+  {
+    "name": "Piano Lesson Laos",
+    "category": "services",
+    "kind": "service",
+    "country": "LA",
+    "city": "Vientiane",
+    "url": "https://pianolessonlaos.wordpress.com/",
+    "description": "Contact Nga Dalani about piano lessons in Vientiane."
+  },
+  {
+    "name": "Liechtensteinische Musikschule",
+    "category": "services",
+    "kind": "service",
+    "country": "LI",
+    "url": "https://www.musikschule.li/service/anmeldung",
+    "description": "Choose a subject and register for instrumental or vocal lessons."
+  },
+  {
+    "name": "Cachelle Creative Arts Center",
+    "category": "services",
+    "kind": "service",
+    "country": "LR",
+    "city": "Monrovia",
+    "url": "https://www.trueliberia.com/business/cachelle-creative-arts-center",
+    "description": "Ask the Sinkor arts centre about vocal performance and piano classes for children."
+  },
+  {
+    "name": "Serumula Performing Arts Academy",
+    "category": "services",
+    "kind": "service",
+    "country": "LS",
+    "city": "Maseru",
+    "url": "https://www.serumula.online/",
+    "description": "Enquire about music and voice training in Maseru’s Cathedral Area."
+  },
+  {
+    "name": "Tilwan Agora",
+    "category": "services",
+    "kind": "directory",
+    "country": "LY",
+    "city": "Tripoli",
+    "url": "https://tilwan.org/en/",
+    "description": "Musicians and teachers can register with this Libyan arts network for collaborations and training opportunities."
+  },
+  {
+    "name": "Académie Rainier III",
+    "category": "services",
+    "kind": "service",
+    "country": "MC",
+    "city": "Monaco",
+    "url": "https://www.academierainier3.mc/informations-fr/conditions-dadmission",
+    "description": "Review admission requirements and study options for young musicians."
+  },
+  {
+    "name": "La Bonne Note",
+    "category": "services",
+    "kind": "directory",
+    "country": "MF",
+    "city": "Grand Case",
+    "url": "https://www.initiative-saint-martin.fr/medias/telechargements/af/9297/sxmannuairedesassociations2024web.pdf#page=19",
+    "description": "See page 19 of the association directory for piano, guitar, saxophone, violin, drums and theory classes."
+  },
+  {
+    "name": "Public School System · School Enrichment",
+    "category": "services",
+    "kind": "directory",
+    "country": "MH",
+    "city": "Majuro",
+    "url": "https://pss.edu.mh/organization/sports-extracurricular-program/",
+    "description": "Contact the public school programme about after-school music activities for primary pupils in Majuro."
+  },
+  {
+    "name": "Conservatoire des Arts et Multimédia Balla Fasséké Kouyaté",
+    "category": "services",
+    "kind": "directory",
+    "country": "ML",
+    "city": "Bamako",
+    "url": "https://cartographieculturellemali.ml/organisations/structures-de-formation/conservatoire-des-arts-et-multimedia-balla-fasseke-kouyate/",
+    "description": "Find the conservatory’s profile for professional training in music, dance and multimedia."
+  },
+  {
+    "name": "Yangon Music School",
+    "category": "services",
+    "kind": "service",
+    "country": "MM",
+    "city": "Yangon",
+    "url": "https://www.yangonmusicschool.com/",
+    "description": "Explore private lessons in piano, violin, guitar, ukulele and flute."
+  },
+  {
+    "name": "Rosebud Music Studio · Piano lessons",
+    "category": "services",
+    "kind": "service",
+    "country": "MP",
+    "city": "Saipan",
+    "url": "https://rosebud-music-studio.com/",
+    "description": "Arrange individual piano lessons for a beginner or an experienced player."
+  },
+  {
+    "name": "Conservatoire International des Musiques et des Arts",
+    "category": "services",
+    "kind": "service",
+    "country": "MR",
+    "city": "Nouakchott",
+    "url": "https://clefgroup.wixsite.com/ciman",
+    "description": "Explore introductory music education and contact the conservatory about classes."
+  },
+  {
+    "name": "Hilltop Coffee House",
+    "category": "records",
+    "kind": "directory",
+    "country": "MS",
+    "url": "https://www.fodors.com/world/caribbean/montserrat/things-to-do/shopping",
+    "description": "Fodor’s lists CDs by Sun and other Montserrat musicians at this local café. Check current stock before visiting."
+  },
+  {
+    "name": "Music Crossroads Malawi",
+    "category": "services",
+    "kind": "service",
+    "country": "MW",
+    "city": "Lilongwe",
+    "url": "https://music-crossroads.net/countries/malawi/",
+    "description": "Meet the teaching staff and enquire about courses in music theory and bass guitar."
+  },
+  {
+    "name": "MUSIARTE · Piano",
+    "category": "services",
+    "kind": "service",
+    "country": "MZ",
+    "url": "https://www.conservatorio.org.mz/piano",
+    "description": "Explore piano tuition at the music and dramatic arts conservatory."
+  },
+  {
+    "name": "Centre de Formation et de Promotion Musicale El Hadji Taya",
+    "category": "services",
+    "kind": "directory",
+    "country": "NE",
+    "city": "Niamey",
+    "url": "https://idmmei.isme.org/record.php?id=2210",
+    "description": "Find the Niamey centre for ensemble instruction and lessons in traditional instruments, piano and percussion."
+  },
+  {
+    "name": "In the Sweet By and By · Norfolk Island Travel Centre",
+    "category": "services",
+    "kind": "rental",
+    "country": "NF",
+    "url": "https://www.norfolkislandtravelcentre.com/products/tours-activities/heritage-culture/sweet-by-and-by/",
+    "description": "Enquire about a guided session on Norfolk Island’s musical history with archival recordings and a live organ recital."
+  },
+  {
+    "name": "Conservatoire artistique de la Polynésie française",
+    "category": "services",
+    "kind": "service",
+    "country": "PF",
+    "url": "https://conservatoire.pf/fr/formations-du-capf/",
+    "description": "Explore traditional Polynesian music, instrumental tuition and ensemble playing."
+  },
+  {
+    "name": "The Eyrie School of Music",
+    "category": "services",
+    "kind": "service",
+    "country": "PG",
+    "url": "https://eyriemusicschool.com/",
+    "description": "Ask about keyboard, guitar, recorder and singing lessons for children."
+  },
+  {
+    "name": "Maison des Loisirs · École de musique",
+    "category": "services",
+    "kind": "directory",
+    "country": "PM",
+    "url": "https://www.spm-ct975.fr/app/uploads/1/2026/07/Rapport-dactivites-2025-CT.pdf#page=32",
+    "description": "See page 32 of the territory’s activity report for instrumental, singing and theory classes for children and adults."
+  },
+  {
+    "name": "Al Mustaqbal Music School",
+    "category": "services",
+    "kind": "service",
+    "country": "PS",
+    "city": "Ramallah",
+    "url": "https://www.almustaqbalmusic.com/downloads/MMS-forms-registration-form-new.pdf#page=4",
+    "description": "Read the registration form for theory and practical lessons, including the school’s attendance policy."
+  },
+  {
+    "name": "Palau Community College · Music and Fine Arts",
+    "category": "services",
+    "kind": "service",
+    "country": "PW",
+    "city": "Koror",
+    "url": "https://pcc.palau.edu/music-and-fine-arts-department/",
+    "description": "Find the concert choir and courses in music fundamentals and appreciation."
+  },
+  {
+    "name": "Conservatoire à Rayonnement Régional de La Réunion",
+    "category": "services",
+    "kind": "service",
+    "country": "RE",
+    "url": "https://conservatoire.regionreunion.com/parcours-de-formation-et-de-pratiques/musique/",
+    "description": "Review musical training and performance programmes and check enrolment requirements."
+  },
+  {
+    "name": "Honeymoon Records",
+    "category": "recording",
+    "kind": "directory",
+    "country": "SB",
+    "city": "Honiara",
+    "url": "https://africultures.com/structures/?no=13141",
+    "description": "Find the Honiara label’s recording and promotion services for artists, demos and albums."
+  },
+  {
+    "name": "DJ Graphics & Unisound Entertainment",
+    "category": "services",
+    "kind": "service",
+    "country": "SB",
+    "url": "https://www.djgraphics-si.com/events-sponsorship",
+    "description": "Contact the local partners about organising concerts, festivals and community music events."
+  },
+  {
+    "name": "Sommer’s Weddings & Events",
+    "category": "services",
+    "kind": "service",
+    "country": "SC",
+    "url": "https://www.sommers.sc/en/about-us",
+    "description": "Ask about a wedding DJ or a live singer and guitarist for the ceremony."
+  },
+  {
+    "name": "Creative Saint Helena",
+    "category": "services",
+    "kind": "directory",
+    "country": "SH",
+    "url": "https://www.commonwealth-music-partnership.net/st-helena.html",
+    "description": "Read about the local arts group’s violin classes at Prince Andrew Secondary School and ask about participation."
+  },
+  {
+    "name": "Longyearbyen kulturskole",
+    "category": "services",
+    "kind": "service",
+    "country": "SJ",
+    "city": "Longyearbyen",
+    "url": "https://www.lokalstyre.no/tjenester/skole/longyearbyen-kulturskole",
+    "description": "Check grade requirements for individual lessons in singing, piano, drums and other instruments."
+  },
+  {
+    "name": "Istituto Musicale Sammarinese",
+    "category": "services",
+    "kind": "service",
+    "country": "SM",
+    "url": "https://www.ims.sm/corsi-liberi-di-musica",
+    "description": "Explore the institute’s open music courses for students of different ages."
+  },
+  {
+    "name": "JohnPhilip School of Music",
+    "category": "services",
+    "kind": "directory",
+    "country": "SZ",
+    "city": "Mbabane",
+    "url": "https://idmmei.isme.org/record.php?id=2905",
+    "description": "Find individual and group lessons in piano, guitar, drums and singing."
+  },
+  {
+    "name": "DJ Dayoh",
+    "category": "services",
+    "kind": "service",
+    "country": "TC",
+    "city": "Providenciales",
+    "url": "https://www.dj-dayoh.com/",
+    "description": "Contact the DJ about music for weddings and private events in Providenciales."
+  },
+  {
+    "name": "Chuto Wegas Flore",
+    "category": "services",
+    "kind": "service",
+    "country": "TD",
+    "city": "N’Djamena",
+    "url": "https://chutowegasflore.com/chuto-leader-de-la-musique-tchadienne",
+    "description": "Contact the association about youth music training, singing and instrumental instruction."
+  },
+  {
+    "name": "Institut de Musique Grace Divine",
+    "category": "services",
+    "kind": "service",
+    "country": "TG",
+    "city": "Lomé",
+    "url": "https://www.goafricaonline.com/tg/595097-institut-musique-grace-divine-centres-formation-lome-togo",
+    "description": "Enquire about instrumental tuition and music theory classes in Lomé."
+  },
+  {
+    "name": "Guitar School Dushanbe",
+    "category": "services",
+    "kind": "directory",
+    "country": "TJ",
+    "city": "Dushanbe",
+    "url": "https://www.bizkontakte.com/TJ/guitar-school-dushanbe-93-560-2254",
+    "description": "Find the school’s address, hours and phone number to ask about guitar lessons."
+  },
+  {
+    "name": "Academia Música D. Alberto Ricardo da Silva",
+    "category": "services",
+    "kind": "service",
+    "country": "TL",
+    "city": "Dili",
+    "url": "https://academiamusica.edu.tl/",
+    "description": "Check the academy’s new student registration notice and contact its team in Manleuana."
+  },
+  {
+    "name": "TTI · School of Music and Performing Arts",
+    "category": "services",
+    "kind": "service",
+    "country": "TO",
+    "city": "Nuku’alofa",
+    "url": "https://tti.to/index.php/program-courses/school-of-business-5",
+    "description": "Review admission requirements and study options in musical performance and composition."
+  },
+  {
+    "name": "Schola Puerorum della Cappella Sistina",
+    "category": "services",
+    "kind": "service",
+    "country": "VA",
+    "url": "https://www.cappellamusicalepontificia.va/it/scuola.html",
+    "description": "Review the Vatican choir school’s audition process for vocal training, sight-singing and piano. The school lists a contact address in Rome."
+  },
+  {
+    "name": "SolFa Music Samoa",
+    "category": "services",
+    "kind": "service",
+    "country": "WS",
+    "url": "https://solfamusic.org/",
+    "description": "Ask about openings in piano, choral singing, violin, viola or cello programmes."
+  },
+  {
+    "name": "Shkolla e Muzikës Amadeus",
+    "category": "services",
+    "kind": "service",
+    "country": "XK",
+    "city": "Prishtinë",
+    "url": "https://www.shkollaamadeus.com/En/nxenesit/",
+    "description": "Review the weekly lesson schedule and apply for piano, flute, guitar or violin instruction."
+  }
+]

@@ -1,0 +1,206 @@
+[
+  {
+    "name": "Uncan · Musikstudio",
+    "category": "recording",
+    "kind": "rental",
+    "country": "AX",
+    "url": "https://www.mariehamn.ax/uppleva-och-gora/ung-mariehamn/uncan/musikstudio",
+    "description": "Mariehamn students in grade 6 or above who are under 18 can book the studio free after an induction.",
+    "city": "Mariehamn"
+  },
+  {
+    "name": "TRS Recording Studio",
+    "category": "recording",
+    "kind": "service",
+    "country": "BW",
+    "url": "https://musicinafrica.net/directory-professional/trs-recording-studio/",
+    "description": "Music In Africa lists this Gaborone studio for gospel, rap and R&B sessions. Check current availability with the studio.",
+    "city": "Gaborone"
+  },
+  {
+    "name": "Studios Sango Malamu",
+    "category": "recording",
+    "kind": "service",
+    "country": "CD",
+    "url": "https://musicinafrica.net/fr/directory-professional/studios-sango-malamu/",
+    "description": "Check studio contact details for recording religious music in Kinshasa. Music In Africa lists previous artist collaborations.",
+    "city": "Kinshasa"
+  },
+  {
+    "name": "Studios Dlg",
+    "category": "recording",
+    "kind": "service",
+    "country": "CM",
+    "url": "https://musicinafrica.net/fr/directory-professional/studios-dlg/",
+    "description": "Find recording facilities and music lessons through the Yaoundé studio and its Play’by Dlg team.",
+    "city": "Yaoundé"
+  },
+  {
+    "name": "Amaral Fortes · GolBeatsPRo",
+    "category": "recording",
+    "kind": "service",
+    "country": "CV",
+    "url": "https://soundbetter.com/profiles/157898-amaral-fortes-(golbeatspro)",
+    "description": "Discuss recording an artist, building a beat or finishing a mix with this Praia-based producer.",
+    "city": "Praia"
+  },
+  {
+    "name": "Curasound",
+    "category": "recording",
+    "kind": "rental",
+    "country": "CW",
+    "url": "https://soundbetter.com/profiles/85171-curasound",
+    "description": "Ask Curasound about a recording day, vocal arranging or mixing percussion and strings.",
+    "city": "Willemstad"
+  },
+  {
+    "name": "East Africa Recording Studio",
+    "category": "recording",
+    "kind": "service",
+    "country": "ET",
+    "url": "https://musicinafrica.net/directory-professional/east-africa-recording-studio/",
+    "description": "See Music In Africa’s listing for Kenny Allen’s recording and production studio and confirm current session options.",
+    "city": "Addis Ababa"
+  },
+  {
+    "name": "Apocalypse Studios",
+    "category": "recording",
+    "kind": "rental",
+    "country": "GG",
+    "url": "https://www.apocalypsestudios.co.uk/recording-studio/",
+    "description": "Compare hourly live recording with full production for bands and solo artists in Guernsey."
+  },
+  {
+    "name": "John Mackintosh Hall",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "GI",
+    "url": "https://www.culture.gi/venues/john-mackintosh-hall/",
+    "description": "Check rehearsal and dress rehearsal rates for the auditorium and request sound or lighting support."
+  },
+  {
+    "name": "Atlantic Music",
+    "category": "recording",
+    "kind": "service",
+    "country": "GL",
+    "url": "https://atlanticmusicshop.gl/information/studio/",
+    "description": "Read how Atlantic Music reviews demos and supports artists with studio recording projects and home production.",
+    "city": "Nuuk",
+    "also": [
+      "services"
+    ]
+  },
+  {
+    "name": "Da Block Entertainment Studio",
+    "category": "recording",
+    "kind": "service",
+    "country": "GM",
+    "url": "https://musicinafrica.net/directory-professional/da-block-entertainment-studio/",
+    "description": "Find the independent recording studio founded by Gambian rapper Mo Hawk and check current session availability.",
+    "city": "Banjul"
+  },
+  {
+    "name": "Chris Troy · TrackDrums",
+    "category": "recording",
+    "kind": "service",
+    "country": "JE",
+    "url": "https://soundbetter.com/profiles/547900-chris-troy-:-trackdrums",
+    "description": "Commission a remote drum session from Chris Troy’s dedicated recording studio in Jersey."
+  },
+  {
+    "name": "Chopsta Beats Recording Studio",
+    "category": "recording",
+    "kind": "service",
+    "country": "LS",
+    "url": "https://soundbetter.com/profiles/733466-chopsta-beats",
+    "description": "Discuss recording, beats, mixing and mastering with a producer working across Afro Jazz, house and amapiano.",
+    "city": "Maseru"
+  },
+  {
+    "name": "Miora Rabarisoa",
+    "category": "recording",
+    "kind": "service",
+    "country": "MG",
+    "url": "https://soundbetter.com/profiles/694337-miora-rabarisoa",
+    "description": "Request drum tracks recorded in Rabarisoa’s own studio, with mixing and mastering also available.",
+    "city": "Antananarivo"
+  },
+  {
+    "name": "Soul Dja Music",
+    "category": "recording",
+    "kind": "service",
+    "country": "ML",
+    "url": "https://www.goafricaonline.com/ml/1367378-soul-dja-music-musique-bamako-mali",
+    "description": "Arrange a recording or mixing session, commission a beat or enquire about training in music production.",
+    "city": "Bamako"
+  },
+  {
+    "name": "棋人音樂工業 · Chessman Music Industry",
+    "category": "recording",
+    "kind": "service",
+    "country": "MO",
+    "url": "https://www.cmimacau.com/studio",
+    "description": "Browse the studio equipment list and ask about song recording, film scores and voice-over sessions."
+  },
+  {
+    "name": "Macao Cultural Centre · Orchestra Rehearsal Room",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "MO",
+    "url": "https://www.ccm.gov.mo/en/venue/75021",
+    "description": "Check rental rates and booking procedures for a soundproof room that accommodates ensembles of up to 90 musicians."
+  },
+  {
+    "name": "Jordan Paradise",
+    "category": "recording",
+    "kind": "service",
+    "country": "MP",
+    "url": "https://soundbetter.com/profiles/664749-jordan-paradise",
+    "description": "Commission hip-hop hooks or verses recorded remotely in Jordan Paradise’s home studio.",
+    "city": "Saipan"
+  },
+  {
+    "name": "National Centre for the Arts · Olympus Complex",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "MV",
+    "url": "https://www.nca.gov.mv/studios",
+    "description": "Choose Music Rehearsal Room 1 or 3 for solo or group practice in an acoustically treated space.",
+    "city": "Malé"
+  },
+  {
+    "name": "Studio D&G",
+    "category": "recording",
+    "kind": "service",
+    "country": "TD",
+    "url": "https://musicinafrica.net/fr/directory-professional/studio-dg/",
+    "description": "Find Studio D&G’s contact details for recording, arranging and mastering music in N’Djamena.",
+    "city": "N’Djamena"
+  },
+  {
+    "name": "Manue Light",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "TG",
+    "url": "https://www.goafricaonline.com/tg/828588-manue-light-musique-lome-togo",
+    "description": "Contact the music centre for band practice space, recording or equipment repair in Lomé.",
+    "city": "Lomé"
+  },
+  {
+    "name": "bvolta",
+    "category": "recording",
+    "kind": "service",
+    "country": "TM",
+    "url": "https://soundbetter.com/profiles/234281-bvolta",
+    "description": "Commission original music with recording and production included. Ask about instrumental tracks or film scores."
+  },
+  {
+    "name": "Paperplane Music",
+    "category": "recording",
+    "kind": "rental",
+    "country": "XK",
+    "url": "https://soundbetter.com/profiles/425003-paperplane-music",
+    "description": "Request a recording day at this Pristina studio or enquire about editing, mixing and mastering.",
+    "city": "Pristina"
+  }
+]

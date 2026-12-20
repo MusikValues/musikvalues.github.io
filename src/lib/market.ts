@@ -32,6 +32,11 @@ import venuesA from '../data/market-venue-alternatives-a.json' with {type:'json'
 import venuesB from '../data/market-venue-alternatives-b.json' with {type:'json'}
 import venuesC from '../data/market-venue-alternatives-c.json' with {type:'json'}
 import venuesD from '../data/market-venue-alternatives-d.json' with {type:'json'}
+import localSources from '../data/market-local-round2.json' with {type:'json'}
+import localEquipment from '../data/market-equipment-round2.json' with {type:'json'}
+import localRooms from '../data/market-rooms-round2.json' with {type:'json'}
+import localArtists from '../data/market-artists-round2.json' with {type:'json'}
+import regionalApps from '../data/market-regional-apps.json' with {type:'json'}
 import {countryName} from './visitor.ts'
 
 export const categories:Record<string,string>={
@@ -43,14 +48,16 @@ export const kinds:Record<string,string>={
   new:'New gear',used:'Second-hand',rental:'Rent or book',exchange:'Trade',digital:'Digital',service:'Hire a professional',directory:'Directory'
 }
 export const venueAudit=new Map(venueEvidence.map(v=>[v.url,v]))
-type Listing={name:string;category:string;also?:string[];kind:string;country:string;city?:string;url:string;description:string;related?:boolean;countries?:string[];deliveryUrl?:string}
+type Listing={name:string;category:string;also?:string[];kind:string;country:string;city?:string;url:string;description:string;related?:boolean;countries?:string[];deliveryUrl?:string;imported?:boolean}
 function listing(row:Listing){
   const place=row.country==='*'?'International':[row.city,countryName(row.country)].filter(Boolean).join(', ')
   const location=row.related?'Related to '+place+' · External source':place
   const id='market-'+encodeURIComponent(row.url)
   const tags=[row.category,...row.also??[]]
   const audit=venueAudit.get(row.url)
-  const source=audit?.status==='index'?'Venue directory · Listings unconfirmed':
+  const source=row.imported?'Imported product · Regional storefront':
+    row.kind==='digital'&&row.category==='instruments'?'Virtual instrument':
+    audit?.status==='index'?'Venue directory · Listings unconfirmed':
     audit?.status==='guide'?'Planning guide':audit?'Venue directory · Listings found':
     row.url.includes('#:~:text=')||row.url.includes('numark.com/distributors#')?'Distributor directory':undefined
   return {...row,location,id,tags,source,audit,categoryName:tags.map(k=>categories[k]).join(' · '),kindName:kinds[row.kind]}
@@ -60,9 +67,16 @@ const rows:Listing[]=[...gear,...spaces,...africa,...americas,...asia,...europe,
   ...islands,...venues,...rooms,...djay,...regional,...components,...studios,
   ...regionalGear,...localVenues,...audio,...equipment,...records,...roomExpansion,...productionExpansion,...sound,...parts,...islandStudios,
   ...extra,...venuesA,...venuesB,...venuesC,...venuesD,
+  ...localSources,...localEquipment,...localRooms,...localArtists,...regionalApps,
   ...delivery.map(r=>({...r,country:'*'})),...recordings.map(r=>({...r,related:true}))]
 const hosts=new Map<string,number>()
-export const market=rows.map(listing).sort((a,b)=>a.name.localeCompare(b.name,'en')).map(row=>{
+// Keep failed checks in the audit without sending people to empty results.
+export const excludedVenues=rows.filter(row=>{
+  const status=venueAudit.get(row.url)?.status
+  return status==='empty'||status==='unconfirmed'
+})
+const excluded=new Set(excludedVenues)
+export const market=rows.filter(row=>!excluded.has(row)).map(listing).sort((a,b)=>a.name.localeCompare(b.name,'en')).map(row=>{
   const host=new URL(row.url).hostname.replace(/^www\./,'').replace(/^muziker\..+$/,'muziker')
   const rank=hosts.get(host)??0
   hosts.set(host,rank+1)

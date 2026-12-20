@@ -1,9 +1,10 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
-import {market,marketByCountry,categories,kinds,venueAudit} from '../src/lib/market.ts'
+import {market,marketByCountry,categories,kinds,venueAudit,excludedVenues} from '../src/lib/market.ts'
 import {marketMap,mapTerms,marketArea,marketText} from '../src/lib/market-filters.ts'
 import {countries} from '../src/lib/countries.ts'
 import {countryCode} from '../src/lib/visitor.ts'
+import regionalApps from '../src/data/market-regional-apps.json' with {type:'json'}
 
 test('Market has unique, public destinations with supported country and category labels',()=>{
   assert.equal(new Set(market.map(row=>row.id)).size,market.length)
@@ -59,7 +60,16 @@ test('Destination policies only appear for supported markets and never count as 
 
 test('Venue directory evidence matches the destination and includes a real example when confirmed',()=>{
   const listed=market.filter(m=>/^(www\.)?(cvent|tagvenue)\.com$/.test(new URL(m.url).hostname))
-  assert.equal(venueAudit.size,listed.length)
+  assert.equal(venueAudit.size,listed.length+excludedVenues.length)
+  for(const row of excludedVenues){
+    const audit=venueAudit.get(row.url)
+    assert.ok(audit&&['empty','unconfirmed'].includes(audit.status))
+    assert.equal(audit.country,row.country)
+    assert.ok(audit.heading&&!audit.example)
+    assert.equal(row.category,'venues')
+    assert.ok(!market.some(m=>m.url===row.url))
+    assert.ok(marketByCountry[row.country]?.some(m=>m.tags.includes('venues')&&!m.audit&&!m.related))
+  }
   for(const code of ['RO','NL']){
     assert.ok(listed.some(m=>m.country===code&&m.audit?.status==='listings'))
   }
@@ -75,5 +85,30 @@ test('Venue directory evidence matches the destination and includes a real examp
       assert.ok(local.some(m=>m.tags.includes('venues')&&!m.related&&m.audit?.status!=='index'),
         'Provide an independent venue source for '+row.country)
     }
+  }
+})
+
+test('Regional downloads open the correct storefront and distinguish virtual instruments',()=>{
+  const urls=new Set(regionalApps.map(m=>m.url))
+  const apps=market.filter(m=>urls.has(m.url))
+  assert.equal(apps.length,regionalApps.length)
+  for(const row of apps){
+    const url=new URL(row.url)
+    assert.ok(['play.google.com','apps.microsoft.com'].includes(url.hostname))
+    assert.equal(row.kind,'digital')
+    assert.equal(url.searchParams.get('gl'),row.country)
+    assert.ok(url.pathname.startsWith('/detail/')||url.pathname==='/store/apps/details'&&url.searchParams.has('id'))
+    assert.ok(row.tags.includes('software'))
+    if(row.tags.includes('instruments'))assert.equal(row.source,'Virtual instrument')
+  }
+})
+
+test('Imported products are separate from general shipping policies',()=>{
+  const imported=market.filter(m=>m.imported)
+  assert.ok(imported.length)
+  for(const row of imported){
+    assert.ok(row.country!=='*'&&!row.countries&&!row.related)
+    assert.match(row.source??'',/Imported product/)
+    assert.ok(row.kind==='new'||row.kind==='digital')
   }
 })

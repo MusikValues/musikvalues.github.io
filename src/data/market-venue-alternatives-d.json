@@ -330,7 +330,8 @@
     "category": "venues",
     "kind": "rental",
     "url": "https://www.ntn.org.na/rentals/",
-    "description": "Review theatre rental options and check which facilities are included."
+    "also": ["rehearsal"],
+    "description": "Check the Green Room for band rehearsals and auditions, or compare the theatre’s other rental spaces."
   },
   {
     "name": "Music Station",

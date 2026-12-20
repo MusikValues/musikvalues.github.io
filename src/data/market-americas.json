@@ -247,7 +247,8 @@
     "country": "CU",
     "city": "Havana",
     "url": "https://firashouse.com/es/actividades_3/studio-yeye-2/",
-    "description": "Explore an acoustically treated recording space in Centro Habana for sessions with local collaborators."
+    "also": ["rehearsal"],
+    "description": "Ask Studio Yeyé in Centro Habana about rehearsal time or a recording session in its acoustically treated room."
   },
   {
     "name": "LAMIGA · Event rentals",
@@ -621,7 +622,8 @@
     "country": "SR",
     "city": "Paramaribo",
     "url": "https://theaterthalia.com/huren/",
-    "description": "Compare halls and ask about stage, lighting and sound requirements for a performance."
+    "also": ["rehearsal"],
+    "description": "Compare performance halls and ask about booking the ballet studio for a rehearsal."
   },
   {
     "name": "El Castillo Musical",

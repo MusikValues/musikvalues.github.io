@@ -747,7 +747,7 @@
     "kind": "service",
     "country": "LA",
     "url": "https://www.malao-studios.com/recording",
-    "description": "Ask the studio about voice recording and audio post-production."
+    "description": "Ask about voice recording and post-production services. The Luang Prabang studio is listed as under construction, so confirm the session location."
   },
   {
     "name": "Homsi Music",
@@ -948,8 +948,9 @@
     "kind": "rental",
     "country": "NU",
     "url": "https://www.scenichotelgroup.co.nz/niue/matavai-conference-centre/event-services/",
-    "description": "Enquire about the venue’s sound system and microphones for an event.",
+    "description": "Enquire about a local wedding musician, the venue’s sound system and microphones for an event.",
     "also": [
+      "services",
       "live"
     ]
   },

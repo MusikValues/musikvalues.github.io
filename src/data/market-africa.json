@@ -79,7 +79,8 @@
     "country": "CG",
     "city": "Brazzaville",
     "url": "https://institutfrancais-congo.com/espaces/",
-    "description": "Check hire options for the soundproofed 480-seat Salle Savorgnan de Brazza."
+    "also": ["rehearsal"],
+    "description": "Compare the soundproofed 480-seat Salle Savorgnan de Brazza with the smaller practice space for music and singing."
   },
   {
     "name": "Palais du Peuple",
@@ -206,6 +207,7 @@
     "country": "GQ",
     "city": "Malabo",
     "url": "https://www.institutfrancais-malabo.org/es/general-6-2",
+    "also": ["recording"],
     "description": "Check the conditions for band practice and live recording in central Malabo."
   },
   {

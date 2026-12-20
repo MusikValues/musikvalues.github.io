@@ -38,7 +38,8 @@ const primary=market.filter(m=>m.audit?.status!=='index')
       })}
     </select>
     <label class="local-only local"><input name="local" type="checkbox"/> Only <span data-place/></label>
-    <label class="local"><input name="unchecked" type="checkbox"/> Include unchecked venue directories</label>
+    <label class="local" hidden={primary.length===market.length}><input name="unchecked" type="checkbox"/> Include unchecked venue directories</label>
+    <label class="local"><input name="domestic" type="checkbox"/> Hide imported offers</label>
     <button type="reset">Clear filters</button>
     <div class="topics" role="group" aria-label="Market categories">
       <button type="button" value="" aria-pressed="true">All categories</button>
@@ -56,7 +57,7 @@ const primary=market.filter(m=>m.audit?.status!=='index')
     <div>{Object.entries(categories).map(([id,name])=><a target="_blank" rel="noopener noreferrer" data-map={id}>{name} ↗</a>)}</div>
   </section>
   <div id="market-list">
-    {market.map((m,i)=><article hidden={i>=36} data-country={m.country} data-category={m.tags.join(' ')} data-kind={m.kind} data-related={m.related?'yes':undefined}
+    {market.map((m,i)=><article hidden={i>=36} data-country={m.country} data-category={m.tags.join(' ')} data-kind={m.kind} data-related={m.related?'yes':undefined} data-imported={m.imported?'yes':undefined}
       data-destinations={m.countries?.join(' ')} data-venue={m.audit?.status}>
       <div class="meta"><span>{m.categoryName}</span><span>{m.kindName}</span></div>
       <div class="entry">
@@ -91,7 +92,7 @@ const primary=market.filter(m=>m.audit?.status!=='index')
   const buttons=Array.from(form.querySelectorAll<HTMLButtonElement>('.topics button'))
   const entries=Array.from(document.querySelectorAll<HTMLElement>('#market-list article')).map(el=>({
     el, country:el.dataset.country!, related:!!el.dataset.related, kind:el.dataset.kind!, tags:el.dataset.category!.split(' '),
-    destinations:el.dataset.destinations?.split(' '), unchecked:el.dataset.venue==='index',
+    destinations:el.dataset.destinations?.split(' '), unchecked:el.dataset.venue==='index', imported:!!el.dataset.imported,
     text:marketText(Array.from(el.querySelectorAll('.meta span,h2,small,p,.source')).map(n=>n.textContent).join(' '))
   }))
   const grid=document.getElementById('market-list')!
@@ -115,10 +116,12 @@ const primary=market.filter(m=>m.audit?.status!=='index')
   field('local').checked=!!code&&url.searchParams.get('local')==='1'
   const options=Array.from(form.querySelectorAll<HTMLOptionElement>('option[data-inclusive]'),el=>({el,normal:el.text}))
   field('unchecked').checked=url.searchParams.get('unchecked')==='1'
+  field('domestic').checked=url.searchParams.get('domestic')==='1'
   let inclusive:boolean|undefined
   function filter(){
     const local=field('local').checked
     const unchecked=field('unchecked').checked
+    const domestic=field('domestic').checked
     if(unchecked!==inclusive){
       for(const {el,normal} of options)el.text=unchecked?el.dataset.inclusive!:normal
       inclusive=unchecked
@@ -132,6 +135,7 @@ const primary=market.filter(m=>m.audit?.status!=='index')
     const label=code?place:country?countryName(country):''
     const candidates=entries.filter(row=>marketArea(row.country,area,local||!!location,row.destinations)
       &&(unchecked||!row.unchecked)
+      &&(!domestic||(!row.imported&&!row.destinations))
       &&(!kind||kind===row.kind)&&words.every(w=>row.text.includes(w)))
     for(const button of buttons){
       button.setAttribute('aria-pressed',String(button.value===category))
@@ -139,21 +143,23 @@ const primary=market.filter(m=>m.audit?.status!=='index')
       if(count)count.textContent=String(candidates.filter(r=>r.tags.includes(button.value)).length)
     }
     visible=candidates.filter(r=>!category||r.tags.includes(category))
-    const priority=(r:typeof entries[number])=>r.country!=='*'?0:r.destinations?1:2
+    const priority=(r:typeof entries[number])=>r.country!=='*'?(r.imported?1:0):r.destinations?2:3
     if(country)visible.sort((a,b)=>priority(a)-priority(b))
     for(const row of visible)if(row.destinations){
       row.el.querySelector('[data-shipping]')!.textContent=country?'Check delivery terms for '+label:'Check delivery destinations'
     }
-    const nearby=visible.filter(r=>r.country===country&&!r.related).length
+    const nearby=visible.filter(r=>r.country===country&&!r.related&&!r.imported).length
+    const imported=visible.filter(r=>r.imported).length
     const related=visible.filter(r=>r.related).length
     const shipping=visible.filter(r=>r.destinations).length
-    const global=visible.length-nearby-related-shipping
+    const global=visible.length-nearby-imported-related-shipping
     document.getElementById('market-scope')!.textContent=country?nearby+' for '+label+
+      (imported?' · '+imported+' imported':'')+
       (related?' · '+related+' related recording'+(related===1?'':'s'):'')+
       (shipping?' · '+shipping+' with delivery terms':'')+(global?' · '+global+' international':''):''
     explore.hidden=!country
     if(country){
-      const empty=!nearby?'No country-specific matches. ':''
+      const empty=!nearby&&!imported?'No country-specific matches. ':''
       document.getElementById('search-place')!.textContent=empty+'Search the map · '+label
       for(const a of maps){
         a.hidden=!!category&&a.dataset.map!==category
@@ -163,7 +169,7 @@ const primary=market.filter(m=>m.audit?.status!=='index')
     document.getElementById('market-empty')!.hidden=!!visible.length
     grid.replaceChildren()
     showNext()
-    for(const [key,value] of Object.entries({q,kind,category,location,local:local?'1':'',unchecked:unchecked?'1':''})){
+    for(const [key,value] of Object.entries({q,kind,category,location,local:local?'1':'',unchecked:unchecked?'1':'',domestic:domestic?'1':''})){
       if(value)url.searchParams.set(key,value)
       else url.searchParams.delete(key)
     }
@@ -179,6 +185,7 @@ const primary=market.filter(m=>m.audit?.status!=='index')
     for(const key of ['q','kind','location'])field(key).value=''
     field('local').checked=false
     field('unchecked').checked=false
+    field('domestic').checked=false
     filter()
   }
   filter()
@@ -194,7 +201,7 @@ const primary=market.filter(m=>m.audit?.status!=='index')
   .query{flex:1 1 270px;gap:10px;border:1px solid #52524c;border-radius:4px;padding:8px 12px}
   .query input{outline:none}.query:focus-within{border-color:var(--mint)}
   select{flex:0 1 195px;height:44px}
-  .local{gap:5px}.local input{width:18px;accent-color:var(--mint)}
+  .local{gap:5px}.local[hidden]{display:none}.local input{width:18px;accent-color:var(--mint)}
   form button[type=reset]{color:var(--mint);padding:6px}
   .topics{flex-basis:100%;gap:8px;flex-wrap:wrap;margin:5px 0 0;padding-top:0}
   .count{margin-left:7px;opacity:.72;font-weight:400;font-variant-numeric:tabular-nums}

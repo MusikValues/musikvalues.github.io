@@ -1,0 +1,382 @@
+[
+  {
+    "name": "Marshall Islands Resort",
+    "category": "venues",
+    "country": "MH",
+    "city": "Majuro",
+    "kind": "service",
+    "url": "https://www.majuromir.com/contact-4",
+    "description": "Ask the resort in Majuro about its event rooms, seating plans and permission to use amplified music. The link opens the reservation desk."
+  },
+  {
+    "name": "Funafuti Lagoon Hotel",
+    "category": "venues",
+    "country": "TV",
+    "city": "Funafuti",
+    "kind": "service",
+    "url": "https://tourism.gov.tv/accommodation/#:~:text=Funafuti%20Lagoon%20Hotel",
+    "description": "Find the hotel’s current contact details in Tuvalu’s tourism directory and ask about its conference room for a small gathering."
+  },
+  {
+    "name": "Visit Pitcairn · Host an event",
+    "category": "venues",
+    "country": "PN",
+    "kind": "service",
+    "url": "https://www.visitpitcairn.pn/events",
+    "description": "Send the island’s tourism team a proposal for a small group event. Confirm community approval, facilities and travel before planning a performance."
+  },
+  {
+    "name": "Grytviken Church · Wedding enquiries",
+    "category": "venues",
+    "country": "GS",
+    "city": "Grytviken",
+    "kind": "service",
+    "url": "https://gov.gs/getting-married/",
+    "description": "Read the official arrangements for weddings at Grytviken and ask the organisers about ceremony music. Access requires advance planning."
+  },
+  {
+    "name": "Governatorato · Coordinamento Eventi",
+    "category": "venues",
+    "country": "VA",
+    "kind": "directory",
+    "url": "https://www.vaticanstate.va/it/component/content/article/il-coordinamento-eventi-del-governatorato.html?Itemid=312&catid=40",
+    "description": "Read how the Governorate coordinates authorised events and venue inspections. Access is subject to prior approval."
+  },
+  {
+    "name": "Turner Club · Island Room",
+    "category": "venues",
+    "country": "IO",
+    "city": "Diego Garcia",
+    "kind": "rental",
+    "url": "https://www.navymwrdiegogarcia.com/programs/962055e3-5dc5-433c-8618-f7957ac861df",
+    "description": "The MWR events room offers audiovisual support and live music. Reservations are restricted to eligible users with authorised access to Diego Garcia."
+  },
+  {
+    "name": "August REC100 · Isleden Guyane",
+    "category": "studio",
+    "country": "GF",
+    "kind": "new",
+    "url": "https://isleden.gf/2247208-microphone-usb-august-rec100-avec-bras-articule-et-filtre-pop-pour-enregistrement-studio.html",
+    "description": "Compare the imported USB recording microphone, boom arm and pop filter on the French Guiana storefront.",
+    "imported": true
+  },
+  {
+    "name": "Shure MV6 · Isleden Mayotte",
+    "category": "studio",
+    "country": "YT",
+    "kind": "new",
+    "url": "https://isleden.yt/2356922-microphone-usb-c-shure-mv6-pour-le-gaming-et-le-streaming-gen-2-noir-microphone-usb-c-professionnel-pour-debutants-pour-en.html",
+    "description": "Check the imported Shure USB-C microphone for voice recording and streaming, with local order terms for Mayotte.",
+    "imported": true
+  },
+  {
+    "name": "August REC100 · Isleden Pacifique",
+    "category": "studio",
+    "country": "PF",
+    "kind": "new",
+    "url": "https://pacifique.isleden.fr/2247208-microphone-usb-august-rec100-avec-bras-articule-et-filtre-pop-pour-enregistrement-studio.html",
+    "description": "Check the USB recording microphone and pop filter bundle on the Pacific storefront. Confirm import costs for French Polynesia.",
+    "imported": true
+  },
+  {
+    "name": "StarTech mini-jack to RCA · Isleden Guyane",
+    "category": "parts",
+    "country": "GF",
+    "kind": "new",
+    "url": "https://isleden.gf/1490500-startechcom-cable-en-y-mini-jack-35mm-vers-2x-rca-de-15-cm-adaptateur-audio-mini-jack-f-vers-2x-cinch-m.html",
+    "description": "Review the 15 cm stereo adapter with a 3.5 mm socket and two RCA plugs. Check the regional price and delivery time for this import.",
+    "imported": true
+  },
+  {
+    "name": "StarTech mini-jack to RCA · Isleden Mayotte",
+    "category": "parts",
+    "country": "YT",
+    "kind": "new",
+    "url": "https://isleden.yt/1490500-startechcom-cable-en-y-mini-jack-35mm-vers-2x-rca-de-15-cm-adaptateur-audio-mini-jack-f-vers-2x-cinch-m.html",
+    "description": "Review the 15 cm stereo adapter with a 3.5 mm socket and two RCA plugs. Check the regional price and delivery time for this import.",
+    "imported": true
+  },
+  {
+    "name": "StarTech mini-jack to RCA · Isleden La Réunion",
+    "category": "parts",
+    "country": "RE",
+    "kind": "new",
+    "url": "https://isleden.re/1490500-startechcom-cable-en-y-mini-jack-35mm-vers-2x-rca-de-15-cm-adaptateur-audio-mini-jack-f-vers-2x-cinch-m.html",
+    "description": "Review the 15 cm stereo adapter with a 3.5 mm socket and two RCA plugs. Check the regional price and delivery time for this import.",
+    "imported": true
+  },
+  {
+    "name": "Blackstone Productions · Studio Deep N High",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "country": "PF",
+    "city": "Tahiti",
+    "kind": "service",
+    "url": "https://blackstoneproductions.wordpress.com/audio/",
+    "description": "Enquire about recording sessions, mobile sound and post-production at the Tahiti studio."
+  },
+  {
+    "name": "SADA Pro Systems · Tascam CD-DJ1",
+    "category": "dj",
+    "country": "SY",
+    "city": "Damascus",
+    "kind": "new",
+    "url": "https://sadapro.com/product/cd-dj1/",
+    "description": "Check the CD and MP3 deck specifications and contact the Damascus showroom about current availability."
+  },
+  {
+    "name": "SADA Pro Systems · Yamaha URX22C",
+    "category": "software",
+    "also": [
+      "studio"
+    ],
+    "country": "SY",
+    "city": "Damascus",
+    "kind": "new",
+    "url": "https://sadapro.com/product/urx22c/",
+    "description": "This USB audio interface includes a Cubase AI licence and Cubasis LE. Ask about bundle availability and activation before ordering."
+  },
+  {
+    "name": "SADA Pro Systems · Audio and stage cables",
+    "category": "parts",
+    "country": "SY",
+    "city": "Damascus",
+    "kind": "new",
+    "url": "https://sadapro.com/product-category/accessories/cable-premade/",
+    "description": "Browse ready-made leads including stereo mini-jack to dual XLR cables. Check connector types and lengths with the showroom."
+  },
+  {
+    "name": "tillsalu.ax · the t.bone SC 440 USB",
+    "category": "studio",
+    "country": "AX",
+    "city": "Mariehamn",
+    "kind": "used",
+    "url": "https://tillsalu.ax/objekt/36974-studiomikrofon-the-t-bone-sc-440-usb-med-puffskydd",
+    "description": "Check whether this used USB studio microphone and pop filter are still available for collection in Mariehamn."
+  },
+  {
+    "name": "Sandberg Greenland · Streamer USB Microphone Kit",
+    "category": "studio",
+    "country": "GL",
+    "kind": "new",
+    "url": "https://sandberg.gl/da/product/Streamer-USB-Microphone-Kit",
+    "description": "Review the USB recording microphone, adjustable arm and pop filter on the Greenland product page. Ask a dealer about availability."
+  },
+  {
+    "name": "Senetic Liechtenstein · HyperX microphones",
+    "category": "studio",
+    "country": "LI",
+    "kind": "new",
+    "url": "https://www.senetic.li/category/andere-hersteller-mikrofone-29213/",
+    "description": "Compare USB and XLR recording microphones on the Liechtenstein storefront and check the current CHF price."
+  },
+  {
+    "name": "Gadget Station · Scorpion desktop microphone",
+    "category": "studio",
+    "country": "GI",
+    "kind": "new",
+    "url": "https://deals.gi/products/scorpion-usb-rgb-led-black-pc-gaming-desktop-computer-microphone",
+    "description": "Check this entry-level USB desktop microphone for spoken voice and demos, with pickup options in Gibraltar."
+  },
+  {
+    "name": "Espai Jovent · Escaldes-Engordany",
+    "category": "rehearsal",
+    "country": "AD",
+    "city": "Escaldes-Engordany",
+    "kind": "directory",
+    "url": "https://www.guiajove.ad/espai-jovent-descaldes-engordany-0",
+    "description": "Find the youth centre’s rehearsal room for jams and podcast sessions. Contact the team about eligibility and times."
+  },
+  {
+    "name": "Barcelo Music",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "country": "AD",
+    "city": "Andorra la Vella",
+    "kind": "directory",
+    "url": "https://www.empreses.ad/empresa/barcelo-music",
+    "description": "Contact the Andorra la Vella recording and production studio through its business listing."
+  },
+  {
+    "name": "Ostahúsið · Kjallarin",
+    "category": "rehearsal",
+    "country": "FO",
+    "city": "Tórshavn",
+    "kind": "rental",
+    "url": "https://www.torsgota.fo/holi/ostahusid-kjallarin",
+    "description": "Check the house rules and reserve a practice slot in the basement room through Tórsgøta."
+  },
+  {
+    "name": "Jugendtreff Eschen · Bandraum",
+    "category": "rehearsal",
+    "country": "LI",
+    "city": "Eschen",
+    "kind": "rental",
+    "url": "https://www.eschen.li/leben-soziales/jugend/",
+    "description": "Ask the municipal youth team about the band room and the fee for using it."
+  },
+  {
+    "name": "Association des Jeunes de Monaco · Studio de musique",
+    "category": "rehearsal",
+    "also": [
+      "recording"
+    ],
+    "country": "MC",
+    "kind": "rental",
+    "url": "https://ajmonaco.net/",
+    "description": "Check eligibility with the youth association and reserve its 29 m² music studio for rehearsals or recording."
+  },
+  {
+    "name": "Bravo Montecarlo · Recording Studio",
+    "category": "recording",
+    "country": "MC",
+    "kind": "service",
+    "url": "https://bravo.mc/home/bravo-recording-studio/",
+    "description": "Explore the studio’s recording and production services and contact the team about a session."
+  },
+  {
+    "name": "WAKAT · Espace Boul-Yam",
+    "category": "rehearsal",
+    "country": "BF",
+    "city": "Ouagadougou",
+    "kind": "service",
+    "url": "https://www.wakat.org/boul-yam-espace",
+    "description": "Ask about the music studio and rehearsal space used by bands and dance companies in Tampouy."
+  },
+  {
+    "name": "Berakah Music Studios",
+    "category": "rehearsal",
+    "also": [
+      "recording",
+      "services"
+    ],
+    "country": "CD",
+    "city": "Kinshasa",
+    "kind": "service",
+    "url": "https://wappy.cd/petites-annonces/kinshasa/berakah-music-studios/5114",
+    "description": "Ask the Bandalungwa studio about its equipped rehearsal room, tracking, mixing and mastering. Confirm that the advertised rates still apply."
+  },
+  {
+    "name": "Africa Sound Concept · La Fabrik",
+    "category": "rehearsal",
+    "also": [
+      "recording",
+      "services"
+    ],
+    "country": "GN",
+    "city": "Conakry",
+    "kind": "service",
+    "url": "https://www.africasoundconcept.com/studio/",
+    "description": "Compare rehearsal room access, live multitrack recording and audio post-production at La Fabrik."
+  },
+  {
+    "name": "Répertoire des organisations culturelles du Mali · Studios",
+    "category": "rehearsal",
+    "also": [
+      "recording"
+    ],
+    "country": "ML",
+    "kind": "directory",
+    "url": "https://cartographieculturellemali.ml/wp-content/uploads/2026/08/REPERTOIRE-DES-ORGANISATIONS-CULTURELLES-DU-MALI.pdf#page=137",
+    "description": "Find John Producion and other rehearsal and recording studios with direct contacts in the national cultural directory. See page 137 of the PDF."
+  },
+  {
+    "name": "Fendika Cultural Center",
+    "category": "rehearsal",
+    "country": "ET",
+    "city": "Addis Ababa",
+    "kind": "service",
+    "url": "https://fendika.org/about",
+    "description": "Ask the team about rehearsal space for young musicians and dancers and confirm the current location and timetable."
+  },
+  {
+    "name": "Kross Kolor Records",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "country": "GY",
+    "city": "Georgetown",
+    "kind": "service",
+    "url": "https://krosskolor.com/records/",
+    "description": "Ask about recording sessions, songwriting, mixing and mastering at the label’s Georgetown studio."
+  },
+  {
+    "name": "Audio Art Recordings",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "country": "NA",
+    "city": "Windhoek",
+    "kind": "service",
+    "url": "https://www.audioartrec.com/prices.php",
+    "description": "Compare studio rates for recording, editing, mixing and mastering in Windhoek."
+  },
+  {
+    "name": "Mr. Mutane · Studio sessions",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "country": "MZ",
+    "city": "Maputo",
+    "kind": "service",
+    "url": "https://www.soundbetter.com/profiles/567533-mr-mutane",
+    "description": "Request a day in the Maputo studio or a quote for mixing, mastering and vocal tuning."
+  },
+  {
+    "name": "Mannin Music · Local studios and music venues",
+    "category": "recording",
+    "also": [
+      "rehearsal"
+    ],
+    "country": "IM",
+    "kind": "directory",
+    "url": "https://www.manninmusic.shop/organisations-and-businesses/",
+    "description": "Find Ballagroove Recording Studio and other Manx providers offering studio sessions, mobile recording and band practice spaces."
+  },
+  {
+    "name": "Triple R Studio",
+    "category": "rehearsal",
+    "also": [
+      "recording",
+      "services"
+    ],
+    "country": "AW",
+    "kind": "rental",
+    "url": "https://r3studioaruba.com/",
+    "description": "Check band rehearsal slots, audio recording and coaching at Rouge Rehearsal and Recording Studio."
+  },
+  {
+    "name": "MadTwoz · Music studio",
+    "category": "recording",
+    "country": "MF",
+    "city": "Sandy Ground",
+    "kind": "service",
+    "url": "https://www.madtwoz.com/projects",
+    "description": "Contact the youth programme in Sandy Ground about its recording studio and creative workshops."
+  },
+  {
+    "name": "Ghetto Productions",
+    "category": "recording",
+    "country": "NE",
+    "city": "Niamey",
+    "kind": "directory",
+    "url": "https://musicinafrica.net/node/31871",
+    "description": "Use the studio’s Music In Africa listing to contact the team about vocal sessions in Niamey."
+  },
+  {
+    "name": "Imperial Publishing",
+    "category": "recording",
+    "country": "DM",
+    "city": "Roseau",
+    "kind": "directory",
+    "url": "https://www.dom767.com/dompages/imperial-publishing/",
+    "description": "Find the Roseau studio’s contact details and ask about digital recording and production sessions."
+  }
+]
