@@ -1,0 +1,2160 @@
+[
+  {
+    "name": "Andorra Guitars",
+    "category": "instruments",
+    "kind": "new",
+    "country": "AD",
+    "url": "https://www.andorraguitars.com/es/",
+    "description": "Explore guitars, basses, keyboards and percussion at this Andorran music shop."
+  },
+  {
+    "name": "Muziker Albania · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "AL",
+    "url": "https://www.muziker.al/dj-controllers-and-software",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Albania · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "AL",
+    "url": "https://www.muziker.al/synthesizers",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Albania · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "AL",
+    "url": "https://www.muziker.al/active-loudspeakers",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Albania · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "AL",
+    "url": "https://www.muziker.al/microphone-cables",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Albania · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "AL",
+    "url": "https://www.muziker.al/vinyl-lp-records",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Albania · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "AL",
+    "url": "https://www.muziker.al/vst-instruments",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Albania · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "AL",
+    "url": "https://www.muziker.al/audio-interfaces",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Austria · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "AT",
+    "url": "https://www.muziker.at/dj-controller-und-software",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Austria · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "AT",
+    "url": "https://www.muziker.at/synthesizer",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Austria · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "AT",
+    "url": "https://www.muziker.at/aktive-lautsprecher",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Austria · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "AT",
+    "url": "https://www.muziker.at/mikrofonkabel",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Austria · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "AT",
+    "url": "https://www.muziker.at/vinyl-schallplatten",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Austria · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "AT",
+    "url": "https://www.muziker.at/vst-instrumente",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Austria · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "AT",
+    "url": "https://www.muziker.at/audiointerfaces",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Bosnia & Herzegovina · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "BA",
+    "url": "https://www.muziker.ba/dj-kontroleri-i-software",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Bosnia & Herzegovina · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "BA",
+    "url": "https://www.muziker.ba/sintisajzeri",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Bosnia & Herzegovina · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "BA",
+    "url": "https://www.muziker.ba/aktivni-zvucnici",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Bosnia & Herzegovina · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "BA",
+    "url": "https://www.muziker.ba/mikrofonski-kablovi",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Bosnia & Herzegovina · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "BA",
+    "url": "https://www.muziker.ba/lp-ploce",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Bosnia & Herzegovina · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "BA",
+    "url": "https://www.muziker.ba/vst-virtualni-instrumenti",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Bosnia & Herzegovina · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "BA",
+    "url": "https://www.muziker.ba/zvucne-kartice",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Belgium · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "BE",
+    "url": "https://www.muziker.be/dj-controllers",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Belgium · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "BE",
+    "url": "https://www.muziker.be/synthesizers",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Belgium · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "BE",
+    "url": "https://www.muziker.be/actieve-luidsprekers",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Belgium · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "BE",
+    "url": "https://www.muziker.be/microfoonkabels",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Belgium · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "BE",
+    "url": "https://www.muziker.be/vinyl-lps",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Belgium · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "BE",
+    "url": "https://www.muziker.be/vst-instrumenten",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Belgium · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "BE",
+    "url": "https://www.muziker.be/geluidskaarten",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Bulgaria · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "BG",
+    "url": "https://www.muziker.bg/dj-kontroleri-i-softuer",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Bulgaria · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "BG",
+    "url": "https://www.muziker.bg/sintezatori",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Bulgaria · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "BG",
+    "url": "https://www.muziker.bg/aktivni-tonkoloni",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Bulgaria · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "BG",
+    "url": "https://www.muziker.bg/kabeli-za-mikrofoni",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Bulgaria · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "BG",
+    "url": "https://www.muziker.bg/gramofonni-plochi",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Bulgaria · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "BG",
+    "url": "https://www.muziker.bg/vst-instrumenti",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Bulgaria · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "BG",
+    "url": "https://www.muziker.bg/audio-interfeysi",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muzzone · Electric guitars",
+    "category": "instruments",
+    "kind": "new",
+    "country": "BY",
+    "city": "Minsk",
+    "url": "https://muzzone.by/catalog/elektrogitary/",
+    "description": "Compare electric guitar models at a Minsk music store."
+  },
+  {
+    "name": "Muziker Switzerland · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "CH",
+    "url": "https://www.muziker.ch/dj-controller-und-software",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Switzerland · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "CH",
+    "url": "https://www.muziker.ch/synthesizer",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Switzerland · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "CH",
+    "url": "https://www.muziker.ch/aktive-lautsprecher",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Switzerland · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "CH",
+    "url": "https://www.muziker.ch/mikrofonkabel",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Switzerland · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "CH",
+    "url": "https://www.muziker.ch/vinyl-schallplatten",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Switzerland · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "CH",
+    "url": "https://www.muziker.ch/vst-instrumente",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Switzerland · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "CH",
+    "url": "https://www.muziker.ch/audiointerfaces",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Ola DJ · Controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "CY",
+    "city": "Nicosia",
+    "url": "https://oladj.com/dj-controllers",
+    "description": "Find DJ controllers and compare their support for rekordbox and Serato."
+  },
+  {
+    "name": "Ola DJ · Akai",
+    "category": "instruments",
+    "kind": "new",
+    "country": "CY",
+    "city": "Nicosia",
+    "url": "https://oladj.com/akai",
+    "description": "Explore MIDI keyboards and pad controllers for playing software instruments."
+  },
+  {
+    "name": "Ola DJ · PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "CY",
+    "city": "Nicosia",
+    "url": "https://oladj.com/pa-active-speakers",
+    "description": "Compare active PA cabinets for live shows and DJ sets."
+  },
+  {
+    "name": "Ola DJ · Cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "CY",
+    "city": "Nicosia",
+    "url": "https://oladj.com/cables",
+    "description": "Find speaker leads, jack cables and XLR interconnects."
+  },
+  {
+    "name": "Ola DJ · Vinyl",
+    "category": "records",
+    "kind": "used",
+    "country": "CY",
+    "city": "Nicosia",
+    "url": "https://oladj.com/vinyl-records",
+    "description": "Explore new and used LPs from a record and audio shop in Nicosia."
+  },
+  {
+    "name": "Ola DJ · Studio",
+    "category": "studio",
+    "kind": "new",
+    "country": "CY",
+    "city": "Nicosia",
+    "url": "https://oladj.com/studio",
+    "description": "Browse equipment for recording and producing music in a home studio."
+  },
+  {
+    "name": "Muziker Czechia · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "CZ",
+    "url": "https://www.muziker.cz/dj-kontrolery-a-software",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Czechia · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "CZ",
+    "url": "https://www.muziker.cz/syntezatory",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Czechia · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "CZ",
+    "url": "https://www.muziker.cz/aktivni-reproboxy",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Czechia · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "CZ",
+    "url": "https://www.muziker.cz/mikrofonni-kabely",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Czechia · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "CZ",
+    "url": "https://www.muziker.cz/lp-desky",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Czechia · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "CZ",
+    "url": "https://www.muziker.cz/virtualni-nastroje",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Czechia · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "CZ",
+    "url": "https://www.muziker.cz/zvukove-karty",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Germany · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "DE",
+    "url": "https://www.muziker.de/dj-controller-und-software",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Germany · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "DE",
+    "url": "https://www.muziker.de/synthesizer",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Germany · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "DE",
+    "url": "https://www.muziker.de/aktive-lautsprecher",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Germany · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "DE",
+    "url": "https://www.muziker.de/mikrofonkabel",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Germany · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "DE",
+    "url": "https://www.muziker.de/vinyl-schallplatten",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Germany · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "DE",
+    "url": "https://www.muziker.de/vst-instrumente",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Germany · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "DE",
+    "url": "https://www.muziker.de/audiointerfaces",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Denmark · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "DK",
+    "url": "https://www.muziker.nu/dj-controllere-og-software",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Denmark · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "DK",
+    "url": "https://www.muziker.nu/synthesizere",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Denmark · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "DK",
+    "url": "https://www.muziker.nu/aktive-hojttalere",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Denmark · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "DK",
+    "url": "https://www.muziker.nu/mikrofonkabler",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Denmark · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "DK",
+    "url": "https://www.muziker.nu/vinyl-lp-plader",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Denmark · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "DK",
+    "url": "https://www.muziker.nu/vst-instrumenter",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Denmark · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "DK",
+    "url": "https://www.muziker.nu/audio-graenseflader",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Estonia · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "EE",
+    "url": "https://www.muziker.ee/dj-kontrollerid-ja-tarkvara",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Estonia · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "EE",
+    "url": "https://www.muziker.ee/suntesaatorid",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Estonia · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "EE",
+    "url": "https://www.muziker.ee/aktiivkolarid",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Estonia · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "EE",
+    "url": "https://www.muziker.ee/mikrofonikaablid",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Estonia · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "EE",
+    "url": "https://www.muziker.ee/vinuulplaadid",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Estonia · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "EE",
+    "url": "https://www.muziker.ee/vst-instrumendid",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Estonia · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "EE",
+    "url": "https://www.muziker.ee/heliliidesed",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Spain · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "ES",
+    "url": "https://www.muziker.es/controladores-y-software-para-dj",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Spain · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "ES",
+    "url": "https://www.muziker.es/sintetizadores",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Spain · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "ES",
+    "url": "https://www.muziker.es/altavoces-activos",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Spain · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "ES",
+    "url": "https://www.muziker.es/cables-de-microfono",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Spain · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "ES",
+    "url": "https://www.muziker.es/discos-lp-de-vinilo",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Spain · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "ES",
+    "url": "https://www.muziker.es/instrumentos-vst",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Spain · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "ES",
+    "url": "https://www.muziker.es/interfaces-de-audio",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Finland · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "FI",
+    "url": "https://www.muziker.fi/dj-ohjaimet-ja-ohjelmistot",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Finland · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "FI",
+    "url": "https://www.muziker.fi/syntetisaattorit",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Finland · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "FI",
+    "url": "https://www.muziker.fi/aktiivikaiuttimet",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Finland · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "FI",
+    "url": "https://www.muziker.fi/mikrofonikaapelit",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Finland · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "FI",
+    "url": "https://www.muziker.fi/lp-vinyylilevyt",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Finland · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "FI",
+    "url": "https://www.muziker.fi/vst-instrumentit",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Finland · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "FI",
+    "url": "https://www.muziker.fi/aanikortit",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker France · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "FR",
+    "url": "https://www.muziker.fr/controleurs-et-logiciels-dj",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker France · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "FR",
+    "url": "https://www.muziker.fr/synthetiseurs",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker France · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "FR",
+    "url": "https://www.muziker.fr/enceintes-actives",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker France · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "FR",
+    "url": "https://www.muziker.fr/cables-pour-microphones",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker France · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "FR",
+    "url": "https://www.muziker.fr/disques-vinyles",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker France · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "FR",
+    "url": "https://www.muziker.fr/instruments-virtuels",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker France · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "FR",
+    "url": "https://www.muziker.fr/interfaces-audio",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker United Kingdom · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "GB",
+    "url": "https://www.muziker.co.uk/dj-controllers-and-software",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker United Kingdom · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "GB",
+    "url": "https://www.muziker.co.uk/synthesizers",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker United Kingdom · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "GB",
+    "url": "https://www.muziker.co.uk/active-loudspeakers",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker United Kingdom · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "GB",
+    "url": "https://www.muziker.co.uk/microphone-cables",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker United Kingdom · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "GB",
+    "url": "https://www.muziker.co.uk/vinyl-lp-records",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker United Kingdom · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "GB",
+    "url": "https://www.muziker.co.uk/vst-instruments",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker United Kingdom · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "GB",
+    "url": "https://www.muziker.co.uk/audio-interfaces",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Vinyl.ge",
+    "category": "records",
+    "kind": "new",
+    "country": "GE",
+    "city": "Tbilisi",
+    "url": "https://vinyl.ge/shop/",
+    "description": "Browse records from a Tbilisi shop by genre, artist and pressing."
+  },
+  {
+    "name": "Muziker Greece · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "GR",
+    "url": "https://www.muziker.gr/dj-controllers-and-software",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Greece · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "GR",
+    "url": "https://www.muziker.gr/synthesizers",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Greece · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "GR",
+    "url": "https://www.muziker.gr/active-loudspeaker",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Greece · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "GR",
+    "url": "https://www.muziker.gr/microphone-cables",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Greece · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "GR",
+    "url": "https://www.muziker.gr/vinyl-lp-records",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Greece · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "GR",
+    "url": "https://www.muziker.gr/vst-instruments",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Greece · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "GR",
+    "url": "https://www.muziker.gr/audio-interfaces",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Croatia · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "HR",
+    "url": "https://www.muziker.hr/dj-kontroleri-i-software",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Croatia · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "HR",
+    "url": "https://www.muziker.hr/sintesajzeri",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Croatia · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "HR",
+    "url": "https://www.muziker.hr/aktivni-zvucnici",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Croatia · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "HR",
+    "url": "https://www.muziker.hr/mikrofonski-kablovi",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Croatia · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "HR",
+    "url": "https://www.muziker.hr/lp-ploce",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Croatia · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "HR",
+    "url": "https://www.muziker.hr/virtualni-instrumenti",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Croatia · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "HR",
+    "url": "https://www.muziker.hr/zvucne-kartice",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Hungary · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "HU",
+    "url": "https://www.muziker.hu/dj-konzolok-es-szoftverek",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Hungary · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "HU",
+    "url": "https://www.muziker.hu/szintetizatorok",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Hungary · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "HU",
+    "url": "https://www.muziker.hu/aktiv-hangfalak",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Hungary · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "HU",
+    "url": "https://www.muziker.hu/mikrofon-kabelek",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Hungary · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "HU",
+    "url": "https://www.muziker.hu/vinyl-hanglemezek",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Hungary · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "HU",
+    "url": "https://www.muziker.hu/virtualis-hangszerek",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Hungary · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "HU",
+    "url": "https://www.muziker.hu/hangkartyak-interfeszek",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Ireland · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "IE",
+    "url": "https://www.muziker.ie/dj-controllers-and-software",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Ireland · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "IE",
+    "url": "https://www.muziker.ie/synthesizers",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Ireland · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "IE",
+    "url": "https://www.muziker.ie/active-loudspeakers",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Ireland · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "IE",
+    "url": "https://www.muziker.ie/microphone-cables",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Ireland · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "IE",
+    "url": "https://www.muziker.ie/vinyl-lp-records",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Ireland · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "IE",
+    "url": "https://www.muziker.ie/vst-instruments",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Ireland · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "IE",
+    "url": "https://www.muziker.ie/audio-interfaces",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Tónastöðin · Pads and DJ controls",
+    "category": "dj",
+    "kind": "new",
+    "country": "IS",
+    "url": "https://www.tonastodin.is/hljod/midi-og-dj/pads-stjorntaeki-og-dj/",
+    "description": "Explore performance pads and controllers for triggering samples and clips."
+  },
+  {
+    "name": "Tónastöðin · Synths and keys",
+    "category": "instruments",
+    "kind": "new",
+    "country": "IS",
+    "url": "https://www.tonastodin.is/hljodfaeri/hljombord-og-hljodgervlar/",
+    "description": "Browse electronic keyboards, stage pianos and hardware synthesizers."
+  },
+  {
+    "name": "Tónastöðin · PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "IS",
+    "url": "https://www.tonastodin.is/hljod/hatalarar/",
+    "description": "Browse full-range PA boxes and subwoofers for a live sound rig."
+  },
+  {
+    "name": "Tónastöðin · Microphone leads",
+    "category": "parts",
+    "kind": "new",
+    "country": "IS",
+    "url": "https://www.tonastodin.is/fylgihlutir/snurur-og-millistykki/hljodnemasnurur/",
+    "description": "Compare microphone cables with XLR and jack connectors."
+  },
+  {
+    "name": "Reykjavík Record Shop",
+    "category": "records",
+    "kind": "used",
+    "country": "IS",
+    "city": "Reykjavík",
+    "url": "https://rrs.is/",
+    "description": "Browse the record shop and label for new and second-hand vinyl."
+  },
+  {
+    "name": "Tónastöðin · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "IS",
+    "url": "https://www.tonastodin.is/hljod/hljodkort/",
+    "description": "Compare desktop and multi-input interfaces for recording vocals and instruments."
+  },
+  {
+    "name": "Muziker Italy · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "IT",
+    "url": "https://www.muziker.it/controller-e-software-dj",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Italy · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "IT",
+    "url": "https://www.muziker.it/sintetizzatori",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Italy · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "IT",
+    "url": "https://www.muziker.it/diffusori-attivi",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Italy · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "IT",
+    "url": "https://www.muziker.it/cavi-microfonici",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Italy · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "IT",
+    "url": "https://www.muziker.it/dischi-in-vinile",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Italy · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "IT",
+    "url": "https://www.muziker.it/strumenti-vst",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Italy · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "IT",
+    "url": "https://www.muziker.it/interfacce-audio",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Lithuania · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "LT",
+    "url": "https://www.muziker.lt/dj-kontroleriai",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Lithuania · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "LT",
+    "url": "https://www.muziker.lt/sintezatoriai",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Lithuania · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "LT",
+    "url": "https://www.muziker.lt/aktyvus-garsiakalbiai",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Lithuania · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "LT",
+    "url": "https://www.muziker.lt/mikrofonu-kabeliai",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Lithuania · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "LT",
+    "url": "https://www.muziker.lt/vinilines-ploksteles",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Lithuania · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "LT",
+    "url": "https://www.muziker.lt/vst-instrumentai",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Lithuania · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "LT",
+    "url": "https://www.muziker.lt/garso-sasajos",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Luxembourg · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "LU",
+    "url": "https://www.muziker.lu/controleurs-et-logiciels-dj",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Luxembourg · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "LU",
+    "url": "https://www.muziker.lu/synthetiseurs",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Luxembourg · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "LU",
+    "url": "https://www.muziker.lu/enceintes-actives",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Luxembourg · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "LU",
+    "url": "https://www.muziker.lu/cables-pour-microphones",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Luxembourg · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "LU",
+    "url": "https://www.muziker.lu/disques-vinyles",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Luxembourg · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "LU",
+    "url": "https://www.muziker.lu/instruments-virtuels",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Luxembourg · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "LU",
+    "url": "https://www.muziker.lu/interfaces-audio",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Latvia · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "LV",
+    "url": "https://www.muziker.lv/dj-kontrolieri",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Latvia · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "LV",
+    "url": "https://www.muziker.lv/sintezatori",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Latvia · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "LV",
+    "url": "https://www.muziker.lv/aktivie-skalruni",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Latvia · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "LV",
+    "url": "https://www.muziker.lv/mikrofona-kabeli",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Latvia · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "LV",
+    "url": "https://www.muziker.lv/vinila-lp-ieraksti",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Latvia · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "LV",
+    "url": "https://www.muziker.lv/vst-instrumenti",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Latvia · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "LV",
+    "url": "https://www.muziker.lv/audio-saskarnes",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Moldova · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "MD",
+    "url": "https://www.muziker.md/controlere-si-software-pentru-dj",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Moldova · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "MD",
+    "url": "https://www.muziker.md/sintetizatoare",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Moldova · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "MD",
+    "url": "https://www.muziker.md/boxe-active",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Moldova · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "MD",
+    "url": "https://www.muziker.md/cabluri-de-microfon",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Moldova · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "MD",
+    "url": "https://www.muziker.md/discuri-vinil",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Moldova · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "MD",
+    "url": "https://www.muziker.md/instrumente-virtuale",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Moldova · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "MD",
+    "url": "https://www.muziker.md/interfete-audio",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Montenegro · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "ME",
+    "url": "https://www.muziker.me/dj-kontroleri-i-software",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Montenegro · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "ME",
+    "url": "https://www.muziker.me/sintesajzeri",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Montenegro · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "ME",
+    "url": "https://www.muziker.me/aktivni-zvucnici",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Montenegro · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "ME",
+    "url": "https://www.muziker.me/mikrofonski-kablovi",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Montenegro · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "ME",
+    "url": "https://www.muziker.me/lp-ploce",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Montenegro · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "ME",
+    "url": "https://www.muziker.me/virtualni-instrumenti",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Montenegro · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "ME",
+    "url": "https://www.muziker.me/zvucne-kartice",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker North Macedonia · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "MK",
+    "url": "https://www.muziker.mk/dj-kontroleri-i-softuer",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker North Macedonia · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "MK",
+    "url": "https://www.muziker.mk/sintezatori",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker North Macedonia · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "MK",
+    "url": "https://www.muziker.mk/aktivni-tonkoloni",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker North Macedonia · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "MK",
+    "url": "https://www.muziker.mk/kabeli-za-mikrofoni",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker North Macedonia · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "MK",
+    "url": "https://www.muziker.mk/gramofonni-plochi",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker North Macedonia · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "MK",
+    "url": "https://www.muziker.mk/vst-instrumenti",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker North Macedonia · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "MK",
+    "url": "https://www.muziker.mk/audio-interfeysi",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Flash House",
+    "category": "dj",
+    "kind": "new",
+    "country": "MT",
+    "url": "https://flashhousemalta.wixsite.com/flash",
+    "description": "Ask the shop about DJ controllers for practice and live performance."
+  },
+  {
+    "name": "Sun-Sounds · Pianos and keys",
+    "category": "instruments",
+    "kind": "new",
+    "country": "MT",
+    "city": "Sliema",
+    "url": "https://www.sun-sounds.com/pianos-keys-malta",
+    "description": "Explore pianos, synthesizers and MIDI keyboards at the Sliema shop."
+  },
+  {
+    "name": "Sun-Sounds · Backline hire",
+    "category": "live",
+    "kind": "rental",
+    "country": "MT",
+    "city": "Sliema",
+    "url": "https://www.sun-sounds.com/backline-rental-malta",
+    "description": "Ask about hiring drum kits, amplifiers, cymbals and a PA for shows in Malta."
+  },
+  {
+    "name": "Sun-Sounds · Audio cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "MT",
+    "city": "Sliema",
+    "url": "https://www.sun-sounds.com/audio-cables-malta",
+    "description": "Find audio leads and adapters for connecting instruments, mixers and speakers."
+  },
+  {
+    "name": "Sunset Records Malta",
+    "category": "records",
+    "kind": "new",
+    "country": "MT",
+    "url": "https://sunsetrecordsmalta.com/collections/vinyl-records",
+    "description": "Browse vinyl across rock, soul, jazz and hip-hop."
+  },
+  {
+    "name": "Sun-Sounds · Interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "MT",
+    "city": "Sliema",
+    "url": "https://www.sun-sounds.com/sound-cards-midi-malta",
+    "description": "Compare audio and MIDI interfaces for a production setup."
+  },
+  {
+    "name": "Muziker Netherlands · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "NL",
+    "url": "https://www.muziker.nl/dj-controllers",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Netherlands · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "NL",
+    "url": "https://www.muziker.nl/synthesizers",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Netherlands · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "NL",
+    "url": "https://www.muziker.nl/actieve-luidsprekers",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Netherlands · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "NL",
+    "url": "https://www.muziker.nl/microfoonkabels",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Netherlands · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "NL",
+    "url": "https://www.muziker.nl/vinyl-lps",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Dekmantel · Records",
+    "category": "records",
+    "kind": "new",
+    "country": "NL",
+    "city": "Amsterdam",
+    "url": "https://dekmantel.com/label",
+    "description": "Browse albums, EPs and compilations directly from the Dutch label."
+  },
+  {
+    "name": "Muziker Netherlands · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "NL",
+    "url": "https://www.muziker.nl/vst-instrumenten",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Netherlands · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "NL",
+    "url": "https://www.muziker.nl/geluidskaarten",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Norway · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "NO",
+    "url": "https://www.muziker.no/dj-kontrollere",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Norway · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "NO",
+    "url": "https://www.muziker.no/synthesizere",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Norway · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "NO",
+    "url": "https://www.muziker.no/aktive-hoyttalere",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Norway · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "NO",
+    "url": "https://www.muziker.no/mikrofonkabler",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Norway · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "NO",
+    "url": "https://www.muziker.no/vinyl-lp-plater",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Norway · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "NO",
+    "url": "https://www.muziker.no/vst-instrumenter",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Norway · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "NO",
+    "url": "https://www.muziker.no/lydgrensesnitt",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Poland · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "PL",
+    "url": "https://www.muziker.pl/kontrolery-i-oprogramowania-dla-dj",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Poland · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "PL",
+    "url": "https://www.muziker.pl/syntezatory",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Poland · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "PL",
+    "url": "https://www.muziker.pl/kolumny-aktywne",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Poland · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "PL",
+    "url": "https://www.muziker.pl/kable-mikrofonowe",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Poland · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "PL",
+    "url": "https://www.muziker.pl/plyty-winylowe",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Poland · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "PL",
+    "url": "https://www.muziker.pl/vst-instrumenty",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Poland · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "PL",
+    "url": "https://www.muziker.pl/interfejsy-audio",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Portugal · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "PT",
+    "url": "https://www.muziker.pt/controladores-e-software-para-dj",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Portugal · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "PT",
+    "url": "https://www.muziker.pt/sintetizadores",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Portugal · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "PT",
+    "url": "https://www.muziker.pt/altifalantes-ativos",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Portugal · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "PT",
+    "url": "https://www.muziker.pt/cabos-de-microfone",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Portugal · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "PT",
+    "url": "https://www.muziker.pt/discos-de-vinil-lp",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Portugal · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "PT",
+    "url": "https://www.muziker.pt/instrumentos-vst",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Portugal · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "PT",
+    "url": "https://www.muziker.pt/interfaces-de-audio",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Romania · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "RO",
+    "url": "https://www.muziker.ro/controlere-si-software-pentru-dj",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Romania · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "RO",
+    "url": "https://www.muziker.ro/sintetizatoare",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Romania · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "RO",
+    "url": "https://www.muziker.ro/boxe-active",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Romania · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "RO",
+    "url": "https://www.muziker.ro/cabluri-de-microfon",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Romania · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "RO",
+    "url": "https://www.muziker.ro/discuri-vinil",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Romania · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "RO",
+    "url": "https://www.muziker.ro/instrumente-virtuale",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Romania · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "RO",
+    "url": "https://www.muziker.ro/interfete-audio",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Serbia · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "RS",
+    "url": "https://www.muziker.rs/dj-kontroleri-i-software",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Serbia · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "RS",
+    "url": "https://www.muziker.rs/sintisajzeri",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Serbia · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "RS",
+    "url": "https://www.muziker.rs/aktivni-zvucnici",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Serbia · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "RS",
+    "url": "https://www.muziker.rs/mikrofonski-kablovi",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Serbia · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "RS",
+    "url": "https://www.muziker.rs/lp-ploce",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Serbia · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "RS",
+    "url": "https://www.muziker.rs/vst-virtualni-instrumenti",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Serbia · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "RS",
+    "url": "https://www.muziker.rs/zvucne-kartice",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Sweden · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "SE",
+    "url": "https://www.muziker.se/dj-kontroller-och-programvara",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Sweden · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "SE",
+    "url": "https://www.muziker.se/synthesizers",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Sweden · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "SE",
+    "url": "https://www.muziker.se/aktiva-hogtalare",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Sweden · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "SE",
+    "url": "https://www.muziker.se/mikrofonkablar",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Sweden · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "SE",
+    "url": "https://www.muziker.se/vinyl-lp-skivor",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Sweden · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "SE",
+    "url": "https://www.muziker.se/vst-instrument",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Sweden · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "SE",
+    "url": "https://www.muziker.se/ljudgranssnitt",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Slovenia · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "SI",
+    "url": "https://www.muziker.si/dj-kontrolerji-in-programska-oprema",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Slovenia · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "SI",
+    "url": "https://www.muziker.si/sintetizatorji",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Slovenia · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "SI",
+    "url": "https://www.muziker.si/aktivni-zvocniki",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Slovenia · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "SI",
+    "url": "https://www.muziker.si/kabli-za-mikrofone",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Slovenia · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "SI",
+    "url": "https://www.muziker.si/gramofonske-plosce",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Slovenia · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "SI",
+    "url": "https://www.muziker.si/vst-programi-za-glasbila-v-racunalniku",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Slovenia · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "SI",
+    "url": "https://www.muziker.si/zvocne-kartice",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Slovakia · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "SK",
+    "url": "https://www.muziker.sk/dj-konzoly-a-software",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Slovakia · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "SK",
+    "url": "https://www.muziker.sk/syntetizatory",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Slovakia · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "SK",
+    "url": "https://www.muziker.sk/aktivne-reproboxy",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Slovakia · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "SK",
+    "url": "https://www.muziker.sk/mikrofonove-kable",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Slovakia · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "SK",
+    "url": "https://www.muziker.sk/lp-platne",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Slovakia · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "SK",
+    "url": "https://www.muziker.sk/virtualne-nastroje",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Slovakia · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "SK",
+    "url": "https://www.muziker.sk/zvukove-karty",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "Muziker Ukraine · DJ controllers",
+    "category": "dj",
+    "kind": "new",
+    "country": "UA",
+    "url": "https://www.muziker.ua/dj-pulti-ta-programne-zabezpechennya",
+    "description": "Browse DJ controllers and check the deck layout and software compatibility before choosing a setup."
+  },
+  {
+    "name": "Muziker Ukraine · Synthesizers",
+    "category": "instruments",
+    "kind": "new",
+    "country": "UA",
+    "url": "https://www.muziker.ua/sintezatori",
+    "description": "Compare hardware synths by keyboard size, polyphony and synthesis method."
+  },
+  {
+    "name": "Muziker Ukraine · Active PA speakers",
+    "category": "live",
+    "kind": "new",
+    "country": "UA",
+    "url": "https://www.muziker.ua/aktivniy-dinam-k",
+    "description": "Compare powered loudspeakers for gigs and rehearsals by driver size, weight and input connections."
+  },
+  {
+    "name": "Muziker Ukraine · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "UA",
+    "url": "https://www.muziker.ua/mikrofonni-kabeli",
+    "description": "Find microphone leads by length and connector type for studio or stage wiring."
+  },
+  {
+    "name": "Muziker Ukraine · Vinyl LPs",
+    "category": "records",
+    "kind": "new",
+    "country": "UA",
+    "url": "https://www.muziker.ua/vinilovi-plativki",
+    "description": "Browse vinyl editions by artist and genre. Check the format and number of discs for each pressing."
+  },
+  {
+    "name": "Muziker Ukraine · VST instruments",
+    "category": "software",
+    "kind": "digital",
+    "country": "UA",
+    "url": "https://www.muziker.ua/vst-instruments",
+    "description": "Explore virtual instruments for a DAW and check each plug-in’s supported formats and operating systems."
+  },
+  {
+    "name": "Muziker Ukraine · Audio interfaces",
+    "category": "studio",
+    "kind": "new",
+    "country": "UA",
+    "url": "https://www.muziker.ua/zvukovi-karti",
+    "description": "Compare recording interfaces by microphone inputs, monitor outputs and computer connection."
+  },
+  {
+    "name": "GjirafaMall · Instruments",
+    "category": "instruments",
+    "kind": "new",
+    "country": "XK",
+    "url": "https://gjirafamall.com/instrumente-muzikore-librari",
+    "description": "Browse the musical instrument department for keyboards, controllers and accessories."
+  }
+]

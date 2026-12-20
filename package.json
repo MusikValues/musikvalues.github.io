@@ -22,6 +22,7 @@
     "review:world": "node scripts/world-import.ts",
     "tasks:world": "node scripts/world-tasks.ts",
     "coverage:science": "node scripts/science-coverage.ts",
+    "coverage:market": "node scripts/market-coverage.ts",
     "coverage": "node scripts/coverage.ts",
     "listening": "node scripts/listening-coverage.ts",
     "gaps": "node scripts/genre-gaps.ts",

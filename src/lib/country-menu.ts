@@ -17,7 +17,8 @@ function select(next?:string){
   const destination=new URL(location.href)
   if(route==='market/'){
     destination.searchParams.delete('country')
-    destination.searchParams.delete('local')
+    if(!next)destination.searchParams.delete('local')
+    destination.searchParams.delete('location')
   }else destination.search=''
   destination.hash=''
   if(scene||route.startsWith('listen/')||route==='scenes/'){

@@ -1,0 +1,739 @@
+[
+  {
+    "name": "Stonewall Reloaded",
+    "category": "live",
+    "kind": "rental",
+    "country": "AG",
+    "url": "https://www.stonewallreloaded.com/",
+    "description": "Request a sound system for a small gathering or a larger concert production."
+  },
+  {
+    "name": "AMA Recording",
+    "category": "recording",
+    "kind": "service",
+    "country": "AI",
+    "url": "https://amarecording.com/",
+    "description": "Explore the recording facility in Anguilla and contact the studio to plan a session."
+  },
+  {
+    "name": "El Ruido Records",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "AR",
+    "city": "Buenos Aires",
+    "url": "https://www.elruidorecords.com/book-online",
+    "description": "Choose a rehearsal room and time slot or ask the studio about recurring band sessions."
+  },
+  {
+    "name": "Estudio Midgard",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "AR",
+    "city": "Buenos Aires",
+    "url": "https://midgard.com.ar/",
+    "description": "Rehearse in a single-room studio in Monte Castro and ask for a recording of your session."
+  },
+  {
+    "name": "Estudio Paraíso",
+    "category": "recording",
+    "kind": "service",
+    "country": "AR",
+    "city": "Buenos Aires",
+    "url": "https://estudio-paraiso.com/",
+    "description": "Explore studio recording options and rehearsal rooms for a band."
+  },
+  {
+    "name": "High Performance",
+    "category": "live",
+    "kind": "rental",
+    "country": "AW",
+    "url": "https://hpsaruba.com/",
+    "description": "Request audiovisual equipment and production support for an event in Aruba."
+  },
+  {
+    "name": "Swingmasterz",
+    "category": "services",
+    "kind": "service",
+    "country": "AW",
+    "url": "https://www.swingmasterz.com/about-us",
+    "description": "Book a DJ or MC and ask about the sound system for your venue."
+  },
+  {
+    "name": "Cultural Ambassadors’ Recording Centre",
+    "category": "recording",
+    "kind": "rental",
+    "country": "BB",
+    "city": "Bridgetown",
+    "url": "https://ncf.bb/place/cultural-ambassadors-recording-centre/",
+    "description": "Check room hire terms and separate engineering, mixing and mastering options at the National Cultural Foundation studio.",
+    "also": [
+      "services"
+    ]
+  },
+  {
+    "name": "Volume Recording Studio",
+    "category": "recording",
+    "kind": "service",
+    "country": "BB",
+    "url": "https://volume.setmore.com/",
+    "description": "Review recording session types and the separate booking terms for dubplates in St. Philip."
+  },
+  {
+    "name": "Music & Sound SBH",
+    "category": "services",
+    "kind": "service",
+    "country": "BL",
+    "url": "https://www.musicandsoundsbh.com/",
+    "description": "Arrange a DJ, event sound and lighting for a private performance in Saint Barthélemy."
+  },
+  {
+    "name": "Bermuda Music Center",
+    "category": "instruments",
+    "kind": "new",
+    "country": "BM",
+    "city": "Hamilton",
+    "url": "https://www.bdamusiccenter.com/",
+    "description": "Find guitars and accessories at the Washington Street music shop."
+  },
+  {
+    "name": "Dunamis Bolivia",
+    "category": "instruments",
+    "kind": "new",
+    "country": "BO",
+    "url": "https://dunamisbolivia.com/",
+    "description": "Browse keyboards, guitars, basses and drums and check store locations."
+  },
+  {
+    "name": "FIT Sound Rental",
+    "category": "live",
+    "kind": "rental",
+    "country": "BQ",
+    "city": "Kralendijk",
+    "url": "https://tafkah.nl/sound-light-rental-bonaire/",
+    "description": "Request sound engineering and equipment for acoustic bands or DJ performances on Bonaire.",
+    "also": [
+      "services"
+    ]
+  },
+  {
+    "name": "MAD Studios",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "BR",
+    "city": "São Paulo",
+    "url": "https://madstudios.com.br/",
+    "description": "Check the booking calendar for band rehearsals in Lapa. The studio lists a two-hour minimum for bands."
+  },
+  {
+    "name": "Rocks Studio",
+    "category": "instruments",
+    "kind": "rental",
+    "country": "BR",
+    "city": "São Paulo",
+    "url": "https://rocksstudio.com.br/precos.html",
+    "description": "Check cymbal hire options, rehearsal rates and cancellation terms in Vila Mariana."
+  },
+  {
+    "name": "Big Dunn Entertainment",
+    "category": "live",
+    "kind": "service",
+    "country": "BS",
+    "city": "Nassau",
+    "url": "https://www.bigdunnentertainment.com/services/audio-production",
+    "description": "Arrange sound reinforcement for a DJ set, live band or full concert production."
+  },
+  {
+    "name": "More 94 FM",
+    "category": "recording",
+    "kind": "service",
+    "country": "BS",
+    "city": "Nassau",
+    "url": "https://more94fm.com/our-mission/",
+    "description": "Contact the Carmichael Road studio to arrange a recording of a DJ set."
+  },
+  {
+    "name": "Trehouz",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "BS",
+    "city": "Nassau",
+    "url": "https://www.treventsav.com/studio",
+    "description": "Book space for a band rehearsal or combine a recording session with a green screen video shoot."
+  },
+  {
+    "name": "Reef Music Studio",
+    "category": "recording",
+    "kind": "service",
+    "country": "BZ",
+    "city": "Belize City",
+    "url": "https://musicstudio.bz/",
+    "description": "Arrange a recording session and discuss mastering during the same visit.",
+    "also": [
+      "services"
+    ]
+  },
+  {
+    "name": "Long & McQuade",
+    "category": "instruments",
+    "kind": "exchange",
+    "country": "CA",
+    "url": "https://www.long-mcquade.com/trade_ins/",
+    "description": "Check trade-in conditions before bringing a used instrument to a store for assessment."
+  },
+  {
+    "name": "Long & McQuade · Gear Hunter",
+    "category": "instruments",
+    "kind": "used",
+    "country": "CA",
+    "url": "https://www.long-mcquade.com/GearHunter/",
+    "description": "Check individual Canadian store offers for used instruments and custom gear."
+  },
+  {
+    "name": "Cazotte",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "CL",
+    "city": "Santiago",
+    "url": "https://www.cazotte.cl/salas-de-ensayo/",
+    "description": "Compare four acoustically treated rehearsal rooms in Santiago Centro."
+  },
+  {
+    "name": "La Fábrica Media",
+    "category": "recording",
+    "kind": "service",
+    "country": "CL",
+    "city": "Santiago",
+    "url": "https://lafabricamedia.cl/home/sala-de-ensayo-y-estudio-de-grabacion/",
+    "description": "Arrange a studio session with a 32-channel Tascam console and Pro Tools in San Miguel."
+  },
+  {
+    "name": "Caja de Paso",
+    "category": "instruments",
+    "kind": "rental",
+    "country": "CO",
+    "city": "Bogotá",
+    "url": "https://cajadepaso.com/",
+    "description": "Ask about instrument and equipment rentals for a rehearsal or studio session."
+  },
+  {
+    "name": "El Toke",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "CO",
+    "city": "Bogotá",
+    "url": "https://eltoke.co/salas",
+    "description": "Pick a rehearsal room that fits your band and check its equipment before reserving."
+  },
+  {
+    "name": "La Voz",
+    "category": "live",
+    "kind": "new",
+    "country": "CR",
+    "url": "https://www.lavozcr.com/",
+    "description": "Browse sound reinforcement and lighting equipment for live events."
+  },
+  {
+    "name": "Mundo Musical",
+    "category": "instruments",
+    "kind": "new",
+    "country": "CR",
+    "url": "https://mundomusical.cr/tiendas/",
+    "description": "Find a local branch to compare instruments and ask about professional audio systems."
+  },
+  {
+    "name": "Firashouse",
+    "category": "recording",
+    "kind": "service",
+    "country": "CU",
+    "city": "Havana",
+    "url": "https://firashouse.com/es/actividades_3/studio-yeye-2/",
+    "description": "Explore an acoustically treated recording space in Centro Habana for sessions with local collaborators."
+  },
+  {
+    "name": "LAMIGA · Event rentals",
+    "category": "live",
+    "kind": "rental",
+    "country": "CW",
+    "url": "https://www.lamigacuracao.com/pages/sound-lighting-rentals-curacao",
+    "description": "Hire wireless microphones, speakers and lights with setup and testing for your DJ equipment."
+  },
+  {
+    "name": "LAMIGA · Music store",
+    "category": "parts",
+    "kind": "new",
+    "country": "CW",
+    "url": "https://www.lamigacuracao.com/",
+    "description": "Find strings, drumsticks and instrument accessories alongside audio mixers and microphones."
+  },
+  {
+    "name": "Arden Sounds",
+    "category": "live",
+    "kind": "rental",
+    "country": "DM",
+    "city": "Roseau",
+    "url": "https://www.dom767.com/dompages/arden-sounds-inc/",
+    "description": "Find the local supplier on King George V Street and ask about sound system hire."
+  },
+  {
+    "name": "Joan Instrumentos",
+    "category": "parts",
+    "kind": "new",
+    "country": "DO",
+    "city": "Santo Domingo Este",
+    "url": "https://joaninstrumentos.com.do/",
+    "description": "Find guitar tuning machines, drumsticks and accessories alongside amplified speakers."
+  },
+  {
+    "name": "Casa Musical Vallejo",
+    "category": "instruments",
+    "kind": "new",
+    "country": "EC",
+    "city": "Quito",
+    "url": "https://casamusicalvallejo.com/",
+    "description": "Browse violins, pianos and guitars from a local shop with an academy and workshop."
+  },
+  {
+    "name": "Mega Drum Store",
+    "category": "instruments",
+    "kind": "new",
+    "country": "EC",
+    "city": "Quito",
+    "url": "https://megadrumstore.com/",
+    "description": "Shop for drums, cymbals and percussion accessories or visit the showroom in Quito."
+  },
+  {
+    "name": "HarbourLights",
+    "category": "venues",
+    "kind": "rental",
+    "country": "FK",
+    "city": "Stanley",
+    "url": "https://www.falklandislands.com/things-to-do/harbour-lights-cinema-and-event-venue-p681491",
+    "description": "Review the cinema and event space at Malvina House Hotel and ask which hire options suit a music screening."
+  },
+  {
+    "name": "Sound Evolution Entertainment",
+    "category": "live",
+    "kind": "rental",
+    "country": "GD",
+    "city": "Lauriston",
+    "url": "https://directory.creativeaffairs.gov.gd/business/sound-evolution-entertainment/",
+    "description": "Use the creative affairs directory to request mixers, powered speakers and microphones for small events."
+  },
+  {
+    "name": "EMOTION",
+    "category": "live",
+    "kind": "rental",
+    "country": "GF",
+    "url": "https://www.emotion973.com/location-sono-micro-lumi%C3%A8res-guyane",
+    "description": "Choose a PA system, microphones and stage lighting for an event in French Guiana."
+  },
+  {
+    "name": "Katuaq",
+    "category": "venues",
+    "kind": "rental",
+    "country": "GL",
+    "city": "Nuuk",
+    "url": "https://katuaq.gl/en/book-rooms",
+    "description": "Compare rooms and ask about event planning and booking Greenlandic musicians."
+  },
+  {
+    "name": "HMC Studio",
+    "category": "recording",
+    "kind": "service",
+    "country": "GP",
+    "url": "https://hmclabel.com/reservation/",
+    "description": "Reserve a vocal recording session or ask about mixing and original composition.",
+    "also": [
+      "services"
+    ]
+  },
+  {
+    "name": "Asahi",
+    "category": "instruments",
+    "kind": "new",
+    "country": "GT",
+    "url": "https://asahi.com.gt/showroom.php",
+    "description": "Visit the showroom to try digital keyboards, guitars and basses alongside speakers."
+  },
+  {
+    "name": "Guate Música",
+    "category": "instruments",
+    "kind": "new",
+    "country": "GT",
+    "city": "Guatemala City",
+    "url": "https://guatemusica.shop/",
+    "description": "Explore instruments and accessories, including melodicas and equipment for amplified performances."
+  },
+  {
+    "name": "Audio Vibes Sound and Lighting",
+    "category": "live",
+    "kind": "rental",
+    "country": "GY",
+    "url": "https://exploreguyana.org/wedding/wedding-directory/audio-vibes-sound-and-lighting/",
+    "description": "Find the sound and lighting provider in the local tourism directory and enquire about event production."
+  },
+  {
+    "name": "Axcess Music",
+    "category": "live",
+    "kind": "new",
+    "country": "HN",
+    "url": "https://www.axcessmusic.com/nuestras-tiendas/",
+    "description": "Locate branches for professional audio equipment and musical instruments in Honduras."
+  },
+  {
+    "name": "Institut Français en Haïti",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "HT",
+    "city": "Port-au-Prince",
+    "url": "https://www.institutfrancaishaiti.org/institutionnel/studio.html",
+    "description": "Reserve a rehearsal room in Bois Verna or arrange a separate recording and mixing session.",
+    "also": [
+      "services",
+      "recording"
+    ]
+  },
+  {
+    "name": "Muska Group",
+    "category": "recording",
+    "kind": "service",
+    "country": "HT",
+    "city": "Port-au-Prince",
+    "url": "https://www.muskagroup.com/sound",
+    "description": "Arrange recording, editing and mixing for a demo, EP or album.",
+    "also": [
+      "services"
+    ]
+  },
+  {
+    "name": "Black Scorpio",
+    "category": "recording",
+    "kind": "service",
+    "country": "JM",
+    "city": "Kingston",
+    "url": "https://blackscorpioenterprise.com/",
+    "description": "Explore the facilities at the reggae studio and contact the team to plan a recording."
+  },
+  {
+    "name": "PHE Jamaica",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "JM",
+    "city": "Kingston",
+    "url": "https://www.phejamaica.com/book-online",
+    "description": "Choose a rehearsal or recording session at the Duke Street studio."
+  },
+  {
+    "name": "Skyline Levels",
+    "category": "recording",
+    "kind": "rental",
+    "country": "JM",
+    "city": "Kingston",
+    "url": "https://skylinelevels.com/contact-page/",
+    "description": "Use the studio booking option to enquire about recording on Skyline Drive."
+  },
+  {
+    "name": "Red Rocket Group",
+    "category": "services",
+    "kind": "service",
+    "country": "KN",
+    "city": "Basseterre",
+    "url": "https://redrocketgroup.setmore.com/",
+    "description": "Review song mastering and performance coaching options on the studio’s booking calendar."
+  },
+  {
+    "name": "Cayman Music School",
+    "category": "live",
+    "kind": "rental",
+    "country": "KY",
+    "url": "https://www.caymanmusicschool.com/recording-and-equipment-rental/",
+    "description": "Check backline, instrument and speaker rentals for festivals and band performances."
+  },
+  {
+    "name": "Seven Mile Sounds",
+    "category": "dj",
+    "kind": "rental",
+    "country": "KY",
+    "url": "https://www.sevenmilesounds.ky/",
+    "description": "Ask about Pioneer DJ gear, sound equipment rentals and on-site support."
+  },
+  {
+    "name": "Mainstage Entertainment",
+    "category": "live",
+    "kind": "rental",
+    "country": "LC",
+    "url": "https://www.mainstage758.com/services/sound-systems.php",
+    "description": "Compare indoor and outdoor sound setups with lighting and a DJ console."
+  },
+  {
+    "name": "Events Pro Antilles",
+    "category": "live",
+    "kind": "rental",
+    "country": "MF",
+    "url": "https://events-pro.fr/saint-martin",
+    "description": "Arrange stage equipment, lighting and outdoor sound systems for concerts on the French side of Saint Martin."
+  },
+  {
+    "name": "Black Rush Entertainment",
+    "category": "recording",
+    "kind": "service",
+    "country": "MQ",
+    "city": "Le Robert",
+    "url": "https://blackrushent.com/",
+    "description": "Contact the studio for music recording, sound engineering and post-production.",
+    "also": [
+      "services"
+    ]
+  },
+  {
+    "name": "Montserrat Cultural Centre",
+    "category": "venues",
+    "kind": "rental",
+    "country": "MS",
+    "city": "Little Bay",
+    "url": "https://themontserratculturalcentre.ms/",
+    "description": "Contact the cultural centre about staging a performance in the venue founded at the initiative of George Martin."
+  },
+  {
+    "name": "BTempo · Sala Bronce",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "MX",
+    "city": "Mexico City",
+    "url": "https://www.btempo.mx/sala-de-ensayo-bronce-cdmx",
+    "description": "Review the Roma Norte rehearsal room and its setup for a small band."
+  },
+  {
+    "name": "Casa Calavera",
+    "category": "instruments",
+    "kind": "rental",
+    "country": "MX",
+    "city": "Mexico City",
+    "url": "https://casacalavera.mx/",
+    "description": "Rent guitar, bass, keyboard or cymbals for rehearsals in Del Valle."
+  },
+  {
+    "name": "CECA",
+    "category": "instruments",
+    "kind": "new",
+    "country": "NI",
+    "city": "Managua",
+    "url": "https://ceca.com.ni/",
+    "description": "Explore the instrument shop and find the Altamira showroom."
+  },
+  {
+    "name": "Music Shop PTY",
+    "category": "instruments",
+    "kind": "new",
+    "country": "PA",
+    "city": "Panama City",
+    "url": "https://musicshoppty.com/",
+    "description": "Find wind instruments and marching band equipment alongside sound systems.",
+    "also": [
+      "live"
+    ]
+  },
+  {
+    "name": "Amexco Perú",
+    "category": "studio",
+    "kind": "new",
+    "country": "PE",
+    "city": "Lima",
+    "url": "https://amexco.pe/",
+    "description": "Compare MIDI controllers, MPCs and production keyboards at the Paruro store."
+  },
+  {
+    "name": "Casa Musical Delgado",
+    "category": "studio",
+    "kind": "new",
+    "country": "PE",
+    "city": "Lima",
+    "url": "https://casamusicaldelgado.com/",
+    "description": "Compare microphones, headphones and speakers alongside guitars and keyboards."
+  },
+  {
+    "name": "Centre Culturel et Sportif",
+    "category": "venues",
+    "kind": "rental",
+    "country": "PM",
+    "city": "Saint-Pierre",
+    "url": "https://jo-spm.fr/doc_jo/DELIB_272_2026.pdf#page=7",
+    "description": "Read the territorial rules for hiring the performance hall. The French document also covers written booking requests."
+  },
+  {
+    "name": "Centro Guitarras Cupey",
+    "category": "parts",
+    "kind": "new",
+    "country": "PR",
+    "city": "San Juan",
+    "url": "https://centroguitarraspr.com/",
+    "description": "Find strings for classical, acoustic and electric guitars, basses and other instruments."
+  },
+  {
+    "name": "Tropical Music of Puerto Rico",
+    "category": "instruments",
+    "kind": "new",
+    "country": "PR",
+    "city": "San Juan",
+    "url": "https://www.tropicalmusicpr.com/",
+    "description": "Browse orchestral instruments, percussion and guitars alongside gear for DJs and home studios."
+  },
+  {
+    "name": "Folklore Musical",
+    "category": "instruments",
+    "kind": "new",
+    "country": "PY",
+    "url": "https://www.folklore.com.py/guitarras",
+    "description": "Explore guitars and check shop information for Asunción and Encarnación."
+  },
+  {
+    "name": "Music Hall",
+    "category": "instruments",
+    "kind": "new",
+    "country": "PY",
+    "url": "https://musichall.com.py/tienda/",
+    "description": "Compare instruments and professional audio gear and check support from technicians and luthiers.",
+    "also": [
+      "services"
+    ]
+  },
+  {
+    "name": "Beni’s House Band",
+    "category": "services",
+    "kind": "service",
+    "country": "SR",
+    "city": "Paramaribo",
+    "url": "https://benisgroup.com/en/house-band/",
+    "description": "Compare live band packages with a smaller setup of microphones, speakers and cables."
+  },
+  {
+    "name": "Theater Thalia",
+    "category": "venues",
+    "kind": "rental",
+    "country": "SR",
+    "city": "Paramaribo",
+    "url": "https://theaterthalia.com/huren/",
+    "description": "Compare halls and ask about stage, lighting and sound requirements for a performance."
+  },
+  {
+    "name": "El Castillo Musical",
+    "category": "studio",
+    "kind": "new",
+    "country": "SV",
+    "url": "https://elcastillomusical.com/",
+    "description": "Compare microphones, recording interfaces and effects pedals for a home studio."
+  },
+  {
+    "name": "Music Center Pro",
+    "category": "instruments",
+    "kind": "new",
+    "country": "SV",
+    "city": "San Salvador",
+    "url": "https://musiccenterpro.com/",
+    "description": "Explore musical instruments and professional audio equipment at the Paseo General Escalón store."
+  },
+  {
+    "name": "Renttasound",
+    "category": "dj",
+    "kind": "rental",
+    "country": "SX",
+    "url": "https://www.renttasound971.com/dj-equipment",
+    "description": "Discuss a DJ booth setup and equipment hire with the team on Bush Road."
+  },
+  {
+    "name": "Sound 2000",
+    "category": "live",
+    "kind": "rental",
+    "country": "SX",
+    "url": "https://sound2000live.com/",
+    "description": "Compare sound equipment hire and production support for a live event on Sint Maarten."
+  },
+  {
+    "name": "Anderson Media",
+    "category": "live",
+    "kind": "service",
+    "country": "TC",
+    "url": "https://andersonmediaav.com/audio-visual/",
+    "description": "Plan concert sound, staging, lighting and video with a local production team."
+  },
+  {
+    "name": "Gopaul Electronics & Speaker Outlet",
+    "category": "live",
+    "kind": "new",
+    "country": "TT",
+    "url": "https://www.gopaulelectronics.com/products-1",
+    "description": "Compare PA systems, DJ equipment and instruments from the Trinidad dealer."
+  },
+  {
+    "name": "Sweetwater Gear Exchange",
+    "category": "instruments",
+    "kind": "used",
+    "country": "US",
+    "url": "https://www.sweetwater.com/used",
+    "description": "Browse second-hand instruments and audio equipment or list gear for sale."
+  },
+  {
+    "name": "Palacio de la Música",
+    "category": "instruments",
+    "kind": "new",
+    "country": "UY",
+    "url": "https://www.palaciodelamusica.com.uy/tiendas",
+    "description": "Locate instrument shops, including the branch on Avenida 18 de Julio in Montevideo."
+  },
+  {
+    "name": "The Music Centre",
+    "category": "instruments",
+    "kind": "new",
+    "country": "VC",
+    "city": "Kingstown",
+    "url": "https://ihssvg.org/listings/the-music-centre/",
+    "description": "Find the Grenville Street shop through the local directory for guitars, amplifiers and electronic parts."
+  },
+  {
+    "name": "Allegro",
+    "category": "instruments",
+    "kind": "new",
+    "country": "VE",
+    "url": "https://instrumentosallegro.com.ve/",
+    "description": "Compare guitars and keyboards with the shop’s buying guides."
+  },
+  {
+    "name": "Audioson",
+    "category": "live",
+    "kind": "new",
+    "country": "VE",
+    "city": "Caracas",
+    "url": "https://www.audioson.net/",
+    "description": "Explore professional audio gear, including clip-on microphones for saxophone and other instruments."
+  },
+  {
+    "name": "DJ Richie Rich",
+    "category": "live",
+    "kind": "rental",
+    "country": "VG",
+    "url": "https://www.refrens.com/level-entertainment",
+    "description": "Compare PA rentals and DJ services from an Anegada provider, including setups for live bands."
+  },
+  {
+    "name": "RAVE Studios",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "VG",
+    "url": "https://ravevi.com/the-stu/",
+    "description": "Plan a rehearsal on Tortola in a room that converts to a recording space for drums and other live instruments.",
+    "also": [
+      "recording"
+    ]
+  },
+  {
+    "name": "Wi Studios",
+    "category": "recording",
+    "kind": "service",
+    "country": "VI",
+    "url": "https://www.wielevate.org/studio",
+    "description": "Enquire about recording or rehearsing at the music facility on St Thomas.",
+    "also": [
+      "rehearsal"
+    ]
+  }
+]

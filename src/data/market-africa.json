@@ -1,0 +1,552 @@
+[
+  {
+    "name": "Béndré Sono",
+    "category": "live",
+    "kind": "rental",
+    "country": "BF",
+    "city": "Ouagadougou",
+    "url": "https://www.bendresono.com/",
+    "description": "Request sound system hire for an event in Ouagadougou."
+  },
+  {
+    "name": "Label Shine",
+    "category": "recording",
+    "kind": "service",
+    "country": "BF",
+    "city": "Ouagadougou",
+    "url": "https://www.groupeshine.com/",
+    "description": "Contact the studio for song recording, mixing and mastering.",
+    "also": [
+      "services"
+    ]
+  },
+  {
+    "name": "Atelier Théâtre Burkinabè",
+    "category": "venues",
+    "kind": "rental",
+    "country": "BF",
+    "city": "Ouagadougou",
+    "url": "https://atb.bf/atb-v2/contact/",
+    "description": "Request theatre or workshop space in Gounghin."
+  },
+  {
+    "name": "AfricaWebRadio",
+    "category": "recording",
+    "kind": "service",
+    "country": "BJ",
+    "url": "https://africawebradio.bj/client/e-services/8/detail/1088",
+    "description": "Request recording and broadcast of a traditional song on a chosen theme."
+  },
+  {
+    "name": "Jaya Center",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "BJ",
+    "city": "Cotonou",
+    "url": "https://www.jaya-center.com/services",
+    "description": "Ask about band practice space and equipment in the Saint-Jean neighbourhood."
+  },
+  {
+    "name": "Institut français du Bénin",
+    "category": "venues",
+    "kind": "rental",
+    "country": "BJ",
+    "url": "https://if-benin.com/location-despaces/",
+    "description": "Enquire about hiring a performance hall for a concert."
+  },
+  {
+    "name": "Alliance Française de Bangui",
+    "category": "venues",
+    "kind": "rental",
+    "country": "CF",
+    "city": "Bangui",
+    "url": "https://www.afbangui.org/",
+    "description": "Contact the cultural team about proposing an acoustic concert or artist residency."
+  },
+  {
+    "name": "Chrisday Digital · Music Lab",
+    "category": "services",
+    "kind": "service",
+    "country": "CG",
+    "city": "Brazzaville",
+    "url": "https://jiji.cg/en/makelekele/dj-and-entertainment-services/chrisday-digital-music-lab-w2TmGOjrAQHAHom6NxqVnife.html",
+    "description": "Enquire about a custom beat or short song through the Makélékélé listing."
+  },
+  {
+    "name": "Institut français du Congo",
+    "category": "venues",
+    "kind": "rental",
+    "country": "CG",
+    "city": "Brazzaville",
+    "url": "https://institutfrancais-congo.com/espaces/",
+    "description": "Check hire options for the soundproofed 480-seat Salle Savorgnan de Brazza."
+  },
+  {
+    "name": "Palais du Peuple",
+    "category": "venues",
+    "kind": "rental",
+    "country": "DJ",
+    "city": "Djibouti",
+    "url": "https://palaisdupeuple-dj.com/",
+    "description": "Enquire about the 800-seat auditorium with a stage and sound system."
+  },
+  {
+    "name": "Event Planet",
+    "category": "live",
+    "kind": "rental",
+    "country": "EG",
+    "url": "https://www.eventplanet-eg.com/sound-system",
+    "description": "Hire speakers, mixers and amplifiers for an event in Egypt."
+  },
+  {
+    "name": "Shout Studios",
+    "category": "recording",
+    "kind": "service",
+    "country": "EG",
+    "city": "Cairo",
+    "url": "https://shoutstudiosmusic.com/services/song-recording",
+    "description": "Compare room rates for recording a song and ask about arranging it."
+  },
+  {
+    "name": "Orient Productions · Rawabet Art Space",
+    "category": "venues",
+    "kind": "rental",
+    "country": "EG",
+    "city": "Cairo",
+    "url": "https://orientproductions.org/services/space-rentals/",
+    "description": "Ask about performance hire packages at this independent arts space in downtown Cairo."
+  },
+  {
+    "name": "Dakhla Hospitality",
+    "category": "venues",
+    "kind": "rental",
+    "country": "EH",
+    "city": "Dakhla",
+    "url": "https://dakhlahospitality.com/privatisation/",
+    "description": "Ask about private events with a DJ set or live music on the lagoon."
+  },
+  {
+    "name": "Avis Digital Studio",
+    "category": "recording",
+    "kind": "service",
+    "country": "ER",
+    "city": "Asmara",
+    "url": "https://er.linkedin.com/company/avis-digital-studio",
+    "description": "Find the Asmara production team’s business profile and enquire about audio recording."
+  },
+  {
+    "name": "Audio Evodie Studio",
+    "category": "recording",
+    "kind": "service",
+    "country": "GA",
+    "city": "Libreville",
+    "url": "https://audio-evodie.com/fr/studios/c70bc4c0-d2e3-4bb2-86bf-acf7e96b0aac",
+    "description": "Review recording facilities in the Oloumi neighbourhood."
+  },
+  {
+    "name": "Institut français du Gabon",
+    "category": "venues",
+    "kind": "rental",
+    "country": "GA",
+    "url": "https://institutfrancais-gabon.com/espaces-evenementiels/",
+    "description": "Compare indoor and outdoor spaces for audiences of 100 to 400."
+  },
+  {
+    "name": "IDO Ventures",
+    "category": "live",
+    "kind": "rental",
+    "country": "GH",
+    "city": "Accra",
+    "url": "https://idoventureslimited.com/product.php?p=sound-system",
+    "description": "Compare wireless microphone hire and concert PA packages with local setup."
+  },
+  {
+    "name": "PMF Studios",
+    "category": "recording",
+    "kind": "rental",
+    "country": "GH",
+    "city": "Accra",
+    "url": "https://www.pmfstudios.com/",
+    "description": "Choose between hourly room hire and full song production."
+  },
+  {
+    "name": "Akwantufuo Music",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "GH",
+    "city": "Accra",
+    "url": "https://www.akwantufuomusic.com/service-page/band-rehearsal",
+    "description": "Book an hour with a PA, vocal microphones, drum kit and amplifiers."
+  },
+  {
+    "name": "By Issa",
+    "category": "live",
+    "kind": "service",
+    "country": "GN",
+    "city": "Conakry",
+    "url": "https://byissagn.com/technique/",
+    "description": "Book technicians to install and operate concert sound, lighting and staging.",
+    "also": [
+      "services"
+    ]
+  },
+  {
+    "name": "Bienouquoi",
+    "category": "recording",
+    "kind": "service",
+    "country": "GN",
+    "city": "Conakry",
+    "url": "https://www.bienouquoi.com/services",
+    "description": "Request a consultation about recording and producing music in Conakry."
+  },
+  {
+    "name": "Institut français de Guinée équatoriale",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "GQ",
+    "city": "Malabo",
+    "url": "https://www.institutfrancais-malabo.org/es/general-6-2",
+    "description": "Check the conditions for band practice and live recording in central Malabo."
+  },
+  {
+    "name": "G-Force Interactive",
+    "category": "recording",
+    "kind": "service",
+    "country": "GW",
+    "url": "https://www.gforce.gw/",
+    "description": "Contact the multimedia studio about recording music in Guinea-Bissau."
+  },
+  {
+    "name": "Centro Cultural Franco Bissau Guineense",
+    "category": "venues",
+    "kind": "rental",
+    "country": "GW",
+    "city": "Bissau",
+    "url": "https://www.ccfbg.net/index.php/locacao-de-espacos/",
+    "description": "Request the 220-seat auditorium for a concert through the centre’s booking form."
+  },
+  {
+    "name": "S&E Solutions",
+    "category": "live",
+    "kind": "rental",
+    "country": "KE",
+    "city": "Nairobi",
+    "url": "https://sandeevents.com/sound-system-hire-nairobi",
+    "description": "Request a PA, wireless microphones and technical support in Nairobi or Kajiado."
+  },
+  {
+    "name": "Hitlabzz",
+    "category": "recording",
+    "kind": "service",
+    "country": "KE",
+    "city": "Nairobi",
+    "url": "https://hitlabzz.co.ke/products",
+    "description": "Compare studio bundles and mixing services for a single."
+  },
+  {
+    "name": "Artville Studios",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "KE",
+    "city": "Nairobi",
+    "url": "https://www.artvillestudios.com/service-page/band-rehearsals",
+    "description": "Check the Nairobi studio’s band rehearsal booking options."
+  },
+  {
+    "name": "Prodbyamdsad",
+    "category": "services",
+    "kind": "service",
+    "country": "KM",
+    "city": "Moroni",
+    "url": "https://cbens.fr/u/prodbyamdsad?lang=en",
+    "description": "Compare custom beat production, mixing and mastering options on the producer’s profile."
+  },
+  {
+    "name": "Sunrise African Rentals",
+    "category": "live",
+    "kind": "rental",
+    "country": "LR",
+    "url": "https://www.sunriseafricanrentals.com/services",
+    "description": "Request a quote for a sound system for an event in Liberia."
+  },
+  {
+    "name": "CharEl Media Group",
+    "category": "recording",
+    "kind": "service",
+    "country": "LR",
+    "city": "Monrovia",
+    "url": "https://www.charelmediagroup.com/book",
+    "description": "Choose a music recording session on the studio’s booking page."
+  },
+  {
+    "name": "Fun Events",
+    "category": "live",
+    "kind": "rental",
+    "country": "MA",
+    "url": "https://funevents.ma/location-materiel/",
+    "description": "Arrange sound reinforcement and staging for a concert or festival."
+  },
+  {
+    "name": "Addictive Music Africa",
+    "category": "recording",
+    "kind": "service",
+    "country": "MA",
+    "city": "Casablanca",
+    "url": "https://addictivemusicafrica.com/",
+    "description": "Book a session in the Gauthier neighbourhood of Casablanca."
+  },
+  {
+    "name": "Coda School",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "MA",
+    "city": "Casablanca",
+    "url": "https://www.coda.ma/tarifs-salle-repet/",
+    "description": "Check rehearsal space rates and contact the Oasis studio."
+  },
+  {
+    "name": "Kids Tech Studio",
+    "category": "live",
+    "kind": "rental",
+    "country": "MW",
+    "url": "https://kidstechstudio.com/equipment-hiring/",
+    "description": "Check PA and wireless microphone hire with delivery in Blantyre or Lilongwe."
+  },
+  {
+    "name": "Chit Chat Records",
+    "category": "recording",
+    "kind": "service",
+    "country": "MW",
+    "city": "Lilongwe",
+    "url": "https://malingamusic.wixsite.com/chit-chat-records-mw/rates",
+    "description": "Check studio rates for recording sessions in Area 18A."
+  },
+  {
+    "name": "Rona Global Business",
+    "category": "live",
+    "kind": "service",
+    "country": "NE",
+    "city": "Niamey",
+    "url": "https://rona.nigerco.com/",
+    "description": "Enquire about sound reinforcement for events in Niamey."
+  },
+  {
+    "name": "CCFN Jean Rouch · Théâtre de Plein Air",
+    "category": "venues",
+    "kind": "rental",
+    "country": "NE",
+    "city": "Niamey",
+    "url": "https://ccfnjeanrouch.org/le-ccfn/les-espaces/",
+    "description": "Check the outdoor theatre’s concert capacity and ask about performance dates."
+  },
+  {
+    "name": "Soundville and Consult",
+    "category": "live",
+    "kind": "rental",
+    "country": "NG",
+    "city": "Lagos",
+    "url": "https://www.soundville.com.ng/rentals_level2.html",
+    "description": "Request a quote for a PA and staging based on event size."
+  },
+  {
+    "name": "NB Studios Lagos",
+    "category": "recording",
+    "kind": "service",
+    "country": "NG",
+    "city": "Lagos",
+    "url": "https://nbmusicstudios.com/",
+    "description": "Ask the Lagos studio about recording and mixing a release."
+  },
+  {
+    "name": "Harmonix Music",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "NG",
+    "city": "Lagos",
+    "url": "https://harmonixmusicng.com/studio/",
+    "description": "Review the room equipment and request a rehearsal time in Ogba."
+  },
+  {
+    "name": "The Mule Yard",
+    "category": "venues",
+    "kind": "rental",
+    "country": "SH",
+    "city": "Jamestown",
+    "url": "https://sainthelenaisland.info/muleyard.htm",
+    "description": "Check the island guide to this outdoor performance venue and its hire arrangements."
+  },
+  {
+    "name": "Cribs International",
+    "category": "live",
+    "kind": "service",
+    "country": "SL",
+    "city": "Freetown",
+    "url": "https://cribsinternational.com/",
+    "description": "Ask about stage design and sound system setups for a live performance."
+  },
+  {
+    "name": "Blank Space",
+    "category": "recording",
+    "kind": "service",
+    "country": "SL",
+    "city": "Freetown",
+    "url": "https://www.blankspacesl.com/services",
+    "description": "Compare studio sessions with mixing and mastering services.",
+    "also": [
+      "services"
+    ]
+  },
+  {
+    "name": "Maamuus",
+    "category": "live",
+    "kind": "rental",
+    "country": "SO",
+    "city": "Mogadishu",
+    "url": "https://maamuus.so/services/stage-sound-lighting-led/",
+    "description": "Hire stage, lighting and sound equipment with technical support."
+  },
+  {
+    "name": "East Africa Studio Lines",
+    "category": "services",
+    "kind": "service",
+    "country": "SO",
+    "city": "Mogadishu",
+    "url": "https://somalibd.com/business/east-africa-studio-lines",
+    "description": "Find contact details for a studio making commercial jingles and voice-overs."
+  },
+  {
+    "name": "Big Foot Sound System",
+    "category": "live",
+    "kind": "service",
+    "country": "SS",
+    "city": "Juba",
+    "url": "https://www.bigfootmgt.com/soundsystem.html",
+    "description": "Ask for a live band setup with sound engineering for an indoor or outdoor show.",
+    "also": [
+      "services"
+    ]
+  },
+  {
+    "name": "Big Foot Management · Recording",
+    "category": "recording",
+    "kind": "service",
+    "country": "SS",
+    "city": "Juba",
+    "url": "https://bigfootmgt.com/studio.html",
+    "description": "Plan a recording session and ask about production, mixing and mastering.",
+    "also": [
+      "services"
+    ]
+  },
+  {
+    "name": "ON TIME Entertainment",
+    "category": "services",
+    "kind": "service",
+    "country": "ST",
+    "url": "https://www.ontime.st/pt/servicos/",
+    "description": "Arrange an instrumentalist or singer for a live event."
+  },
+  {
+    "name": "Institut français du Tchad",
+    "category": "venues",
+    "kind": "rental",
+    "country": "TD",
+    "city": "N’Djamena",
+    "url": "https://institut-francais-tchad.org/institut/location-des-espaces/",
+    "description": "Send the date and audience size to request a technical sheet and hire quote."
+  },
+  {
+    "name": "Nova Luz Music",
+    "category": "recording",
+    "kind": "service",
+    "country": "TG",
+    "city": "Lomé",
+    "url": "https://novaluzmusic.com/services",
+    "description": "Compare recording packages and book a mix or master."
+  },
+  {
+    "name": "Institut français du Togo",
+    "category": "venues",
+    "kind": "rental",
+    "country": "TG",
+    "city": "Lomé",
+    "url": "https://institutfrancais-togo.com/espaces-materiels/",
+    "description": "Compare event spaces and enquire about hiring the sound system.",
+    "also": [
+      "live"
+    ]
+  },
+  {
+    "name": "Action Music Academy",
+    "category": "live",
+    "kind": "rental",
+    "country": "TZ",
+    "city": "Dar es Salaam",
+    "url": "https://amtz.org/pa-studio-hire/",
+    "description": "Arrange PA hire with a sound crew for a live band or concert."
+  },
+  {
+    "name": "Kowbarn Studios",
+    "category": "recording",
+    "kind": "service",
+    "country": "TZ",
+    "city": "Dar es Salaam",
+    "url": "https://www.kowbarnstudios.co.tz/",
+    "description": "Explore the live room in Kigamboni and choose a recording session."
+  },
+  {
+    "name": "The Little Theatre",
+    "category": "venues",
+    "kind": "rental",
+    "country": "TZ",
+    "city": "Dar es Salaam",
+    "url": "https://dsmplayers.or.tz/venues",
+    "description": "Check available times for the auditorium, stage and courtyard."
+  },
+  {
+    "name": "976 Mayotte · Sound system hire",
+    "category": "live",
+    "kind": "rental",
+    "country": "YT",
+    "url": "https://www.976-mayotte.fr/location-systeme-de-sonorisation-sur-mayotte/",
+    "description": "Check an island-wide hire package with delivery, setup and an engineer.",
+    "also": [
+      "services"
+    ]
+  },
+  {
+    "name": "Le Kalyz",
+    "category": "venues",
+    "kind": "rental",
+    "country": "YT",
+    "city": "Pamandzi",
+    "url": "https://le-kalyz.fr/fr/privatisation/",
+    "description": "Request private hire with a stage and sound system for a concert."
+  },
+  {
+    "name": "RentSOM",
+    "category": "live",
+    "kind": "rental",
+    "country": "ZA",
+    "url": "https://soundofministry.co.za/rentsom/",
+    "description": "Hire professional audio equipment or instruments for a live show."
+  },
+  {
+    "name": "Morgeez Recording Studios",
+    "category": "recording",
+    "kind": "service",
+    "country": "ZA",
+    "city": "Johannesburg",
+    "url": "https://morgeez.com/contact-morgeez-recording-studios/",
+    "description": "Request a recording, mixing or mastering appointment in Bramley."
+  },
+  {
+    "name": "High Seas Studios",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "ZA",
+    "city": "Johannesburg",
+    "url": "https://www.highseasstudios.com/rehearsals",
+    "description": "Reserve a room with drums, guitar and bass amplifiers, PA and floor monitors."
+  }
+]

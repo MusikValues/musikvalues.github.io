@@ -1,0 +1,134 @@
+[
+  {
+    "name": "Parlion · Microphone cable",
+    "category": "parts",
+    "kind": "new",
+    "country": "AR",
+    "url": "https://www.parlion.com.ar/cables/microfono",
+    "description": "Compare microphone cable sold by the metre for balanced XLR connections."
+  },
+  {
+    "name": "Jumia Nigeria · XLR cable",
+    "category": "parts",
+    "kind": "new",
+    "country": "NG",
+    "url": "https://www.jumia.com.ng/xlr-microphone-cable-balanced-mic-cable-mixers-5-meter-generic-mpg11495130.html",
+    "description": "Check the seller and delivery area for a five-metre balanced microphone lead."
+  },
+  {
+    "name": "JD.com · UGREEN 20720",
+    "category": "parts",
+    "kind": "new",
+    "country": "CN",
+    "url": "https://item.jd.com/product/OjRNQ4jtWdb9hkjaB5NdkA.html",
+    "description": "Check the connector type and length of a three-metre XLR to 6.35 mm audio cable."
+  },
+  {
+    "name": "Central Audio · BNK microphone cable",
+    "category": "parts",
+    "kind": "new",
+    "country": "KE",
+    "url": "https://centralaudio.co.ke/product/bnk-professional-microphone-cable/",
+    "description": "Check the BNK XLR microphone cable and order options in Kenya."
+  },
+  {
+    "name": "Equip4Studio Ghana · XLR cable",
+    "category": "parts",
+    "kind": "new",
+    "country": "GH",
+    "url": "https://www.equip4studio.com/xlr-cable",
+    "description": "Check local pricing for a microphone lead and confirm length before ordering."
+  },
+  {
+    "name": "RockMa Musique · Cordial EM 1 FM",
+    "category": "parts",
+    "kind": "new",
+    "country": "MA",
+    "url": "https://rock.ma/13604-cordial-em-1m-fm.html",
+    "description": "Check availability of this one-metre microphone cable for short stage or studio runs."
+  },
+  {
+    "name": "Big Plan Studios",
+    "category": "services",
+    "also": [
+      "recording"
+    ],
+    "kind": "service",
+    "country": "MA",
+    "city": "Casablanca",
+    "url": "https://www.bigplanstudios.ma/",
+    "description": "Discuss mixing and production with the studio or arrange a recording session."
+  },
+  {
+    "name": "Guitar Shop Egypt · Blackstar XLR",
+    "category": "parts",
+    "kind": "new",
+    "country": "EG",
+    "url": "https://guitarshopegypt.com/products/blackstar-bs-cable-xlr-3m-fm",
+    "description": "Check the price and availability of a three-metre microphone cable."
+  },
+  {
+    "name": "The Jam Zone",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "EG",
+    "city": "Cairo",
+    "url": "https://thejamzone-eg.com/",
+    "description": "Ask about a rehearsal slot for a full band or individual practice."
+  },
+  {
+    "name": "Awtar · Pig Hog PHM20",
+    "category": "parts",
+    "kind": "new",
+    "country": "LB",
+    "city": "Byblos",
+    "url": "https://awtar.com.lb/collections/studio-recording-gear/products/pig-hog-20ft-xlr-microphone-cable-8mm",
+    "description": "Check pickup and delivery options for a 20-foot XLR microphone lead."
+  },
+  {
+    "name": "Lebanese Underground Studio",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "LB",
+    "city": "Beirut",
+    "url": "https://www.lebaneseunderground.com/studio-info/",
+    "description": "Review the studio facilities and ask about available rehearsal slots."
+  },
+  {
+    "name": "Ecam Tanzania · Yellow Cable XLR01",
+    "category": "parts",
+    "kind": "new",
+    "country": "TZ",
+    "url": "https://ecam.co.tz/accessories/145-yellow-cable-xlr01.html",
+    "description": "Check a pair of male XLR plugs for cable repair or assembly."
+  },
+  {
+    "name": "OREL Studios",
+    "category": "rehearsal",
+    "also": [
+      "live"
+    ],
+    "kind": "rental",
+    "country": "TZ",
+    "city": "Dar es Salaam",
+    "url": "https://www.youtube.com/channel/UCM7whuDSbvhfXB6YwfX1IGQ",
+    "description": "See live sessions on the studio channel and check its contact details for rehearsal space, backline and PA hire."
+  },
+  {
+    "name": "Pclub · RØDE XLR cable",
+    "category": "parts",
+    "kind": "new",
+    "country": "SA",
+    "url": "https://pclub.com.sa/rode-xlr-cable-3-meters-black-xlr3m",
+    "description": "Check local ordering options for a black three-metre microphone lead."
+  },
+  {
+    "name": "BeatBox Hub",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "SA",
+    "city": "Riyadh",
+    "url": "https://www.beatboxme.com/en/hub",
+    "description": "Check rehearsal studio bookings for a band or a larger ensemble."
+  }
+]

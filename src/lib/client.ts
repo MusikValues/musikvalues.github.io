@@ -116,6 +116,7 @@ document.addEventListener('click',e=>{
   refreshSaved()
   void renderShelf()
 })
+document.addEventListener('market:render',refreshSaved)
 refreshSaved()
 void renderShelf()
 window.addEventListener('pageshow',()=>{

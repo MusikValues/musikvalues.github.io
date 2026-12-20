@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Ponx Studios · Rehearsal vouchers",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "AM",
+    "city": "Yerevan",
+    "url": "https://ponx.io/gift-cards/",
+    "description": "Check the four-hour rehearsal gift card and contact the studio to arrange a date."
+  },
+  {
+    "name": "Studio 35",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "CY",
+    "city": "Nicosia",
+    "url": "https://studio35strovolos.com/",
+    "description": "Tour the equipped rooms in Strovolos and book a solo or full-band rehearsal."
+  },
+  {
+    "name": "Bombay Beats Studios",
+    "category": "recording",
+    "kind": "service",
+    "country": "IN",
+    "city": "Mumbai",
+    "url": "https://bombaybeatsstudios.com/",
+    "description": "Explore recording options and request a studio session in Andheri West."
+  },
+  {
+    "name": "Anadigi Sound Lab",
+    "category": "recording",
+    "kind": "service",
+    "country": "SG",
+    "url": "https://anadigi.org/recording",
+    "description": "Enquire about recording vocals and instruments with an engineer, then mixing and mastering the track."
+  },
+  {
+    "name": "Taipei Music Center · 表演廳",
+    "category": "venues",
+    "kind": "rental",
+    "country": "TW",
+    "city": "Taipei",
+    "url": "https://www.tmc.taipei/tw/hire/Unit-f8KLs",
+    "description": "Check concert hall specifications and the application process for staging a live music production."
+  }
+]

@@ -1,0 +1,642 @@
+[
+  {
+    "name": "Sun Lion Studios",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "kind": "rental",
+    "country": "AL",
+    "city": "Tirana",
+    "url": "https://sunlionstudios.com/",
+    "description": "Ask about recording a song or booking a producer for mixing and mastering."
+  },
+  {
+    "name": "AK Records",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "AL",
+    "city": "Tirana",
+    "url": "https://akrecordsal.com/rehearsal/",
+    "description": "Book a treated rehearsal studio for your band."
+  },
+  {
+    "name": "Akademia Hollywood · Ionesco",
+    "category": "venues",
+    "kind": "rental",
+    "country": "AL",
+    "city": "Tirana",
+    "url": "https://akademiahollywood.com/ionesco/",
+    "description": "Enquire about hiring the studio for a student concert."
+  },
+  {
+    "name": "RPM Sound Studio",
+    "category": "recording",
+    "kind": "rental",
+    "country": "AT",
+    "url": "https://www.rpmstudio.at/",
+    "description": "Request a studio session and discuss the recording setup with the team."
+  },
+  {
+    "name": "Grafenegg",
+    "category": "venues",
+    "kind": "rental",
+    "country": "AT",
+    "city": "Grafenegg",
+    "url": "https://www.grafenegg.com/en/contact",
+    "description": "Contact the venue hire team to discuss a concert on the castle grounds."
+  },
+  {
+    "name": "Ashar Studio",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "kind": "rental",
+    "country": "BA",
+    "city": "Sarajevo",
+    "url": "https://ashar.studio/about-us/",
+    "description": "Discuss recording and mixing a release with the Sarajevo studio."
+  },
+  {
+    "name": "Mejtaš JAM",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "BA",
+    "city": "Sarajevo",
+    "url": "https://maj.ba/kontakt/",
+    "description": "Contact the rehearsal space on Kaptol to arrange band practice."
+  },
+  {
+    "name": "Olimpijska dvorana Zetra",
+    "category": "venues",
+    "kind": "rental",
+    "country": "BA",
+    "city": "Sarajevo",
+    "url": "https://www.oczetra.ba/manifestacije",
+    "description": "Ask the Olympic hall about staging a concert or large event."
+  },
+  {
+    "name": "Walter",
+    "category": "recording",
+    "also": [
+      "rehearsal"
+    ],
+    "kind": "rental",
+    "country": "BE",
+    "city": "Brussels",
+    "url": "https://www.werkplaatswalter.be/en/music/studio/",
+    "description": "Hire the music room for a rehearsal or recording with a grand piano and PA."
+  },
+  {
+    "name": "KVS",
+    "category": "venues",
+    "kind": "rental",
+    "country": "BE",
+    "city": "Brussels",
+    "url": "https://www.kvs.be/en/venue-hire",
+    "description": "Explore rooms for hire across the theatre’s two buildings."
+  },
+  {
+    "name": "Studio Balkandji",
+    "category": "recording",
+    "kind": "rental",
+    "country": "BG",
+    "city": "Sofia",
+    "url": "https://studiobalkandji.com/services/",
+    "description": "Plan a recording session and check the options for mixing your tracks."
+  },
+  {
+    "name": "RockSchool",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "BG",
+    "url": "https://www.thestage.bg/en/rehearsal-room",
+    "description": "Book a band rehearsal and ask about hiring a guitar or bass."
+  },
+  {
+    "name": "The Underground",
+    "category": "venues",
+    "kind": "rental",
+    "country": "BG",
+    "city": "Sofia",
+    "url": "https://www.eventhallsofia.com/en/event-venue-sofia/",
+    "description": "Enquire about a private event with a stage and sound equipment in Lozenets."
+  },
+  {
+    "name": "KKL Luzern",
+    "category": "venues",
+    "kind": "rental",
+    "country": "CH",
+    "city": "Lucerne",
+    "url": "https://business.kkl-luzern.ch/en/event-venue",
+    "description": "Compare halls and event spaces at the lakeside concert centre."
+  },
+  {
+    "name": "Studio pARTa · Recording",
+    "category": "recording",
+    "kind": "rental",
+    "country": "CZ",
+    "city": "Prague",
+    "url": "https://studioparta.com/about/",
+    "description": "Explore the recording studio and ask about booking a session."
+  },
+  {
+    "name": "Studio pARTa",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "CZ",
+    "city": "Prague",
+    "url": "https://studioparta.com/rehearsal-rooms/",
+    "description": "Compare the two rehearsal rooms for a full band practice."
+  },
+  {
+    "name": "National House of Vinohrady",
+    "category": "venues",
+    "kind": "rental",
+    "country": "CZ",
+    "city": "Prague",
+    "url": "https://www.nardum.cz/en/typy-akci-en/concerts/",
+    "description": "Check concert layouts and request production support for a performance."
+  },
+  {
+    "name": "Dussmann · KulturBühne",
+    "category": "venues",
+    "kind": "rental",
+    "country": "DE",
+    "city": "Berlin",
+    "url": "https://www.kulturkaufhaus.de/en/service/eventlocation",
+    "description": "Ask about hiring a stage with technical support for a concert or workshop."
+  },
+  {
+    "name": "Adlon Studio",
+    "category": "recording",
+    "also": [
+      "rehearsal"
+    ],
+    "kind": "rental",
+    "country": "DK",
+    "city": "Copenhagen",
+    "url": "https://www.adlonstudio.com/",
+    "description": "Enquire about a recording session or a rehearsal in central Copenhagen."
+  },
+  {
+    "name": "Poolen",
+    "category": "venues",
+    "kind": "rental",
+    "country": "DK",
+    "city": "Copenhagen",
+    "url": "https://poolen.dk/venue-hire/",
+    "description": "Explore an industrial concert venue with outdoor space on Refshaleøen."
+  },
+  {
+    "name": "Room667 Studio",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "kind": "rental",
+    "country": "EE",
+    "city": "Tallinn",
+    "url": "https://room667studio.ee/",
+    "description": "Ask about recording, mixing and mastering a track in Tallinn."
+  },
+  {
+    "name": "Studio89",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "EE",
+    "city": "Tallinn",
+    "url": "https://www.sumupbookings.com/studio89",
+    "description": "Check the booking calendar for a rehearsal at the Türi street studio."
+  },
+  {
+    "name": "Tallinn Town Hall",
+    "category": "venues",
+    "kind": "rental",
+    "country": "EE",
+    "city": "Tallinn",
+    "url": "https://raekoda.tallinn.ee/en/venue-for-events/concerts/",
+    "description": "Check public concert hire conditions for the hall and its Estonia grand piano."
+  },
+  {
+    "name": "Teatro Real",
+    "category": "venues",
+    "kind": "rental",
+    "country": "ES",
+    "city": "Madrid",
+    "url": "https://www.teatroreal.es/es/tu-evento-real",
+    "description": "Ask the events team about hosting a private production at the opera house."
+  },
+  {
+    "name": "Suomenlinnan Studio",
+    "category": "recording",
+    "kind": "rental",
+    "country": "FI",
+    "city": "Helsinki",
+    "url": "https://www.suomenlinnanstudio.fi/",
+    "description": "Plan a recording session on Suomenlinna Island."
+  },
+  {
+    "name": "Musahotelli",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "FI",
+    "city": "Helsinki",
+    "url": "https://musahotelli.fi/en/",
+    "description": "Compare practice rooms and check hourly rehearsal options."
+  },
+  {
+    "name": "Musiikkitalo",
+    "category": "venues",
+    "kind": "rental",
+    "country": "FI",
+    "city": "Helsinki",
+    "url": "https://musiikkitalo.fi/en/venue-hire-2",
+    "description": "Compare halls and contact the concert centre about organising an event."
+  },
+  {
+    "name": "L’Olympia",
+    "category": "venues",
+    "kind": "rental",
+    "country": "FR",
+    "city": "Paris",
+    "url": "https://www.olympiahall.com/en/venue-hire/",
+    "description": "Enquire about the performance hall for a private concert or special event."
+  },
+  {
+    "name": "Athens Conservatoire Arts Centre",
+    "category": "venues",
+    "kind": "rental",
+    "country": "GR",
+    "city": "Athens",
+    "url": "https://www.athensconservatoire.gr/en-venuehire/",
+    "description": "Compare performance spaces and submit an event enquiry through the conservatoire."
+  },
+  {
+    "name": "Glazbena Pandemija",
+    "category": "recording",
+    "also": [
+      "rehearsal"
+    ],
+    "kind": "rental",
+    "country": "HR",
+    "city": "Zagreb",
+    "url": "https://glazbenapandemija.com/",
+    "description": "Reserve a band rehearsal room or ask about recording a live session."
+  },
+  {
+    "name": "Arena Zagreb",
+    "category": "venues",
+    "kind": "rental",
+    "country": "HR",
+    "city": "Zagreb",
+    "url": "https://www.zagrebarena.hr/default.aspx?id=300",
+    "description": "Discuss arena hire and technical arrangements for a large concert."
+  },
+  {
+    "name": "Száva Terem",
+    "category": "rehearsal",
+    "also": [
+      "recording"
+    ],
+    "kind": "rental",
+    "country": "HU",
+    "city": "Budapest",
+    "url": "https://szavaterem.hu/en/",
+    "description": "Book a rehearsal or make a demo in District X."
+  },
+  {
+    "name": "Müpa Budapest",
+    "category": "venues",
+    "kind": "rental",
+    "country": "HU",
+    "city": "Budapest",
+    "url": "https://mupa.hu/index.php/en/about/venue-hire",
+    "description": "Check auditorium hire options for a private event."
+  },
+  {
+    "name": "Tsunami Studios",
+    "category": "rehearsal",
+    "also": [
+      "recording"
+    ],
+    "kind": "rental",
+    "country": "IE",
+    "city": "Dublin",
+    "url": "https://www.tsunamistudiosdublin.com/otherservices",
+    "description": "Check rehearsal packages that include recording time, amplifiers and stage monitors."
+  },
+  {
+    "name": "Cinema Teatro Delfino",
+    "category": "venues",
+    "kind": "rental",
+    "country": "IT",
+    "city": "Milan",
+    "url": "https://www.cinemateatrodelfino.it/affitto-sala.html",
+    "description": "Contact the theatre about booking a hall for your band."
+  },
+  {
+    "name": "Gintarinė Nata",
+    "category": "recording",
+    "also": [
+      "rehearsal"
+    ],
+    "kind": "rental",
+    "country": "LT",
+    "url": "https://www.gintarinenata.lt/en/prices",
+    "description": "Compare rates for recording, band rehearsals and practice with a producer."
+  },
+  {
+    "name": "LOFTAS",
+    "category": "venues",
+    "kind": "rental",
+    "country": "LT",
+    "city": "Vilnius",
+    "url": "https://menufabrikas.lt/en/rent/",
+    "description": "Plan a concert or festival in the former ELFA factory hall."
+  },
+  {
+    "name": "Punkat Music",
+    "category": "recording",
+    "also": [
+      "rehearsal",
+      "services"
+    ],
+    "kind": "rental",
+    "country": "LU",
+    "city": "Steinsel",
+    "url": "https://www.punkatmusic.com/",
+    "description": "Ask about rehearsal slots, tracking sessions, mixing and mastering."
+  },
+  {
+    "name": "Philharmonie Luxembourg",
+    "category": "venues",
+    "kind": "rental",
+    "country": "LU",
+    "city": "Luxembourg",
+    "url": "https://www.philharmonie.lu/en/support-engage/rent-the-phil",
+    "description": "Contact the hall rental team about presenting a concert."
+  },
+  {
+    "name": "Gordin Music",
+    "category": "recording",
+    "kind": "rental",
+    "country": "LV",
+    "city": "Riga",
+    "url": "https://gordinmusic.com/",
+    "description": "Discuss recording sessions and sound production with the studio team."
+  },
+  {
+    "name": "Soul Tap",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "LV",
+    "city": "Riga",
+    "url": "https://www.soultap.lv/noma/telpu-noma/",
+    "description": "Book a dance rehearsal room near Zemitāna station for choreography and movement practice."
+  },
+  {
+    "name": "Collegium Musicum Riga",
+    "category": "venues",
+    "also": [
+      "rehearsal"
+    ],
+    "kind": "rental",
+    "country": "LV",
+    "city": "Riga",
+    "url": "https://www.collegium-musicum-riga.lv/services/",
+    "description": "Hire the concert hall for a performance or book a practice room for an ensemble or choir."
+  },
+  {
+    "name": "Black Block Studio",
+    "category": "recording",
+    "also": [
+      "rehearsal"
+    ],
+    "kind": "rental",
+    "country": "MD",
+    "city": "Chișinău",
+    "url": "https://www.blackblock.studio/en/",
+    "description": "Ask about rehearsal time, studio recording and arrangements."
+  },
+  {
+    "name": "NOD",
+    "category": "venues",
+    "kind": "rental",
+    "country": "MD",
+    "city": "Chișinău",
+    "url": "https://nodspace.md/space",
+    "description": "Enquire about hiring a two-floor gallery and underground club for a private event."
+  },
+  {
+    "name": "Rabbit Records",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "kind": "rental",
+    "country": "ME",
+    "city": "Podgorica",
+    "url": "https://www.rabbitrecords.me/o-nama/?lang=en",
+    "description": "Plan a recording, arrangement, mix or master with a local producer."
+  },
+  {
+    "name": "Violet Investment · Kruševac music studio",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "ME",
+    "city": "Podgorica",
+    "url": "https://www.violetinvestment.com/property/commercial-music-studio-for-rent-krusevac-podgorica/",
+    "description": "Check the current status of this long-term rental for band rehearsals and music lessons."
+  },
+  {
+    "name": "KIC Budo Tomović",
+    "category": "venues",
+    "kind": "rental",
+    "country": "ME",
+    "city": "Podgorica",
+    "url": "https://kic.podgorica.me/kontakt",
+    "description": "Contact the cultural centre to propose a music programme and ask about its spaces."
+  },
+  {
+    "name": "Didako Recording Studio",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "kind": "rental",
+    "country": "MK",
+    "url": "https://www.didako.mk/About-Us",
+    "description": "Arrange recording, mixing, mastering or live sound support with the studio engineers."
+  },
+  {
+    "name": "Crescendo School of Music and Ballet",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "MK",
+    "url": "https://crescendo.edu.mk/en/practise-room/",
+    "description": "Ask the school about renting a practice room for individual rehearsals."
+  },
+  {
+    "name": "Philharmonic of North Macedonia",
+    "category": "venues",
+    "kind": "rental",
+    "country": "MK",
+    "city": "Skopje",
+    "url": "https://www.filharmonija.mk/contact/?lang=en",
+    "description": "Find the relevant programming contact to discuss a concert proposal."
+  },
+  {
+    "name": "Mobula Music",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "NO",
+    "city": "Lørenskog",
+    "url": "https://www.mobulamusic.no/en/rental",
+    "description": "Hire the main studio by the hour for rehearsal or pre-production."
+  },
+  {
+    "name": "Riksscena",
+    "category": "venues",
+    "kind": "rental",
+    "country": "NO",
+    "city": "Oslo",
+    "url": "https://riksscena.no/en/om-riksscena/utleie-og-teknisk",
+    "description": "Check stage layouts, technical details and venue hire contacts."
+  },
+  {
+    "name": "Stakkato Music Studio",
+    "category": "rehearsal",
+    "also": [
+      "recording"
+    ],
+    "kind": "rental",
+    "country": "PL",
+    "url": "https://stakkato.pl/music-studio",
+    "description": "Compare rooms for solo practice, band rehearsals and recording sessions."
+  },
+  {
+    "name": "Level 27",
+    "category": "venues",
+    "kind": "rental",
+    "country": "PL",
+    "city": "Warsaw",
+    "url": "https://events.level27.pl/en/concert/",
+    "description": "Request a concert setup and a stage plan for a rooftop event."
+  },
+  {
+    "name": "Sonora Lisboa",
+    "category": "venues",
+    "kind": "rental",
+    "country": "PT",
+    "city": "Lisbon",
+    "url": "https://sonoradavoz.com/private-events",
+    "description": "Contact the concert room and bar about a private event."
+  },
+  {
+    "name": "Streetriffs Studio",
+    "category": "rehearsal",
+    "also": [
+      "recording",
+      "services"
+    ],
+    "kind": "rental",
+    "country": "RS",
+    "city": "Belgrade",
+    "url": "https://muking.co/studio/streetriffs-studio",
+    "description": "Enquire about practice rooms, live band recording and audio production near Pančevački Bridge."
+  },
+  {
+    "name": "Ložionica",
+    "category": "venues",
+    "kind": "rental",
+    "country": "RS",
+    "city": "Belgrade",
+    "url": "https://lozionica.rs/en/reserve-your-venue/",
+    "description": "Request a booking for the multi-purpose hall and explore the available configurations."
+  },
+  {
+    "name": "Debaser",
+    "category": "venues",
+    "kind": "rental",
+    "country": "SE",
+    "city": "Stockholm",
+    "url": "https://debaser.se/hyra",
+    "description": "Explore a full stage with sound and lighting for a club night or concert."
+  },
+  {
+    "name": "Karpet Media",
+    "category": "recording",
+    "kind": "rental",
+    "country": "SI",
+    "city": "Ilirska Bistrica",
+    "url": "https://karpetmedia.com/blog/live-band-recording",
+    "description": "Read how the studio runs a live band session and request a recording date."
+  },
+  {
+    "name": "Koseze",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "SI",
+    "url": "https://www.koseze.com/glasbena-ucilnica/",
+    "description": "Ask about renting a music practice room for students."
+  },
+  {
+    "name": "Kino Šiška",
+    "category": "venues",
+    "kind": "rental",
+    "country": "SI",
+    "city": "Ljubljana",
+    "url": "https://www.kinosiska.si/najem/",
+    "description": "Check the venue’s technical facilities and ask about concert or festival hire."
+  },
+  {
+    "name": "ArtDom",
+    "category": "recording",
+    "also": [
+      "rehearsal",
+      "services"
+    ],
+    "kind": "rental",
+    "country": "SK",
+    "city": "Bratislava",
+    "url": "https://www.artdom.sk/artdom/studio/?artdom_lang=en",
+    "description": "Book rehearsal space or enquire about vocal recording, mixing and mastering."
+  },
+  {
+    "name": "Slovenský umelecký dvor",
+    "category": "venues",
+    "kind": "rental",
+    "country": "SK",
+    "url": "https://slovenskyumeleckydvor.sk/o-nas/prenajom/",
+    "description": "Compare standing and seated layouts and send a hall rental enquiry."
+  },
+  {
+    "name": "Checkpoint Studio · Recording",
+    "category": "recording",
+    "kind": "rental",
+    "country": "UA",
+    "city": "Kyiv",
+    "url": "https://checkpoint.kiev.ua/en/studio",
+    "description": "Ask about tracking, guitar reamping and mixing sessions."
+  },
+  {
+    "name": "Checkpoint Studio · Room 2",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "UA",
+    "city": "Kyiv",
+    "url": "https://checkpoint.kiev.ua/en/rehearsal-rooms/room-2",
+    "description": "Check the equipment in the rehearsal room and request a booking."
+  },
+  {
+    "name": "Bel étage",
+    "category": "venues",
+    "kind": "rental",
+    "country": "UA",
+    "city": "Kyiv",
+    "url": "https://etage.kiev.ua/rent/",
+    "description": "Request a concert hall rental and discuss event arrangements with the venue."
+  }
+]

@@ -3,9 +3,9 @@ import Site from '../layouts/Site.astro'
 import MarketArt from '../components/MarketArt.astro'
 import Thumbnail from '../components/Thumbnail.astro'
 import Icon from '../components/Icon.astro'
-import {market,categories,kinds} from '../lib/market'
+import {market,marketByCountry,categories,kinds} from '../lib/market'
+import {countries} from '../lib/countries'
 import {contactLink} from '../lib/support'
-import {countryName} from '../lib/visitor'
 const submit=contactLink('Market suggestion')+'&body='+encodeURIComponent('Name or item:\nCategory:\nCity and country:\nPublic listing URL:\nShort description:\n')
 ---
 <Site active="market" title="Market" description="Browse instruments, new and used gear, vinyl, music software, rehearsal rooms, studios and venues by country.">
@@ -30,22 +30,27 @@ const submit=contactLink('Market suggestion')+'&body='+encodeURIComponent('Name 
     <select name="location" aria-label="Location" class="world-only">
       <option value="">All locations</option>
       <option value="*">International</option>
-      {[...new Set(market.map(m=>m.country))].filter(c=>c!=='*').sort().map(c=><option value={c}>{countryName(c)}</option>)}
+      {countries.map(c=><option value={c.code}>{c.name} ({marketByCountry[c.code]?.length??0})</option>)}
     </select>
     <label class="local-only local"><input name="local" type="checkbox"/> Only <span data-place/></label>
     <button type="reset">Clear filters</button>
     <div class="topics" role="group" aria-label="Market categories">
       <button type="button" value="" aria-pressed="true">All categories</button>
-      {Object.entries(categories).map(([id,title])=><button type="button" value={id} aria-pressed="false">{title}</button>)}
+      {Object.entries(categories).map(([id,title])=><button type="button" value={id} aria-pressed="false">{title}<span class="count"></span></button>)}
     </div>
   </form>
   <div class="summary">
     <strong role="status">{market.length} listings</strong>
-    <span class="local-only" id="market-scope"></span>
+    <span id="market-scope"></span>
     <span>Check prices and availability on the linked sites.</span>
   </div>
+  <section id="explore" hidden>
+    <strong id="search-place"></strong>
+    <p id="map-note">These searches open Google Maps. Results vary and are separate from the listings below.</p>
+    <div>{Object.entries(categories).map(([id,name])=><a target="_blank" rel="noopener noreferrer" data-map={id}>{name} ↗</a>)}</div>
+  </section>
   <div id="market-list">
-    {market.map(m=><article data-country={m.country} data-category={m.category} data-kind={m.kind}>
+    {market.map((m,i)=><article hidden={i>=36} data-country={m.country} data-category={m.tags.join(' ')} data-kind={m.kind} data-related={m.related?'yes':undefined}>
       <div class="meta"><span>{m.categoryName}</span><span>{m.kindName}</span></div>
       <div class="entry">
         <a href={m.url} target="_blank" rel="noopener noreferrer">
@@ -54,9 +59,10 @@ const submit=contactLink('Market suggestion')+'&body='+encodeURIComponent('Name 
         </a>
         <button data-title={m.name} data-bookmark={m.id} aria-label={'Save '+m.name}><Icon name="save"/></button>
       </div>
-      <p>{m.description}</p>
+      <p>{m.source&&<strong>{m.source} · </strong>}{m.description}</p>
     </article>)}
   </div>
+  <button type="button" id="market-more" hidden>Show more listings</button>
   <p id="market-empty" hidden>No matches here. Clear the filters or choose another country above.</p>
   <aside id="sell">
     <h2>Sell your gear or share a space</h2>
@@ -66,13 +72,30 @@ const submit=contactLink('Market suggestion')+'&body='+encodeURIComponent('Name 
 </Site>
 <script>
   import {code,place} from '../lib/scope'
+  import {countryName} from '../lib/visitor'
+  import {marketMap,marketText,marketArea} from '../lib/market-filters'
   const form=document.querySelector<HTMLFormElement>('#market-form')!
   const field=(name:string)=>form.elements.namedItem(name) as HTMLInputElement
   const buttons=Array.from(form.querySelectorAll<HTMLButtonElement>('.topics button'))
-  const normalize=(s:string)=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/[-/]/g,' ')
   const entries=Array.from(document.querySelectorAll<HTMLElement>('#market-list article')).map(el=>({
-    el, data:el.dataset, text:normalize(Array.from(el.querySelectorAll('.meta span,h2,small,p')).map(n=>n.textContent).join(' '))
+    el, country:el.dataset.country!, related:!!el.dataset.related, kind:el.dataset.kind!, tags:el.dataset.category!.split(' '),
+    text:marketText(Array.from(el.querySelectorAll('.meta span,h2,small,p')).map(n=>n.textContent).join(' '))
   }))
+  const grid=document.getElementById('market-list')!
+  const more=document.getElementById('market-more')!
+  const status=document.querySelector<HTMLElement>('.summary [role=status]')!
+  const explore=document.getElementById('explore')!
+  const maps=Array.from(explore.querySelectorAll<HTMLAnchorElement>('[data-map]'))
+  let visible:typeof entries=[]
+  function showNext(){
+    const start=grid.childElementCount
+    for(const {el} of visible.slice(start,start+36)){el.hidden=false;grid.append(el)}
+    const shown=grid.childElementCount
+    document.dispatchEvent(new Event('market:render'))
+    more.hidden=shown>=visible.length
+    status.textContent=(shown<visible.length?shown+' of ':'')+visible.length+(visible.length===1?' listing':' listings')
+  }
+  more.onclick=showNext
   const url=new URL(location.href)
   let category=buttons.find(b=>b.value===url.searchParams.get('category'))?.value??''
   for(const key of ['q','kind','location'])field(key).value=url.searchParams.get(key)??''
@@ -82,18 +105,36 @@ const submit=contactLink('Market suggestion')+'&body='+encodeURIComponent('Name 
     const location=code?'':field('location').value
     const kind=field('kind').value
     const q=field('q').value.trim()
-    const words=normalize(q).split(/\s+/)
-    for(const button of buttons)button.setAttribute('aria-pressed',String(button.value===category))
-    let count=0, nearby=0
-    for(const {data,el,text} of entries){
-      const inArea=code?data.country===code||(!local&&data.country==='*'):!location||data.country===location
-      el.hidden=!inArea||!!category&&category!==data.category||!!kind&&kind!==data.kind||!words.every(w=>text.includes(w))
-      if(!el.hidden){count++;if(data.country===code)nearby++}
-      el.style.order=code&&data.country==='*'?'1':'0'
+    const words=marketText(q).split(/\s+/)
+    const area=code||location
+    const country=area&&area!=='*'?area:''
+    const label=code?place:country?countryName(country):''
+    const candidates=entries.filter(row=>marketArea(row.country,area,local||!!location)
+      &&(!kind||kind===row.kind)&&words.every(w=>row.text.includes(w)))
+    for(const button of buttons){
+      button.setAttribute('aria-pressed',String(button.value===category))
+      const count=button.querySelector('.count')
+      if(count)count.textContent=String(candidates.filter(r=>r.tags.includes(button.value)).length)
     }
-    document.querySelector('.summary [role=status]')!.textContent=count+(count===1?' listing':' listings')
-    document.getElementById('market-scope')!.textContent=nearby+' in '+place+(local?'':' · '+(count-nearby)+' international')
-    document.getElementById('market-empty')!.hidden=!!count
+    visible=candidates.filter(r=>!category||r.tags.includes(category))
+    if(country)visible.sort((a,b)=>Number(a.country==='*')-Number(b.country==='*'))
+    const nearby=visible.filter(r=>r.country===country&&!r.related).length
+    const related=visible.filter(r=>r.related).length
+    const global=visible.length-nearby-related
+    document.getElementById('market-scope')!.textContent=country?nearby+' for '+label+
+      (related?' · '+related+' related recording'+(related===1?'':'s'):'')+(global?' · '+global+' international':''):''
+    explore.hidden=!country
+    if(country){
+      const empty=!nearby?'No country-specific matches. ':''
+      document.getElementById('search-place')!.textContent=empty+'Search the map · '+label
+      for(const a of maps){
+        a.hidden=!!category&&a.dataset.map!==category
+        a.href=marketMap(label,a.dataset.map!)
+      }
+    }
+    document.getElementById('market-empty')!.hidden=!!visible.length
+    grid.replaceChildren()
+    showNext()
     for(const [key,value] of Object.entries({q,kind,category,location,local:local?'1':''})){
       if(value)url.searchParams.set(key,value)
       else url.searchParams.delete(key)
@@ -127,6 +168,12 @@ const submit=contactLink('Market suggestion')+'&body='+encodeURIComponent('Name 
   .local{gap:5px}.local input{width:18px;accent-color:var(--mint)}
   form button[type=reset]{color:var(--mint);padding:6px}
   .topics{flex-basis:100%;gap:8px;flex-wrap:wrap;margin:5px 0 0;padding-top:0}
+  .count{margin-left:7px;opacity:.72;font-weight:400;font-variant-numeric:tabular-nums}
+  #market-more{display:block;color:var(--mint);border:1px solid;padding:9px 22px;margin:24px auto;border-radius:4px}
+  #explore{border-left:3px solid var(--mint);padding:10px 18px;background:#1a1b18;margin-bottom:20px;font-size:16px}
+  #explore p{color:var(--fade);display:inline;margin-left:12px}
+  #explore div{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:6px}
+  #explore a{color:var(--mint)}#explore a:hover{text-decoration:underline}
   .summary{gap:8px 20px;flex-wrap:wrap;margin:16px 0;color:var(--fade);font-size:16px}
   .summary strong{color:var(--paper)}.summary span:last-child{margin-left:auto}
   #market-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(345px,100%),1fr));gap:4px 32px}

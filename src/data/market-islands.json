@@ -1,0 +1,234 @@
+[
+  {
+    "name": "AudioRent SLD",
+    "category": "live",
+    "kind": "rental",
+    "country": "AX",
+    "city": "Jomala",
+    "url": "https://audiorent.fi/sv/kontaktuppgifter/",
+    "description": "Request sound and lighting equipment from the Åland team using the event planning form."
+  },
+  {
+    "name": "Alandica",
+    "category": "venues",
+    "kind": "rental",
+    "country": "AX",
+    "city": "Mariehamn",
+    "url": "https://www.alandica.ax/sv/konferens/planera-ditt-evenemang",
+    "description": "Check backstage facilities and plan a concert or theatre booking in Mariehamn."
+  },
+  {
+    "name": "TUTL Records",
+    "category": "records",
+    "kind": "new",
+    "country": "FO",
+    "city": "Tórshavn",
+    "url": "https://www.tutlrecords.com/contact/",
+    "description": "Find the record shop in Tórshavn and check its opening hours for Faroese releases."
+  },
+  {
+    "name": "Kristian Blak",
+    "category": "services",
+    "kind": "service",
+    "country": "FO",
+    "city": "Tórshavn",
+    "url": "https://www.kristianblak.com/contact",
+    "description": "Contact the Faroese musician’s management team about a performance booking."
+  },
+  {
+    "name": "Centre Stage",
+    "category": "live",
+    "kind": "rental",
+    "country": "GG",
+    "url": "https://www.centrestage.gg/",
+    "description": "Hire PA equipment, lighting and backline or ask about recording a band or choir."
+  },
+  {
+    "name": "The Cock and Bull",
+    "category": "venues",
+    "kind": "rental",
+    "country": "GG",
+    "url": "https://thecockandbull.gg/book-hire",
+    "description": "Use the booking form to propose a gig or request private hire."
+  },
+  {
+    "name": "Xtreme DJs",
+    "category": "services",
+    "kind": "service",
+    "country": "GI",
+    "url": "https://www.xtreme.gi/about%20us.htm",
+    "description": "Request a DJ and event sound system with a playlist tailored to the occasion.",
+    "also": [
+      "live"
+    ]
+  },
+  {
+    "name": "Ince’s Hall Theatre",
+    "category": "venues",
+    "kind": "rental",
+    "country": "GI",
+    "url": "https://www.culture.gi/venues/inces-hall-theatre/",
+    "description": "Request the theatre’s sound and lighting equipment or a technician when booking the hall."
+  },
+  {
+    "name": "Isle of Man Music Service",
+    "category": "instruments",
+    "kind": "rental",
+    "country": "IM",
+    "url": "https://musicservice.sch.im/pages/index/view/id/27/Fees",
+    "description": "Check termly instrument hire options for school pupils."
+  },
+  {
+    "name": "BHS Studio Theatre",
+    "category": "venues",
+    "kind": "rental",
+    "country": "IM",
+    "url": "https://bhs.sch.im/pages/index/view/id/115/Theatre%20Hire",
+    "description": "Compare hourly rehearsal and performance rates and request the theatre booking form.",
+    "also": [
+      "rehearsal"
+    ]
+  },
+  {
+    "name": "Jersey Music Service",
+    "category": "instruments",
+    "kind": "rental",
+    "country": "JE",
+    "url": "https://www.jms.je/instrument-hire/",
+    "description": "Students taking JMS lessons can request selected string, brass and woodwind instruments."
+  },
+  {
+    "name": "Bossa Basseline",
+    "category": "services",
+    "kind": "service",
+    "country": "JE",
+    "url": "https://bossabmusic.com/costs-packages",
+    "description": "Compare live music packages and ask the Jersey group about repertoire requests."
+  },
+  {
+    "name": "Jersey Opera House",
+    "category": "venues",
+    "kind": "rental",
+    "country": "JE",
+    "url": "https://www.jerseyoperahouse.co.uk/venue-hire/",
+    "description": "Review venue hire rates and rehearsal room layouts before making an enquiry.",
+    "also": [
+      "rehearsal"
+    ]
+  },
+  {
+    "name": "Niu Fronteerz Venture",
+    "category": "live",
+    "kind": "rental",
+    "country": "KI",
+    "city": "Betio",
+    "url": "https://www.govserv.org/KI/Tarawa/107858424246989/Niu-Fronteerz-Venture",
+    "description": "Use the Tarawa business listing to request a PA system or a DJ for an event."
+  },
+  {
+    "name": "Liechtensteinische Musikschule · Tonstudio",
+    "category": "recording",
+    "kind": "service",
+    "country": "LI",
+    "city": "Eschen",
+    "url": "https://www.musikschule.li/groove-lab/tonstudio",
+    "description": "Ask about a studio recording for a solo performer, ensemble or band."
+  },
+  {
+    "name": "Espace Léo Ferré",
+    "category": "venues",
+    "kind": "rental",
+    "country": "MC",
+    "url": "https://www.mairie.mc/privatisation-de-lespace-leo-ferre",
+    "description": "Compare standing and seated concert layouts and contact the venue about private hire."
+  },
+  {
+    "name": "Grimaldi Forum Monaco",
+    "category": "venues",
+    "kind": "rental",
+    "country": "MC",
+    "url": "https://www.grimaldiforum.com/fr/creez-votre-evenement",
+    "description": "Select Concert on the enquiry form and describe your audience and room requirements."
+  },
+  {
+    "name": "Six9Too Productions",
+    "category": "live",
+    "kind": "rental",
+    "country": "MH",
+    "city": "Majuro",
+    "url": "https://www.six9too.com/equipment-rental-packages",
+    "description": "Ask the Majuro production team about equipment packages and confirm the audio setup for your event."
+  },
+  {
+    "name": "Spirit of Micronesia · David Fanshawe",
+    "category": "records",
+    "kind": "new",
+    "country": "MH",
+    "url": "https://fanshawemusic.com/music-shop/p/spirit-of-micronesia",
+    "description": "Find Marshall Islands field recordings on this regional CD sold by the Fanshawe music archive."
+  },
+  {
+    "name": "Longyearbyen Kulturhus",
+    "category": "venues",
+    "kind": "rental",
+    "country": "SJ",
+    "city": "Longyearbyen",
+    "url": "https://www.lokalstyre.no/engelsk/longyearbyen-local-council/services/culture-sports-and-leisure/the-cultural-center",
+    "description": "Contact the cultural centre about stage hire, practice rooms and technical facilities.",
+    "also": [
+      "rehearsal"
+    ]
+  },
+  {
+    "name": "Music Store San Marino",
+    "category": "records",
+    "kind": "new",
+    "country": "SM",
+    "city": "Dogana",
+    "url": "https://www.musicstore.sm/dove-siamo?r=1",
+    "description": "Check opening hours and directions to the record shop in Centro Commerciale Atlante."
+  },
+  {
+    "name": "San Marino Teatro",
+    "category": "venues",
+    "kind": "rental",
+    "country": "SM",
+    "url": "https://www.sanmarinoteatro.sm/on-line/home/richiesta-sale-cine-teatrali.html",
+    "description": "Check eligibility and apply for use of the public theatres through the official booking procedure."
+  },
+  {
+    "name": "Magic of the South Seas · Tokelau",
+    "category": "records",
+    "kind": "new",
+    "country": "TK",
+    "url": "https://www.ccmusic.com/magic-of-the-south-seas-tahiti-marquesas-islands-tokelau/5019396159723",
+    "description": "Find Te Vaka’s song Papa E about leaving Fakaofo on this multi-island CD from an overseas retailer.",
+    "related": true
+  },
+  {
+    "name": "Tuvalu · A Polynesian Atoll Society",
+    "category": "records",
+    "kind": "new",
+    "country": "TV",
+    "url": "https://www.pohodli.com/?id=4439&l=en&q=detail&t=tuvalu-a-polynesian-atoll-society-anthology-of-pacific-music-vol5-cd",
+    "description": "Order the Tuvalu volume of Pan Records’ Anthology of Pacific Music on CD from an overseas retailer.",
+    "related": true
+  },
+  {
+    "name": "Psallite Deo sapienter · Cappella Musicale Pontificia Sistina",
+    "category": "records",
+    "kind": "new",
+    "country": "VA",
+    "url": "https://www.vaticanum.com/en/psallite-deo-sapienter-la-tradizione-musicale-dalle-celebrazioni-papali-the-traditional-music-from-papal-celebrations-cd-cappella-musicale-pontificia-sistina",
+    "description": "Order the Vatican publisher’s CD of live Sistine Chapel Choir recordings through Vaticanum."
+  },
+  {
+    "name": "Wallis & Futuna · OCEANIA Records",
+    "category": "records",
+    "kind": "new",
+    "country": "WF",
+    "url": "https://www.ebay.fr/itm/283196993303",
+    "description": "Check a French seller’s listing for the Wallis and Futuna CD and confirm shipping to your address.",
+    "related": true
+  }
+]

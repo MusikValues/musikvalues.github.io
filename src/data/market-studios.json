@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Clancy Studios",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "kind": "rental",
+    "country": "CO",
+    "city": "Bogotá",
+    "url": "https://clancystudiosco.com/",
+    "description": "Plan a recording session in Usaquén or ask about music production, mixing and mastering."
+  },
+  {
+    "name": "Audiocity · XLR cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "CO",
+    "city": "Medellín",
+    "url": "https://audiocity.com.co/collections/cables-xlr",
+    "description": "Compare balanced leads and XLR adapters by connector and length."
+  },
+  {
+    "name": "RunaEstudio",
+    "category": "recording",
+    "also": [
+      "rehearsal"
+    ],
+    "kind": "rental",
+    "country": "EC",
+    "city": "Quito",
+    "url": "https://www.runaestudio.com/",
+    "description": "Contact the studio for band rehearsals and recording sessions in Quito."
+  },
+  {
+    "name": "Sala de Ensayos Quito",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "EC",
+    "city": "Quito",
+    "url": "https://ensayosquito.com/",
+    "description": "Check included equipment and reserve rehearsal time in La Mariscal."
+  },
+  {
+    "name": "Karma Studios",
+    "category": "recording",
+    "kind": "rental",
+    "country": "TH",
+    "url": "https://www.karmasoundstudios.com/about",
+    "description": "Contact the residential studio about tracking sessions and accommodation in Thailand."
+  },
+  {
+    "name": "ProPlugin · Warm Audio Pro Series",
+    "category": "parts",
+    "kind": "new",
+    "country": "TH",
+    "url": "https://proplugin.com/en/product/warm-audio-pro-xlr-20-xlr-cable/",
+    "description": "Check the specifications and Thai delivery options for a 20-foot XLR microphone cable."
+  },
+  {
+    "name": "ToneFreak Music Studio",
+    "category": "rehearsal",
+    "also": [
+      "recording",
+      "services"
+    ],
+    "kind": "rental",
+    "country": "PH",
+    "city": "Dasmariñas",
+    "url": "https://tonefreakmusicstudio.com/studio-rates/",
+    "description": "Compare hourly band rehearsal rates, recording options and per-song mixing fees in Cavite."
+  },
+  {
+    "name": "The Space",
+    "category": "rehearsal",
+    "also": [
+      "recording"
+    ],
+    "kind": "rental",
+    "country": "MT",
+    "url": "https://thespacemalta.com/",
+    "description": "Reserve a rehearsal room with in-ear monitoring and backline, or ask about studio time for an EP."
+  },
+  {
+    "name": "CM Recording",
+    "category": "recording",
+    "kind": "rental",
+    "country": "VN",
+    "city": "Ho Chi Minh City",
+    "url": "https://phongthuamcm.vn/recording-studio-ho-chi-minh-city/",
+    "description": "Plan a vocal session and check the studio’s recording packages."
+  },
+  {
+    "name": "Tyrell Sound",
+    "category": "services",
+    "kind": "service",
+    "country": "VN",
+    "city": "Ho Chi Minh City",
+    "url": "https://tyrellsound.com/",
+    "description": "Ask about mastering, mix preparation and delivery formats."
+  }
+]

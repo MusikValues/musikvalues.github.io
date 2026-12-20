@@ -88,10 +88,13 @@ const library: {url:string, id:string, title:string}[] = JSON.parse(readFileSync
 if (library.length !== fullIndex.length + links.length + countries.length + market.length + 2) throw Error('Incomplete library index')
 check(base+'market/','library.json')
 const directory=readFileSync('dist/market/index.html','utf8')
+const bookmarks=new Set(Array.from(directory.matchAll(/data-bookmark="(market-[^"]+)"/g),m=>m[1].replaceAll('&#39;',"'")))
+const indexed=new Map(library.map(m=>[m.id,m.url]))
 for(const row of market){
-  if(!directory.includes('data-bookmark="'+row.id+'"')||!library.some(m=>m.id===row.id&&m.url===row.url))throw Error('Missing market entry '+row.name)
+  if(!bookmarks.has(row.id)||indexed.get(row.id)!==row.url)throw Error('Missing market entry '+row.name)
 }
 for(const c of countries){
+  if(!directory.includes('value="'+c.code+'"'))throw Error('Missing market location '+c.code)
   if(!library.some(r=>r.title===c.name&&r.url===base+c.route))throw Error('Missing local scene '+c.code)
   check(base+c.route,'library.json')
   const local=JSON.parse(readFileSync(join('dist','local',c.code+'.json'),'utf8'))
