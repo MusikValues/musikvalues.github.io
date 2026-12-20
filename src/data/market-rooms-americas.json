@@ -1,0 +1,100 @@
+[
+  {
+    "name": "Saint-Barth Harmony",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "BL",
+    "city": "Colombier",
+    "url": "https://www.comstbarth.fr/in/rest/public/Attachment/attach_cmsUpload_93d869d2-3573-438c-b106-6dae45f87622#page=16",
+    "description": "Ask the school about student rehearsals in Salle Frances DeBroff. Independent room hire is unconfirmed."
+  },
+  {
+    "name": "Jong Bonaire",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "BQ",
+    "city": "Kralendijk",
+    "url": "https://www.jongbonaire.org/huur-een-ruimte/",
+    "description": "Request the music studio by the hour and confirm your rehearsal setup in advance. Recurring bookings are unavailable."
+  },
+  {
+    "name": "Belize Music Agency",
+    "category": "rehearsal",
+    "kind": "directory",
+    "country": "BZ",
+    "city": "Belize City",
+    "url": "https://www.findit501.com/businesses/belize-music-agency",
+    "description": "Contact the agency about equipped rehearsal space for singers, instrumentalists and bands."
+  },
+  {
+    "name": "The Hangout Curaçao",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "CW",
+    "url": "https://thehangoutcuracao.com/",
+    "description": "Contact this youth centre in Schepenheuvel about group rehearsals. The music room has drums, a guitar amp and a bass amp."
+  },
+  {
+    "name": "Tremr Records",
+    "category": "recording",
+    "kind": "directory",
+    "country": "GD",
+    "url": "https://directory.creativeaffairs.gov.gd/business/tremr-records/",
+    "description": "Find contact details for vocal recording, music production and artist development in Grenada’s creative directory."
+  },
+  {
+    "name": "YNM Records",
+    "category": "recording",
+    "kind": "rental",
+    "country": "GF",
+    "city": "Cayenne",
+    "url": "https://booking.page/en/company/page/ynmrecords",
+    "description": "Book a session in Studio A or choose recording without mixing."
+  },
+  {
+    "name": "Kommuneqarfik Sermersooq",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "GL",
+    "url": "https://www.sullissivik.gl/Emner/Kultur_og_Fritid/Kultur_og_kunst/Musikoevelokale_Generelt_om?articleresult=1%2C1%2C1&m=234&mupid=Sermersooq&sc_lang=da&to=article",
+    "description": "Call the local contact for free music practice rooms in Nuuk, Tasiilaq, Paamiut or Ittoqqortoormiit. Bring your own instruments."
+  },
+  {
+    "name": "Théâtre La Chapelle",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "MF",
+    "city": "Orient Bay",
+    "url": "https://www.theatresxm.fr/services-5",
+    "description": "Ask the theatre about its upstairs rehearsal room with a 35 m² stage and check terms for music rehearsals."
+  },
+  {
+    "name": "Fuego Events",
+    "category": "recording",
+    "kind": "service",
+    "country": "SR",
+    "city": "Paramaribo",
+    "url": "https://www.fuegosu.com/en/music-production",
+    "description": "Send a song idea to the production team to discuss arranging, recording and sound design."
+  },
+  {
+    "name": "Bronese Studio",
+    "category": "recording",
+    "kind": "rental",
+    "country": "SX",
+    "url": "https://www.bronesestudio.com/services",
+    "description": "Ask about recording and mixing sessions at this hybrid studio in Sint Maarten."
+  },
+  {
+    "name": "MCW Studios",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "SX",
+    "city": "Dutch Quarter",
+    "url": "https://mcwstudios.net/services",
+    "description": "Check hourly rates for an equipped rehearsal room and recording sessions. Guitar tracking is available separately.",
+    "also": [
+      "recording"
+    ]
+  }
+]

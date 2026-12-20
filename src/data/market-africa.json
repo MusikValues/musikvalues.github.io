@@ -414,7 +414,8 @@
     "country": "SO",
     "city": "Mogadishu",
     "url": "https://somalibd.com/business/east-africa-studio-lines",
-    "description": "Find contact details for a studio making commercial jingles and voice-overs."
+    "also": ["recording"],
+    "description": "Contact the studio for commercial jingles and voice-over recording. Confirm session arrangements directly."
   },
   {
     "name": "Big Foot Sound System",

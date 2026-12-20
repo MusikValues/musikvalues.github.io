@@ -165,7 +165,8 @@
     "category": "venues",
     "kind": "rental",
     "url": "https://cmdt-guyane.fr/louer-une-salle/",
-    "description": "Ask about access to the conservatoire’s rooms and equipment."
+    "also": ["rehearsal"],
+    "description": "Request rehearsal or performance space in writing from the conservatoire. Room hire requires an agreement."
   },
   {
     "name": "Alliance Française de Banjul",

@@ -1,6 +1,6 @@
 import {writeFileSync} from 'node:fs'
 import {countries} from '../src/lib/countries.ts'
-import {market,marketByCountry,categories,venueAudit} from '../src/lib/market.ts'
+import {market,marketByCountry,categories,kinds,venueAudit} from '../src/lib/market.ts'
 
 const keys=Object.keys(categories)
 const sellers=market.filter(m=>m.countries)
@@ -37,6 +37,16 @@ const summary=[
   ...keys.map((k,i)=>{
     const count=areas.filter(a=>a.counts[i]).length
     return `| [${categories[k]}](https://musikvalues.github.io/market/?country=world&category=${k}) | ${count} | ${areas.length-count} |`
+  }),
+  '', '## Room access','',
+  'These counts include international listings. Some spaces are reserved for students, members or programme participants. Remote sessions count towards recording coverage and do not imply access to a physical room. Confirm eligibility and dates with the provider.','',
+  '| Type of offer | Rehearsal rooms | Recording studios |','|---|---:|---:|',
+  ...Object.entries(kinds).filter(([kind])=>market.some(m=>m.kind===kind&&m.tags.some(t=>t==='rehearsal'||t==='recording'))).map(([kind,label])=>{
+    const cells=['rehearsal','recording'].map(category=>{
+      const count=market.filter(m=>m.kind===kind&&m.tags.includes(category)).length
+      return count?`[${count}](https://musikvalues.github.io/market/?country=world&category=${category}&kind=${kind})`:'0'
+    })
+    return `| ${label} | ${cells.join(' | ')} |`
   }),
   '', '## Country-specific links by category','',
   '| Country or territory | Links | Categories | '+keys.map(k=>categories[k]).join(' | ')+' |',

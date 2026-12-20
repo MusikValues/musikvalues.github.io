@@ -2,7 +2,7 @@
   {
     "name": "Uncan · Musikstudio",
     "category": "recording",
-    "kind": "rental",
+    "kind": "programme",
     "country": "AX",
     "url": "https://www.mariehamn.ax/uppleva-och-gora/ung-mariehamn/uncan/musikstudio",
     "description": "Mariehamn students in grade 6 or above who are under 18 can book the studio free after an induction.",
@@ -102,7 +102,7 @@
   {
     "name": "Chris Troy · TrackDrums",
     "category": "recording",
-    "kind": "service",
+    "kind": "remote",
     "country": "JE",
     "url": "https://soundbetter.com/profiles/547900-chris-troy-:-trackdrums",
     "description": "Commission a remote drum session from Chris Troy’s dedicated recording studio in Jersey."
@@ -153,7 +153,7 @@
   {
     "name": "Jordan Paradise",
     "category": "recording",
-    "kind": "service",
+    "kind": "remote",
     "country": "MP",
     "url": "https://soundbetter.com/profiles/664749-jordan-paradise",
     "description": "Commission hip-hop hooks or verses recorded remotely in Jordan Paradise’s home studio.",

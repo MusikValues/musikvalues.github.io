@@ -22,6 +22,21 @@ test('Market has unique, public destinations with supported country and category
   for(const key of Object.keys(kinds))assert.ok(market.some(m=>m.kind===key),key)
 })
 
+test('Room listings distinguish community access, remote recording and bookable studios',()=>{
+  for(const code of ['GU','FJ','SZ']){
+    assert.ok(marketByCountry[code]?.some(m=>m.tags.includes('rehearsal')&&m.kind==='programme'),code)
+  }
+  for(const code of ['JE','MP']){
+    assert.ok(marketByCountry[code]?.some(m=>m.tags.includes('recording')&&m.kind==='remote'),code)
+  }
+  for(const [code,name,kind] of [['SX','MCW Studios','rental'],['PS','Palestine Music Space','programme'],['SZ','JohnPhilip School of Music','programme']] as const){
+    const listing=marketByCountry[code]?.find(m=>m.name===name)
+    assert.ok(listing,name)
+    assert.ok(listing.tags.includes('recording')&&listing.tags.includes('rehearsal'),name)
+    assert.equal(listing.kind,kind)
+  }
+})
+
 test('Market countries have independent categories and separate map searches',()=>{
   assert.deepEqual(Object.keys(mapTerms).sort(),Object.keys(categories).sort())
   const searches=new Set<string>()

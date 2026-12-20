@@ -185,7 +185,7 @@
     "category": "rehearsal",
     "country": "AD",
     "city": "Escaldes-Engordany",
-    "kind": "directory",
+    "kind": "programme",
     "url": "https://www.guiajove.ad/espai-jovent-descaldes-engordany-0",
     "description": "Find the youth centre’s rehearsal room for jams and podcast sessions. Contact the team about eligibility and times."
   },
@@ -215,7 +215,7 @@
     "category": "rehearsal",
     "country": "LI",
     "city": "Eschen",
-    "kind": "rental",
+    "kind": "programme",
     "url": "https://www.eschen.li/leben-soziales/jugend/",
     "description": "Ask the municipal youth team about the band room and the fee for using it."
   },
@@ -226,7 +226,7 @@
       "recording"
     ],
     "country": "MC",
-    "kind": "rental",
+    "kind": "programme",
     "url": "https://ajmonaco.net/",
     "description": "Check eligibility with the youth association and reserve its 29 m² music studio for rehearsals or recording."
   },
@@ -289,7 +289,7 @@
     "category": "rehearsal",
     "country": "ET",
     "city": "Addis Ababa",
-    "kind": "service",
+    "kind": "programme",
     "url": "https://fendika.org/about",
     "description": "Ask the team about rehearsal space for young musicians and dancers and confirm the current location and timetable."
   },
@@ -357,7 +357,7 @@
     "category": "recording",
     "country": "MF",
     "city": "Sandy Ground",
-    "kind": "service",
+    "kind": "programme",
     "url": "https://www.madtwoz.com/projects",
     "description": "Contact the youth programme in Sandy Ground about its recording studio and creative workshops."
   },

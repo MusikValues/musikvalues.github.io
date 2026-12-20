@@ -95,7 +95,8 @@
     "kind": "service",
     "country": "CX",
     "url": "https://www.christmas.net.au/radio",
-    "description": "Ask the community station about presenter training, live music activities and listening sessions."
+    "also": ["rehearsal"],
+    "description": "Ask 6RCI about space for jam sessions and rehearsals, radio training and vinyl listening sessions on Nursery Road."
   },
   {
     "name": "DTE · Arhotabba",
@@ -104,7 +105,8 @@
     "country": "DJ",
     "city": "Djibouti",
     "url": "https://www.afrisson.com/arhotabba-production-6084/",
-    "description": "Use Afrisson’s label directory to ask DTE about its catalogue of Djiboutian, Afar and Somali recordings."
+    "also": ["recording"],
+    "description": "Ask DTE about its catalogue of Djiboutian, Afar and Somali recordings and confirm whether its production studio accepts outside sessions."
   },
   {
     "name": "Institut Djiboutien des Arts",
@@ -147,7 +149,8 @@
     "country": "FK",
     "city": "Stanley",
     "url": "https://falkland-islands.worldplaces.me/review/88640295-pk-music-falklands.html",
-    "description": "Find the Stanley drum tutor’s contact details and ask about lessons."
+    "also": ["recording"],
+    "description": "Ask the Stanley drum tutor about lessons and studio production for CDs. Confirm which instruments can be recorded before booking."
   },
   {
     "name": "College of Micronesia–FSM · MU 101",
@@ -261,13 +264,23 @@
     "description": "Ask the Sinkor arts centre about vocal performance and piano classes for children."
   },
   {
-    "name": "Serumula Performing Arts Academy",
+    "name": "KRT Productions",
     "category": "services",
+    "also": ["recording"],
     "kind": "service",
     "country": "LS",
     "city": "Maseru",
-    "url": "https://www.serumula.online/",
-    "description": "Enquire about music and voice training in Maseru’s Cathedral Area."
+    "url": "https://krtproductions.com/services/",
+    "description": "Ask the team at 51 Lioli Road about studio sessions, artist development, mixing and mastering."
+  },
+  {
+    "name": "Palesa Ntene · Maluti Studio 03",
+    "category": "services",
+    "kind": "directory",
+    "country": "LS",
+    "city": "Maseru",
+    "url": "https://musicinafrica.net/directory-professional/palesa-ntene/",
+    "description": "Contact the Maseru music tutor about private lessons."
   },
   {
     "name": "Tilwan Agora",
@@ -486,11 +499,12 @@
   {
     "name": "JohnPhilip School of Music",
     "category": "services",
-    "kind": "directory",
+    "kind": "programme",
     "country": "SZ",
     "city": "Mbabane",
     "url": "https://idmmei.isme.org/record.php?id=2905",
-    "description": "Find individual and group lessons in piano, guitar, drums and singing."
+    "also": ["recording", "rehearsal"],
+    "description": "Ask about music lessons and student access to the school’s recording studio and rehearsal space."
   },
   {
     "name": "DJ Dayoh",

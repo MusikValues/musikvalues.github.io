@@ -1177,11 +1177,12 @@
   {
     "name": "Palestine Music Space",
     "category": "recording",
-    "kind": "service",
+    "kind": "programme",
     "country": "PS",
     "city": "Ramallah",
     "url": "https://palestinemusicspace.com/",
-    "description": "Ask about studio access for young musicians and producers."
+    "also": ["rehearsal"],
+    "description": "Young musicians can request the Ramallah rehearsal room with drums, guitars, keyboard and PA, or ask about studio access for production."
   },
   {
     "name": "Palau Royal Resort · Poolside",

@@ -1,0 +1,198 @@
+[
+  {
+    "name": "Sure Studios · School of Popular Music Jersey",
+    "category": "recording",
+    "also": ["services"],
+    "country": "JE",
+    "city": "St Saviour",
+    "kind": "programme",
+    "url": "https://schoolofpopularmusic.com/jersey/",
+    "description": "Ask the school at Château Vermont about hourly live recording, full track production and access for bands and solo artists."
+  },
+  {
+    "name": "FKH Media · Sound Studio",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "country": "AF",
+    "city": "Kabul",
+    "kind": "service",
+    "url": "https://fkhmedia.com/sound.html",
+    "description": "Contact the Kabul production team for voice recording and dubbing sessions in Dari and Pashto."
+  },
+  {
+    "name": "Rasa Media Services · Podcast Studio",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "country": "AF",
+    "city": "Kabul",
+    "kind": "service",
+    "url": "https://www.rasamediaservices.com/services/podcast-production",
+    "description": "Enquire about a spoken-word or interview session with podcast microphones, audio editing and optional video."
+  },
+  {
+    "name": "Pub Bastun · Träffpunkt Ungdom",
+    "category": "rehearsal",
+    "country": "AX",
+    "city": "Mariehamn",
+    "kind": "directory",
+    "url": "https://www.foodyas.com/FI/Mariehamn/131180163832/Pub-Bastun",
+    "description": "Ask the association if the upstairs rehearsal space is available. Its activity report describes earlier rentals for band practice."
+  },
+  {
+    "name": "Studio Bloch",
+    "category": "recording",
+    "country": "FO",
+    "city": "Tórshavn",
+    "kind": "directory",
+    "url": "https://faroe-islands.worldplaces.me/review/100010068-studio-bloch-torshavn.html",
+    "description": "Use the directory’s phone listing for the studio on Skálatrøð. Confirm the current address and recording arrangements before travelling."
+  },
+  {
+    "name": "Princess Royal Centre for Performing Arts",
+    "category": "rehearsal",
+    "country": "GG",
+    "kind": "rental",
+    "url": "https://www.visitguernsey.com/experiences/activities/princess-royal-centre-for-performing-arts/",
+    "description": "Contact the centre about hiring its black box rehearsal room. Check sound limits and equipment needs for your group."
+  },
+  {
+    "name": "GibAudio · Rock on the Rock",
+    "category": "recording",
+    "country": "GI",
+    "kind": "directory",
+    "url": "https://www.medioq.com/GI/Gibraltar/102043034485304/GibAudio",
+    "description": "Find the Town Range studio and ask the engineer about recording and production. Confirm current access before visiting."
+  },
+  {
+    "name": "7th Sense · Production Studio",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "country": "IQ",
+    "city": "Baghdad",
+    "kind": "service",
+    "url": "https://www.7thsenseiq.com/en/studio",
+    "description": "Ask about recording a song or podcast in the company’s soundproof room, with optional video production."
+  },
+  {
+    "name": "خانه دی · پلاتو دی‌جور",
+    "category": "rehearsal",
+    "country": "IR",
+    "city": "Tehran",
+    "kind": "rental",
+    "url": "https://www.deyhouse.com/booking/%D8%AF%DB%8C%D9%80-%D8%AC%D9%88%D8%B1",
+    "description": "Check the calendar for music rehearsal slots in this acoustic black box space with speakers. Read the cancellation terms before booking."
+  },
+  {
+    "name": "ຫ້ອງຊ້ອມຫມູ່ເຮົາ · Moohao Music Room",
+    "category": "rehearsal",
+    "country": "LA",
+    "city": "Vientiane",
+    "kind": "directory",
+    "url": "https://www.foodbevg.com/LA/Vientiane/110261716998480/%E0%BA%AB%E0%BB%89%E0%BA%AD%E0%BA%87%E0%BA%8A%E0%BB%89%E0%BA%AD%E0%BA%A1%E0%BA%AB%E0%BA%A1%E0%BA%B9%E0%BB%88%E0%BB%80%E0%BA%AE%E0%BA%BB%E0%BA%B2-Moohao-Music-Room",
+    "description": "Use the number in the listing to arrange band practice near Patuxai and check what equipment is included."
+  },
+  {
+    "name": "Mike Djamming",
+    "category": "rehearsal",
+    "country": "MM",
+    "city": "Yangon",
+    "kind": "rental",
+    "url": "https://www.evepla.com/MM/Yangon/1379362418838222/Mike-Djamming",
+    "description": "Reserve a DJ practice session in Tamwe, solo or back-to-back. The studio lists a Pioneer setup and sound system."
+  },
+  {
+    "name": "Creative Mahar Sound Studio",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "country": "MM",
+    "city": "Yangon",
+    "kind": "service",
+    "url": "https://creativemahar.com/",
+    "description": "Ask the Yangon team about voice-over sessions, dialogue recording, film scoring and mixing. Specify the Myanmar studio when enquiring."
+  },
+  {
+    "name": "Aye Say Studio",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "country": "MM",
+    "city": "Yangon",
+    "kind": "service",
+    "url": "https://mgtnmusic.wixsite.com/ayesaystudio",
+    "description": "Request voice recording, casting or mastering. The studio works in Yangon and Chiang Mai, so confirm the session location."
+  },
+  {
+    "name": "Habeys Studio",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "country": "MV",
+    "kind": "directory",
+    "url": "https://www.nca.gov.mv/artists/168",
+    "description": "Use the National Centre for the Arts profile to contact the Boduberu group about recording, mixing, mastering and composition."
+  },
+  {
+    "name": "Rock Paper Scissors · Artist rehearsal spaces",
+    "category": "rehearsal",
+    "country": "SY",
+    "city": "Damascus",
+    "kind": "directory",
+    "url": "https://ettijahat.org/page/1702?_lang=1",
+    "description": "Read the Ettijahat profile of this Damascus initiative and check eligibility for collaborative rehearsals with the organisers."
+  },
+  {
+    "name": "BWL Music · Recording Studio",
+    "category": "recording",
+    "country": "TJ",
+    "city": "Dushanbe",
+    "kind": "directory",
+    "url": "https://yandex.tj/maps/org/studiya_zvukozapisi_recording_studio_bwl_music/32893389902/",
+    "description": "Find the studio on Rudaki Avenue and call to confirm recording rates and session times."
+  },
+  {
+    "name": "Berliku Fanu Rai · Palco Aberto",
+    "category": "rehearsal",
+    "also": [
+      "venues"
+    ],
+    "country": "TL",
+    "city": "Dili",
+    "kind": "directory",
+    "url": "https://www.futuroscriativos.org/iniciativas/palco-aberto/?lang=EN",
+    "description": "Find the open music space in central Dili. Ask the organisers about upcoming rehearsals, informal sessions and training."
+  },
+  {
+    "name": "Defy Them · Band rehearsal room",
+    "category": "rehearsal",
+    "also": [
+      "recording"
+    ],
+    "country": "XK",
+    "city": "Prishtina",
+    "kind": "directory",
+    "url": "https://www.katror.info/en/defy-the-word-community-space-to-learn--practice-and-create-good-music/",
+    "description": "Read how local bands share the rehearsal room and recording studio. Confirm the timetable with Defy Them before visiting."
+  },
+  {
+    "name": "Armadost For Art’s · ارمادوست للفنون",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "country": "YE",
+    "city": "Sana’a",
+    "kind": "directory",
+    "url": "https://www.bizmideast.com/YE/armadost-for-arts-%D8%A7%D8%B1%D9%85%D8%A7%D8%AF%D9%88%D8%B3%D8%AA-%D9%84%D9%84%D9%81%D9%86%D9%88%D9%86-0734-059-656",
+    "description": "Contact the arts centre on Wadi Zahr Road about vocal recording, music arrangement and instruction."
+  }
+]

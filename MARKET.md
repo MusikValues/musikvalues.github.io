@@ -1,11 +1,11 @@
 # Market coverage
 
-[Open Market](https://musikvalues.github.io/market/?country=world) · 3000 country-specific links, 9 related recordings and 22 international links.
+[Open Market](https://musikvalues.github.io/market/?country=world) · 3073 country-specific links, 9 related recordings and 22 international links.
 
-245 of 249 countries and territories have a dedicated source. 143 cover all 11 categories.
-2433 of 2739 country and category pairs have at least one source. 306 still need research.
+245 of 249 countries and territories have a dedicated source. 180 cover all 11 categories.
+2510 of 2739 country and category pairs have at least one source. 229 still need research.
 
-Of those gaps, 72 have an international seller that lists the destination. 234 have neither a dedicated source nor a documented delivery option.
+Of those gaps, 72 have an international seller that lists the destination. 157 have neither a dedicated source nor a documented delivery option.
 
 65 covered pairs rely solely on regional import offers. In 28 markets the only instrument listings are virtual instruments.
 
@@ -29,17 +29,29 @@ Check prices, delivery and booking availability with the provider. A country nam
 | [Parts & cables](https://musikvalues.github.io/market/?country=world&category=parts) | 218 | 31 |
 | [Records](https://musikvalues.github.io/market/?country=world&category=records) | 226 | 23 |
 | [Software](https://musikvalues.github.io/market/?country=world&category=software) | 242 | 7 |
-| [Recording studios](https://musikvalues.github.io/market/?country=world&category=recording) | 191 | 58 |
-| [Rehearsal rooms](https://musikvalues.github.io/market/?country=world&category=rehearsal) | 154 | 95 |
+| [Recording studios](https://musikvalues.github.io/market/?country=world&category=recording) | 221 | 28 |
+| [Rehearsal rooms](https://musikvalues.github.io/market/?country=world&category=rehearsal) | 197 | 52 |
 | [Venues](https://musikvalues.github.io/market/?country=world&category=venues) | 243 | 6 |
-| [Music services](https://musikvalues.github.io/market/?country=world&category=services) | 233 | 16 |
+| [Music services](https://musikvalues.github.io/market/?country=world&category=services) | 237 | 12 |
+
+## Room access
+
+These counts include international listings. Some spaces are reserved for students, members or programme participants. Remote sessions count towards recording coverage and do not imply access to a physical room. Confirm eligibility and dates with the provider.
+
+| Type of offer | Rehearsal rooms | Recording studios |
+|---|---:|---:|
+| Rent or book | [195](https://musikvalues.github.io/market/?country=world&category=rehearsal&kind=rental) | [111](https://musikvalues.github.io/market/?country=world&category=recording&kind=rental) |
+| Hire a professional | [12](https://musikvalues.github.io/market/?country=world&category=rehearsal&kind=service) | [116](https://musikvalues.github.io/market/?country=world&category=recording&kind=service) |
+| Student & community access | [19](https://musikvalues.github.io/market/?country=world&category=rehearsal&kind=programme) | [7](https://musikvalues.github.io/market/?country=world&category=recording&kind=programme) |
+| Remote session | 0 | [2](https://musikvalues.github.io/market/?country=world&category=recording&kind=remote) |
+| Directory | [8](https://musikvalues.github.io/market/?country=world&category=rehearsal&kind=directory) | [17](https://musikvalues.github.io/market/?country=world&category=recording&kind=directory) |
 
 ## Country-specific links by category
 
 | Country or territory | Links | Categories | Instruments & synths | Studio gear | DJ gear & software | Live sound | Parts & cables | Records | Software | Recording studios | Rehearsal rooms | Venues | Music services |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [Afghanistan](https://musikvalues.github.io/market/?country=AF&local=1) | 5 | 6/11 | 1 | 0 | 1 | 1 | 1 | 0 | 2 | 0 | 0 | 1 | 0 |
-| [Åland Islands](https://musikvalues.github.io/market/?country=AX&local=1) | 9 | 10/11 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | 0 | 1 | 1 |
+| [Afghanistan](https://musikvalues.github.io/market/?country=AF&local=1) | 7 | 8/11 | 1 | 0 | 1 | 1 | 1 | 0 | 2 | 2 | 0 | 1 | 2 |
+| [Åland Islands](https://musikvalues.github.io/market/?country=AX&local=1) | 10 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 1 |
 | [Albania](https://musikvalues.github.io/market/?country=AL&local=1) | 15 | 11/11 | 2 | 2 | 1 | 2 | 1 | 2 | 1 | 1 | 1 | 2 | 1 |
 | [Algeria](https://musikvalues.github.io/market/?country=DZ&local=1) | 11 | 11/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | 2 | 1 |
 | [American Samoa](https://musikvalues.github.io/market/?country=AS&local=1) | 7 | 7/11 | 1 | 0 | 1 | 1 | 0 | 0 | 1 | 1 | 0 | 1 | 2 |
@@ -59,13 +71,13 @@ Check prices, delivery and booking availability with the provider. A country nam
 | [Barbados](https://musikvalues.github.io/market/?country=BB&local=1) | 13 | 11/11 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 2 | 2 | 2 | 2 |
 | [Belarus](https://musikvalues.github.io/market/?country=BY&local=1) | 11 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [Belgium](https://musikvalues.github.io/market/?country=BE&local=1) | 21 | 11/11 | 2 | 2 | 2 | 3 | 2 | 2 | 2 | 1 | 1 | 2 | 3 |
-| [Belize](https://musikvalues.github.io/market/?country=BZ&local=1) | 11 | 10/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 2 | 1 |
+| [Belize](https://musikvalues.github.io/market/?country=BZ&local=1) | 12 | 11/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [Benin](https://musikvalues.github.io/market/?country=BJ&local=1) | 12 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [Bermuda](https://musikvalues.github.io/market/?country=BM&local=1) | 12 | 11/11 | 2 | 1 | 1 | 2 | 1 | 1 | 1 | 2 | 1 | 2 | 1 |
 | [Bhutan](https://musikvalues.github.io/market/?country=BT&local=1) | 11 | 10/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 2 | 1 |
 | [Bolivia](https://musikvalues.github.io/market/?country=BO&local=1) | 13 | 11/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 2 |
 | [Bosnia & Herzegovina](https://musikvalues.github.io/market/?country=BA&local=1) | 17 | 11/11 | 2 | 2 | 1 | 2 | 2 | 2 | 2 | 1 | 1 | 2 | 1 |
-| [Botswana](https://musikvalues.github.io/market/?country=BW&local=1) | 10 | 10/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 2 | 1 |
+| [Botswana](https://musikvalues.github.io/market/?country=BW&local=1) | 11 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [Bouvet Island](https://musikvalues.github.io/market/?country=BV&local=1) | 0 | 0/11 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [Brazil](https://musikvalues.github.io/market/?country=BR&local=1) | 15 | 11/11 | 2 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 3 |
 | [British Indian Ocean Territory](https://musikvalues.github.io/market/?country=IO&local=1) | 1 | 1/11 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -73,66 +85,66 @@ Check prices, delivery and booking availability with the provider. A country nam
 | [Brunei](https://musikvalues.github.io/market/?country=BN&local=1) | 12 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [Bulgaria](https://musikvalues.github.io/market/?country=BG&local=1) | 17 | 11/11 | 2 | 2 | 2 | 2 | 1 | 2 | 1 | 1 | 1 | 2 | 1 |
 | [Burkina Faso](https://musikvalues.github.io/market/?country=BF&local=1) | 11 | 11/11 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
-| [Burundi](https://musikvalues.github.io/market/?country=BI&local=1) | 10 | 10/11 | 1 | 1 | 2 | 2 | 1 | 1 | 2 | 1 | 0 | 2 | 1 |
+| [Burundi](https://musikvalues.github.io/market/?country=BI&local=1) | 11 | 11/11 | 1 | 1 | 2 | 2 | 1 | 1 | 2 | 1 | 1 | 2 | 1 |
 | [Cambodia](https://musikvalues.github.io/market/?country=KH&local=1) | 11 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
-| [Cameroon](https://musikvalues.github.io/market/?country=CM&local=1) | 11 | 10/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 2 | 1 |
+| [Cameroon](https://musikvalues.github.io/market/?country=CM&local=1) | 12 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [Canada](https://musikvalues.github.io/market/?country=CA&local=1) | 19 | 11/11 | 3 | 1 | 1 | 2 | 1 | 1 | 2 | 1 | 1 | 2 | 4 |
-| [Cape Verde](https://musikvalues.github.io/market/?country=CV&local=1) | 10 | 10/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 1 | 1 |
-| [Caribbean Netherlands](https://musikvalues.github.io/market/?country=BQ&local=1) | 9 | 9/11 | 2 | 1 | 1 | 2 | 1 | 1 | 1 | 0 | 0 | 2 | 2 |
+| [Cape Verde](https://musikvalues.github.io/market/?country=CV&local=1) | 11 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| [Caribbean Netherlands](https://musikvalues.github.io/market/?country=BQ&local=1) | 10 | 10/11 | 2 | 1 | 1 | 2 | 1 | 1 | 1 | 0 | 1 | 2 | 2 |
 | [Cayman Islands](https://musikvalues.github.io/market/?country=KY&local=1) | 13 | 11/11 | 3 | 1 | 2 | 2 | 1 | 1 | 1 | 1 | 1 | 2 | 3 |
-| [Central African Republic](https://musikvalues.github.io/market/?country=CF&local=1) | 8 | 8/11 | 2 | 1 | 1 | 0 | 1 | 1 | 3 | 0 | 0 | 1 | 1 |
-| [Chad](https://musikvalues.github.io/market/?country=TD&local=1) | 10 | 8/11 | 2 | 1 | 1 | 1 | 0 | 0 | 2 | 1 | 0 | 2 | 1 |
+| [Central African Republic](https://musikvalues.github.io/market/?country=CF&local=1) | 10 | 10/11 | 2 | 1 | 1 | 0 | 1 | 1 | 3 | 1 | 1 | 1 | 1 |
+| [Chad](https://musikvalues.github.io/market/?country=TD&local=1) | 11 | 9/11 | 2 | 1 | 1 | 1 | 0 | 0 | 2 | 1 | 1 | 2 | 1 |
 | [Chile](https://musikvalues.github.io/market/?country=CL&local=1) | 13 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 2 |
 | [China](https://musikvalues.github.io/market/?country=CN&local=1) | 16 | 11/11 | 2 | 1 | 1 | 1 | 1 | 1 | 2 | 2 | 1 | 2 | 2 |
-| [Christmas Island](https://musikvalues.github.io/market/?country=CX&local=1) | 4 | 5/11 | 1 | 0 | 1 | 0 | 0 | 0 | 2 | 0 | 0 | 1 | 1 |
+| [Christmas Island](https://musikvalues.github.io/market/?country=CX&local=1) | 4 | 6/11 | 1 | 0 | 1 | 0 | 0 | 0 | 2 | 0 | 1 | 1 | 1 |
 | [Cocos (Keeling) Islands](https://musikvalues.github.io/market/?country=CC&local=1) | 4 | 5/11 | 1 | 0 | 1 | 1 | 0 | 0 | 2 | 0 | 0 | 1 | 0 |
 | [Colombia](https://musikvalues.github.io/market/?country=CO&local=1) | 14 | 11/11 | 2 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 3 |
-| [Comoros](https://musikvalues.github.io/market/?country=KM&local=1) | 11 | 9/11 | 2 | 1 | 2 | 1 | 1 | 1 | 2 | 0 | 0 | 2 | 1 |
-| [Congo - Brazzaville](https://musikvalues.github.io/market/?country=CG&local=1) | 9 | 9/11 | 1 | 0 | 1 | 1 | 1 | 1 | 1 | 0 | 1 | 2 | 1 |
+| [Comoros](https://musikvalues.github.io/market/?country=KM&local=1) | 12 | 11/11 | 2 | 1 | 2 | 1 | 1 | 1 | 2 | 1 | 1 | 2 | 1 |
+| [Congo - Brazzaville](https://musikvalues.github.io/market/?country=CG&local=1) | 10 | 10/11 | 1 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [Congo - Kinshasa](https://musikvalues.github.io/market/?country=CD&local=1) | 9 | 10/11 | 1 | 0 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | 2 | 2 |
 | [Cook Islands](https://musikvalues.github.io/market/?country=CK&local=1) | 8 | 8/11 | 2 | 1 | 2 | 1 | 1 | 0 | 3 | 0 | 0 | 1 | 1 |
 | [Costa Rica](https://musikvalues.github.io/market/?country=CR&local=1) | 14 | 11/11 | 2 | 1 | 1 | 3 | 1 | 1 | 2 | 1 | 1 | 1 | 2 |
 | [Côte d’Ivoire](https://musikvalues.github.io/market/?country=CI&local=1) | 10 | 11/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 2 |
 | [Croatia](https://musikvalues.github.io/market/?country=HR&local=1) | 19 | 11/11 | 2 | 2 | 2 | 3 | 2 | 2 | 2 | 1 | 1 | 2 | 1 |
 | [Cuba](https://musikvalues.github.io/market/?country=CU&local=1) | 9 | 10/11 | 1 | 0 | 1 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 1 |
-| [Curaçao](https://musikvalues.github.io/market/?country=CW&local=1) | 10 | 10/11 | 1 | 1 | 1 | 2 | 1 | 1 | 2 | 1 | 0 | 2 | 1 |
+| [Curaçao](https://musikvalues.github.io/market/?country=CW&local=1) | 11 | 11/11 | 1 | 1 | 1 | 2 | 1 | 1 | 2 | 1 | 1 | 2 | 1 |
 | [Cyprus](https://musikvalues.github.io/market/?country=CY&local=1) | 20 | 11/11 | 3 | 2 | 2 | 3 | 2 | 2 | 2 | 1 | 1 | 1 | 1 |
 | [Czechia](https://musikvalues.github.io/market/?country=CZ&local=1) | 20 | 11/11 | 2 | 2 | 2 | 3 | 2 | 2 | 2 | 1 | 1 | 2 | 1 |
 | [Denmark](https://musikvalues.github.io/market/?country=DK&local=1) | 20 | 11/11 | 2 | 2 | 1 | 3 | 2 | 2 | 2 | 1 | 1 | 2 | 3 |
-| [Djibouti](https://musikvalues.github.io/market/?country=DJ&local=1) | 9 | 9/11 | 1 | 1 | 2 | 1 | 1 | 1 | 3 | 0 | 0 | 1 | 1 |
+| [Djibouti](https://musikvalues.github.io/market/?country=DJ&local=1) | 10 | 11/11 | 1 | 1 | 2 | 1 | 1 | 1 | 3 | 1 | 1 | 1 | 1 |
 | [Dominica](https://musikvalues.github.io/market/?country=DM&local=1) | 12 | 10/11 | 2 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 0 | 2 | 2 |
 | [Dominican Republic](https://musikvalues.github.io/market/?country=DO&local=1) | 11 | 11/11 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 2 | 2 |
 | [Ecuador](https://musikvalues.github.io/market/?country=EC&local=1) | 15 | 11/11 | 3 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 2 | 2 |
 | [Egypt](https://musikvalues.github.io/market/?country=EG&local=1) | 12 | 11/11 | 2 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [El Salvador](https://musikvalues.github.io/market/?country=SV&local=1) | 13 | 11/11 | 2 | 2 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 2 | 2 |
 | [Equatorial Guinea](https://musikvalues.github.io/market/?country=GQ&local=1) | 9 | 10/11 | 2 | 1 | 1 | 1 | 0 | 1 | 3 | 1 | 2 | 1 | 1 |
-| [Eritrea](https://musikvalues.github.io/market/?country=ER&local=1) | 7 | 8/11 | 1 | 1 | 1 | 0 | 1 | 1 | 2 | 1 | 0 | 1 | 0 |
+| [Eritrea](https://musikvalues.github.io/market/?country=ER&local=1) | 8 | 9/11 | 1 | 1 | 1 | 0 | 1 | 1 | 2 | 1 | 0 | 1 | 1 |
 | [Estonia](https://musikvalues.github.io/market/?country=EE&local=1) | 18 | 11/11 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 1 | 2 | 1 |
-| [Eswatini](https://musikvalues.github.io/market/?country=SZ&local=1) | 7 | 7/11 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 | 0 | 2 | 1 |
+| [Eswatini](https://musikvalues.github.io/market/?country=SZ&local=1) | 8 | 9/11 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 2 | 2 | 2 | 1 |
 | [Ethiopia](https://musikvalues.github.io/market/?country=ET&local=1) | 13 | 11/11 | 2 | 1 | 2 | 1 | 1 | 1 | 2 | 1 | 1 | 2 | 1 |
-| [Falkland Islands](https://musikvalues.github.io/market/?country=FK&local=1) | 8 | 8/11 | 2 | 1 | 1 | 1 | 1 | 0 | 2 | 0 | 0 | 1 | 1 |
-| [Faroe Islands](https://musikvalues.github.io/market/?country=FO&local=1) | 13 | 10/11 | 2 | 1 | 2 | 1 | 1 | 2 | 2 | 0 | 1 | 2 | 1 |
-| [Fiji](https://musikvalues.github.io/market/?country=FJ&local=1) | 12 | 10/11 | 2 | 1 | 2 | 2 | 1 | 1 | 1 | 1 | 0 | 2 | 1 |
+| [Falkland Islands](https://musikvalues.github.io/market/?country=FK&local=1) | 8 | 9/11 | 2 | 1 | 1 | 1 | 1 | 0 | 2 | 1 | 0 | 1 | 1 |
+| [Faroe Islands](https://musikvalues.github.io/market/?country=FO&local=1) | 14 | 11/11 | 2 | 1 | 2 | 1 | 1 | 2 | 2 | 1 | 1 | 2 | 1 |
+| [Fiji](https://musikvalues.github.io/market/?country=FJ&local=1) | 13 | 11/11 | 2 | 1 | 2 | 2 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [Finland](https://musikvalues.github.io/market/?country=FI&local=1) | 19 | 11/11 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 1 | 2 | 1 |
 | [France](https://musikvalues.github.io/market/?country=FR&local=1) | 23 | 11/11 | 2 | 2 | 2 | 3 | 2 | 2 | 2 | 1 | 2 | 2 | 3 |
-| [French Guiana](https://musikvalues.github.io/market/?country=GF&local=1) | 10 | 9/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 2 | 1 |
+| [French Guiana](https://musikvalues.github.io/market/?country=GF&local=1) | 11 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [French Polynesia](https://musikvalues.github.io/market/?country=PF&local=1) | 12 | 11/11 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 2 |
 | [French Southern Territories](https://musikvalues.github.io/market/?country=TF&local=1) | 0 | 0/11 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [Gabon](https://musikvalues.github.io/market/?country=GA&local=1) | 11 | 10/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 2 | 1 |
-| [Gambia](https://musikvalues.github.io/market/?country=GM&local=1) | 9 | 10/11 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 0 | 2 | 1 |
+| [Gabon](https://musikvalues.github.io/market/?country=GA&local=1) | 12 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
+| [Gambia](https://musikvalues.github.io/market/?country=GM&local=1) | 10 | 11/11 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [Georgia](https://musikvalues.github.io/market/?country=GE&local=1) | 12 | 11/11 | 3 | 1 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 2 | 2 |
 | [Germany](https://musikvalues.github.io/market/?country=DE&local=1) | 23 | 11/11 | 2 | 1 | 1 | 3 | 2 | 3 | 2 | 1 | 3 | 2 | 3 |
 | [Ghana](https://musikvalues.github.io/market/?country=GH&local=1) | 11 | 11/11 | 2 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
-| [Gibraltar](https://musikvalues.github.io/market/?country=GI&local=1) | 9 | 10/11 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 0 | 1 | 1 | 1 |
+| [Gibraltar](https://musikvalues.github.io/market/?country=GI&local=1) | 10 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 1 |
 | [Greece](https://musikvalues.github.io/market/?country=GR&local=1) | 20 | 11/11 | 2 | 2 | 2 | 3 | 2 | 2 | 2 | 1 | 1 | 2 | 1 |
-| [Greenland](https://musikvalues.github.io/market/?country=GL&local=1) | 9 | 10/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 2 | 1 |
-| [Grenada](https://musikvalues.github.io/market/?country=GD&local=1) | 11 | 9/11 | 2 | 1 | 1 | 2 | 1 | 1 | 1 | 0 | 0 | 2 | 2 |
+| [Greenland](https://musikvalues.github.io/market/?country=GL&local=1) | 10 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
+| [Grenada](https://musikvalues.github.io/market/?country=GD&local=1) | 12 | 10/11 | 2 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 0 | 2 | 2 |
 | [Guadeloupe](https://musikvalues.github.io/market/?country=GP&local=1) | 11 | 11/11 | 2 | 2 | 2 | 2 | 1 | 1 | 1 | 1 | 1 | 2 | 2 |
-| [Guam](https://musikvalues.github.io/market/?country=GU&local=1) | 8 | 9/11 | 1 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 1 | 1 |
+| [Guam](https://musikvalues.github.io/market/?country=GU&local=1) | 9 | 10/11 | 1 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | [Guatemala](https://musikvalues.github.io/market/?country=GT&local=1) | 14 | 11/11 | 3 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 2 | 2 | 1 |
-| [Guernsey](https://musikvalues.github.io/market/?country=GG&local=1) | 12 | 10/11 | 1 | 1 | 2 | 1 | 1 | 1 | 2 | 1 | 0 | 2 | 1 |
+| [Guernsey](https://musikvalues.github.io/market/?country=GG&local=1) | 13 | 11/11 | 1 | 1 | 2 | 1 | 1 | 1 | 2 | 1 | 1 | 2 | 1 |
 | [Guinea](https://musikvalues.github.io/market/?country=GN&local=1) | 10 | 11/11 | 1 | 1 | 2 | 1 | 1 | 1 | 2 | 2 | 1 | 1 | 2 |
-| [Guinea-Bissau](https://musikvalues.github.io/market/?country=GW&local=1) | 11 | 10/11 | 2 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | 0 | 1 | 1 |
+| [Guinea-Bissau](https://musikvalues.github.io/market/?country=GW&local=1) | 12 | 11/11 | 2 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 1 |
 | [Guyana](https://musikvalues.github.io/market/?country=GY&local=1) | 10 | 10/11 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 0 | 2 | 2 |
 | [Haiti](https://musikvalues.github.io/market/?country=HT&local=1) | 12 | 11/11 | 3 | 1 | 1 | 2 | 1 | 1 | 1 | 2 | 1 | 2 | 3 |
 | [Heard & McDonald Islands](https://musikvalues.github.io/market/?country=HM&local=1) | 0 | 0/11 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -142,43 +154,43 @@ Check prices, delivery and booking availability with the provider. A country nam
 | [Iceland](https://musikvalues.github.io/market/?country=IS&local=1) | 18 | 11/11 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 1 | 1 | 1 |
 | [India](https://musikvalues.github.io/market/?country=IN&local=1) | 17 | 11/11 | 2 | 2 | 1 | 1 | 1 | 2 | 2 | 1 | 1 | 2 | 2 |
 | [Indonesia](https://musikvalues.github.io/market/?country=ID&local=1) | 17 | 11/11 | 2 | 1 | 1 | 1 | 2 | 2 | 2 | 1 | 1 | 2 | 2 |
-| [Iran](https://musikvalues.github.io/market/?country=IR&local=1) | 10 | 10/11 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 0 | 1 | 1 |
-| [Iraq](https://musikvalues.github.io/market/?country=IQ&local=1) | 8 | 9/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 1 | 1 |
+| [Iran](https://musikvalues.github.io/market/?country=IR&local=1) | 11 | 11/11 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| [Iraq](https://musikvalues.github.io/market/?country=IQ&local=1) | 9 | 10/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 1 | 2 |
 | [Ireland](https://musikvalues.github.io/market/?country=IE&local=1) | 19 | 11/11 | 1 | 2 | 1 | 3 | 2 | 2 | 2 | 1 | 1 | 2 | 3 |
 | [Isle of Man](https://musikvalues.github.io/market/?country=IM&local=1) | 11 | 11/11 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 2 | 2 | 1 |
 | [Israel](https://musikvalues.github.io/market/?country=IL&local=1) | 17 | 11/11 | 2 | 2 | 1 | 1 | 1 | 2 | 2 | 1 | 1 | 2 | 2 |
 | [Italy](https://musikvalues.github.io/market/?country=IT&local=1) | 24 | 11/11 | 2 | 2 | 2 | 3 | 2 | 2 | 2 | 1 | 3 | 2 | 3 |
 | [Jamaica](https://musikvalues.github.io/market/?country=JM&local=1) | 13 | 11/11 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 2 | 1 | 2 | 2 |
 | [Japan](https://musikvalues.github.io/market/?country=JP&local=1) | 19 | 11/11 | 1 | 2 | 1 | 2 | 1 | 2 | 2 | 1 | 1 | 2 | 4 |
-| [Jersey](https://musikvalues.github.io/market/?country=JE&local=1) | 11 | 10/11 | 1 | 0 | 2 | 1 | 1 | 1 | 2 | 1 | 1 | 2 | 1 |
+| [Jersey](https://musikvalues.github.io/market/?country=JE&local=1) | 12 | 10/11 | 1 | 0 | 2 | 1 | 1 | 1 | 2 | 2 | 1 | 2 | 2 |
 | [Jordan](https://musikvalues.github.io/market/?country=JO&local=1) | 12 | 11/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 2 |
 | [Kazakhstan](https://musikvalues.github.io/market/?country=KZ&local=1) | 13 | 11/11 | 3 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | 1 | 2 | 1 |
 | [Kenya](https://musikvalues.github.io/market/?country=KE&local=1) | 12 | 11/11 | 2 | 1 | 1 | 2 | 1 | 1 | 2 | 1 | 1 | 1 | 1 |
-| [Kiribati](https://musikvalues.github.io/market/?country=KI&local=1) | 6 | 6/11 | 2 | 0 | 1 | 1 | 1 | 0 | 2 | 0 | 0 | 1 | 0 |
-| [Kosovo](https://musikvalues.github.io/market/?country=XK&local=1) | 12 | 10/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 2 | 1 |
+| [Kiribati](https://musikvalues.github.io/market/?country=KI&local=1) | 7 | 8/11 | 2 | 0 | 1 | 1 | 1 | 0 | 2 | 1 | 0 | 1 | 1 |
+| [Kosovo](https://musikvalues.github.io/market/?country=XK&local=1) | 13 | 11/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | 2 | 1 |
 | [Kuwait](https://musikvalues.github.io/market/?country=KW&local=1) | 10 | 11/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [Kyrgyzstan](https://musikvalues.github.io/market/?country=KG&local=1) | 10 | 11/11 | 2 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 2 | 2 |
-| [Laos](https://musikvalues.github.io/market/?country=LA&local=1) | 10 | 10/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 2 | 1 |
+| [Laos](https://musikvalues.github.io/market/?country=LA&local=1) | 11 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [Latvia](https://musikvalues.github.io/market/?country=LV&local=1) | 21 | 11/11 | 2 | 1 | 2 | 3 | 2 | 2 | 2 | 1 | 2 | 2 | 3 |
 | [Lebanon](https://musikvalues.github.io/market/?country=LB&local=1) | 12 | 11/11 | 3 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
-| [Lesotho](https://musikvalues.github.io/market/?country=LS&local=1) | 10 | 10/11 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 0 | 2 | 1 |
-| [Liberia](https://musikvalues.github.io/market/?country=LR&local=1) | 11 | 10/11 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | 0 | 2 | 1 |
-| [Libya](https://musikvalues.github.io/market/?country=LY&local=1) | 8 | 9/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 1 | 1 |
+| [Lesotho](https://musikvalues.github.io/market/?country=LS&local=1) | 11 | 10/11 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 2 | 0 | 2 | 2 |
+| [Liberia](https://musikvalues.github.io/market/?country=LR&local=1) | 12 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | 1 | 2 | 1 |
+| [Libya](https://musikvalues.github.io/market/?country=LY&local=1) | 9 | 10/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 1 | 1 |
 | [Liechtenstein](https://musikvalues.github.io/market/?country=LI&local=1) | 12 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [Lithuania](https://musikvalues.github.io/market/?country=LT&local=1) | 19 | 11/11 | 2 | 2 | 2 | 3 | 2 | 2 | 2 | 1 | 1 | 2 | 1 |
 | [Luxembourg](https://musikvalues.github.io/market/?country=LU&local=1) | 15 | 11/11 | 2 | 2 | 2 | 2 | 1 | 2 | 1 | 1 | 1 | 2 | 1 |
 | [Macao SAR China](https://musikvalues.github.io/market/?country=MO&local=1) | 12 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
-| [Madagascar](https://musikvalues.github.io/market/?country=MG&local=1) | 10 | 10/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 2 | 1 |
-| [Malawi](https://musikvalues.github.io/market/?country=MW&local=1) | 11 | 10/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 2 | 1 |
+| [Madagascar](https://musikvalues.github.io/market/?country=MG&local=1) | 11 | 11/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
+| [Malawi](https://musikvalues.github.io/market/?country=MW&local=1) | 12 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [Malaysia](https://musikvalues.github.io/market/?country=MY&local=1) | 16 | 11/11 | 2 | 2 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 2 | 2 |
-| [Maldives](https://musikvalues.github.io/market/?country=MV&local=1) | 11 | 10/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 1 | 2 | 1 |
+| [Maldives](https://musikvalues.github.io/market/?country=MV&local=1) | 12 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 2 |
 | [Mali](https://musikvalues.github.io/market/?country=ML&local=1) | 12 | 11/11 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 2 | 1 | 2 | 1 |
 | [Malta](https://musikvalues.github.io/market/?country=MT&local=1) | 16 | 11/11 | 1 | 2 | 2 | 3 | 2 | 2 | 1 | 1 | 1 | 1 | 1 |
 | [Marshall Islands](https://musikvalues.github.io/market/?country=MH&local=1) | 7 | 7/11 | 1 | 0 | 1 | 1 | 0 | 1 | 2 | 0 | 0 | 1 | 1 |
 | [Martinique](https://musikvalues.github.io/market/?country=MQ&local=1) | 9 | 11/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 |
-| [Mauritania](https://musikvalues.github.io/market/?country=MR&local=1) | 8 | 8/11 | 1 | 1 | 1 | 1 | 0 | 1 | 2 | 0 | 0 | 1 | 1 |
+| [Mauritania](https://musikvalues.github.io/market/?country=MR&local=1) | 10 | 10/11 | 1 | 1 | 1 | 1 | 0 | 1 | 2 | 1 | 1 | 1 | 1 |
 | [Mauritius](https://musikvalues.github.io/market/?country=MU&local=1) | 11 | 11/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | 2 | 1 |
-| [Mayotte](https://musikvalues.github.io/market/?country=YT&local=1) | 7 | 9/11 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 0 | 0 | 1 | 1 |
+| [Mayotte](https://musikvalues.github.io/market/?country=YT&local=1) | 9 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 1 |
 | [Mexico](https://musikvalues.github.io/market/?country=MX&local=1) | 17 | 11/11 | 2 | 1 | 1 | 2 | 1 | 1 | 2 | 1 | 2 | 1 | 3 |
 | [Micronesia](https://musikvalues.github.io/market/?country=FM&local=1) | 7 | 6/11 | 2 | 0 | 1 | 0 | 1 | 0 | 2 | 0 | 0 | 1 | 1 |
 | [Moldova](https://musikvalues.github.io/market/?country=MD&local=1) | 14 | 11/11 | 3 | 1 | 1 | 2 | 2 | 2 | 1 | 1 | 1 | 2 | 1 |
@@ -187,8 +199,8 @@ Check prices, delivery and booking availability with the provider. A country nam
 | [Montenegro](https://musikvalues.github.io/market/?country=ME&local=1) | 17 | 11/11 | 2 | 2 | 1 | 2 | 2 | 2 | 2 | 1 | 1 | 2 | 1 |
 | [Montserrat](https://musikvalues.github.io/market/?country=MS&local=1) | 8 | 9/11 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 0 | 0 | 1 | 2 |
 | [Morocco](https://musikvalues.github.io/market/?country=MA&local=1) | 13 | 11/11 | 2 | 1 | 1 | 3 | 1 | 1 | 1 | 2 | 1 | 1 | 1 |
-| [Mozambique](https://musikvalues.github.io/market/?country=MZ&local=1) | 11 | 10/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 2 | 2 |
-| [Myanmar (Burma)](https://musikvalues.github.io/market/?country=MM&local=1) | 11 | 9/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 2 | 1 |
+| [Mozambique](https://musikvalues.github.io/market/?country=MZ&local=1) | 12 | 11/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 2 |
+| [Myanmar (Burma)](https://musikvalues.github.io/market/?country=MM&local=1) | 14 | 11/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | 2 | 3 |
 | [Namibia](https://musikvalues.github.io/market/?country=NA&local=1) | 10 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 2 |
 | [Nauru](https://musikvalues.github.io/market/?country=NR&local=1) | 6 | 6/11 | 1 | 0 | 1 | 1 | 1 | 0 | 1 | 0 | 0 | 1 | 0 |
 | [Nepal](https://musikvalues.github.io/market/?country=NP&local=1) | 13 | 11/11 | 2 | 1 | 1 | 2 | 1 | 1 | 1 | 2 | 1 | 2 | 1 |
@@ -196,20 +208,20 @@ Check prices, delivery and booking availability with the provider. A country nam
 | [New Caledonia](https://musikvalues.github.io/market/?country=NC&local=1) | 10 | 11/11 | 2 | 3 | 2 | 2 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [New Zealand](https://musikvalues.github.io/market/?country=NZ&local=1) | 21 | 11/11 | 2 | 2 | 2 | 3 | 1 | 2 | 2 | 1 | 1 | 2 | 3 |
 | [Nicaragua](https://musikvalues.github.io/market/?country=NI&local=1) | 12 | 11/11 | 2 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 2 | 2 |
-| [Niger](https://musikvalues.github.io/market/?country=NE&local=1) | 10 | 10/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 1 | 1 |
+| [Niger](https://musikvalues.github.io/market/?country=NE&local=1) | 11 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | [Nigeria](https://musikvalues.github.io/market/?country=NG&local=1) | 12 | 11/11 | 2 | 1 | 1 | 2 | 1 | 1 | 2 | 1 | 1 | 1 | 1 |
 | [Niue](https://musikvalues.github.io/market/?country=NU&local=1) | 4 | 7/11 | 1 | 0 | 1 | 1 | 0 | 1 | 2 | 0 | 0 | 1 | 1 |
 | [Norfolk Island](https://musikvalues.github.io/market/?country=NF&local=1) | 6 | 7/11 | 1 | 0 | 1 | 1 | 0 | 1 | 2 | 0 | 0 | 1 | 1 |
 | [North Korea](https://musikvalues.github.io/market/?country=KP&local=1) | 1 | 1/11 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
 | [North Macedonia](https://musikvalues.github.io/market/?country=MK&local=1) | 16 | 11/11 | 2 | 2 | 1 | 2 | 1 | 2 | 2 | 1 | 1 | 2 | 1 |
-| [Northern Mariana Islands](https://musikvalues.github.io/market/?country=MP&local=1) | 9 | 9/11 | 1 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 1 | 1 |
+| [Northern Mariana Islands](https://musikvalues.github.io/market/?country=MP&local=1) | 10 | 9/11 | 1 | 0 | 1 | 2 | 1 | 1 | 1 | 2 | 0 | 1 | 2 |
 | [Norway](https://musikvalues.github.io/market/?country=NO&local=1) | 21 | 11/11 | 2 | 2 | 2 | 3 | 2 | 2 | 2 | 1 | 1 | 2 | 2 |
 | [Oman](https://musikvalues.github.io/market/?country=OM&local=1) | 11 | 11/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [Pakistan](https://musikvalues.github.io/market/?country=PK&local=1) | 13 | 11/11 | 2 | 1 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 2 | 2 |
 | [Palau](https://musikvalues.github.io/market/?country=PW&local=1) | 7 | 7/11 | 1 | 0 | 1 | 1 | 0 | 1 | 2 | 0 | 0 | 1 | 1 |
-| [Palestinian Territories](https://musikvalues.github.io/market/?country=PS&local=1) | 10 | 10/11 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 0 | 1 | 1 |
+| [Palestinian Territories](https://musikvalues.github.io/market/?country=PS&local=1) | 10 | 11/11 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | [Panama](https://musikvalues.github.io/market/?country=PA&local=1) | 11 | 11/11 | 2 | 1 | 1 | 3 | 1 | 1 | 1 | 1 | 2 | 2 | 3 |
-| [Papua New Guinea](https://musikvalues.github.io/market/?country=PG&local=1) | 9 | 9/11 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 0 | 0 | 1 | 1 |
+| [Papua New Guinea](https://musikvalues.github.io/market/?country=PG&local=1) | 12 | 11/11 | 1 | 1 | 1 | 3 | 1 | 1 | 1 | 3 | 1 | 1 | 1 |
 | [Paraguay](https://musikvalues.github.io/market/?country=PY&local=1) | 13 | 11/11 | 3 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 2 | 3 |
 | [Peru](https://musikvalues.github.io/market/?country=PE&local=1) | 13 | 11/11 | 1 | 3 | 1 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 1 |
 | [Philippines](https://musikvalues.github.io/market/?country=PH&local=1) | 14 | 11/11 | 2 | 2 | 1 | 1 | 1 | 2 | 1 | 2 | 1 | 2 | 1 |
@@ -221,48 +233,48 @@ Check prices, delivery and booking availability with the provider. A country nam
 | [Réunion](https://musikvalues.github.io/market/?country=RE&local=1) | 12 | 11/11 | 2 | 1 | 3 | 2 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [Romania](https://musikvalues.github.io/market/?country=RO&local=1) | 32 | 11/11 | 4 | 3 | 4 | 4 | 2 | 3 | 2 | 1 | 2 | 3 | 4 |
 | [Russia](https://musikvalues.github.io/market/?country=RU&local=1) | 11 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 2 |
-| [Rwanda](https://musikvalues.github.io/market/?country=RW&local=1) | 9 | 10/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 2 | 1 |
-| [Samoa](https://musikvalues.github.io/market/?country=WS&local=1) | 8 | 8/11 | 1 | 1 | 2 | 1 | 1 | 0 | 1 | 0 | 0 | 2 | 1 |
+| [Rwanda](https://musikvalues.github.io/market/?country=RW&local=1) | 10 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
+| [Samoa](https://musikvalues.github.io/market/?country=WS&local=1) | 9 | 9/11 | 1 | 1 | 2 | 1 | 1 | 0 | 1 | 1 | 0 | 2 | 1 |
 | [San Marino](https://musikvalues.github.io/market/?country=SM&local=1) | 11 | 9/11 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | 0 | 0 | 2 | 1 |
 | [São Tomé & Príncipe](https://musikvalues.github.io/market/?country=ST&local=1) | 8 | 7/11 | 1 | 0 | 1 | 1 | 0 | 1 | 2 | 0 | 0 | 2 | 1 |
 | [Saudi Arabia](https://musikvalues.github.io/market/?country=SA&local=1) | 11 | 11/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [Senegal](https://musikvalues.github.io/market/?country=SN&local=1) | 11 | 11/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [Serbia](https://musikvalues.github.io/market/?country=RS&local=1) | 16 | 11/11 | 2 | 2 | 1 | 2 | 2 | 2 | 2 | 1 | 1 | 2 | 1 |
-| [Seychelles](https://musikvalues.github.io/market/?country=SC&local=1) | 10 | 9/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 2 | 1 |
-| [Sierra Leone](https://musikvalues.github.io/market/?country=SL&local=1) | 10 | 10/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 2 | 1 |
+| [Seychelles](https://musikvalues.github.io/market/?country=SC&local=1) | 12 | 11/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
+| [Sierra Leone](https://musikvalues.github.io/market/?country=SL&local=1) | 11 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [Singapore](https://musikvalues.github.io/market/?country=SG&local=1) | 17 | 11/11 | 2 | 1 | 1 | 1 | 1 | 2 | 2 | 1 | 2 | 2 | 2 |
-| [Sint Maarten](https://musikvalues.github.io/market/?country=SX&local=1) | 8 | 8/11 | 1 | 1 | 1 | 2 | 0 | 1 | 1 | 0 | 0 | 2 | 1 |
+| [Sint Maarten](https://musikvalues.github.io/market/?country=SX&local=1) | 10 | 10/11 | 1 | 1 | 1 | 2 | 0 | 1 | 1 | 2 | 1 | 2 | 1 |
 | [Slovakia](https://musikvalues.github.io/market/?country=SK&local=1) | 17 | 11/11 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 1 | 2 | 1 |
 | [Slovenia](https://musikvalues.github.io/market/?country=SI&local=1) | 19 | 11/11 | 2 | 2 | 2 | 3 | 1 | 2 | 1 | 1 | 1 | 2 | 2 |
 | [Solomon Islands](https://musikvalues.github.io/market/?country=SB&local=1) | 11 | 9/11 | 2 | 0 | 1 | 1 | 1 | 1 | 2 | 1 | 0 | 2 | 1 |
-| [Somalia](https://musikvalues.github.io/market/?country=SO&local=1) | 8 | 9/11 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 0 | 0 | 1 | 1 |
+| [Somalia](https://musikvalues.github.io/market/?country=SO&local=1) | 8 | 10/11 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | 0 | 1 | 1 |
 | [South Africa](https://musikvalues.github.io/market/?country=ZA&local=1) | 16 | 11/11 | 2 | 1 | 1 | 3 | 1 | 1 | 2 | 1 | 1 | 1 | 3 |
 | [South Georgia & South Sandwich Islands](https://musikvalues.github.io/market/?country=GS&local=1) | 1 | 1/11 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | [South Korea](https://musikvalues.github.io/market/?country=KR&local=1) | 19 | 11/11 | 2 | 2 | 2 | 1 | 2 | 2 | 2 | 1 | 1 | 2 | 2 |
 | [South Sudan](https://musikvalues.github.io/market/?country=SS&local=1) | 7 | 9/11 | 1 | 1 | 1 | 1 | 0 | 1 | 2 | 1 | 0 | 1 | 2 |
 | [Spain](https://musikvalues.github.io/market/?country=ES&local=1) | 25 | 11/11 | 2 | 2 | 2 | 3 | 2 | 2 | 2 | 1 | 3 | 2 | 4 |
 | [Sri Lanka](https://musikvalues.github.io/market/?country=LK&local=1) | 12 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
-| [St. Barthélemy](https://musikvalues.github.io/market/?country=BL&local=1) | 7 | 9/11 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 0 | 0 | 1 | 2 |
+| [St. Barthélemy](https://musikvalues.github.io/market/?country=BL&local=1) | 8 | 10/11 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 0 | 1 | 1 | 2 |
 | [St. Helena](https://musikvalues.github.io/market/?country=SH&local=1) | 6 | 6/11 | 2 | 1 | 1 | 0 | 0 | 0 | 2 | 0 | 0 | 1 | 1 |
 | [St. Kitts & Nevis](https://musikvalues.github.io/market/?country=KN&local=1) | 10 | 10/11 | 2 | 1 | 1 | 1 | 1 | 1 | 2 | 1 | 0 | 2 | 2 |
 | [St. Lucia](https://musikvalues.github.io/market/?country=LC&local=1) | 11 | 11/11 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 2 | 2 |
-| [St. Martin](https://musikvalues.github.io/market/?country=MF&local=1) | 8 | 9/11 | 1 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 1 | 1 |
+| [St. Martin](https://musikvalues.github.io/market/?country=MF&local=1) | 9 | 10/11 | 1 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | [St. Pierre & Miquelon](https://musikvalues.github.io/market/?country=PM&local=1) | 6 | 7/11 | 1 | 0 | 1 | 1 | 0 | 1 | 2 | 0 | 0 | 1 | 1 |
 | [St. Vincent & Grenadines](https://musikvalues.github.io/market/?country=VC&local=1) | 11 | 11/11 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 2 |
-| [Sudan](https://musikvalues.github.io/market/?country=SD&local=1) | 5 | 8/11 | 1 | 1 | 1 | 1 | 0 | 1 | 1 | 0 | 0 | 1 | 1 |
-| [Suriname](https://musikvalues.github.io/market/?country=SR&local=1) | 11 | 10/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 1 | 2 | 1 |
+| [Sudan](https://musikvalues.github.io/market/?country=SD&local=1) | 6 | 9/11 | 1 | 1 | 1 | 1 | 0 | 1 | 1 | 1 | 0 | 1 | 1 |
+| [Suriname](https://musikvalues.github.io/market/?country=SR&local=1) | 12 | 11/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [Svalbard & Jan Mayen](https://musikvalues.github.io/market/?country=SJ&local=1) | 4 | 8/11 | 1 | 0 | 1 | 1 | 0 | 0 | 2 | 1 | 1 | 1 | 1 |
 | [Sweden](https://musikvalues.github.io/market/?country=SE&local=1) | 24 | 11/11 | 2 | 2 | 2 | 3 | 2 | 2 | 2 | 1 | 3 | 2 | 3 |
 | [Switzerland](https://musikvalues.github.io/market/?country=CH&local=1) | 23 | 11/11 | 2 | 2 | 2 | 3 | 2 | 2 | 2 | 1 | 2 | 2 | 3 |
-| [Syria](https://musikvalues.github.io/market/?country=SY&local=1) | 9 | 10/11 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 1 | 1 |
+| [Syria](https://musikvalues.github.io/market/?country=SY&local=1) | 10 | 11/11 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | [Taiwan](https://musikvalues.github.io/market/?country=TW&local=1) | 15 | 11/11 | 2 | 2 | 1 | 1 | 1 | 2 | 2 | 1 | 1 | 1 | 1 |
-| [Tajikistan](https://musikvalues.github.io/market/?country=TJ&local=1) | 11 | 9/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 2 | 1 |
+| [Tajikistan](https://musikvalues.github.io/market/?country=TJ&local=1) | 12 | 10/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 2 | 1 |
 | [Tanzania](https://musikvalues.github.io/market/?country=TZ&local=1) | 13 | 11/11 | 2 | 1 | 1 | 3 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [Thailand](https://musikvalues.github.io/market/?country=TH&local=1) | 19 | 11/11 | 2 | 2 | 1 | 2 | 1 | 2 | 2 | 1 | 1 | 2 | 3 |
-| [Timor-Leste](https://musikvalues.github.io/market/?country=TL&local=1) | 11 | 10/11 | 1 | 1 | 2 | 1 | 1 | 1 | 2 | 1 | 0 | 2 | 1 |
+| [Timor-Leste](https://musikvalues.github.io/market/?country=TL&local=1) | 12 | 11/11 | 1 | 1 | 2 | 1 | 1 | 1 | 2 | 1 | 1 | 3 | 1 |
 | [Togo](https://musikvalues.github.io/market/?country=TG&local=1) | 11 | 11/11 | 1 | 1 | 2 | 2 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [Tokelau](https://musikvalues.github.io/market/?country=TK&local=1) | 2 | 3/11 | 1 | 0 | 1 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 |
-| [Tonga](https://musikvalues.github.io/market/?country=TO&local=1) | 9 | 8/11 | 1 | 0 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 2 | 1 |
+| [Tonga](https://musikvalues.github.io/market/?country=TO&local=1) | 10 | 9/11 | 1 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 2 | 2 |
 | [Trinidad & Tobago](https://musikvalues.github.io/market/?country=TT&local=1) | 12 | 11/11 | 1 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 2 | 2 | 2 |
 | [Tunisia](https://musikvalues.github.io/market/?country=TN&local=1) | 10 | 11/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [Türkiye](https://musikvalues.github.io/market/?country=TR&local=1) | 20 | 11/11 | 2 | 2 | 1 | 2 | 2 | 2 | 2 | 1 | 2 | 2 | 2 |
@@ -282,9 +294,9 @@ Check prices, delivery and booking availability with the provider. A country nam
 | [Vatican City](https://musikvalues.github.io/market/?country=VA&local=1) | 6 | 7/11 | 1 | 0 | 1 | 1 | 0 | 1 | 2 | 0 | 0 | 1 | 1 |
 | [Venezuela](https://musikvalues.github.io/market/?country=VE&local=1) | 13 | 11/11 | 2 | 1 | 1 | 2 | 1 | 1 | 1 | 1 | 2 | 2 | 2 |
 | [Vietnam](https://musikvalues.github.io/market/?country=VN&local=1) | 16 | 11/11 | 2 | 2 | 1 | 1 | 1 | 2 | 2 | 1 | 1 | 2 | 1 |
-| [Wallis & Futuna](https://musikvalues.github.io/market/?country=WF&local=1) | 3 | 4/11 | 1 | 0 | 1 | 0 | 0 | 0 | 2 | 0 | 0 | 1 | 0 |
-| [Western Sahara](https://musikvalues.github.io/market/?country=EH&local=1) | 4 | 5/11 | 1 | 0 | 1 | 0 | 0 | 0 | 2 | 0 | 0 | 1 | 1 |
-| [Yemen](https://musikvalues.github.io/market/?country=YE&local=1) | 6 | 8/11 | 1 | 0 | 1 | 2 | 1 | 1 | 1 | 0 | 0 | 1 | 1 |
+| [Wallis & Futuna](https://musikvalues.github.io/market/?country=WF&local=1) | 5 | 6/11 | 1 | 0 | 1 | 0 | 0 | 0 | 2 | 2 | 0 | 1 | 1 |
+| [Western Sahara](https://musikvalues.github.io/market/?country=EH&local=1) | 5 | 6/11 | 1 | 0 | 1 | 0 | 0 | 0 | 2 | 1 | 0 | 1 | 1 |
+| [Yemen](https://musikvalues.github.io/market/?country=YE&local=1) | 7 | 9/11 | 1 | 0 | 1 | 2 | 1 | 1 | 1 | 1 | 0 | 1 | 2 |
 | [Zambia](https://musikvalues.github.io/market/?country=ZM&local=1) | 11 | 11/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 1 |
 | [Zimbabwe](https://musikvalues.github.io/market/?country=ZW&local=1) | 11 | 11/11 | 2 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 2 | 1 | 2 |
 
@@ -320,21 +332,21 @@ Each link opens the country and category with international suggestions enabled.
 
 [Bouvet Island](https://musikvalues.github.io/market/?country=BV&category=software) · [British Indian Ocean Territory](https://musikvalues.github.io/market/?country=IO&category=software) · [French Southern Territories](https://musikvalues.github.io/market/?country=TF&category=software) · [Heard & McDonald Islands](https://musikvalues.github.io/market/?country=HM&category=software) · [North Korea](https://musikvalues.github.io/market/?country=KP&category=software) · [South Georgia & South Sandwich Islands](https://musikvalues.github.io/market/?country=GS&category=software) · [U.S. Outlying Islands](https://musikvalues.github.io/market/?country=UM&category=software)
 
-### Recording studios (58)
+### Recording studios (28)
 
-[Afghanistan](https://musikvalues.github.io/market/?country=AF&category=recording) · [Bouvet Island](https://musikvalues.github.io/market/?country=BV&category=recording) · [British Indian Ocean Territory](https://musikvalues.github.io/market/?country=IO&category=recording) · [Caribbean Netherlands](https://musikvalues.github.io/market/?country=BQ&category=recording) · [Central African Republic](https://musikvalues.github.io/market/?country=CF&category=recording) · [Christmas Island](https://musikvalues.github.io/market/?country=CX&category=recording) · [Cocos (Keeling) Islands](https://musikvalues.github.io/market/?country=CC&category=recording) · [Comoros](https://musikvalues.github.io/market/?country=KM&category=recording) · [Congo - Brazzaville](https://musikvalues.github.io/market/?country=CG&category=recording) · [Cook Islands](https://musikvalues.github.io/market/?country=CK&category=recording) · [Djibouti](https://musikvalues.github.io/market/?country=DJ&category=recording) · [Eswatini](https://musikvalues.github.io/market/?country=SZ&category=recording) · [Falkland Islands](https://musikvalues.github.io/market/?country=FK&category=recording) · [Faroe Islands](https://musikvalues.github.io/market/?country=FO&category=recording) · [French Guiana](https://musikvalues.github.io/market/?country=GF&category=recording) · [French Southern Territories](https://musikvalues.github.io/market/?country=TF&category=recording) · [Gibraltar](https://musikvalues.github.io/market/?country=GI&category=recording) · [Grenada](https://musikvalues.github.io/market/?country=GD&category=recording) · [Heard & McDonald Islands](https://musikvalues.github.io/market/?country=HM&category=recording) · [Iraq](https://musikvalues.github.io/market/?country=IQ&category=recording) · [Kiribati](https://musikvalues.github.io/market/?country=KI&category=recording) · [Libya](https://musikvalues.github.io/market/?country=LY&category=recording) · [Maldives](https://musikvalues.github.io/market/?country=MV&category=recording) · [Marshall Islands](https://musikvalues.github.io/market/?country=MH&category=recording) · [Mauritania](https://musikvalues.github.io/market/?country=MR&category=recording) · [Mayotte](https://musikvalues.github.io/market/?country=YT&category=recording) · [Micronesia](https://musikvalues.github.io/market/?country=FM&category=recording) · [Montserrat](https://musikvalues.github.io/market/?country=MS&category=recording) · [Myanmar (Burma)](https://musikvalues.github.io/market/?country=MM&category=recording) · [Nauru](https://musikvalues.github.io/market/?country=NR&category=recording) · [Niue](https://musikvalues.github.io/market/?country=NU&category=recording) · [Norfolk Island](https://musikvalues.github.io/market/?country=NF&category=recording) · [North Korea](https://musikvalues.github.io/market/?country=KP&category=recording) · [Palau](https://musikvalues.github.io/market/?country=PW&category=recording) · [Papua New Guinea](https://musikvalues.github.io/market/?country=PG&category=recording) · [Pitcairn Islands](https://musikvalues.github.io/market/?country=PN&category=recording) · [Samoa](https://musikvalues.github.io/market/?country=WS&category=recording) · [San Marino](https://musikvalues.github.io/market/?country=SM&category=recording) · [São Tomé & Príncipe](https://musikvalues.github.io/market/?country=ST&category=recording) · [Seychelles](https://musikvalues.github.io/market/?country=SC&category=recording) · [Sint Maarten](https://musikvalues.github.io/market/?country=SX&category=recording) · [Somalia](https://musikvalues.github.io/market/?country=SO&category=recording) · [South Georgia & South Sandwich Islands](https://musikvalues.github.io/market/?country=GS&category=recording) · [St. Barthélemy](https://musikvalues.github.io/market/?country=BL&category=recording) · [St. Helena](https://musikvalues.github.io/market/?country=SH&category=recording) · [St. Pierre & Miquelon](https://musikvalues.github.io/market/?country=PM&category=recording) · [Sudan](https://musikvalues.github.io/market/?country=SD&category=recording) · [Suriname](https://musikvalues.github.io/market/?country=SR&category=recording) · [Tajikistan](https://musikvalues.github.io/market/?country=TJ&category=recording) · [Tokelau](https://musikvalues.github.io/market/?country=TK&category=recording) · [Tonga](https://musikvalues.github.io/market/?country=TO&category=recording) · [Turks & Caicos Islands](https://musikvalues.github.io/market/?country=TC&category=recording) · [Tuvalu](https://musikvalues.github.io/market/?country=TV&category=recording) · [U.S. Outlying Islands](https://musikvalues.github.io/market/?country=UM&category=recording) · [Vatican City](https://musikvalues.github.io/market/?country=VA&category=recording) · [Wallis & Futuna](https://musikvalues.github.io/market/?country=WF&category=recording) · [Western Sahara](https://musikvalues.github.io/market/?country=EH&category=recording) · [Yemen](https://musikvalues.github.io/market/?country=YE&category=recording)
+[Bouvet Island](https://musikvalues.github.io/market/?country=BV&category=recording) · [British Indian Ocean Territory](https://musikvalues.github.io/market/?country=IO&category=recording) · [Caribbean Netherlands](https://musikvalues.github.io/market/?country=BQ&category=recording) · [Christmas Island](https://musikvalues.github.io/market/?country=CX&category=recording) · [Cocos (Keeling) Islands](https://musikvalues.github.io/market/?country=CC&category=recording) · [Cook Islands](https://musikvalues.github.io/market/?country=CK&category=recording) · [French Southern Territories](https://musikvalues.github.io/market/?country=TF&category=recording) · [Heard & McDonald Islands](https://musikvalues.github.io/market/?country=HM&category=recording) · [Marshall Islands](https://musikvalues.github.io/market/?country=MH&category=recording) · [Micronesia](https://musikvalues.github.io/market/?country=FM&category=recording) · [Montserrat](https://musikvalues.github.io/market/?country=MS&category=recording) · [Nauru](https://musikvalues.github.io/market/?country=NR&category=recording) · [Niue](https://musikvalues.github.io/market/?country=NU&category=recording) · [Norfolk Island](https://musikvalues.github.io/market/?country=NF&category=recording) · [North Korea](https://musikvalues.github.io/market/?country=KP&category=recording) · [Palau](https://musikvalues.github.io/market/?country=PW&category=recording) · [Pitcairn Islands](https://musikvalues.github.io/market/?country=PN&category=recording) · [San Marino](https://musikvalues.github.io/market/?country=SM&category=recording) · [São Tomé & Príncipe](https://musikvalues.github.io/market/?country=ST&category=recording) · [South Georgia & South Sandwich Islands](https://musikvalues.github.io/market/?country=GS&category=recording) · [St. Barthélemy](https://musikvalues.github.io/market/?country=BL&category=recording) · [St. Helena](https://musikvalues.github.io/market/?country=SH&category=recording) · [St. Pierre & Miquelon](https://musikvalues.github.io/market/?country=PM&category=recording) · [Tokelau](https://musikvalues.github.io/market/?country=TK&category=recording) · [Turks & Caicos Islands](https://musikvalues.github.io/market/?country=TC&category=recording) · [Tuvalu](https://musikvalues.github.io/market/?country=TV&category=recording) · [U.S. Outlying Islands](https://musikvalues.github.io/market/?country=UM&category=recording) · [Vatican City](https://musikvalues.github.io/market/?country=VA&category=recording)
 
-### Rehearsal rooms (95)
+### Rehearsal rooms (52)
 
-[Afghanistan](https://musikvalues.github.io/market/?country=AF&category=rehearsal) · [Åland Islands](https://musikvalues.github.io/market/?country=AX&category=rehearsal) · [American Samoa](https://musikvalues.github.io/market/?country=AS&category=rehearsal) · [Anguilla](https://musikvalues.github.io/market/?country=AI&category=rehearsal) · [Antigua & Barbuda](https://musikvalues.github.io/market/?country=AG&category=rehearsal) · [Belize](https://musikvalues.github.io/market/?country=BZ&category=rehearsal) · [Bhutan](https://musikvalues.github.io/market/?country=BT&category=rehearsal) · [Botswana](https://musikvalues.github.io/market/?country=BW&category=rehearsal) · [Bouvet Island](https://musikvalues.github.io/market/?country=BV&category=rehearsal) · [British Indian Ocean Territory](https://musikvalues.github.io/market/?country=IO&category=rehearsal) · [Burundi](https://musikvalues.github.io/market/?country=BI&category=rehearsal) · [Cameroon](https://musikvalues.github.io/market/?country=CM&category=rehearsal) · [Cape Verde](https://musikvalues.github.io/market/?country=CV&category=rehearsal) · [Caribbean Netherlands](https://musikvalues.github.io/market/?country=BQ&category=rehearsal) · [Central African Republic](https://musikvalues.github.io/market/?country=CF&category=rehearsal) · [Chad](https://musikvalues.github.io/market/?country=TD&category=rehearsal) · [Christmas Island](https://musikvalues.github.io/market/?country=CX&category=rehearsal) · [Cocos (Keeling) Islands](https://musikvalues.github.io/market/?country=CC&category=rehearsal) · [Comoros](https://musikvalues.github.io/market/?country=KM&category=rehearsal) · [Cook Islands](https://musikvalues.github.io/market/?country=CK&category=rehearsal) · [Curaçao](https://musikvalues.github.io/market/?country=CW&category=rehearsal) · [Djibouti](https://musikvalues.github.io/market/?country=DJ&category=rehearsal) · [Dominica](https://musikvalues.github.io/market/?country=DM&category=rehearsal) · [Eritrea](https://musikvalues.github.io/market/?country=ER&category=rehearsal) · [Eswatini](https://musikvalues.github.io/market/?country=SZ&category=rehearsal) · [Falkland Islands](https://musikvalues.github.io/market/?country=FK&category=rehearsal) · [Fiji](https://musikvalues.github.io/market/?country=FJ&category=rehearsal) · [French Guiana](https://musikvalues.github.io/market/?country=GF&category=rehearsal) · [French Southern Territories](https://musikvalues.github.io/market/?country=TF&category=rehearsal) · [Gabon](https://musikvalues.github.io/market/?country=GA&category=rehearsal) · [Gambia](https://musikvalues.github.io/market/?country=GM&category=rehearsal) · [Greenland](https://musikvalues.github.io/market/?country=GL&category=rehearsal) · [Grenada](https://musikvalues.github.io/market/?country=GD&category=rehearsal) · [Guam](https://musikvalues.github.io/market/?country=GU&category=rehearsal) · [Guernsey](https://musikvalues.github.io/market/?country=GG&category=rehearsal) · [Guinea-Bissau](https://musikvalues.github.io/market/?country=GW&category=rehearsal) · [Guyana](https://musikvalues.github.io/market/?country=GY&category=rehearsal) · [Heard & McDonald Islands](https://musikvalues.github.io/market/?country=HM&category=rehearsal) · [Iran](https://musikvalues.github.io/market/?country=IR&category=rehearsal) · [Iraq](https://musikvalues.github.io/market/?country=IQ&category=rehearsal) · [Kiribati](https://musikvalues.github.io/market/?country=KI&category=rehearsal) · [Kosovo](https://musikvalues.github.io/market/?country=XK&category=rehearsal) · [Laos](https://musikvalues.github.io/market/?country=LA&category=rehearsal) · [Lesotho](https://musikvalues.github.io/market/?country=LS&category=rehearsal) · [Liberia](https://musikvalues.github.io/market/?country=LR&category=rehearsal) · [Libya](https://musikvalues.github.io/market/?country=LY&category=rehearsal) · [Madagascar](https://musikvalues.github.io/market/?country=MG&category=rehearsal) · [Malawi](https://musikvalues.github.io/market/?country=MW&category=rehearsal) · [Marshall Islands](https://musikvalues.github.io/market/?country=MH&category=rehearsal) · [Mauritania](https://musikvalues.github.io/market/?country=MR&category=rehearsal) · [Mayotte](https://musikvalues.github.io/market/?country=YT&category=rehearsal) · [Micronesia](https://musikvalues.github.io/market/?country=FM&category=rehearsal) · [Montserrat](https://musikvalues.github.io/market/?country=MS&category=rehearsal) · [Mozambique](https://musikvalues.github.io/market/?country=MZ&category=rehearsal) · [Myanmar (Burma)](https://musikvalues.github.io/market/?country=MM&category=rehearsal) · [Nauru](https://musikvalues.github.io/market/?country=NR&category=rehearsal) · [Niger](https://musikvalues.github.io/market/?country=NE&category=rehearsal) · [Niue](https://musikvalues.github.io/market/?country=NU&category=rehearsal) · [Norfolk Island](https://musikvalues.github.io/market/?country=NF&category=rehearsal) · [North Korea](https://musikvalues.github.io/market/?country=KP&category=rehearsal) · [Northern Mariana Islands](https://musikvalues.github.io/market/?country=MP&category=rehearsal) · [Palau](https://musikvalues.github.io/market/?country=PW&category=rehearsal) · [Palestinian Territories](https://musikvalues.github.io/market/?country=PS&category=rehearsal) · [Papua New Guinea](https://musikvalues.github.io/market/?country=PG&category=rehearsal) · [Pitcairn Islands](https://musikvalues.github.io/market/?country=PN&category=rehearsal) · [Rwanda](https://musikvalues.github.io/market/?country=RW&category=rehearsal) · [Samoa](https://musikvalues.github.io/market/?country=WS&category=rehearsal) · [San Marino](https://musikvalues.github.io/market/?country=SM&category=rehearsal) · [São Tomé & Príncipe](https://musikvalues.github.io/market/?country=ST&category=rehearsal) · [Seychelles](https://musikvalues.github.io/market/?country=SC&category=rehearsal) · [Sierra Leone](https://musikvalues.github.io/market/?country=SL&category=rehearsal) · [Sint Maarten](https://musikvalues.github.io/market/?country=SX&category=rehearsal) · [Solomon Islands](https://musikvalues.github.io/market/?country=SB&category=rehearsal) · [Somalia](https://musikvalues.github.io/market/?country=SO&category=rehearsal) · [South Georgia & South Sandwich Islands](https://musikvalues.github.io/market/?country=GS&category=rehearsal) · [South Sudan](https://musikvalues.github.io/market/?country=SS&category=rehearsal) · [St. Barthélemy](https://musikvalues.github.io/market/?country=BL&category=rehearsal) · [St. Helena](https://musikvalues.github.io/market/?country=SH&category=rehearsal) · [St. Kitts & Nevis](https://musikvalues.github.io/market/?country=KN&category=rehearsal) · [St. Martin](https://musikvalues.github.io/market/?country=MF&category=rehearsal) · [St. Pierre & Miquelon](https://musikvalues.github.io/market/?country=PM&category=rehearsal) · [Sudan](https://musikvalues.github.io/market/?country=SD&category=rehearsal) · [Syria](https://musikvalues.github.io/market/?country=SY&category=rehearsal) · [Tajikistan](https://musikvalues.github.io/market/?country=TJ&category=rehearsal) · [Timor-Leste](https://musikvalues.github.io/market/?country=TL&category=rehearsal) · [Tokelau](https://musikvalues.github.io/market/?country=TK&category=rehearsal) · [Tonga](https://musikvalues.github.io/market/?country=TO&category=rehearsal) · [Turkmenistan](https://musikvalues.github.io/market/?country=TM&category=rehearsal) · [Turks & Caicos Islands](https://musikvalues.github.io/market/?country=TC&category=rehearsal) · [Tuvalu](https://musikvalues.github.io/market/?country=TV&category=rehearsal) · [U.S. Outlying Islands](https://musikvalues.github.io/market/?country=UM&category=rehearsal) · [Vatican City](https://musikvalues.github.io/market/?country=VA&category=rehearsal) · [Wallis & Futuna](https://musikvalues.github.io/market/?country=WF&category=rehearsal) · [Western Sahara](https://musikvalues.github.io/market/?country=EH&category=rehearsal) · [Yemen](https://musikvalues.github.io/market/?country=YE&category=rehearsal)
+[Afghanistan](https://musikvalues.github.io/market/?country=AF&category=rehearsal) · [American Samoa](https://musikvalues.github.io/market/?country=AS&category=rehearsal) · [Anguilla](https://musikvalues.github.io/market/?country=AI&category=rehearsal) · [Antigua & Barbuda](https://musikvalues.github.io/market/?country=AG&category=rehearsal) · [Bhutan](https://musikvalues.github.io/market/?country=BT&category=rehearsal) · [Bouvet Island](https://musikvalues.github.io/market/?country=BV&category=rehearsal) · [British Indian Ocean Territory](https://musikvalues.github.io/market/?country=IO&category=rehearsal) · [Cocos (Keeling) Islands](https://musikvalues.github.io/market/?country=CC&category=rehearsal) · [Cook Islands](https://musikvalues.github.io/market/?country=CK&category=rehearsal) · [Dominica](https://musikvalues.github.io/market/?country=DM&category=rehearsal) · [Eritrea](https://musikvalues.github.io/market/?country=ER&category=rehearsal) · [Falkland Islands](https://musikvalues.github.io/market/?country=FK&category=rehearsal) · [French Southern Territories](https://musikvalues.github.io/market/?country=TF&category=rehearsal) · [Grenada](https://musikvalues.github.io/market/?country=GD&category=rehearsal) · [Guyana](https://musikvalues.github.io/market/?country=GY&category=rehearsal) · [Heard & McDonald Islands](https://musikvalues.github.io/market/?country=HM&category=rehearsal) · [Iraq](https://musikvalues.github.io/market/?country=IQ&category=rehearsal) · [Kiribati](https://musikvalues.github.io/market/?country=KI&category=rehearsal) · [Lesotho](https://musikvalues.github.io/market/?country=LS&category=rehearsal) · [Libya](https://musikvalues.github.io/market/?country=LY&category=rehearsal) · [Marshall Islands](https://musikvalues.github.io/market/?country=MH&category=rehearsal) · [Micronesia](https://musikvalues.github.io/market/?country=FM&category=rehearsal) · [Montserrat](https://musikvalues.github.io/market/?country=MS&category=rehearsal) · [Nauru](https://musikvalues.github.io/market/?country=NR&category=rehearsal) · [Niue](https://musikvalues.github.io/market/?country=NU&category=rehearsal) · [Norfolk Island](https://musikvalues.github.io/market/?country=NF&category=rehearsal) · [North Korea](https://musikvalues.github.io/market/?country=KP&category=rehearsal) · [Northern Mariana Islands](https://musikvalues.github.io/market/?country=MP&category=rehearsal) · [Palau](https://musikvalues.github.io/market/?country=PW&category=rehearsal) · [Pitcairn Islands](https://musikvalues.github.io/market/?country=PN&category=rehearsal) · [Samoa](https://musikvalues.github.io/market/?country=WS&category=rehearsal) · [San Marino](https://musikvalues.github.io/market/?country=SM&category=rehearsal) · [São Tomé & Príncipe](https://musikvalues.github.io/market/?country=ST&category=rehearsal) · [Solomon Islands](https://musikvalues.github.io/market/?country=SB&category=rehearsal) · [Somalia](https://musikvalues.github.io/market/?country=SO&category=rehearsal) · [South Georgia & South Sandwich Islands](https://musikvalues.github.io/market/?country=GS&category=rehearsal) · [South Sudan](https://musikvalues.github.io/market/?country=SS&category=rehearsal) · [St. Helena](https://musikvalues.github.io/market/?country=SH&category=rehearsal) · [St. Kitts & Nevis](https://musikvalues.github.io/market/?country=KN&category=rehearsal) · [St. Pierre & Miquelon](https://musikvalues.github.io/market/?country=PM&category=rehearsal) · [Sudan](https://musikvalues.github.io/market/?country=SD&category=rehearsal) · [Tajikistan](https://musikvalues.github.io/market/?country=TJ&category=rehearsal) · [Tokelau](https://musikvalues.github.io/market/?country=TK&category=rehearsal) · [Tonga](https://musikvalues.github.io/market/?country=TO&category=rehearsal) · [Turkmenistan](https://musikvalues.github.io/market/?country=TM&category=rehearsal) · [Turks & Caicos Islands](https://musikvalues.github.io/market/?country=TC&category=rehearsal) · [Tuvalu](https://musikvalues.github.io/market/?country=TV&category=rehearsal) · [U.S. Outlying Islands](https://musikvalues.github.io/market/?country=UM&category=rehearsal) · [Vatican City](https://musikvalues.github.io/market/?country=VA&category=rehearsal) · [Wallis & Futuna](https://musikvalues.github.io/market/?country=WF&category=rehearsal) · [Western Sahara](https://musikvalues.github.io/market/?country=EH&category=rehearsal) · [Yemen](https://musikvalues.github.io/market/?country=YE&category=rehearsal)
 
 ### Venues (6)
 
 [Bouvet Island](https://musikvalues.github.io/market/?country=BV&category=venues) · [French Southern Territories](https://musikvalues.github.io/market/?country=TF&category=venues) · [Heard & McDonald Islands](https://musikvalues.github.io/market/?country=HM&category=venues) · [North Korea](https://musikvalues.github.io/market/?country=KP&category=venues) · [Tokelau](https://musikvalues.github.io/market/?country=TK&category=venues) · [U.S. Outlying Islands](https://musikvalues.github.io/market/?country=UM&category=venues)
 
-### Music services (16)
+### Music services (12)
 
-[Afghanistan](https://musikvalues.github.io/market/?country=AF&category=services) · [Bouvet Island](https://musikvalues.github.io/market/?country=BV&category=services) · [British Indian Ocean Territory](https://musikvalues.github.io/market/?country=IO&category=services) · [Cocos (Keeling) Islands](https://musikvalues.github.io/market/?country=CC&category=services) · [Eritrea](https://musikvalues.github.io/market/?country=ER&category=services) · [French Southern Territories](https://musikvalues.github.io/market/?country=TF&category=services) · [Heard & McDonald Islands](https://musikvalues.github.io/market/?country=HM&category=services) · [Kiribati](https://musikvalues.github.io/market/?country=KI&category=services) · [Nauru](https://musikvalues.github.io/market/?country=NR&category=services) · [North Korea](https://musikvalues.github.io/market/?country=KP&category=services) · [Pitcairn Islands](https://musikvalues.github.io/market/?country=PN&category=services) · [South Georgia & South Sandwich Islands](https://musikvalues.github.io/market/?country=GS&category=services) · [Tokelau](https://musikvalues.github.io/market/?country=TK&category=services) · [Tuvalu](https://musikvalues.github.io/market/?country=TV&category=services) · [U.S. Outlying Islands](https://musikvalues.github.io/market/?country=UM&category=services) · [Wallis & Futuna](https://musikvalues.github.io/market/?country=WF&category=services)
+[Bouvet Island](https://musikvalues.github.io/market/?country=BV&category=services) · [British Indian Ocean Territory](https://musikvalues.github.io/market/?country=IO&category=services) · [Cocos (Keeling) Islands](https://musikvalues.github.io/market/?country=CC&category=services) · [French Southern Territories](https://musikvalues.github.io/market/?country=TF&category=services) · [Heard & McDonald Islands](https://musikvalues.github.io/market/?country=HM&category=services) · [Nauru](https://musikvalues.github.io/market/?country=NR&category=services) · [North Korea](https://musikvalues.github.io/market/?country=KP&category=services) · [Pitcairn Islands](https://musikvalues.github.io/market/?country=PN&category=services) · [South Georgia & South Sandwich Islands](https://musikvalues.github.io/market/?country=GS&category=services) · [Tokelau](https://musikvalues.github.io/market/?country=TK&category=services) · [Tuvalu](https://musikvalues.github.io/market/?country=TV&category=services) · [U.S. Outlying Islands](https://musikvalues.github.io/market/?country=UM&category=services)
 
 
 ## Categories served only by regional import offers

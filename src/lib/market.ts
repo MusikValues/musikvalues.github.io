@@ -37,6 +37,10 @@ import localEquipment from '../data/market-equipment-round2.json' with {type:'js
 import localRooms from '../data/market-rooms-round2.json' with {type:'json'}
 import localArtists from '../data/market-artists-round2.json' with {type:'json'}
 import regionalApps from '../data/market-regional-apps.json' with {type:'json'}
+import africaRooms from '../data/market-rooms-africa.json' with {type:'json'}
+import americasRooms from '../data/market-rooms-americas.json' with {type:'json'}
+import eurasiaRooms from '../data/market-rooms-eurasia.json' with {type:'json'}
+import pacificRooms from '../data/market-rooms-pacific.json' with {type:'json'}
 import {countryName} from './visitor.ts'
 
 export const categories:Record<string,string>={
@@ -45,7 +49,8 @@ export const categories:Record<string,string>={
   rehearsal:'Rehearsal rooms',venues:'Venues',services:'Music services'
 }
 export const kinds:Record<string,string>={
-  new:'New gear',used:'Second-hand',rental:'Rent or book',exchange:'Trade',digital:'Digital',service:'Hire a professional',directory:'Directory'
+  new:'New gear',used:'Second-hand',rental:'Rent or book',exchange:'Trade',digital:'Digital',service:'Hire a professional',
+  programme:'Student & community access',remote:'Remote session',directory:'Directory'
 }
 export const venueAudit=new Map(venueEvidence.map(v=>[v.url,v]))
 type Listing={name:string;category:string;also?:string[];kind:string;country:string;city?:string;url:string;description:string;related?:boolean;countries?:string[];deliveryUrl?:string;imported?:boolean}
@@ -68,6 +73,7 @@ const rows:Listing[]=[...gear,...spaces,...africa,...americas,...asia,...europe,
   ...regionalGear,...localVenues,...audio,...equipment,...records,...roomExpansion,...productionExpansion,...sound,...parts,...islandStudios,
   ...extra,...venuesA,...venuesB,...venuesC,...venuesD,
   ...localSources,...localEquipment,...localRooms,...localArtists,...regionalApps,
+  ...africaRooms,...americasRooms,...eurasiaRooms,...pacificRooms,
   ...delivery.map(r=>({...r,country:'*'})),...recordings.map(r=>({...r,related:true}))]
 const hosts=new Map<string,number>()
 // Keep failed checks in the audit without sending people to empty results.

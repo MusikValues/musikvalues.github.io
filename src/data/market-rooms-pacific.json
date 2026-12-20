@@ -1,0 +1,113 @@
+[
+  {
+    "name": "MG Muzik Productions",
+    "category": "recording",
+    "also": ["live", "services"],
+    "kind": "directory",
+    "country": "MP",
+    "city": "Saipan",
+    "url": "https://mp.linkedin.com/company/mg-muzik-productions",
+    "description": "The Saipan label lists recording, mastering and PA rental. Ask which services are open to artists outside its roster."
+  },
+  {
+    "name": "Guam Territorial Band · Guam Museum",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "GU",
+    "url": "https://www.guamband.org/join-the-band.html",
+    "description": "Rehearse with the band at the Guam Museum on Tuesday and Thursday evenings. Student applicants need a year of instrumental experience."
+  },
+  {
+    "name": "Fiji Arts Club Playhouse",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "FJ",
+    "city": "Suva",
+    "url": "https://un-lesa-fiji.wixsite.com/settling-in-fiji/leisure-activities",
+    "description": "Ask about joining the choir or string ensemble at the Playhouse on Selbourne Street. Confirm the current rehearsal schedule."
+  },
+  {
+    "name": "Kbstone Production Studio",
+    "category": "rehearsal",
+    "also": [
+      "recording",
+      "live"
+    ],
+    "kind": "service",
+    "country": "PG",
+    "city": "Port Moresby",
+    "url": "https://papua-new-guinea.worldplaces.me/view-place/80155998-kbstone-production-studio.html",
+    "description": "Ask about the rehearsal room and recording studio in Tokarara, or arrange stage sound and lighting through the same team."
+  },
+  {
+    "name": "CHM Supersound Recording Studio",
+    "category": "recording",
+    "kind": "service",
+    "country": "PG",
+    "city": "Port Moresby",
+    "url": "https://www.nationwidepngpages.com/directory/5630/png/chm-supersound-recording-studio-",
+    "description": "Contact the Varahe Street studio about recording sessions and confirm availability with CHM."
+  },
+  {
+    "name": "Nemos Recording Studio & Music Productions",
+    "category": "recording",
+    "kind": "service",
+    "country": "PG",
+    "city": "Port Moresby",
+    "url": "https://www.glartent.com/PG/Port-Moresby/1413038115656445/Nemos-Recording-Studio-%26-Music-Productions",
+    "description": "See production credits and ask about recording sessions at the studio on Vai Vai Street in Rainbow."
+  },
+  {
+    "name": "Cross Side Music · Crozzide Studio",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "kind": "service",
+    "country": "KI",
+    "city": "Tarawa",
+    "url": "https://www.medioq.com/KI/Tarawa/1939302639443225/Cross-Side-Music",
+    "description": "Ask the Bikenibeu production studio about beat making, songwriting and track mixing. Confirm recording arrangements directly."
+  },
+  {
+    "name": "Harvest Sound",
+    "category": "recording",
+    "kind": "service",
+    "country": "WS",
+    "city": "Sale'imoa",
+    "url": "https://samoa.worldplaces.me/review/99263596-harvest-sound.html",
+    "description": "Contact the studio in Nono‘a, Sale‘imoa, where the Harvesters record gospel music. Confirm whether outside sessions are available."
+  },
+  {
+    "name": "Tauʻolunga Recording Studio",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "kind": "service",
+    "country": "TO",
+    "url": "https://www.tau.olunga.to/studio.html",
+    "description": "Compare hourly and album recording for solo artists and small groups. The studio also offers mastering, beats and instrumental arrangements."
+  },
+  {
+    "name": "Kafika Media",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "kind": "service",
+    "country": "WF",
+    "city": "Uvea",
+    "url": "https://kafikamedia.wf/presentation",
+    "description": "Record vocals and instruments at the Uvea studio or ask about music production, mixing and mastering."
+  },
+  {
+    "name": "Kafika Media · Session equipment",
+    "category": "recording",
+    "kind": "service",
+    "country": "WF",
+    "city": "Uvea",
+    "url": "https://kafikamedia.wf/materiel",
+    "description": "Explore the studio’s PreSonus StudioLive 32S, six headphone mixes and Roland electronic drums. Separate gear hire is unconfirmed."
+  }
+]
