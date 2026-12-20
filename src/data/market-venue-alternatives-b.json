@@ -1,0 +1,199 @@
+[
+  {
+    "name": "Theatre by QE2",
+    "category": "venues",
+    "kind": "rental",
+    "country": "AE",
+    "city": "Dubai",
+    "url": "https://www.theatrebyqe2.com/venue-hire",
+    "description": "Enquire about a concert aboard the QE2. The ship’s theatre seats 503 people."
+  },
+  {
+    "name": "HR Auditorium",
+    "category": "venues",
+    "kind": "rental",
+    "country": "BD",
+    "city": "Dhaka",
+    "url": "https://hrauditorium.com/booking",
+    "description": "Review half-day and full-day rental terms for an auditorium with sound, video and lighting equipment."
+  },
+  {
+    "name": "The British Club · QEII Hall & Theatre",
+    "category": "venues",
+    "kind": "rental",
+    "country": "BH",
+    "city": "Manama",
+    "url": "https://www.britishclubbahrain.com/qe2-hall-and-theatre",
+    "description": "Ask the club about hiring its stage for a live music night or a theatrical production."
+  },
+  {
+    "name": "BKISHHB · Ground Floor Auditorium",
+    "category": "venues",
+    "kind": "rental",
+    "country": "BN",
+    "url": "https://www.bkishhb-en.gov.bn/visits/venue-rental/space-rental-ground-floor/?lang=en",
+    "description": "Check stage dimensions and seating capacity for the auditorium at the Sultan Haji Hassanal Bolkiah Islamic Khazanah Hall."
+  },
+  {
+    "name": "Mercedes-Benz Arena",
+    "category": "venues",
+    "kind": "rental",
+    "country": "CN",
+    "city": "Shanghai",
+    "url": "https://www.mercedes-benzarena.com/en/contact.html",
+    "description": "Contact the performance booking team about staging a concert at the Pudong arena."
+  },
+  {
+    "name": "Hong Kong City Hall · Concert Hall",
+    "category": "venues",
+    "kind": "rental",
+    "country": "HK",
+    "city": "Hong Kong",
+    "url": "https://www.lcsd.gov.hk/en/hkch/facilities/hiringfacilities/concerthall.html",
+    "description": "Review the seating plan, choir stalls and stage configurations for jazz, chamber music and orchestral concerts."
+  },
+  {
+    "name": "Jakarta Concert Hall · iNews Tower",
+    "category": "venues",
+    "kind": "rental",
+    "country": "ID",
+    "city": "Jakarta",
+    "url": "https://sewalokasi.com/en/properties/jakarta-concert-hall-inews-tower-gDhRB",
+    "description": "Check hall access, booking conditions and deposit requirements on Sewa Lokasi."
+  },
+  {
+    "name": "National Centre for the Performing Arts",
+    "category": "venues",
+    "kind": "rental",
+    "country": "IN",
+    "city": "Mumbai",
+    "url": "https://www.ncpamumbai.com/contact-us/",
+    "description": "Use the Venue Bookings contact to discuss dates and technical needs for a concert at the NCPA."
+  },
+  {
+    "name": "Suntory Hall",
+    "category": "venues",
+    "kind": "rental",
+    "country": "JP",
+    "city": "Tokyo",
+    "url": "https://www.suntory.co.jp/suntoryhall/rental/",
+    "description": "Compare the Main Hall and Blue Rose for an orchestral concert or chamber recital. The rental guide is in Japanese."
+  },
+  {
+    "name": "Nodeul Island · Live House",
+    "category": "venues",
+    "kind": "rental",
+    "country": "KR",
+    "city": "Seoul",
+    "url": "https://en.nodeul.org/space-rental-guide/",
+    "description": "Compare seated and standing layouts at the Live House and check how to apply for a rental."
+  },
+  {
+    "name": "Tower Hall Theatre Foundation",
+    "category": "venues",
+    "kind": "rental",
+    "country": "LK",
+    "city": "Colombo",
+    "url": "https://www.towerhall.lk/en/bookings",
+    "description": "Choose Tower Hall Theatre or Elphinstone Theatre and request a single date or a run of performances."
+  },
+  {
+    "name": "Kuala Lumpur Performing Arts Centre",
+    "category": "venues",
+    "kind": "rental",
+    "country": "MY",
+    "city": "Kuala Lumpur",
+    "url": "https://www.klpac.org/venue-hire/",
+    "description": "Compare the fixed seating at Pentas 1 with the flexible black box at Pentas 2 and contact the theatre manager."
+  },
+  {
+    "name": "Alliance Française de Katmandou",
+    "category": "venues",
+    "kind": "rental",
+    "country": "NP",
+    "city": "Lalitpur",
+    "url": "https://www.alliancefrancaise.org.np/rent-our-premises/",
+    "description": "Check rental terms for the auditorium in Pulchowk, with room for 85 seated guests or 150 standing."
+  },
+  {
+    "name": "Auckland Live",
+    "category": "venues",
+    "kind": "rental",
+    "country": "NZ",
+    "city": "Auckland",
+    "url": "https://www.aucklandlive.co.nz/venue-hire/",
+    "description": "Explore concert venues including Auckland Town Hall and The Civic, with separate contacts for different types of hire."
+  },
+  {
+    "name": "Oman Convention & Exhibition Centre",
+    "category": "venues",
+    "kind": "rental",
+    "country": "OM",
+    "city": "Muscat",
+    "url": "https://ocec.om/plan-your-event/live-entertainment/",
+    "description": "Compare the Madinat Al Irfan Theatre and other spaces for live entertainment and enquire about event planning."
+  },
+  {
+    "name": "Circuit Makati · Performing Arts Theater",
+    "category": "venues",
+    "kind": "rental",
+    "country": "PH",
+    "city": "Makati",
+    "url": "https://www.circuitperformingartstheater.com/rent/",
+    "description": "Check the performance spaces at Circuit Makati and ask the reservations team what a theatre rental includes."
+  },
+  {
+    "name": "Arts Council of Pakistan, Karachi",
+    "category": "venues",
+    "kind": "rental",
+    "country": "PK",
+    "city": "Karachi",
+    "url": "https://acpkhi.com/ContactUs/",
+    "description": "Contact the Venue Bookings team about hosting a performance at the arts centre on M.R. Kiyani Road."
+  },
+  {
+    "name": "Qatar National Convention Centre",
+    "category": "venues",
+    "kind": "rental",
+    "country": "QA",
+    "city": "Doha",
+    "url": "https://www.qncc.qa/the-venue",
+    "description": "Compare Al Mayassa Theatre with smaller auditoriums and contact the centre about concert dates."
+  },
+  {
+    "name": "The Arena Riyadh Venue",
+    "category": "venues",
+    "kind": "rental",
+    "country": "SA",
+    "city": "Riyadh",
+    "url": "https://www.thearenaksa.com/",
+    "description": "Review the arena layout and production services, then use the booking form to discuss your event."
+  },
+  {
+    "name": "Esplanade · Concert Hall",
+    "category": "venues",
+    "kind": "rental",
+    "country": "SG",
+    "city": "Singapore",
+    "url": "https://www.esplanade.com/visit/venues-and-spaces/venues/concert-hall",
+    "description": "Explore the concert hall’s acoustics and gallery seating before contacting the Venue Partnership team."
+  },
+  {
+    "name": "Muangthai Rachadalai Theatre",
+    "category": "venues",
+    "kind": "rental",
+    "country": "TH",
+    "city": "Bangkok",
+    "url": "https://www.scenario.co.th/en/services/rental",
+    "description": "Check the auditorium and stage facilities, then contact the theatre directly about performance dates."
+  },
+  {
+    "name": "TEMPO House",
+    "category": "venues",
+    "kind": "rental",
+    "country": "VN",
+    "city": "Ho Chi Minh City",
+    "url": "https://tempohouse.com.vn/en/events/",
+    "description": "Compare the garden, villa and EM Gallery for a private event in District 3. Ask about live music or a DJ set."
+  }
+]

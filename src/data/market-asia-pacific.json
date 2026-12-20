@@ -176,7 +176,10 @@
     "country": "BH",
     "city": "East Riffa",
     "url": "https://allayali.com/productions/services/",
-    "description": "Ask about composition, studio engineering and production services."
+    "description": "Enquire about vocal recording, mixing, mastering and music production.",
+    "also": [
+      "recording"
+    ]
   },
   {
     "name": "Expression Music Academy",
@@ -226,7 +229,10 @@
     "country": "CK",
     "city": "Rarotonga",
     "url": "https://www.cocohousebros.com/equipment-hire/",
-    "description": "Hire DJ backline, PA and lighting by the day."
+    "description": "Hire DJ backline, PA and lighting by the day.",
+    "also": [
+      "live"
+    ]
   },
   {
     "name": "GuGu",
@@ -327,7 +333,10 @@
     "kind": "service",
     "country": "GU",
     "url": "https://www.newwavesguam.com/",
-    "description": "Ask about music production and artist development."
+    "description": "Ask about music production and artist development.",
+    "also": [
+      "recording"
+    ]
   },
   {
     "name": "Harmony Music",
@@ -896,7 +905,10 @@
     "country": "NC",
     "city": "Nouméa",
     "url": "https://www.noumea.nc/noumea-dynamique/loisirs/music-lab",
-    "description": "Check access to the city’s instruments, soundproof room and recording studio."
+    "description": "Check access to the city’s instruments, soundproof room and recording studio.",
+    "also": [
+      "rehearsal"
+    ]
   },
   {
     "name": "Rawson Hall",
@@ -936,7 +948,10 @@
     "kind": "rental",
     "country": "NU",
     "url": "https://www.scenichotelgroup.co.nz/niue/matavai-conference-centre/event-services/",
-    "description": "Enquire about the venue’s sound system and microphones for an event."
+    "description": "Enquire about the venue’s sound system and microphones for an event.",
+    "also": [
+      "live"
+    ]
   },
   {
     "name": "Mix Foundation",

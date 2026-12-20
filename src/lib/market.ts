@@ -16,6 +16,22 @@ import regional from '../data/market-regional-rooms.json' with {type:'json'}
 import components from '../data/market-components.json' with {type:'json'}
 import studios from '../data/market-studios.json' with {type:'json'}
 import regionalGear from '../data/market-regional-gear.json' with {type:'json'}
+import localVenues from '../data/market-local-venues.json' with {type:'json'}
+import venueEvidence from '../data/venue-audit.json' with {type:'json'}
+import audio from '../data/market-audio-distributors.json' with {type:'json'}
+import equipment from '../data/market-hardware-expansion.json' with {type:'json'}
+import records from '../data/market-records-expansion.json' with {type:'json'}
+import roomExpansion from '../data/market-room-expansion.json' with {type:'json'}
+import productionExpansion from '../data/market-production-expansion.json' with {type:'json'}
+import sound from '../data/market-sound-expansion.json' with {type:'json'}
+import delivery from '../data/market-delivery.json' with {type:'json'}
+import parts from '../data/market-more-parts.json' with {type:'json'}
+import islandStudios from '../data/market-island-studios.json' with {type:'json'}
+import extra from '../data/market-additional-sources.json' with {type:'json'}
+import venuesA from '../data/market-venue-alternatives-a.json' with {type:'json'}
+import venuesB from '../data/market-venue-alternatives-b.json' with {type:'json'}
+import venuesC from '../data/market-venue-alternatives-c.json' with {type:'json'}
+import venuesD from '../data/market-venue-alternatives-d.json' with {type:'json'}
 import {countryName} from './visitor.ts'
 
 export const categories:Record<string,string>={
@@ -24,27 +40,32 @@ export const categories:Record<string,string>={
   rehearsal:'Rehearsal rooms',venues:'Venues',services:'Music services'
 }
 export const kinds:Record<string,string>={
-  new:'New gear',used:'Second-hand',rental:'Rent or book',exchange:'Trade',digital:'Digital',service:'Hire a professional',directory:'Store directory'
+  new:'New gear',used:'Second-hand',rental:'Rent or book',exchange:'Trade',digital:'Digital',service:'Hire a professional',directory:'Directory'
 }
-type Listing={name:string;category:string;also?:string[];kind:string;country:string;city?:string;url:string;description:string;related?:boolean}
+export const venueAudit=new Map(venueEvidence.map(v=>[v.url,v]))
+type Listing={name:string;category:string;also?:string[];kind:string;country:string;city?:string;url:string;description:string;related?:boolean;countries?:string[];deliveryUrl?:string}
 function listing(row:Listing){
   const place=row.country==='*'?'International':[row.city,countryName(row.country)].filter(Boolean).join(', ')
   const location=row.related?'Related to '+place+' · External source':place
   const id='market-'+encodeURIComponent(row.url)
   const tags=[row.category,...row.also??[]]
-  const source=row.url.includes('#:~:text=')||row.url.includes('numark.com/distributors#')?'Distributor directory':
-    row.url.includes('www.cvent.com/')?'Venue directory':undefined
-  return {...row,location,id,tags,source,categoryName:tags.map(k=>categories[k]).join(' · '),kindName:kinds[row.kind]}
+  const audit=venueAudit.get(row.url)
+  const source=audit?.status==='index'?'Venue directory · Listings unconfirmed':
+    audit?.status==='guide'?'Planning guide':audit?'Venue directory · Listings found':
+    row.url.includes('#:~:text=')||row.url.includes('numark.com/distributors#')?'Distributor directory':undefined
+  return {...row,location,id,tags,source,audit,categoryName:tags.map(k=>categories[k]).join(' · '),kindName:kinds[row.kind]}
 }
 // Interleave providers so a multi-country catalog never takes over the first page.
 const rows:Listing[]=[...gear,...spaces,...africa,...americas,...asia,...europe,...production,...directories,...software,
   ...islands,...venues,...rooms,...djay,...regional,...components,...studios,
-  ...regionalGear,...recordings.map(r=>({...r,related:true}))]
+  ...regionalGear,...localVenues,...audio,...equipment,...records,...roomExpansion,...productionExpansion,...sound,...parts,...islandStudios,
+  ...extra,...venuesA,...venuesB,...venuesC,...venuesD,
+  ...delivery.map(r=>({...r,country:'*'})),...recordings.map(r=>({...r,related:true}))]
 const hosts=new Map<string,number>()
 export const market=rows.map(listing).sort((a,b)=>a.name.localeCompare(b.name,'en')).map(row=>{
   const host=new URL(row.url).hostname.replace(/^www\./,'').replace(/^muziker\..+$/,'muziker')
   const rank=hosts.get(host)??0
   hosts.set(host,rank+1)
   return {...row,rank}
-}).sort((a,b)=>a.rank-b.rank)
+}).sort((a,b)=>Number(a.audit?.status==='index')-Number(b.audit?.status==='index')||a.rank-b.rank)
 export const marketByCountry=Object.groupBy(market,m=>m.country)

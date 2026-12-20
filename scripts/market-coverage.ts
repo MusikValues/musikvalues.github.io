@@ -1,26 +1,33 @@
 import {writeFileSync} from 'node:fs'
 import {countries} from '../src/lib/countries.ts'
-import {market,marketByCountry,categories} from '../src/lib/market.ts'
+import {market,marketByCountry,categories,venueAudit} from '../src/lib/market.ts'
 
 const keys=Object.keys(categories)
+const sellers=market.filter(m=>m.countries)
 const areas=countries.map(({name,code})=>{
-  const rows=(marketByCountry[code]??[]).filter(r=>!r.related)
+  const rows=(marketByCountry[code]??[]).filter(r=>!r.related&&r.audit?.status!=='index')
   const counts=keys.map(k=>rows.filter(r=>r.tags.includes(k)).length)
-  return {code,name,total:rows.length,counts,covered:counts.filter(Boolean).length}
+  const delivery=keys.filter((k,i)=>!counts[i]&&sellers.some(r=>r.countries?.includes(code)&&r.tags.includes(k)))
+  return {code,name,total:rows.length,counts,covered:counts.filter(Boolean).length,delivery}
 })
 const all=areas.length*keys.length
 const covered=areas.reduce((n,a)=>n+a.covered,0)
 const worldwide=marketByCountry['*']?.length??0
 const related=market.filter(m=>m.related).length
+const shipping=areas.reduce((n,a)=>n+a.delivery.length,0)
+const audit=[...venueAudit.values()]
+const countStatus=(status:string)=>audit.filter(v=>v.status===status).length
 const summary=[
   '# Market coverage','',
-  `[Open Market](https://musikvalues.github.io/market/?country=world) · ${market.length-worldwide-related} country-specific links, ${related} related recordings and ${worldwide} international links.`,'',
+  `[Open Market](https://musikvalues.github.io/market/?country=world) · ${areas.reduce((n,a)=>n+a.total,0)} country-specific links, ${related} related recordings and ${worldwide} international links.`,'',
   `${areas.filter(a=>a.total).length} of ${areas.length} countries and territories have a dedicated source. ${areas.filter(a=>a.covered===keys.length).length} cover all ${keys.length} categories.`,
   `${covered} of ${all} country and category pairs have at least one source. ${all-covered} still need research.`,'',
+  `Of those gaps, ${shipping} have an international seller that lists the destination. ${all-covered-shipping} have neither a dedicated source nor a documented delivery option.`,'',
+  `${countStatus('index')} unchecked directory links are hidden by default and excluded from every coverage count. [Review venue evidence](VENUES.md).`,'',
   '## What counts','',
   'Each entry links to a shop, product, service, venue, or directory with a connection to the country. Some records are sold abroad. Some distributors serve more than one country. A shared directory may open at a country heading or a dealer name. If your browser does not jump to the entry, use Find on the page.',
   'A link counts once per applicable category and once in the country total. Zero means no dedicated source in the catalog. Related recordings from external sources, international resources and map searches are excluded.',
-  'These counts describe links, not stock, shipping or booking availability. Some [Cvent directories](https://www.cvent.com/venues/sitemap) are indexed from the published country list only. Check availability and permission for music with the venue.',
+  'Check prices, delivery and booking availability with the provider. A country name in a shipping policy does not guarantee delivery of a particular item.',
   '', '## Countries and territories by category','',
   '| Category | With sources | Missing |','|---|---:|---:|',
   ...keys.map((k,i)=>{
@@ -31,7 +38,24 @@ const summary=[
   '| Country or territory | Links | Categories | '+keys.map(k=>categories[k]).join(' | ')+' |',
   '|---|'+'---:|'.repeat(keys.length+2),
   ...areas.map(a=>`| [${a.name}](https://musikvalues.github.io/market/?country=${a.code}&local=1) | ${a.total} | ${a.covered}/${keys.length} | ${a.counts.join(' | ')} |`),
+  '', '## International delivery options for missing categories','',
+  'Select a destination to see the products alongside local results. Each international seller has a link to its shipping policy. The local-only filter excludes these offers.','',
+  ...areas.filter(a=>a.delivery.length).map(a=>`- ${a.name} · `+a.delivery.map(k=>`[${categories[k]}](https://musikvalues.github.io/market/?country=${a.code}&category=${k})`).join(', ')),
   '', 'Run `pnpm coverage:market` after updating the Market catalog.',''
 ]
 writeFileSync('MARKET.md',summary.join('\n'))
-console.log(summary.slice(2,6).join('\n'))
+writeFileSync('VENUES.md',[
+  '# Market venue directory checks','',
+  `Of ${audit.length} directory links, ${countStatus('listings')} displayed named spaces, ${countStatus('guide')} opened a planning guide and ${countStatus('index')} were confirmed only in the [Cvent country index](https://www.cvent.com/venues/sitemap).`,'',
+  'A listing confirms the directory showed a venue at review time. Contact the operator about bookings, sound limits and permission for live music. Standalone venue websites are outside this directory audit.','',
+  '[Browse venues](https://musikvalues.github.io/market/?country=world&category=venues) · [Include unchecked directories](https://musikvalues.github.io/market/?country=world&category=venues&unchecked=1) · [Market coverage](MARKET.md)','',
+  '| Country or territory | Directory | Evidence |','|---|---|---|',
+  ...areas.flatMap(a=>audit.filter(v=>v.country===a.code).map(v=>{
+    const example=v.example?.startsWith('https://')?`[Example room](${v.example})`:v.example?.replaceAll('|','\\|')
+    const evidence=v.status==='index'?'Country index only · Listings unconfirmed':v.status==='guide'?'Planning guide':example
+    const label=v.url.includes('tagvenue.com')?v.heading:'Cvent'
+    return `| ${a.name} | [${label}](${v.url}) | ${evidence} |`
+  })),
+  '', 'Generated from the saved directory checks in `src/data/venue-audit.json` by `pnpm coverage:market`.',''
+].join('\n'))
+console.log(summary.slice(2,10).join('\n'))

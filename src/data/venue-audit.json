@@ -1,0 +1,1149 @@
+[
+  {
+    "country": "AU",
+    "url": "https://www.tagvenue.com/au/city/melbourne",
+    "heading": "Melbourne Venue Hire",
+    "status": "listings",
+    "example": "https://www.tagvenue.com/au/rooms/melbourne/8208/la-di-da/cocktail-bar"
+  },
+  {
+    "country": "AU",
+    "url": "https://www.tagvenue.com/au/city/sydney",
+    "heading": "Sydney Venue Hire",
+    "status": "listings",
+    "example": "https://www.tagvenue.com/au/rooms/chippendale/11017/san-telmo-studio/creative-studio-space"
+  },
+  {
+    "country": "CA",
+    "url": "https://www.tagvenue.com/ca/city/toronto",
+    "heading": "Toronto Event Venues",
+    "status": "listings",
+    "example": "https://www.tagvenue.com/ca/rooms/toronto/27158/tacotaco/tropical-themed-space"
+  },
+  {
+    "country": "GB",
+    "url": "https://www.tagvenue.com/city/edinburgh",
+    "heading": "Edinburgh Venue Hire",
+    "status": "listings",
+    "example": "https://www.tagvenue.com/rooms/edinburgh/59921/slow-progress-records-and-coffee/versatile-space"
+  },
+  {
+    "country": "GB",
+    "url": "https://www.tagvenue.com/city/london",
+    "heading": "London Venue Hire",
+    "status": "listings",
+    "example": "https://www.tagvenue.com/rooms/london/3436/the-green-man/the-wildwood-room"
+  },
+  {
+    "country": "GB",
+    "url": "https://www.tagvenue.com/city/manchester",
+    "heading": "Manchester Venue Hire",
+    "status": "listings",
+    "example": "https://www.tagvenue.com/rooms/manchester/37270/voco-manchester-city-centre/the-salvation-bar"
+  },
+  {
+    "country": "IE",
+    "url": "https://www.tagvenue.com/ie/city/dublin",
+    "heading": "Dublin Venue Hire",
+    "status": "listings",
+    "example": "https://www.tagvenue.com/ie/rooms/dublin/48657/tcube/techmeetupspace"
+  },
+  {
+    "country": "US",
+    "url": "https://www.tagvenue.com/us/city/chicago",
+    "heading": "Chicago Event Venues",
+    "status": "listings",
+    "example": "https://www.tagvenue.com/us/rooms/chicago/49920/the-dandy-crown/first-floor"
+  },
+  {
+    "country": "US",
+    "url": "https://www.tagvenue.com/us/city/new-york-city",
+    "heading": "New York City Event Venues",
+    "status": "listings",
+    "example": "https://www.tagvenue.com/us/rooms/new-york/77196/event-loft-1505/studio-1505"
+  },
+  {
+    "country": "AD",
+    "url": "https://www.cvent.com/venues/results/Andorra",
+    "status": "index"
+  },
+  {
+    "country": "AE",
+    "url": "https://www.cvent.com/venues/results/United-Arab-Emirates",
+    "status": "index"
+  },
+  {
+    "country": "AG",
+    "url": "https://www.cvent.com/venues/results/Antigua-and-Barbuda",
+    "status": "index"
+  },
+  {
+    "country": "AI",
+    "url": "https://www.cvent.com/venues/results/Anguilla",
+    "status": "index"
+  },
+  {
+    "country": "AL",
+    "url": "https://www.cvent.com/venues/results/Albania",
+    "status": "listings",
+    "heading": "Top Event Venues in Albania",
+    "example": "Diplomat Fashion Hotel"
+  },
+  {
+    "country": "AM",
+    "url": "https://www.cvent.com/venues/results/Armenia",
+    "status": "index"
+  },
+  {
+    "country": "AO",
+    "url": "https://www.cvent.com/venues/results/Angola",
+    "status": "index"
+  },
+  {
+    "country": "AR",
+    "url": "https://www.cvent.com/venues/results/Argentina",
+    "status": "listings",
+    "heading": "Top Event Venues in Argentina",
+    "example": "Four Seasons Hotel Buenos Aires"
+  },
+  {
+    "country": "AT",
+    "url": "https://www.cvent.com/venues/results/Austria",
+    "status": "listings",
+    "heading": "Top Event Venues in Austria",
+    "example": "InterContinental Vienna"
+  },
+  {
+    "country": "AU",
+    "url": "https://www.cvent.com/venues/results/Australia",
+    "status": "index"
+  },
+  {
+    "country": "AW",
+    "url": "https://www.cvent.com/venues/results/Aruba",
+    "status": "index"
+  },
+  {
+    "country": "AZ",
+    "url": "https://www.cvent.com/venues/results/Azerbaijan",
+    "status": "index"
+  },
+  {
+    "country": "BA",
+    "url": "https://www.cvent.com/venues/results/Bosnia-and-Herzegovina",
+    "status": "listings",
+    "heading": "Top Event Venues in Bosnia and Herzegovina",
+    "example": "Movenpick Hotel Sarajevo"
+  },
+  {
+    "country": "BB",
+    "url": "https://www.cvent.com/venues/results/Barbados",
+    "status": "index"
+  },
+  {
+    "country": "BD",
+    "url": "https://www.cvent.com/venues/results/Bangladesh",
+    "status": "index"
+  },
+  {
+    "country": "BE",
+    "url": "https://www.cvent.com/venues/results/Belgium",
+    "status": "listings",
+    "heading": "Top Event Venues in Belgium",
+    "example": "Ghent Marriott Hotel"
+  },
+  {
+    "country": "BF",
+    "url": "https://www.cvent.com/venues/results/Burkina-Faso",
+    "status": "index"
+  },
+  {
+    "country": "BG",
+    "url": "https://www.cvent.com/venues/results/Bulgaria",
+    "status": "listings",
+    "heading": "Top Event Venues in Bulgaria",
+    "example": "Sofia Event Center"
+  },
+  {
+    "country": "BH",
+    "url": "https://www.cvent.com/venues/results/Bahrain",
+    "status": "index"
+  },
+  {
+    "country": "BI",
+    "url": "https://www.cvent.com/venues/results/Burundi",
+    "status": "index"
+  },
+  {
+    "country": "BJ",
+    "url": "https://www.cvent.com/venues/results/Benin",
+    "status": "index"
+  },
+  {
+    "country": "BM",
+    "url": "https://www.cvent.com/venues/results/Bermuda",
+    "status": "index"
+  },
+  {
+    "country": "BN",
+    "url": "https://www.cvent.com/venues/results/Brunei-Darussalam",
+    "status": "index"
+  },
+  {
+    "country": "BO",
+    "url": "https://www.cvent.com/venues/results/Bolivia",
+    "status": "index"
+  },
+  {
+    "country": "BQ",
+    "url": "https://www.cvent.com/venues/results/Bonaire--Saint-Eustatius-and-Saba",
+    "status": "index"
+  },
+  {
+    "country": "BR",
+    "url": "https://www.cvent.com/venues/results/Brazil",
+    "status": "listings",
+    "heading": "Top Event Venues in Brazil",
+    "example": "Grand Hyatt Rio de Janeiro"
+  },
+  {
+    "country": "BS",
+    "url": "https://www.cvent.com/venues/results/Bahamas",
+    "status": "index"
+  },
+  {
+    "country": "BT",
+    "url": "https://www.cvent.com/venues/results/Bhutan",
+    "status": "index"
+  },
+  {
+    "country": "BW",
+    "url": "https://www.cvent.com/venues/results/Botswana",
+    "status": "index"
+  },
+  {
+    "country": "BY",
+    "url": "https://www.cvent.com/venues/results/Belarus",
+    "status": "index"
+  },
+  {
+    "country": "BZ",
+    "url": "https://www.cvent.com/venues/results/Belize",
+    "status": "index"
+  },
+  {
+    "country": "CA",
+    "url": "https://www.cvent.com/venues/results/Canada",
+    "status": "listings",
+    "heading": "Top Event Venues in Canada",
+    "example": "Pinnacle Hotel Harbourfront"
+  },
+  {
+    "country": "CD",
+    "url": "https://www.cvent.com/venues/results/Congo-(Democratic-Republic)",
+    "status": "index"
+  },
+  {
+    "country": "CG",
+    "url": "https://www.cvent.com/venues/results/Congo-(Republic)",
+    "status": "index"
+  },
+  {
+    "country": "CH",
+    "url": "https://www.cvent.com/venues/results/Switzerland",
+    "status": "listings",
+    "heading": "Top Event Venues in Switzerland",
+    "example": "Fairmont Le Montreux Palace (Renovated Property)"
+  },
+  {
+    "country": "CI",
+    "url": "https://www.cvent.com/venues/results/Cote-d'Ivoire",
+    "status": "index"
+  },
+  {
+    "country": "CL",
+    "url": "https://www.cvent.com/venues/results/Chile",
+    "status": "listings",
+    "heading": "Top Event Venues in Chile",
+    "example": "Renaissance Santiago Hotel"
+  },
+  {
+    "country": "CM",
+    "url": "https://www.cvent.com/venues/results/Cameroon",
+    "status": "index"
+  },
+  {
+    "country": "CN",
+    "url": "https://www.cvent.com/venues/results/China",
+    "status": "index"
+  },
+  {
+    "country": "CO",
+    "url": "https://www.cvent.com/venues/results/Colombia",
+    "status": "listings",
+    "heading": "Top Event Venues in Colombia",
+    "example": "Grand Hyatt Bogota"
+  },
+  {
+    "country": "CR",
+    "url": "https://www.cvent.com/venues/results/Costa-Rica",
+    "status": "listings",
+    "heading": "Top Event Venues in Costa Rica",
+    "example": "JW Marriott Costa Elena Resort & Spa, All-Inclusive"
+  },
+  {
+    "country": "CU",
+    "url": "https://www.cvent.com/venues/results/Cuba",
+    "status": "index"
+  },
+  {
+    "country": "CW",
+    "url": "https://www.cvent.com/venues/results/Cura%C3%A7ao",
+    "status": "index"
+  },
+  {
+    "country": "CY",
+    "url": "https://www.cvent.com/venues/results/Cyprus",
+    "status": "listings",
+    "heading": "Top Event Venues in Cyprus",
+    "example": "City of Dreams – Mediterranean"
+  },
+  {
+    "country": "CZ",
+    "url": "https://www.cvent.com/venues/results/Czechia",
+    "status": "listings",
+    "heading": "Top Event Venues in Czechia",
+    "example": "Grandior Hotel Prague"
+  },
+  {
+    "country": "DE",
+    "url": "https://www.cvent.com/venues/results/Germany",
+    "status": "listings",
+    "heading": "Top Event Venues in Germany",
+    "example": "DoubleTree by Hilton Berlin Ku'damm"
+  },
+  {
+    "country": "DJ",
+    "url": "https://www.cvent.com/venues/results/Djibouti",
+    "status": "index"
+  },
+  {
+    "country": "DK",
+    "url": "https://www.cvent.com/venues/results/Denmark",
+    "status": "listings",
+    "heading": "Top Event Venues in Denmark",
+    "example": "Bella Center Copenhagen"
+  },
+  {
+    "country": "DM",
+    "url": "https://www.cvent.com/venues/results/Dominica",
+    "status": "index"
+  },
+  {
+    "country": "DO",
+    "url": "https://www.cvent.com/venues/results/Dominican-Republic",
+    "status": "index"
+  },
+  {
+    "country": "DZ",
+    "url": "https://www.cvent.com/venues/results/Algeria",
+    "status": "index"
+  },
+  {
+    "country": "EC",
+    "url": "https://www.cvent.com/venues/results/Ecuador",
+    "status": "index"
+  },
+  {
+    "country": "EE",
+    "url": "https://www.cvent.com/venues/results/Estonia",
+    "status": "listings",
+    "heading": "Top Event Venues in Estonia",
+    "example": "Radisson Blu Hotel Olumpia, Tallinn"
+  },
+  {
+    "country": "EG",
+    "url": "https://www.cvent.com/venues/results/Egypt",
+    "status": "listings",
+    "heading": "Top Event Venues in Egypt",
+    "example": "Waldorf Astoria Cairo Heliopolis"
+  },
+  {
+    "country": "ES",
+    "url": "https://www.cvent.com/venues/results/Spain",
+    "status": "listings",
+    "heading": "Top Event Venues in Spain",
+    "example": "Hyatt Regency Barcelona Tower"
+  },
+  {
+    "country": "ET",
+    "url": "https://www.cvent.com/venues/results/Ethiopia",
+    "status": "index"
+  },
+  {
+    "country": "FI",
+    "url": "https://www.cvent.com/venues/results/Finland",
+    "status": "listings",
+    "heading": "Top Event Venues in Finland",
+    "example": "Clarion® Hotel Helsinki Airport"
+  },
+  {
+    "country": "FJ",
+    "url": "https://www.cvent.com/venues/results/Fiji",
+    "status": "index"
+  },
+  {
+    "country": "FK",
+    "url": "https://www.cvent.com/venues/results/Falkland-Islands-(Malvinas)",
+    "status": "index"
+  },
+  {
+    "country": "FO",
+    "url": "https://www.cvent.com/venues/results/Faroe-Islands",
+    "status": "index"
+  },
+  {
+    "country": "FR",
+    "url": "https://www.cvent.com/venues/results/France",
+    "status": "listings",
+    "heading": "Top Event Venues in France",
+    "example": "Le Meridien Paris Arc de Triomphe"
+  },
+  {
+    "country": "GA",
+    "url": "https://www.cvent.com/venues/results/Gabon",
+    "status": "index"
+  },
+  {
+    "country": "GB",
+    "url": "https://www.cvent.com/venues/results/United-Kingdom",
+    "status": "listings",
+    "heading": "Top Event Venues in United Kingdom",
+    "example": "Hotel Café Royal"
+  },
+  {
+    "country": "GD",
+    "url": "https://www.cvent.com/venues/results/Grenada",
+    "status": "index"
+  },
+  {
+    "country": "GE",
+    "url": "https://www.cvent.com/venues/results/Georgia",
+    "status": "index"
+  },
+  {
+    "country": "GF",
+    "url": "https://www.cvent.com/venues/results/French-Guiana",
+    "status": "index"
+  },
+  {
+    "country": "GG",
+    "url": "https://www.cvent.com/venues/results/Guernsey",
+    "status": "index"
+  },
+  {
+    "country": "GH",
+    "url": "https://www.cvent.com/venues/results/Ghana",
+    "status": "listings",
+    "heading": "Top Event Venues in Ghana",
+    "example": "Labadi Beach Hotel"
+  },
+  {
+    "country": "GL",
+    "url": "https://www.cvent.com/venues/results/Greenland",
+    "status": "index"
+  },
+  {
+    "country": "GM",
+    "url": "https://www.cvent.com/venues/results/Gambia",
+    "status": "index"
+  },
+  {
+    "country": "GP",
+    "url": "https://www.cvent.com/venues/results/Guadeloupe",
+    "status": "index"
+  },
+  {
+    "country": "GR",
+    "url": "https://www.cvent.com/venues/results/Greece",
+    "status": "listings",
+    "heading": "Top Event Venues in Greece",
+    "example": "InterContinental Athenaeum Athens"
+  },
+  {
+    "country": "GT",
+    "url": "https://www.cvent.com/venues/results/Guatemala",
+    "status": "index"
+  },
+  {
+    "country": "GW",
+    "url": "https://www.cvent.com/venues/results/Guinea~Bissau",
+    "status": "index"
+  },
+  {
+    "country": "GY",
+    "url": "https://www.cvent.com/venues/results/Guyana",
+    "status": "index"
+  },
+  {
+    "country": "HK",
+    "url": "https://www.cvent.com/venues/results/Hong-Kong-(SAR-China)",
+    "status": "index"
+  },
+  {
+    "country": "HN",
+    "url": "https://www.cvent.com/venues/results/Honduras",
+    "status": "index"
+  },
+  {
+    "country": "HR",
+    "url": "https://www.cvent.com/venues/results/Croatia",
+    "status": "listings",
+    "heading": "Top Event Venues in Croatia",
+    "example": "Radisson Blu Resort and Spa, Split"
+  },
+  {
+    "country": "HT",
+    "url": "https://www.cvent.com/venues/results/Haiti",
+    "status": "index"
+  },
+  {
+    "country": "HU",
+    "url": "https://www.cvent.com/venues/results/Hungary",
+    "status": "listings",
+    "heading": "Top Event Venues in Hungary",
+    "example": "Corinthia Budapest"
+  },
+  {
+    "country": "ID",
+    "url": "https://www.cvent.com/venues/results/Indonesia",
+    "status": "index"
+  },
+  {
+    "country": "IE",
+    "url": "https://www.cvent.com/venues/results/Ireland",
+    "status": "listings",
+    "heading": "Top Event Venues in Ireland",
+    "example": "Killashee Hotel"
+  },
+  {
+    "country": "IL",
+    "url": "https://www.cvent.com/venues/results/Israel",
+    "status": "index"
+  },
+  {
+    "country": "IM",
+    "url": "https://www.cvent.com/venues/results/Isle-of-Man",
+    "status": "index"
+  },
+  {
+    "country": "IN",
+    "url": "https://www.cvent.com/venues/results/India",
+    "status": "index"
+  },
+  {
+    "country": "IS",
+    "url": "https://www.cvent.com/venues/results/Iceland",
+    "status": "listings",
+    "heading": "Top Event Venues in Iceland",
+    "example": "Canopy by Hilton Reykjavik City Centre"
+  },
+  {
+    "country": "IT",
+    "url": "https://www.cvent.com/venues/results/Italy",
+    "status": "listings",
+    "heading": "Top Event Venues in Italy",
+    "example": "Rome Marriott Park Hotel"
+  },
+  {
+    "country": "JE",
+    "url": "https://www.cvent.com/venues/results/Jersey",
+    "status": "index"
+  },
+  {
+    "country": "JM",
+    "url": "https://www.cvent.com/venues/results/Jamaica",
+    "status": "index"
+  },
+  {
+    "country": "JO",
+    "url": "https://www.cvent.com/venues/results/Jordan",
+    "status": "index"
+  },
+  {
+    "country": "JP",
+    "url": "https://www.cvent.com/venues/results/Japan",
+    "status": "index"
+  },
+  {
+    "country": "KE",
+    "url": "https://www.cvent.com/venues/results/Kenya",
+    "status": "listings",
+    "heading": "Top Event Venues in Kenya",
+    "example": "JW Marriott Hotel Nairobi"
+  },
+  {
+    "country": "KG",
+    "url": "https://www.cvent.com/venues/results/Kyrgyzstan",
+    "status": "index"
+  },
+  {
+    "country": "KH",
+    "url": "https://www.cvent.com/venues/results/Cambodia",
+    "status": "index"
+  },
+  {
+    "country": "KM",
+    "url": "https://www.cvent.com/venues/results/Comoros",
+    "status": "index"
+  },
+  {
+    "country": "KN",
+    "url": "https://www.cvent.com/venues/results/Saint-Kitts-And-Nevis",
+    "status": "index"
+  },
+  {
+    "country": "KR",
+    "url": "https://www.cvent.com/venues/results/Republic-of-Korea",
+    "status": "index"
+  },
+  {
+    "country": "KW",
+    "url": "https://www.cvent.com/venues/results/Kuwait",
+    "status": "index"
+  },
+  {
+    "country": "KY",
+    "url": "https://www.cvent.com/venues/results/Cayman-Islands",
+    "status": "index"
+  },
+  {
+    "country": "KZ",
+    "url": "https://www.cvent.com/venues/results/Kazakhstan",
+    "status": "index"
+  },
+  {
+    "country": "LA",
+    "url": "https://www.cvent.com/venues/results/Laos",
+    "status": "index"
+  },
+  {
+    "country": "LB",
+    "url": "https://www.cvent.com/venues/results/Lebanon",
+    "status": "index"
+  },
+  {
+    "country": "LC",
+    "url": "https://www.cvent.com/venues/results/Saint-Lucia",
+    "status": "index"
+  },
+  {
+    "country": "LI",
+    "url": "https://www.cvent.com/venues/results/Liechtenstein",
+    "status": "index"
+  },
+  {
+    "country": "LK",
+    "url": "https://www.cvent.com/venues/results/Sri-Lanka",
+    "status": "index"
+  },
+  {
+    "country": "LR",
+    "url": "https://www.cvent.com/venues/results/Liberia",
+    "status": "index"
+  },
+  {
+    "country": "LS",
+    "url": "https://www.cvent.com/venues/results/Lesotho",
+    "status": "index"
+  },
+  {
+    "country": "LT",
+    "url": "https://www.cvent.com/venues/results/Lithuania",
+    "status": "listings",
+    "heading": "Top Event Venues in Lithuania",
+    "example": "Park Inn by Radisson Vilnius Airport Hotel & Conference Centre"
+  },
+  {
+    "country": "LU",
+    "url": "https://www.cvent.com/venues/results/Luxembourg",
+    "status": "listings",
+    "heading": "Top Event Venues in Luxembourg",
+    "example": "DoubleTree by Hilton Luxembourg"
+  },
+  {
+    "country": "LV",
+    "url": "https://www.cvent.com/venues/results/Latvia",
+    "status": "listings",
+    "heading": "Top Event Venues in Latvia",
+    "example": "Pullman Riga Old Town (Renovated 2025)"
+  },
+  {
+    "country": "MA",
+    "url": "https://www.cvent.com/venues/results/Morocco",
+    "status": "listings",
+    "heading": "Top Event Venues in Morocco",
+    "example": "The View Agadir"
+  },
+  {
+    "country": "MC",
+    "url": "https://www.cvent.com/venues/results/Monaco",
+    "status": "index"
+  },
+  {
+    "country": "MD",
+    "url": "https://www.cvent.com/venues/results/Moldova",
+    "status": "listings",
+    "heading": "Top Event Venues in Moldova",
+    "example": "Radisson Blu Leogrand Hotel, Chisinau"
+  },
+  {
+    "country": "ME",
+    "url": "https://www.cvent.com/venues/results/Montenegro",
+    "status": "listings",
+    "heading": "Top Event Venues in Montenegro",
+    "example": "One&Only Portonovi"
+  },
+  {
+    "country": "MF",
+    "url": "https://www.cvent.com/venues/results/Saint-Martin",
+    "status": "index"
+  },
+  {
+    "country": "MG",
+    "url": "https://www.cvent.com/venues/results/Madagascar",
+    "status": "index"
+  },
+  {
+    "country": "MK",
+    "url": "https://www.cvent.com/venues/results/North-Macedonia",
+    "status": "listings",
+    "heading": "Top Event Venues in North Macedonia",
+    "example": "InterContinental Athenaeum Athens"
+  },
+  {
+    "country": "ML",
+    "url": "https://www.cvent.com/venues/results/Mali",
+    "status": "index"
+  },
+  {
+    "country": "MM",
+    "url": "https://www.cvent.com/venues/results/Myanmar",
+    "status": "index"
+  },
+  {
+    "country": "MN",
+    "url": "https://www.cvent.com/venues/results/Mongolia",
+    "status": "index"
+  },
+  {
+    "country": "MO",
+    "url": "https://www.cvent.com/venues/results/Macao-(SAR-China)",
+    "status": "index"
+  },
+  {
+    "country": "MQ",
+    "url": "https://www.cvent.com/venues/results/Martinique",
+    "status": "index"
+  },
+  {
+    "country": "MT",
+    "url": "https://www.cvent.com/venues/results/Malta",
+    "status": "listings",
+    "heading": "Top Event Venues in Malta",
+    "example": "InterContinental Malta (part of IHG Complex)"
+  },
+  {
+    "country": "MU",
+    "url": "https://www.cvent.com/venues/results/Mauritius",
+    "status": "index"
+  },
+  {
+    "country": "MV",
+    "url": "https://www.cvent.com/venues/results/Maldives",
+    "status": "index"
+  },
+  {
+    "country": "MW",
+    "url": "https://www.cvent.com/venues/results/Malawi",
+    "status": "index"
+  },
+  {
+    "country": "MX",
+    "url": "https://www.cvent.com/venues/results/Mexico",
+    "status": "listings",
+    "heading": "Top Event Venues in Mexico",
+    "example": "Banyan Tree Mayakoba"
+  },
+  {
+    "country": "MY",
+    "url": "https://www.cvent.com/venues/results/Malaysia",
+    "status": "index"
+  },
+  {
+    "country": "MZ",
+    "url": "https://www.cvent.com/venues/results/Mozambique",
+    "status": "index"
+  },
+  {
+    "country": "NA",
+    "url": "https://www.cvent.com/venues/results/Namibia",
+    "status": "index"
+  },
+  {
+    "country": "NC",
+    "url": "https://www.cvent.com/venues/results/New-Caledonia",
+    "status": "index"
+  },
+  {
+    "country": "NG",
+    "url": "https://www.cvent.com/venues/results/Nigeria",
+    "status": "listings",
+    "heading": "Top Event Venues in Nigeria",
+    "example": "Lagos Marriott Hotel Ikeja"
+  },
+  {
+    "country": "NI",
+    "url": "https://www.cvent.com/venues/results/Nicaragua",
+    "status": "index"
+  },
+  {
+    "country": "NL",
+    "url": "https://www.cvent.com/venues/results/Netherlands",
+    "status": "listings",
+    "heading": "Top Event Venues in Netherlands",
+    "example": "Van der Valk Hotel Schiphol"
+  },
+  {
+    "country": "NO",
+    "url": "https://www.cvent.com/venues/results/Norway",
+    "status": "listings",
+    "heading": "Top Event Venues in Norway",
+    "example": "Oslo Spektrum"
+  },
+  {
+    "country": "NP",
+    "url": "https://www.cvent.com/venues/results/Nepal",
+    "status": "index"
+  },
+  {
+    "country": "NZ",
+    "url": "https://www.cvent.com/venues/results/New-Zealand",
+    "status": "index"
+  },
+  {
+    "country": "OM",
+    "url": "https://www.cvent.com/venues/results/Oman",
+    "status": "index"
+  },
+  {
+    "country": "PA",
+    "url": "https://www.cvent.com/venues/results/Panama",
+    "status": "listings",
+    "heading": "Top Event Venues in Panama",
+    "example": "Hyatt Regency Panama City"
+  },
+  {
+    "country": "PE",
+    "url": "https://www.cvent.com/venues/results/Peru",
+    "status": "listings",
+    "heading": "Top Event Venues in Peru",
+    "example": "Swissotel Lima"
+  },
+  {
+    "country": "PF",
+    "url": "https://www.cvent.com/venues/results/French-Polynesia",
+    "status": "index"
+  },
+  {
+    "country": "PH",
+    "url": "https://www.cvent.com/venues/results/Philippines",
+    "status": "index"
+  },
+  {
+    "country": "PK",
+    "url": "https://www.cvent.com/venues/results/Pakistan",
+    "status": "index"
+  },
+  {
+    "country": "PL",
+    "url": "https://www.cvent.com/venues/results/Poland",
+    "status": "listings",
+    "heading": "Top Event Venues in Poland",
+    "example": "DoubleTree by Hilton Hotel & Conference Centre Warsaw"
+  },
+  {
+    "country": "PR",
+    "url": "https://www.cvent.com/venues/results/Puerto-Rico",
+    "status": "index"
+  },
+  {
+    "country": "PT",
+    "url": "https://www.cvent.com/venues/results/Portugal",
+    "status": "listings",
+    "heading": "Top Event Venues in Portugal",
+    "example": "Sheraton Lisboa Hotel & Spa"
+  },
+  {
+    "country": "PY",
+    "url": "https://www.cvent.com/venues/results/Paraguay",
+    "status": "index"
+  },
+  {
+    "country": "QA",
+    "url": "https://www.cvent.com/venues/results/Qatar",
+    "status": "index"
+  },
+  {
+    "country": "RE",
+    "url": "https://www.cvent.com/venues/results/Reunion",
+    "status": "index"
+  },
+  {
+    "country": "RO",
+    "url": "https://www.cvent.com/venues/results/Romania",
+    "status": "listings",
+    "heading": "Top Event Venues in Romania",
+    "example": "InterContinental Athénée Palace Bucharest by IHG"
+  },
+  {
+    "country": "RS",
+    "url": "https://www.cvent.com/meeting-event-planning/europe/eastern-europe/serbia",
+    "status": "guide",
+    "heading": "Serbia Meeting and Event Planning Guide"
+  },
+  {
+    "country": "RU",
+    "url": "https://www.cvent.com/venues/results/Russian-Federation",
+    "status": "index"
+  },
+  {
+    "country": "RW",
+    "url": "https://www.cvent.com/venues/results/Rwanda",
+    "status": "index"
+  },
+  {
+    "country": "SA",
+    "url": "https://www.cvent.com/venues/results/Saudi-Arabia",
+    "status": "index"
+  },
+  {
+    "country": "SB",
+    "url": "https://www.cvent.com/venues/results/Solomon-Islands",
+    "status": "index"
+  },
+  {
+    "country": "SC",
+    "url": "https://www.cvent.com/venues/results/Seychelles",
+    "status": "index"
+  },
+  {
+    "country": "SE",
+    "url": "https://www.cvent.com/venues/results/Sweden",
+    "status": "listings",
+    "heading": "Top Event Venues in Sweden",
+    "example": "Scandinavian XPO - International Congress & Exhibition Centre Stockholm"
+  },
+  {
+    "country": "SG",
+    "url": "https://www.cvent.com/venues/results/Singapore",
+    "status": "index"
+  },
+  {
+    "country": "SI",
+    "url": "https://www.cvent.com/venues/results/Slovenia",
+    "status": "listings",
+    "heading": "Top Event Venues in Slovenia",
+    "example": "InterContinental Ljubljana"
+  },
+  {
+    "country": "SK",
+    "url": "https://www.cvent.com/venues/results/Slovakia",
+    "status": "listings",
+    "heading": "Top Event Venues in Slovakia",
+    "example": "Swissotel Damian Jasna"
+  },
+  {
+    "country": "SL",
+    "url": "https://www.cvent.com/venues/results/Sierra-Leone",
+    "status": "index"
+  },
+  {
+    "country": "SM",
+    "url": "https://www.cvent.com/venues/results/San-Marino",
+    "status": "index"
+  },
+  {
+    "country": "SN",
+    "url": "https://www.cvent.com/venues/results/Senegal",
+    "status": "index"
+  },
+  {
+    "country": "SR",
+    "url": "https://www.cvent.com/venues/results/Suriname",
+    "status": "index"
+  },
+  {
+    "country": "ST",
+    "url": "https://www.cvent.com/venues/results/Sao-Tome-and-Principe",
+    "status": "index"
+  },
+  {
+    "country": "SV",
+    "url": "https://www.cvent.com/venues/results/El-Salvador",
+    "status": "index"
+  },
+  {
+    "country": "SX",
+    "url": "https://www.cvent.com/venues/results/Sint-Maarten(Dutch-part)",
+    "status": "index"
+  },
+  {
+    "country": "SZ",
+    "url": "https://www.cvent.com/venues/results/Eswatini",
+    "status": "index"
+  },
+  {
+    "country": "TC",
+    "url": "https://www.cvent.com/venues/results/Turks-and-Caicos-Islands",
+    "status": "index"
+  },
+  {
+    "country": "TD",
+    "url": "https://www.cvent.com/venues/results/Chad",
+    "status": "index"
+  },
+  {
+    "country": "TG",
+    "url": "https://www.cvent.com/venues/results/Togo",
+    "status": "index"
+  },
+  {
+    "country": "TH",
+    "url": "https://www.cvent.com/venues/results/Thailand",
+    "status": "index"
+  },
+  {
+    "country": "TJ",
+    "url": "https://www.cvent.com/venues/results/Tajikistan",
+    "status": "index"
+  },
+  {
+    "country": "TL",
+    "url": "https://www.cvent.com/venues/results/Timor~Leste",
+    "status": "index"
+  },
+  {
+    "country": "TN",
+    "url": "https://www.cvent.com/venues/results/Tunisia",
+    "status": "index"
+  },
+  {
+    "country": "TO",
+    "url": "https://www.cvent.com/venues/results/Tonga",
+    "status": "index"
+  },
+  {
+    "country": "TR",
+    "url": "https://www.cvent.com/venues/results/T%C3%BCrkiye",
+    "status": "index"
+  },
+  {
+    "country": "TT",
+    "url": "https://www.cvent.com/venues/results/Trinidad-and-Tobago",
+    "status": "index"
+  },
+  {
+    "country": "TZ",
+    "url": "https://www.cvent.com/venues/results/Tanzania",
+    "status": "index"
+  },
+  {
+    "country": "UA",
+    "url": "https://www.cvent.com/venues/results/Ukraine",
+    "status": "listings",
+    "heading": "Top Event Venues in Ukraine",
+    "example": "Hilton Kyiv"
+  },
+  {
+    "country": "UG",
+    "url": "https://www.cvent.com/venues/results/Uganda",
+    "status": "index"
+  },
+  {
+    "country": "US",
+    "url": "https://www.cvent.com/venues/results/USA",
+    "status": "listings",
+    "heading": "Top Event Venues in United States",
+    "example": "InterContinental Chicago Magnificent Mile"
+  },
+  {
+    "country": "UY",
+    "url": "https://www.cvent.com/venues/results/Uruguay",
+    "status": "listings",
+    "heading": "Top Event Venues in Uruguay",
+    "example": "Cipriani Resort & Casino, Punta del Este"
+  },
+  {
+    "country": "UZ",
+    "url": "https://www.cvent.com/venues/results/Uzbekistan",
+    "status": "index"
+  },
+  {
+    "country": "VC",
+    "url": "https://www.cvent.com/venues/results/Saint-Vincent",
+    "status": "index"
+  },
+  {
+    "country": "VE",
+    "url": "https://www.cvent.com/venues/results/Venezuela",
+    "status": "index"
+  },
+  {
+    "country": "VG",
+    "url": "https://www.cvent.com/venues/results/British-Virgin-Islands",
+    "status": "index"
+  },
+  {
+    "country": "VI",
+    "url": "https://www.cvent.com/venues/results/U.S.-Virgin-Islands",
+    "status": "index"
+  },
+  {
+    "country": "VN",
+    "url": "https://www.cvent.com/venues/results/Vietnam",
+    "status": "index"
+  },
+  {
+    "country": "VU",
+    "url": "https://www.cvent.com/venues/results/Vanuatu",
+    "status": "index"
+  },
+  {
+    "country": "WS",
+    "url": "https://www.cvent.com/venues/results/Samoa",
+    "status": "index"
+  },
+  {
+    "country": "XK",
+    "url": "https://www.cvent.com/venues/results/Kosovo",
+    "status": "index"
+  },
+  {
+    "country": "ZA",
+    "url": "https://www.cvent.com/venues/results/South-Africa",
+    "status": "listings",
+    "heading": "Top Event Venues in South Africa",
+    "example": "NH Johannesburg Sandton"
+  },
+  {
+    "country": "ZM",
+    "url": "https://www.cvent.com/venues/results/Zambia",
+    "status": "index"
+  },
+  {
+    "country": "ZW",
+    "url": "https://www.cvent.com/venues/results/Zimbabwe",
+    "status": "index"
+  }
+]

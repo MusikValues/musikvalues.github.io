@@ -1,0 +1,339 @@
+[
+  {
+    "name": "Trinity College London · Antigua & Barbuda",
+    "category": "services",
+    "kind": "service",
+    "country": "AG",
+    "url": "https://www.trinitycollege.com/local-trinity/antigua-barbuda",
+    "description": "Find local contacts for graded music, diploma, theory and Rock & Pop exams in Antigua and Barbuda."
+  },
+  {
+    "name": "ECCO · Anguilla",
+    "category": "services",
+    "kind": "service",
+    "country": "AI",
+    "url": "https://www.eccorights.org/#:~:text=Anguilla",
+    "description": "Use the Anguilla contact in ECCO’s directory for enquiries about public performance licences and songwriter membership."
+  },
+  {
+    "name": "Pavilion Studios Ltd",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "BB",
+    "url": "https://soundbetter.com/profiles/33294-pavilion-studios-ltd",
+    "description": "Ask about rehearsal room hire at this recording and mixing facility in Bridgetown.",
+    "city": "Bridgetown"
+  },
+  {
+    "name": "Trinity College London · Brunei",
+    "category": "services",
+    "kind": "service",
+    "country": "BN",
+    "url": "https://www.trinitycollege.com/local-trinity/brunei",
+    "description": "Check contacts for music performance, music theory and Rock & Pop exams in Brunei."
+  },
+  {
+    "name": "Franco Montalvo · Re-recording mixer",
+    "category": "services",
+    "kind": "service",
+    "country": "BO",
+    "url": "https://soundlister.com/portfolio/franco-montalvo/",
+    "description": "Explore Franco Montalvo’s mixing and mastering work for live shows and studio sessions."
+  },
+  {
+    "name": "Trinity College London · Bahamas",
+    "category": "services",
+    "kind": "service",
+    "country": "BS",
+    "url": "https://www.trinitycollege.com/local-trinity/bahamas",
+    "description": "Find Nassau exam centre details for music, Rock & Pop and digital music theory assessments."
+  },
+  {
+    "name": "Trinity College London · Botswana",
+    "category": "services",
+    "kind": "service",
+    "country": "BW",
+    "url": "https://www.trinitycollege.com/local-trinity/botswana",
+    "description": "Contact the Gaborone exam centre about digital music grades and diplomas."
+  },
+  {
+    "name": "Dzianis Smirnou · Composer",
+    "category": "services",
+    "kind": "service",
+    "country": "BY",
+    "url": "https://soundlister.com/portfolio/dzianis-smirnou/",
+    "description": "Listen to Dzianis Smirnou’s atmospheric orchestral and electronic scores for independent film."
+  },
+  {
+    "name": "Esteban Bruzon · Field recordist",
+    "category": "services",
+    "kind": "service",
+    "country": "CU",
+    "url": "https://soundlister.com/portfolio/esteban-bruzon/",
+    "description": "Explore Esteban Bruzon’s field recording practice and find links to his work."
+  },
+  {
+    "name": "ECCO · Dominica",
+    "category": "services",
+    "kind": "service",
+    "country": "DM",
+    "url": "https://www.eccorights.org/#:~:text=Dominica",
+    "description": "Use the Dominica contact in ECCO’s directory for enquiries about public performance licences and songwriter membership."
+  },
+  {
+    "name": "Midilab Studios",
+    "category": "recording",
+    "kind": "rental",
+    "country": "DO",
+    "url": "https://soundbetter.com/profiles/18919-midilab-studios",
+    "description": "Contact the studio for recording sessions, band rehearsals or mixing in Santo Domingo.",
+    "city": "Santo Domingo",
+    "also": [
+      "rehearsal"
+    ]
+  },
+  {
+    "name": "Ludovic Bonnecarrere · Sound designer",
+    "category": "services",
+    "kind": "service",
+    "country": "DO",
+    "url": "https://soundlister.com/portfolio/ludovic-bonnecarrere/",
+    "description": "Review Ludovic Bonnecarrere’s sound design and editing work for films and series."
+  },
+  {
+    "name": "ECCO · Grenada",
+    "category": "services",
+    "kind": "service",
+    "country": "GD",
+    "url": "https://www.eccorights.org/#:~:text=Grenada",
+    "description": "Use the Grenada contact in ECCO’s directory for enquiries about public performance licences and songwriter membership."
+  },
+  {
+    "name": "VISION PRODUCTIONS · Ing. Julio Campos",
+    "category": "recording",
+    "kind": "rental",
+    "country": "GT",
+    "url": "https://soundbetter.com/profiles/4381-vision-productions-ing-julio-campos",
+    "description": "Compare studio recording and rehearsal room hire with mixing and mastering services.",
+    "city": "Guatemala City",
+    "also": [
+      "rehearsal"
+    ]
+  },
+  {
+    "name": "AEI · Guatemala",
+    "category": "services",
+    "kind": "service",
+    "country": "GT",
+    "url": "https://www.aeiguatemala.org/",
+    "description": "Find AEI’s music licensing tariffs, membership requirements and royalty payment information."
+  },
+  {
+    "name": "Cosmic Sound Studio",
+    "category": "recording",
+    "kind": "rental",
+    "country": "HN",
+    "url": "https://soundbetter.com/profiles/90822-fuad-handal-katimi",
+    "description": "Ask Fuad Handal Katimi about studio sessions, rehearsal room hire and mixing.",
+    "city": "San Pedro Sula",
+    "also": [
+      "rehearsal"
+    ]
+  },
+  {
+    "name": "Javier S. Dacarett · Composer",
+    "category": "services",
+    "kind": "service",
+    "country": "HN",
+    "url": "https://soundlister.com/portfolio/javier-s-dacarett/",
+    "description": "Explore music by Honduran composer and pianist Javier S. Dacarett."
+  },
+  {
+    "name": "Björn Viktorsson · Sound designer",
+    "category": "services",
+    "kind": "service",
+    "country": "IS",
+    "url": "https://soundlister.com/portfolio/bjorn-viktorsson/",
+    "description": "Find Björn Viktorsson’s credits for production sound, dialogue editing and foley."
+  },
+  {
+    "name": "Trinity College London · Jamaica",
+    "category": "services",
+    "kind": "service",
+    "country": "JM",
+    "url": "https://www.trinitycollege.com/local-trinity/jamaica",
+    "description": "Contact Joy Music Limited in Portmore about music theory exams and digital performance grades."
+  },
+  {
+    "name": "Mahmoud Abu Musa · Field recordist",
+    "category": "services",
+    "kind": "service",
+    "country": "JO",
+    "url": "https://soundlister.com/portfolio/mahmoud-abu-musa/",
+    "description": "Contact Mahmoud Abu Musa in Amman about location recording, boom operation or sound mixing."
+  },
+  {
+    "name": "Trinity College London · Cayman Islands",
+    "category": "services",
+    "kind": "service",
+    "country": "KY",
+    "url": "https://www.trinitycollege.com/local-trinity/cayman-islands",
+    "description": "Find the Grand Cayman representative for music grades, digital theory and Rock & Pop exams."
+  },
+  {
+    "name": "ECCO · St. Lucia",
+    "category": "services",
+    "kind": "service",
+    "country": "LC",
+    "url": "https://www.eccorights.org/#:~:text=St%20Lucia",
+    "description": "Use the St Lucia contact in ECCO’s directory for enquiries about public performance licences and songwriter membership."
+  },
+  {
+    "name": "Deepal Warakagoda · Field recordist",
+    "category": "services",
+    "kind": "service",
+    "country": "LK",
+    "url": "https://soundlister.com/portfolio/deepal-warakagoda/",
+    "description": "Explore Deepal Warakagoda’s field recordings of wildlife and natural environments in Sri Lanka."
+  },
+  {
+    "name": "ECCO · Montserrat",
+    "category": "services",
+    "kind": "service",
+    "country": "MS",
+    "url": "https://www.eccorights.org/#:~:text=Montserrat",
+    "description": "Use the Montserrat contact in ECCO’s directory for enquiries about public performance licences and songwriter membership."
+  },
+  {
+    "name": "Trinity College London · Maldives",
+    "category": "services",
+    "kind": "service",
+    "country": "MV",
+    "url": "https://www.trinitycollege.com/local-trinity/maldives",
+    "description": "Find the Maldives exam contact for music performance, theory and Rock & Pop enrolment."
+  },
+  {
+    "name": "Trinity College London · Namibia",
+    "category": "services",
+    "kind": "service",
+    "country": "NA",
+    "url": "https://www.trinitycollege.com/local-trinity/namibia",
+    "description": "Check digital music grade and diploma fees, Rock & Pop assessments and entry forms."
+  },
+  {
+    "name": "Aayush Duwadi · Sound designer",
+    "category": "services",
+    "kind": "service",
+    "country": "NP",
+    "url": "https://soundlister.com/portfolio/aayush-duwadi/",
+    "description": "Explore Aayush Duwadi’s music and sound design portfolio and ask about collaboration."
+  },
+  {
+    "name": "Martin Elguera · Sound designer",
+    "category": "services",
+    "kind": "service",
+    "country": "PE",
+    "url": "https://soundlister.com/portfolio/martin-elguera/",
+    "description": "Review Martin Elguera’s music production, sound design and audio post-production work."
+  },
+  {
+    "name": "GRecords® Studios",
+    "category": "recording",
+    "kind": "rental",
+    "country": "RU",
+    "url": "https://soundbetter.com/profiles/221334-grecords%C2%AE-studios",
+    "description": "Ask the Moscow studio about tracking, arrangements, mixing and mastering.",
+    "city": "Moscow"
+  },
+  {
+    "name": "Francisco Rodriguez · Sound editor",
+    "category": "services",
+    "kind": "service",
+    "country": "SV",
+    "url": "https://soundlister.com/portfolio/francisco-rodriguez/",
+    "description": "Find Francisco Rodriguez’s work in dialogue replacement, voice-over production and dubbing."
+  },
+  {
+    "name": "Brennon Val Musik",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "TT",
+    "url": "https://soundbetter.com/profiles/603601-brennon-val-musik",
+    "description": "Contact this Port of Spain audio engineer about the rehearsal room listed on SoundBetter.",
+    "city": "Port of Spain"
+  },
+  {
+    "name": "Adnan Ssenkumba · Sound editor",
+    "category": "services",
+    "kind": "service",
+    "country": "UG",
+    "url": "https://soundlister.com/portfolio/adnan-ssenkumba/",
+    "description": "Review Adnan Ssenkumba’s dialogue editing credits and contact him about audio post-production."
+  },
+  {
+    "name": "Casa Cienfuegos",
+    "category": "recording",
+    "kind": "rental",
+    "country": "UY",
+    "url": "https://soundbetter.com/profiles/3991-casa-cienfuegos",
+    "description": "Contact Casa Cienfuegos about rehearsal rooms, studio recording and remix work.",
+    "city": "Montevideo",
+    "also": [
+      "rehearsal"
+    ]
+  },
+  {
+    "name": "Victoria Davila · Composer",
+    "category": "services",
+    "kind": "service",
+    "country": "UY",
+    "url": "https://soundlister.com/portfolio/victoria-davila/",
+    "description": "Explore Victoria Davila’s original music for games, including fantasy scores."
+  },
+  {
+    "name": "Royall",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "VC",
+    "url": "https://soundbetter.com/profiles/492827-royall",
+    "description": "Enquire about rehearsal room hire through Royall’s SoundBetter profile in Kingstown.",
+    "city": "Kingstown"
+  },
+  {
+    "name": "ECCO · St. Vincent & Grenadines",
+    "category": "services",
+    "kind": "service",
+    "country": "VC",
+    "url": "https://www.eccorights.org/#:~:text=St%20Vincent",
+    "description": "Use the St Vincent contact in ECCO’s directory for enquiries about public performance licences and songwriter membership."
+  },
+  {
+    "name": "ECCO · British Virgin Islands",
+    "category": "services",
+    "kind": "service",
+    "country": "VG",
+    "url": "https://www.eccorights.org/#:~:text=BVI",
+    "description": "Use the BVI contact in ECCO’s directory for enquiries about public performance licences and songwriter membership."
+  },
+  {
+    "name": "OneVibe Studiox",
+    "category": "recording",
+    "kind": "rental",
+    "country": "ZW",
+    "url": "https://soundbetter.com/profiles/724967-onevibe-studiox",
+    "description": "Arrange a rehearsal or recording session in Harare. The studio also offers instrumental lessons and vocal training.",
+    "city": "Harare",
+    "also": [
+      "rehearsal",
+      "services"
+    ]
+  },
+  {
+    "name": "Trinity College London · Zimbabwe",
+    "category": "services",
+    "kind": "service",
+    "country": "ZW",
+    "url": "https://www.trinitycollege.com/local-trinity/zimbabwe",
+    "description": "Find enrolment information for digital music grades and Rock & Pop exams in Zimbabwe."
+  }
+]

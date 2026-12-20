@@ -11,6 +11,7 @@ export function marketMap(country:string,category:string){
 export function marketText(s:string){
   return s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replace(/[-/]/g,' ')
 }
-export function marketArea(country:string,scope:string,localOnly:boolean){
-  return !scope||country===scope||country==='*'&&!localOnly
+export function marketArea(country:string,scope:string,localOnly:boolean,destinations?:string[]){
+  if(!scope||country===scope)return true
+  return country==='*'&&!localOnly&&(!destinations||destinations.includes(scope))
 }

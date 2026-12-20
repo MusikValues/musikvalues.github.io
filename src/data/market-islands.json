@@ -174,9 +174,10 @@
     "country": "SJ",
     "city": "Longyearbyen",
     "url": "https://www.lokalstyre.no/engelsk/longyearbyen-local-council/services/culture-sports-and-leisure/the-cultural-center",
-    "description": "Contact the cultural centre about stage hire, practice rooms and technical facilities.",
+    "description": "Ask about stage hire, practice rooms and rental of sound and lighting equipment.",
     "also": [
-      "rehearsal"
+      "rehearsal",
+      "live"
     ]
   },
   {

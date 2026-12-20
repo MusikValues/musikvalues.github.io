@@ -6,7 +6,7 @@ import type {listeningIndex} from './music'
 
 let styles=new Set<string>()
 let localArtists:Record[]=[]
-type Record = { marketCountry?:string; styles?:string[]; id:string; title:string; source:string; url:string; text:string; preview?:ThumbnailData; listen?:ReturnType<typeof listeningIndex> }
+type Record = { marketCountry?:string; destinations?:string[]; unchecked?:boolean; styles?:string[]; id:string; title:string; source:string; url:string; text:string; preview?:ThumbnailData; listen?:ReturnType<typeof listeningIndex> }
 const menu = document.getElementById('menu')!
 const nav = document.getElementById('nav')!
 function toggle(open:boolean){
@@ -128,6 +128,8 @@ function results(){
   const q=normalize(artistQuery(input.value)).trim()
   const words=q.split(/\s+/)
   const items=[...localArtists,...records].flatMap(row=>{
+    if(row.unchecked)return []
+    if(code&&row.destinations&&!row.destinations.includes(code))return []
     if(code&&row.marketCountry!=='*'&&row.marketCountry!==code&&!row.id.startsWith('local-')&&row.id!=='soundnews'&&row.url!==archive&&
       !(row.id.startsWith('style-')&&styles.has(row.id.slice(6)))&&
       !row.styles?.some(id=>styles.has(id)))return []

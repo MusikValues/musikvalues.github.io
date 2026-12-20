@@ -1,0 +1,199 @@
+[
+  {
+    "name": "Grand Hotel Yerevan",
+    "category": "venues",
+    "kind": "rental",
+    "country": "AM",
+    "url": "https://www.grandhotelyerevan.com/meetings-events/",
+    "description": "Compare the flexible Grand Oval Hall with the Winter Garden for a standing reception.",
+    "city": "Yerevan"
+  },
+  {
+    "name": "Hotel de Convenções de Talatona",
+    "category": "venues",
+    "kind": "rental",
+    "country": "AO",
+    "url": "https://www.tdhotels.com/en/angola/hotels-luanda/hotel-de-convencoes-de-talatona/meetings-events/",
+    "description": "Check layouts for the Talatona and Cabinda rooms, including the combined Talatona I, II and III space.",
+    "city": "Luanda"
+  },
+  {
+    "name": "Baku Convention Center · Auditorium",
+    "category": "venues",
+    "kind": "rental",
+    "country": "AZ",
+    "url": "https://bakuconventioncenter.com/rooms/categories/auditorium",
+    "description": "Explore concert and theatre layouts in the auditorium, where a moving floor changes the seating configuration.",
+    "city": "Baku"
+  },
+  {
+    "name": "Отель «Пекин»",
+    "category": "venues",
+    "kind": "rental",
+    "country": "BY",
+    "url": "https://www.beijinghotelminsk.com/conference-halls/",
+    "description": "Compare layouts and guest capacities for the Orchid, Style and Lotus halls.",
+    "city": "Minsk"
+  },
+  {
+    "name": "Institut français de Côte d’Ivoire",
+    "category": "venues",
+    "kind": "rental",
+    "country": "CI",
+    "url": "https://institutfrancais.ci/nos-espaces/",
+    "description": "Check hire terms for the auditorium for up to 600 guests, including sound, lighting and on-site support.",
+    "city": "Abidjan"
+  },
+  {
+    "name": "Centre International de Conférences",
+    "category": "venues",
+    "kind": "rental",
+    "country": "DZ",
+    "url": "https://www.cic-alger.dz/espaces.php?id=1",
+    "description": "Compare the Icosium auditorium with the convertible Djamila auditorium and check the reservation options.",
+    "city": "Algiers"
+  },
+  {
+    "name": "Rooms Tbilisi",
+    "category": "venues",
+    "kind": "rental",
+    "country": "GE",
+    "url": "https://roomshotels.com/locations/tbilisi#private-hire",
+    "description": "Use the private hire section to request space for a private event or a custom booking in Tbilisi.",
+    "city": "Tbilisi"
+  },
+  {
+    "name": "היכל התרבות תל אביב",
+    "category": "venues",
+    "kind": "rental",
+    "country": "IL",
+    "url": "https://www.hatarbut.co.il/halls-for-rent-tel-aviv/",
+    "description": "Ask about hiring the main concert hall, the multipurpose Zucker Hall or the club space.",
+    "city": "Tel Aviv"
+  },
+  {
+    "name": "Four Seasons Hotel Amman",
+    "category": "venues",
+    "kind": "rental",
+    "country": "JO",
+    "url": "https://www.fourseasons.com/amman/meetings-and-events/",
+    "description": "Compare reception and seated layouts for the Grand Ballroom and request a proposal for your event.",
+    "city": "Amman"
+  },
+  {
+    "name": "Orion Hotel Bishkek",
+    "category": "venues",
+    "kind": "rental",
+    "country": "KG",
+    "url": "https://orionbishkek.com/en/events/",
+    "description": "Enquire about the Karkyra, Aksai and Bosogo halls and their different configurations.",
+    "city": "Bishkek"
+  },
+  {
+    "name": "Raffles Hotel Le Royal",
+    "category": "venues",
+    "kind": "rental",
+    "country": "KH",
+    "url": "https://www.raffles.com/phnom-penh/occasions/",
+    "description": "Contact the hotel’s events team to plan a private celebration or meeting in Phnom Penh.",
+    "city": "Phnom Penh"
+  },
+  {
+    "name": "InterContinental Almaty",
+    "category": "venues",
+    "kind": "rental",
+    "country": "KZ",
+    "url": "https://www.ihg.com/intercontinental/hotels/us/en/almaty/alaha/hoteldetail/meetings-events",
+    "description": "Review the ballroom and the Ablai Khan room, then ask about the technical setup for your event.",
+    "city": "Almaty"
+  },
+  {
+    "name": "Beirut Hall",
+    "category": "venues",
+    "kind": "rental",
+    "country": "LB",
+    "url": "https://beiruthall.com/halls",
+    "description": "Compare floor areas and ceiling heights across four event halls before booking a concert or showcase.",
+    "city": "Horch Tabet"
+  },
+  {
+    "name": "Kempinski Hotel Khan Palace",
+    "category": "venues",
+    "kind": "rental",
+    "country": "MN",
+    "url": "https://www.kempinski.com/en/hotel-khan-palace/meetings-events",
+    "description": "Explore the Altai event hall and its LED screen alongside the Gobi, Khuvsgul and Terelj spaces.",
+    "city": "Ulaanbaatar"
+  },
+  {
+    "name": "Крокус Экспо",
+    "category": "venues",
+    "kind": "rental",
+    "country": "RU",
+    "url": "https://www.crocus-expo.ru/services/rent.php",
+    "description": "Check hire terms for the Red and Blue halls, each with a fixed stage and amphitheatre seating.",
+    "city": "Krasnogorsk"
+  },
+  {
+    "name": "Centre Culturel Régional Blaise Senghor",
+    "category": "venues",
+    "kind": "rental",
+    "country": "SN",
+    "url": "https://centrecultureldakar.com/location-despace/",
+    "description": "Choose the performance hall or outdoor concert esplanade and submit a preferred date on the rental form.",
+    "city": "Dakar"
+  },
+  {
+    "name": "Four Seasons Hotel Tunis",
+    "category": "venues",
+    "kind": "rental",
+    "country": "TN",
+    "url": "https://www.fourseasons.com/tunis/meetings-and-events/",
+    "description": "Compare Jasmin Ballroom configurations and send the events team a proposal request."
+  },
+  {
+    "name": "Atatürk Kültür Merkezi",
+    "category": "venues",
+    "kind": "rental",
+    "country": "TR",
+    "url": "https://www.akmistanbul.gov.tr/tr/mekan-kiralama",
+    "description": "Check hire options for the opera house, theatre and multipurpose hall for concerts and stage performances.",
+    "city": "Istanbul"
+  },
+  {
+    "name": "Speke Resort Convention Centre",
+    "category": "venues",
+    "kind": "rental",
+    "country": "UG",
+    "url": "https://srcc-ug.com/i-am-planning-an-event/",
+    "description": "Review concert facilities, floor plans and ballroom options before requesting an event quote.",
+    "city": "Kampala"
+  },
+  {
+    "name": "Узэкспоцентр",
+    "category": "venues",
+    "kind": "rental",
+    "country": "UZ",
+    "url": "https://www.uzexpocentre.uz/ru/services/organizatsija-konferentsij-kruglyh-stolov-i-seminarov",
+    "description": "Ask about equipped halls, audio and video equipment and on-site technical support.",
+    "city": "Tashkent"
+  },
+  {
+    "name": "Mulungushi International Conference Centre",
+    "category": "venues",
+    "kind": "rental",
+    "country": "ZM",
+    "url": "https://micc.co.zm/our-spaces-2/",
+    "description": "Compare the main auditorium, main hall and banquet hall, then contact reservations about a suitable room.",
+    "city": "Lusaka"
+  },
+  {
+    "name": "Kadoma Hotel & Conference Centre",
+    "category": "venues",
+    "kind": "rental",
+    "country": "ZW",
+    "url": "https://rtgafrica.com/kadoma-hotel-conference-centre/",
+    "description": "Compare seating layouts for Chemukute and Mukute, available separately or as a combined space.",
+    "city": "Kadoma"
+  }
+]

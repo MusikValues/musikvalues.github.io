@@ -1,0 +1,522 @@
+[
+  {
+    "name": "Centre de Congressos",
+    "country": "AD",
+    "city": "Andorra la Vella",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.andorralavella.ad/cultura/?q=cessi%C3%B3-d%E2%80%99espais-2",
+    "description": "Ask the municipal culture office about room hire and the application process."
+  },
+  {
+    "name": "Sheer Rocks",
+    "country": "AG",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://sheer-rocks.com/weddings-events/",
+    "description": "Enquire about private events, site options and a suitable setup for musicians."
+  },
+  {
+    "name": "Veya Restaurant",
+    "country": "AI",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://veyarestaurant.com/private-events/",
+    "description": "Request a private event and check the available space for performers."
+  },
+  {
+    "name": "Cas di Cultura",
+    "country": "AW",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.gobierno.aw/nl/auditorium-cas-di-cultura",
+    "description": "Use the government’s auditorium rental guide to plan a concert or theatre production."
+  },
+  {
+    "name": "Izuba",
+    "country": "BI",
+    "city": "Bujumbura",
+    "category": "venues",
+    "also": [
+      "live"
+    ],
+    "kind": "rental",
+    "url": "https://izubaburundi.com/location/",
+    "description": "Request a quote for the performance hall or garden with stage sound and lighting."
+  },
+  {
+    "name": "Plaza Resort Bonaire",
+    "country": "BQ",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.plazaresortbonaire.com/en/meetings-events/celebration",
+    "description": "Discuss a private function with live music and ask about outdoor sound limits."
+  },
+  {
+    "name": "Thimphu Press Club",
+    "country": "BT",
+    "city": "Thimphu",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.bmf.bt/thimphu-press-club/host-an-event/",
+    "description": "Check the conference hall equipment and contact the foundation about a workshop."
+  },
+  {
+    "name": "Molapo Crossing",
+    "country": "BW",
+    "city": "Gaborone",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://molapocrossing.co.bw/bookings",
+    "description": "Select the theatre, piazza, conference room or gallery on the booking form."
+  },
+  {
+    "name": "Bliss Center for Performing Arts",
+    "country": "BZ",
+    "city": "Belize City",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://nichbelize.org/institute-of-creative-arts/",
+    "description": "Contact the Institute of Creative Arts about theatre events and production support."
+  },
+  {
+    "name": "Congoloisirs · LaSallle",
+    "country": "CD",
+    "city": "Kinshasa",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://congoloisirs.cd/salle/",
+    "description": "Review the converted workshop for concert layouts and event facilities."
+  },
+  {
+    "name": "Palais des Congrès",
+    "country": "CM",
+    "city": "Yaoundé",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://palaisdescongres.cm/reservation/",
+    "description": "Choose a hall and list your requirements on the reservation form."
+  },
+  {
+    "name": "Cuba Travel · Havana theatres",
+    "country": "CU",
+    "city": "Havana",
+    "category": "venues",
+    "kind": "directory",
+    "url": "https://www.cuba.travel/destinos/lahabana/sobrelahabana/escenariocultural/teatro",
+    "description": "Explore the tourism board’s theatre guide and contact the venue directly about bookings."
+  },
+  {
+    "name": "Keizershof · Theater Norman de Palm",
+    "country": "CW",
+    "city": "Willemstad",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://keizershofcuracao.com/",
+    "description": "Check the theatre and event location for private performances."
+  },
+  {
+    "name": "Prevo Cinemall",
+    "country": "DM",
+    "city": "Roseau",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.prevocinemall.com/rooms/",
+    "description": "Compare meeting rooms with the open-air rooftop and check the booking details."
+  },
+  {
+    "name": "Kana Events Warehouse",
+    "country": "ET",
+    "city": "Addis Ababa",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://kanatelevision.com/warehouse/",
+    "description": "Review concert layouts and production options in the column-free warehouse."
+  },
+  {
+    "name": "Kalevu Events Centre",
+    "country": "FJ",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://geckosresort.com/kalevu-events-centre/",
+    "description": "Check the theatre seating arrangement and download the venue prospectus."
+  },
+  {
+    "name": "Nordic House",
+    "country": "FO",
+    "city": "Tórshavn",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.nlh.fo/en/rooms/rent-a-space",
+    "description": "Compare rooms and complete the hire application for a cultural event."
+  },
+  {
+    "name": "Mellows Entertainment Complex",
+    "country": "GD",
+    "city": "Birch Grove",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.mellowsentertainmentcomplex.com/",
+    "description": "Check the site and event services for a show or private gathering."
+  },
+  {
+    "name": "Conservatoire de Musique, Danse et Théâtre de Guyane",
+    "country": "GF",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://cmdt-guyane.fr/louer-une-salle/",
+    "description": "Ask about access to the conservatoire’s rooms and equipment."
+  },
+  {
+    "name": "Alliance Française de Banjul",
+    "country": "GM",
+    "category": "venues",
+    "also": [
+      "live",
+      "services"
+    ],
+    "kind": "rental",
+    "url": "https://afbanjul.org/en/services/rentals/",
+    "description": "Compare rental packages with and without a sound system and technical crew."
+  },
+  {
+    "name": "Theatre Guild of Guyana",
+    "country": "GY",
+    "city": "Georgetown",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://theatreguildgy.wixsite.com/ttgg/bookings",
+    "description": "Review booking options for the Playhouse and apply for an event date."
+  },
+  {
+    "name": "Jardin de la Paix",
+    "country": "KM",
+    "city": "Moroni",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.comores-jardindelapaix.com/service/conference",
+    "description": "Contact the venue about the air-conditioned conference room for a workshop."
+  },
+  {
+    "name": "Park Hyatt St. Kitts",
+    "country": "KN",
+    "city": "Banana Bay",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://hyattstkitts.com/meetings-and-events/",
+    "description": "Compare the indoor and outdoor venues and check what audio equipment is permitted."
+  },
+  {
+    "name": "Eastin Hotel Vientiane",
+    "country": "LA",
+    "city": "Vientiane",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.eastinhotelsresidences.com/eastinvientianelaos/meetings-events",
+    "description": "Ask the events team about layouts and playback facilities for a small gathering."
+  },
+  {
+    "name": "National Cultural Centre",
+    "country": "LC",
+    "category": "venues",
+    "also": [
+      "rehearsal"
+    ],
+    "kind": "rental",
+    "url": "https://www.cdfstlucia.org/what-we-do/facilities/cultural-centre/",
+    "description": "Check stage dimensions, technical rehearsal fees and hire conditions for concerts and musicals."
+  },
+  {
+    "name": "Vaduzer Saal",
+    "country": "LI",
+    "city": "Vaduz",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.vaduzer-saal.li/reservierungen",
+    "description": "Use the reservations desk for the main hall, foyer or basement theatre."
+  },
+  {
+    "name": "Sinkor Palace",
+    "country": "LR",
+    "city": "Monrovia",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.sinkorpalace.com/meetings-events",
+    "description": "Request details on the conference and event space for a presentation or private show."
+  },
+  {
+    "name": "Victory Hall",
+    "country": "LS",
+    "city": "Maseru",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://victory-halls.com/venue-hire/",
+    "description": "Check the hall hire contacts and enquire about capacity and sound restrictions."
+  },
+  {
+    "name": "Hommage Hôtel",
+    "country": "MF",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.hommagehotel.com/fr/evenements",
+    "description": "Review the seminar room facilities and ask about technical support for an event."
+  },
+  {
+    "name": "Centre Arrupe Madagascar",
+    "country": "MG",
+    "city": "Antananarivo",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.centre-arrupe-madagascar.com/location/",
+    "description": "Ask about hiring the large hall and any additional spaces for guests."
+  },
+  {
+    "name": "Palais des Pionniers · Salle Ibrahima Sory Koita dit Bomba",
+    "country": "ML",
+    "city": "Bamako",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://palaisdespionniers.ml/espace?slug=salle-sory-ibrahim-koita-dit-bomba",
+    "description": "Explore the amphitheatre and contact the team about booking a performance."
+  },
+  {
+    "name": "LOTTE Hotel Yangon",
+    "country": "MM",
+    "city": "Yangon",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://app.lottehotel.com/yangon-hotel/en/wedding-convention/convention/overview",
+    "description": "Open the events gallery for the Crystal Ballroom and other conference layouts."
+  },
+  {
+    "name": "Macao Cultural Centre · Small Auditorium",
+    "country": "MO",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.ccm.gov.mo/en/venue/75002?text=1",
+    "description": "Review the auditorium and follow the centre’s venue hire guidelines."
+  },
+  {
+    "name": "Ukulhas Convention Centre",
+    "country": "MV",
+    "city": "Ukulhas",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://ukulhas.gov.mv/convention-center",
+    "description": "Check available dates for the council’s halls and meeting rooms."
+  },
+  {
+    "name": "Bridgeview Hotel & Conference Centre",
+    "country": "MW",
+    "city": "Lilongwe",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://bridgeviewhotelmw.com/event-venues",
+    "description": "Compare event rooms and enquire about hosting an artist workshop."
+  },
+  {
+    "name": "Museu de História Natural",
+    "country": "MZ",
+    "city": "Maputo",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://mhnm.uem.mz/index.php/espacos-para-eventos/",
+    "description": "Check the auditorium and meeting room rental rates."
+  },
+  {
+    "name": "National Theatre of Namibia",
+    "country": "NA",
+    "city": "Windhoek",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.ntn.org.na/rentals/",
+    "description": "Review theatre rental options and check which facilities are included."
+  },
+  {
+    "name": "Music Station",
+    "country": "NC",
+    "city": "Nouméa",
+    "category": "venues",
+    "also": [
+      "live",
+      "services"
+    ],
+    "kind": "rental",
+    "url": "https://www.musicstation.nc/location-salle",
+    "description": "Explore the former cinema stage and ask about a sound and lighting technician for the show."
+  },
+  {
+    "name": "Maison de la Culture · Salle Mato",
+    "country": "PF",
+    "city": "Papeete",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.maisondelaculture.pf/salle-mato/",
+    "description": "Compare classroom and conference layouts and ask about daily room hire."
+  },
+  {
+    "name": "Cité des Arts",
+    "country": "RE",
+    "city": "Saint-Denis",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.citedesarts.re/Louez-nos-espaces",
+    "description": "Explore rooms for auditions, concerts and public events."
+  },
+  {
+    "name": "Zaria Court",
+    "country": "RW",
+    "city": "Kigali",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.zariacourt.com/events",
+    "description": "Ask the venue team about a concert or showcase and review event layouts."
+  },
+  {
+    "name": "Heritage Park Hotel",
+    "country": "SB",
+    "city": "Honiara",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://heritageparkhotel.com.sb/conference-meetings",
+    "description": "Compare room setups and ask about combining the twin spaces for a larger gathering."
+  },
+  {
+    "name": "NAYOPI Business Centre",
+    "country": "SC",
+    "city": "Mahé",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.nayopi.com/businesscentre",
+    "description": "Review hall dimensions and enquire about holding a workshop."
+  },
+  {
+    "name": "JC Guest House",
+    "country": "SL",
+    "city": "Freetown",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://jcguesthousesl.com/hall-events",
+    "description": "Check banquet hall capacity and confirm the permitted event hours."
+  },
+  {
+    "name": "Hotel Praia",
+    "country": "ST",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.hotel-praia.com/reunioes-eventos/",
+    "description": "Compare rooms for meetings and events and contact the venue about technical requirements."
+  },
+  {
+    "name": "Axum Art Café",
+    "country": "SX",
+    "city": "Philipsburg",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.axumartcafe.com/rent-axum",
+    "description": "Send a rental enquiry for a performance or private event."
+  },
+  {
+    "name": "House On Fire",
+    "country": "SZ",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.house-on-fire.com/",
+    "description": "Review the performance venues and private hire areas, including options for outdoor events."
+  },
+  {
+    "name": "The Atrium Resort",
+    "country": "TC",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://theatriumresortturksandcaicos.com/meetings-and-events/",
+    "description": "Check projection facilities and event configurations at the conference centre."
+  },
+  {
+    "name": "Crowne Plaza Dushanbe",
+    "country": "TJ",
+    "city": "Dushanbe",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.ihg.com/crowneplaza/hotels/us/en/dushanbe/dyudb/hoteldetail/events-facilities",
+    "description": "Compare the meeting rooms and ask about audio for a panel or workshop."
+  },
+  {
+    "name": "JL World",
+    "country": "TL",
+    "city": "Dili",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://jlworld.tl/meeting_events/",
+    "description": "Check classroom and theatre seating layouts for a small group event."
+  },
+  {
+    "name": "House of Tonga",
+    "country": "TO",
+    "city": "Nukuʻalofa",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://houseoftonga.com/conference-room/",
+    "description": "Review conference room bookings, deposit and cancellation terms."
+  },
+  {
+    "name": "Maria’s By The Sea",
+    "country": "VG",
+    "city": "Road Town",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.mariasbythesea.com/meetings-and-events/",
+    "description": "Compare event spaces and contact the team to arrange a private function."
+  },
+  {
+    "name": "Grand Hotel and Casino",
+    "country": "VU",
+    "city": "Port Vila",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://grandvanuatu.com/meetings-and-events/",
+    "description": "Compare venues for workshops or private events, including the top-floor space."
+  },
+  {
+    "name": "Tanoa Tusitala Hotel",
+    "country": "WS",
+    "city": "Apia",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.tanoahotels.com/samoa-tusitala-hotel/meetings-events/",
+    "description": "Enquire about space for a conference or an artist presentation."
+  },
+  {
+    "name": "Dardania Network",
+    "country": "XK",
+    "city": "Prishtina",
+    "category": "venues",
+    "kind": "rental",
+    "url": "https://www.dardanianetwork.net/conference-room",
+    "description": "Review the conference room booking details and equipment."
+  },
+  {
+    "name": "IzubaLab",
+    "country": "BI",
+    "city": "Bujumbura",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "kind": "service",
+    "url": "https://izubaburundi.com/studio/",
+    "description": "Enquire about studio recording, production, mixing and mastering at Centre Culturel Izuba."
+  },
+  {
+    "name": "Envision Rwanda",
+    "country": "RW",
+    "city": "Kigali",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "kind": "service",
+    "url": "https://www.envisionrwanda.com/audio",
+    "description": "Book a recording session or ask about mixing and mastering with an engineer."
+  }
+]

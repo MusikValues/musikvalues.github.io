@@ -439,7 +439,10 @@
     "country": "KN",
     "city": "Basseterre",
     "url": "https://redrocketgroup.setmore.com/",
-    "description": "Review song mastering and performance coaching options on the studio’s booking calendar."
+    "description": "Review song mastering and performance coaching options on the studio’s booking calendar.",
+    "also": [
+      "recording"
+    ]
   },
   {
     "name": "Cayman Music School",
@@ -447,7 +450,12 @@
     "kind": "rental",
     "country": "KY",
     "url": "https://www.caymanmusicschool.com/recording-and-equipment-rental/",
-    "description": "Check backline, instrument and speaker rentals for festivals and band performances."
+    "description": "Ask about recording sessions with engineering support, backline, instrument and speaker rentals.",
+    "also": [
+      "recording",
+      "services",
+      "instruments"
+    ]
   },
   {
     "name": "Seven Mile Sounds",

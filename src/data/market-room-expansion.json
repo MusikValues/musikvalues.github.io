@@ -1,0 +1,359 @@
+[
+  {
+    "name": "XB Studio",
+    "category": "recording",
+    "also": [
+      "rehearsal"
+    ],
+    "kind": "rental",
+    "country": "AO",
+    "city": "Luanda",
+    "url": "https://www.xblabel.com/post/xb-studio-onde-o-talento-ganha-forma-e-o-som-ganha-vida",
+    "description": "Explore the rooms for band practice and studio recording at XB Label."
+  },
+  {
+    "name": "OZAN MVV Production",
+    "category": "recording",
+    "also": [
+      "rehearsal"
+    ],
+    "kind": "rental",
+    "country": "AZ",
+    "city": "Baku",
+    "url": "https://gun.az/en/company/ozan-mvv-production-papanin",
+    "description": "Check the directory for the recording studio and nearby rehearsal base. Confirm current access before travelling."
+  },
+  {
+    "name": "British Club Bahrain",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "BH",
+    "city": "Manama",
+    "url": "https://www.britishclubbahrain.com/service-page/brit-club-band-practice",
+    "description": "Check dates, membership conditions and booking for the club band practice session."
+  },
+  {
+    "name": "La Base Studios",
+    "category": "recording",
+    "also": [
+      "rehearsal",
+      "services"
+    ],
+    "kind": "rental",
+    "country": "CI",
+    "city": "Abidjan",
+    "url": "https://labasestudios.com/",
+    "description": "Reserve a rehearsal room in Cocody or request recording, mixing and mastering."
+  },
+  {
+    "name": "Softaprod",
+    "category": "recording",
+    "kind": "rental",
+    "country": "DZ",
+    "url": "https://softaprod.com/",
+    "description": "Ask the sound production team about recording acoustic instruments and vocals."
+  },
+  {
+    "name": "VINTAGE",
+    "category": "recording",
+    "also": [
+      "rehearsal",
+      "services"
+    ],
+    "kind": "rental",
+    "country": "GE",
+    "city": "Tbilisi",
+    "url": "https://vintage.com.ge/",
+    "description": "Compare rehearsal room rates, drum and band tracking, mixing and reamping."
+  },
+  {
+    "name": "Placard Studio",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "KH",
+    "city": "Phnom Penh",
+    "url": "https://placardstudio.com/",
+    "description": "Check the practice room setup, booking instructions and closure dates."
+  },
+  {
+    "name": "Simple Music Centre",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "LK",
+    "city": "Moratuwa",
+    "url": "https://simplemusic.lk/products/view/details.php/product/simple-music-rehearsal-band-sound-practice-studio-at-moratuwa-3798",
+    "description": "Compare the practice room equipment with your band’s setup before booking."
+  },
+  {
+    "name": "Silver Mountain",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "OM",
+    "city": "Muscat",
+    "url": "https://silvermountainllc.com/what-we-do",
+    "description": "Check the basement rehearsal room in Ghala for amplifiers and available instruments."
+  },
+  {
+    "name": "La Sala",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "PY",
+    "city": "Asunción",
+    "url": "https://www.glartent.com/PY/Asunci%C3%B3n/1711515865544125/La-Sala",
+    "description": "Check the current room address and ask about recording a band practice."
+  },
+  {
+    "name": "DT Produqtion",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "QA",
+    "city": "Doha",
+    "url": "https://dtstudio.setmore.com/",
+    "description": "Choose the band rehearsal studio option in the booking calendar."
+  },
+  {
+    "name": "Centre Culturel Régional Blaise Senghor",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "SN",
+    "city": "Dakar",
+    "url": "https://centrecultureldakar.com/visite-guidee/studio-de-repetition/",
+    "description": "Check the rehearsal studio’s instruments and sound equipment before contacting the centre."
+  },
+  {
+    "name": "La Fabrique Art Studio",
+    "category": "rehearsal",
+    "also": [
+      "recording"
+    ],
+    "kind": "rental",
+    "country": "TN",
+    "url": "https://lafabriqueartstudio.wixsite.com/lafabriqueartstudio",
+    "description": "Compare band rehearsal facilities and live recording sessions."
+  },
+  {
+    "name": "A Team · Bandroom",
+    "category": "recording",
+    "also": [
+      "rehearsal"
+    ],
+    "kind": "rental",
+    "country": "TT",
+    "url": "https://ateambandtt.com/bandroom/",
+    "description": "Compare hourly rates for rehearsal time and recording sessions."
+  },
+  {
+    "name": "Pearl Rhythm Foundation",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "UG",
+    "city": "Kampala",
+    "url": "https://pearlrhythmfoundation.org/services/production/",
+    "description": "Enquire about rehearsal facilities for live performers."
+  },
+  {
+    "name": "Сцена",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "UZ",
+    "city": "Tashkent",
+    "url": "https://scena.uz/repeticionnaya-baza/",
+    "description": "Check hourly rates, drum equipment and availability for band practice."
+  },
+  {
+    "name": "Turpial Sound",
+    "category": "recording",
+    "also": [
+      "rehearsal"
+    ],
+    "kind": "rental",
+    "country": "VE",
+    "city": "Caracas",
+    "url": "https://www.turpialsound.com/",
+    "description": "Choose a recording session or ask about the band rehearsal room."
+  },
+  {
+    "name": "M Beats Music",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "kind": "rental",
+    "country": "ZM",
+    "url": "https://mbeatsmusic.com/",
+    "description": "Compare the studio’s recording, production and promotion packages."
+  },
+  {
+    "name": "OneVibe Studiox",
+    "category": "rehearsal",
+    "also": [
+      "recording"
+    ],
+    "kind": "rental",
+    "country": "ZW",
+    "city": "Harare",
+    "url": "https://onevibestudiox.com/services/rehearsal-space/",
+    "description": "Check the room setup and ask about recording a live practice session."
+  },
+  {
+    "name": "El Bunker",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "BO",
+    "city": "La Paz",
+    "url": "https://elbunkercasadecreacion.com/alquileres/",
+    "description": "Check hourly room prices and ask about availability for group rehearsals."
+  },
+  {
+    "name": "Raga Doo",
+    "category": "rehearsal",
+    "also": [
+      "recording"
+    ],
+    "kind": "rental",
+    "country": "BY",
+    "city": "Minsk",
+    "url": "https://ragadoo.by/",
+    "description": "Compare rehearsal rooms and contact the studio for recording sessions."
+  },
+  {
+    "name": "rehearse.bn",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "BN",
+    "city": "Bandar Seri Begawan",
+    "url": "https://www.evepla.com/BN/Bandar-Seri-Begawan/294073494779302/rehearse.bn",
+    "description": "Check the jam room in Sengkurong and contact the operators to confirm a slot."
+  },
+  {
+    "name": "Conquista Records",
+    "category": "recording",
+    "kind": "rental",
+    "country": "CR",
+    "url": "https://si.cultura.cr/infraestructura/conquista-records",
+    "description": "Use the national cultural directory to contact the recording studio."
+  },
+  {
+    "name": "Phantom Records",
+    "category": "rehearsal",
+    "also": [
+      "recording"
+    ],
+    "kind": "rental",
+    "country": "GT",
+    "city": "Guatemala City",
+    "url": "https://phantomrecords.com.gt/precios",
+    "description": "Compare the rates for rehearsal, recorded practice and studio sessions in Zona 10."
+  },
+  {
+    "name": "Supra Aural",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "kind": "rental",
+    "country": "NI",
+    "url": "https://www.supraural.com/grabacion.html",
+    "description": "Review recording options and ask the team about reamping, mixing and mastering."
+  },
+  {
+    "name": "Instituto Sol",
+    "category": "rehearsal",
+    "also": [
+      "venues",
+      "live"
+    ],
+    "kind": "rental",
+    "country": "PA",
+    "city": "Panama City",
+    "url": "https://institutosolpty.com/alquiler-estudios-y-salas/",
+    "description": "Arrange a band rehearsal or a recital in a room with a stage and sound system."
+  },
+  {
+    "name": "Studio Movil",
+    "category": "recording",
+    "kind": "rental",
+    "country": "SV",
+    "city": "San Salvador",
+    "url": "https://ludwinivan.wixsite.com/studiomovil",
+    "description": "Ask about the rehearsal room for pre-session practice or arrange to record in your own space.",
+    "also": [
+      "rehearsal"
+    ]
+  },
+  {
+    "name": "Легато",
+    "category": "instruments",
+    "also": [
+      "live",
+      "parts"
+    ],
+    "kind": "new",
+    "country": "RU",
+    "city": "Moscow",
+    "url": "https://www.legato.su/",
+    "description": "Browse synthesizers, amplification, audio connectors and microphone cables."
+  },
+  {
+    "name": "Discount Electronic",
+    "category": "studio",
+    "also": [
+      "live",
+      "dj",
+      "instruments"
+    ],
+    "kind": "new",
+    "country": "GP",
+    "city": "Baie-Mahault",
+    "url": "https://www.sonovente.com/magasins/discount-electronic.html",
+    "description": "Contact the Jarry shop for sound systems, DJ equipment, instruments and home recording gear."
+  },
+  {
+    "name": "La Clé de Sol",
+    "category": "studio",
+    "also": [
+      "live",
+      "dj",
+      "instruments"
+    ],
+    "kind": "new",
+    "country": "NC",
+    "city": "Nouméa",
+    "url": "https://www.sonovente.com/magasins/la-cle-de-sol-magasin-agree.html",
+    "description": "Compare DJ equipment, instruments, live PA and recording gear at this music shop."
+  },
+  {
+    "name": "SONOPRO Réunion",
+    "category": "studio",
+    "also": [
+      "live",
+      "dj"
+    ],
+    "kind": "new",
+    "country": "RE",
+    "city": "Saint-André",
+    "url": "https://www.sonopro.re/quinoussommes",
+    "description": "Ask about equipment for recording studios, live events and DJs."
+  },
+  {
+    "name": "Sharma Music Centre",
+    "category": "live",
+    "also": [
+      "instruments",
+      "dj"
+    ],
+    "kind": "new",
+    "country": "FJ",
+    "city": "Nadi",
+    "url": "https://www.yasteq.com/FJ/Nadi/620471838057493/Sharma-Music-Centre",
+    "description": "Check current PA systems, DJ equipment and keyboards with the shop."
+  },
+  {
+    "name": "University of the West Indies · Cave Hill",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "BB",
+    "url": "https://www.cavehill.uwi.edu/fccpa-dcpa/facilities/",
+    "description": "Check access to the university’s music rehearsal room with a Kawai piano."
+  }
+]

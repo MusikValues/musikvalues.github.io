@@ -1,0 +1,94 @@
+[
+  {
+    "name": "Irie Fire Studio",
+    "category": "recording",
+    "kind": "service",
+    "country": "AG",
+    "url": "https://soundbetter.com/profiles/273739-irie-fire-studio",
+    "description": "Ask about booking a recording session, arranging a track or working with a mix engineer in Antigua and Barbuda."
+  },
+  {
+    "name": "AugustBeats",
+    "category": "recording",
+    "kind": "service",
+    "country": "BM",
+    "url": "https://soundbetter.com/profiles/120653-augustbeats",
+    "description": "Contact this Bermuda studio about recording hip-hop, R&B, pop or Caribbean music."
+  },
+  {
+    "name": "The Studio Theatre",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "KY",
+    "url": "https://artscayman.org/venues/the-studio-theatre/",
+    "description": "Ask the Cayman National Cultural Foundation about rehearsals in its 80-seat theatre on Grand Cayman."
+  },
+  {
+    "name": "Mainstage Entertainment · Studio time",
+    "category": "recording",
+    "kind": "rental",
+    "country": "LC",
+    "url": "https://www.mainstage758.com/services/audio-production.php",
+    "description": "Request a studio session for voice recording, jingles or music production. Mixing and mastering are also listed."
+  },
+  {
+    "name": "Friday-13th Studio",
+    "category": "recording",
+    "kind": "service",
+    "country": "MU",
+    "url": "https://soundbetter.com/profiles/440334-friday-13th-studio",
+    "description": "Discuss a recording project, instrumental production or film score with Jeffrey Rampton in Albion.",
+    "city": "Albion"
+  },
+  {
+    "name": "Conservatoire artistique de la Polynésie française",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "PF",
+    "url": "https://conservatoire.pf/fr/location/",
+    "description": "Check rehearsal room booking periods, weekend arrangements and instrument rental conditions."
+  },
+  {
+    "name": "Cité des Arts",
+    "category": "recording",
+    "kind": "rental",
+    "country": "RE",
+    "url": "https://www.citedesarts.re/Des-outils-pour-les-projets-artistiques",
+    "description": "Contact the arts centre about its two recording booths, six music studios and computer music workshop."
+  },
+  {
+    "name": "Le Kabardock",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "RE",
+    "url": "https://kabardock.com/studios/",
+    "description": "Check rehearsal slots, hourly rates and membership options at the studios in Le Port.",
+    "city": "Le Port"
+  },
+  {
+    "name": "The Sail House · Mike (Mikey) Wilkie",
+    "category": "recording",
+    "kind": "service",
+    "country": "VC",
+    "url": "https://soundbetter.com/profiles/453097-mike-(mikey)-wilkie",
+    "description": "Discuss a session at Wilkie’s studio on Bequia, where he has recorded bands and offers remote production.",
+    "city": "Bequia"
+  },
+  {
+    "name": "Jr. Rastabase Lab Studio",
+    "category": "recording",
+    "kind": "rental",
+    "country": "VU",
+    "url": "https://jrrasentertainment.vu/studio",
+    "description": "Contact this two-booth studio near Port Vila airport about vocal tracking, group sessions or mixing.",
+    "city": "Port Vila"
+  },
+  {
+    "name": "Wan Smolbag Youth Centre",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "VU",
+    "url": "https://www.wansmolbag.org/youth-centre/",
+    "description": "Book the music studio for band practice or enquire about guitar, bass, keyboard and drum classes."
+  }
+]

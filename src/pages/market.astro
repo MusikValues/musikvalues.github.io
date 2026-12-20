@@ -7,6 +7,7 @@ import {market,marketByCountry,categories,kinds} from '../lib/market'
 import {countries} from '../lib/countries'
 import {contactLink} from '../lib/support'
 const submit=contactLink('Market suggestion')+'&body='+encodeURIComponent('Name or item:\nCategory:\nCity and country:\nPublic listing URL:\nShort description:\n')
+const primary=market.filter(m=>m.audit?.status!=='index')
 ---
 <Site active="market" title="Market" description="Browse instruments, new and used gear, vinyl, music software, rehearsal rooms, studios and venues by country.">
   <div class="opening">
@@ -30,9 +31,14 @@ const submit=contactLink('Market suggestion')+'&body='+encodeURIComponent('Name 
     <select name="location" aria-label="Location" class="world-only">
       <option value="">All locations</option>
       <option value="*">International</option>
-      {countries.map(c=><option value={c.code}>{c.name} ({marketByCountry[c.code]?.length??0})</option>)}
+      {countries.map(c=>{
+        const all=marketByCountry[c.code]??[]
+        const reviewed=all.filter(m=>m.audit?.status!=='index')
+        return <option value={c.code} data-inclusive={c.name+' ('+all.length+')'}>{c.name} ({reviewed.length})</option>
+      })}
     </select>
     <label class="local-only local"><input name="local" type="checkbox"/> Only <span data-place/></label>
+    <label class="local"><input name="unchecked" type="checkbox"/> Include unchecked venue directories</label>
     <button type="reset">Clear filters</button>
     <div class="topics" role="group" aria-label="Market categories">
       <button type="button" value="" aria-pressed="true">All categories</button>
@@ -40,7 +46,7 @@ const submit=contactLink('Market suggestion')+'&body='+encodeURIComponent('Name 
     </div>
   </form>
   <div class="summary">
-    <strong role="status">{market.length} listings</strong>
+    <strong role="status">{primary.length} listings</strong>
     <span id="market-scope"></span>
     <span>Check prices and availability on the linked sites.</span>
   </div>
@@ -50,7 +56,8 @@ const submit=contactLink('Market suggestion')+'&body='+encodeURIComponent('Name 
     <div>{Object.entries(categories).map(([id,name])=><a target="_blank" rel="noopener noreferrer" data-map={id}>{name} ↗</a>)}</div>
   </section>
   <div id="market-list">
-    {market.map((m,i)=><article hidden={i>=36} data-country={m.country} data-category={m.tags.join(' ')} data-kind={m.kind} data-related={m.related?'yes':undefined}>
+    {market.map((m,i)=><article hidden={i>=36} data-country={m.country} data-category={m.tags.join(' ')} data-kind={m.kind} data-related={m.related?'yes':undefined}
+      data-destinations={m.countries?.join(' ')} data-venue={m.audit?.status}>
       <div class="meta"><span>{m.categoryName}</span><span>{m.kindName}</span></div>
       <div class="entry">
         <a href={m.url} target="_blank" rel="noopener noreferrer">
@@ -59,7 +66,12 @@ const submit=contactLink('Market suggestion')+'&body='+encodeURIComponent('Name 
         </a>
         <button data-title={m.name} data-bookmark={m.id} aria-label={'Save '+m.name}><Icon name="save"/></button>
       </div>
-      <p>{m.source&&<strong>{m.source} · </strong>}{m.description}</p>
+      {m.source&&<strong class="source">{m.source}</strong>}
+      <p>{m.description}</p>
+      {m.audit?.example&&(m.audit.example.startsWith('https://')?
+        <a class="evidence" target="_blank" rel="noopener noreferrer" href={m.audit.example}>See a room in this directory ↗</a>:
+        <small class="evidence">Listed venue · {m.audit.example}</small>)}
+      {m.deliveryUrl&&<a class="evidence" target="_blank" rel="noopener noreferrer" href={m.deliveryUrl}><span data-shipping>Check delivery destinations</span> ↗</a>}
     </article>)}
   </div>
   <button type="button" id="market-more" hidden>Show more listings</button>
@@ -79,7 +91,8 @@ const submit=contactLink('Market suggestion')+'&body='+encodeURIComponent('Name 
   const buttons=Array.from(form.querySelectorAll<HTMLButtonElement>('.topics button'))
   const entries=Array.from(document.querySelectorAll<HTMLElement>('#market-list article')).map(el=>({
     el, country:el.dataset.country!, related:!!el.dataset.related, kind:el.dataset.kind!, tags:el.dataset.category!.split(' '),
-    text:marketText(Array.from(el.querySelectorAll('.meta span,h2,small,p')).map(n=>n.textContent).join(' '))
+    destinations:el.dataset.destinations?.split(' '), unchecked:el.dataset.venue==='index',
+    text:marketText(Array.from(el.querySelectorAll('.meta span,h2,small,p,.source')).map(n=>n.textContent).join(' '))
   }))
   const grid=document.getElementById('market-list')!
   const more=document.getElementById('market-more')!
@@ -100,8 +113,16 @@ const submit=contactLink('Market suggestion')+'&body='+encodeURIComponent('Name 
   let category=buttons.find(b=>b.value===url.searchParams.get('category'))?.value??''
   for(const key of ['q','kind','location'])field(key).value=url.searchParams.get(key)??''
   field('local').checked=!!code&&url.searchParams.get('local')==='1'
+  const options=Array.from(form.querySelectorAll<HTMLOptionElement>('option[data-inclusive]'),el=>({el,normal:el.text}))
+  field('unchecked').checked=url.searchParams.get('unchecked')==='1'
+  let inclusive:boolean|undefined
   function filter(){
     const local=field('local').checked
+    const unchecked=field('unchecked').checked
+    if(unchecked!==inclusive){
+      for(const {el,normal} of options)el.text=unchecked?el.dataset.inclusive!:normal
+      inclusive=unchecked
+    }
     const location=code?'':field('location').value
     const kind=field('kind').value
     const q=field('q').value.trim()
@@ -109,7 +130,8 @@ const submit=contactLink('Market suggestion')+'&body='+encodeURIComponent('Name 
     const area=code||location
     const country=area&&area!=='*'?area:''
     const label=code?place:country?countryName(country):''
-    const candidates=entries.filter(row=>marketArea(row.country,area,local||!!location)
+    const candidates=entries.filter(row=>marketArea(row.country,area,local||!!location,row.destinations)
+      &&(unchecked||!row.unchecked)
       &&(!kind||kind===row.kind)&&words.every(w=>row.text.includes(w)))
     for(const button of buttons){
       button.setAttribute('aria-pressed',String(button.value===category))
@@ -117,12 +139,18 @@ const submit=contactLink('Market suggestion')+'&body='+encodeURIComponent('Name 
       if(count)count.textContent=String(candidates.filter(r=>r.tags.includes(button.value)).length)
     }
     visible=candidates.filter(r=>!category||r.tags.includes(category))
-    if(country)visible.sort((a,b)=>Number(a.country==='*')-Number(b.country==='*'))
+    const priority=(r:typeof entries[number])=>r.country!=='*'?0:r.destinations?1:2
+    if(country)visible.sort((a,b)=>priority(a)-priority(b))
+    for(const row of visible)if(row.destinations){
+      row.el.querySelector('[data-shipping]')!.textContent=country?'Check delivery terms for '+label:'Check delivery destinations'
+    }
     const nearby=visible.filter(r=>r.country===country&&!r.related).length
     const related=visible.filter(r=>r.related).length
-    const global=visible.length-nearby-related
+    const shipping=visible.filter(r=>r.destinations).length
+    const global=visible.length-nearby-related-shipping
     document.getElementById('market-scope')!.textContent=country?nearby+' for '+label+
-      (related?' · '+related+' related recording'+(related===1?'':'s'):'')+(global?' · '+global+' international':''):''
+      (related?' · '+related+' related recording'+(related===1?'':'s'):'')+
+      (shipping?' · '+shipping+' with delivery terms':'')+(global?' · '+global+' international':''):''
     explore.hidden=!country
     if(country){
       const empty=!nearby?'No country-specific matches. ':''
@@ -135,7 +163,7 @@ const submit=contactLink('Market suggestion')+'&body='+encodeURIComponent('Name 
     document.getElementById('market-empty')!.hidden=!!visible.length
     grid.replaceChildren()
     showNext()
-    for(const [key,value] of Object.entries({q,kind,category,location,local:local?'1':''})){
+    for(const [key,value] of Object.entries({q,kind,category,location,local:local?'1':'',unchecked:unchecked?'1':''})){
       if(value)url.searchParams.set(key,value)
       else url.searchParams.delete(key)
     }
@@ -150,6 +178,7 @@ const submit=contactLink('Market suggestion')+'&body='+encodeURIComponent('Name 
     category=''
     for(const key of ['q','kind','location'])field(key).value=''
     field('local').checked=false
+    field('unchecked').checked=false
     filter()
   }
   filter()
@@ -184,6 +213,11 @@ const submit=contactLink('Market suggestion')+'&body='+encodeURIComponent('Name 
   .entry h2{font-size:23px;line-height:1.14}.entry h2 :global(svg){display:inline;width:16px;height:16px;color:var(--red)}
   .entry button{padding:9px;align-self:start}.entry button[aria-pressed=true] :global(svg){fill:var(--red);color:var(--red)}
   article p,aside p{color:#cecdc5;line-height:1.42}
+  .source,.evidence{display:block;font-size:16px;line-height:1.35;overflow-wrap:anywhere}
+  .source{margin-bottom:5px;color:var(--fade)}
+  article[data-venue=index] .source{color:#ffb487}
+  .evidence{margin-top:8px;color:var(--mint)}
+  a.evidence:hover{text-decoration:underline}
   aside{border-top:1px solid var(--rule);padding-top:24px;margin-top:20px}
   aside p{max-width:76ch;margin-top:12px}aside a{color:var(--mint)}
   #market-empty{padding-block:26px}

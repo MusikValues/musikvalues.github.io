@@ -1,0 +1,200 @@
+[
+  {
+    "name": "Frank Collymore Hall",
+    "category": "venues",
+    "kind": "rental",
+    "country": "BB",
+    "city": "Bridgetown",
+    "url": "https://www.fch.org.bb/venues/performing-arts-indoor-spaces",
+    "description": "Check the hall’s seating, concert grand piano and performance facilities before requesting a date."
+  },
+  {
+    "name": "Bermuda National Gallery",
+    "category": "venues",
+    "kind": "rental",
+    "country": "BM",
+    "city": "Hamilton",
+    "url": "https://bng.bm/venuehire/",
+    "description": "Review venue hire options and contact the gallery to discuss an event."
+  },
+  {
+    "name": "Inni Espacio",
+    "category": "venues",
+    "kind": "rental",
+    "country": "BO",
+    "city": "La Paz",
+    "url": "https://inniespacio.com/teatro/",
+    "description": "Review the theatre’s concert hire terms, sound engineer support and band limits."
+  },
+  {
+    "name": "Dundas Centre for the Performing Arts",
+    "category": "venues",
+    "kind": "rental",
+    "country": "BS",
+    "city": "Nassau",
+    "url": "https://www.dundascentre.org/book-a-space-1",
+    "description": "Compare the Winston V. Saunders Theatre and Philip A. Burrows Black Box Theatre for hire."
+  },
+  {
+    "name": "Teatro Nacional Eduardo Brito",
+    "category": "venues",
+    "kind": "rental",
+    "country": "DO",
+    "city": "Santo Domingo",
+    "url": "https://teatronacional.gob.do/servicios/reserva-de-salas/",
+    "description": "Check the venue’s room reservation process and the seating options in Sala José de Jesús Ravelo."
+  },
+  {
+    "name": "Fundación Teatro Nacional Sucre",
+    "category": "venues",
+    "kind": "rental",
+    "country": "EC",
+    "city": "Quito",
+    "url": "https://www.gob.ec/sites/default/files/sign/procedure-GADDMQ-CU-FTS-01-2024090902022-17491176-signed.pdf#page=1",
+    "description": "Read the government’s PDF guide to renting the foundation’s theatres and submitting a request."
+  },
+  {
+    "name": "Théâtre de Dipe",
+    "category": "venues",
+    "kind": "rental",
+    "country": "GP",
+    "city": "Sainte-Anne",
+    "url": "https://www.theatrededipe.com/location-theatre-de-dipe",
+    "description": "Check the raised stage dimensions and contact the theatre about room hire."
+  },
+  {
+    "name": "Centro Cultural Miguel Ángel Asturias",
+    "category": "venues",
+    "kind": "rental",
+    "country": "GT",
+    "city": "Guatemala City",
+    "url": "https://mcd.gob.gt/convocatoria-ccmaa/",
+    "description": "Compare the halls and review the ministry’s annual application process. Check the next submission window before planning a date."
+  },
+  {
+    "name": "Alliance Française de Tegucigalpa",
+    "category": "venues",
+    "kind": "rental",
+    "country": "HN",
+    "city": "Tegucigalpa",
+    "url": "https://aftegucigalpa.hn/alquiler-de-espacios/",
+    "description": "Ask about hall rental for concerts and performances with audiovisual equipment."
+  },
+  {
+    "name": "Centre Culturel Pyepoudre",
+    "category": "venues",
+    "kind": "rental",
+    "country": "HT",
+    "city": "Port-au-Prince",
+    "url": "https://www.pyepoudre.org/p/web/index.php/portal/default/blog-details?ori=le-centre&slug=informations-pratiques&upm=le-centre",
+    "description": "Review the arts centre’s room hire terms and contact the team about an intimate performance."
+  },
+  {
+    "name": "Ranny Williams Entertainment Centre",
+    "category": "venues",
+    "kind": "rental",
+    "country": "JM",
+    "city": "Kingston",
+    "url": "https://www.jcdc.gov.jm/ranny-williams-entertainment-centre-rental",
+    "description": "Compare the amphitheatre and Louise Bennett Garden Theatre and enquire about rental."
+  },
+  {
+    "name": "Harquail Theatre",
+    "category": "venues",
+    "kind": "rental",
+    "country": "KY",
+    "city": "George Town",
+    "url": "https://artscayman.org/venues/harquail-theatre/",
+    "description": "Use the theatre’s booking contact to discuss a live performance on Grand Cayman."
+  },
+  {
+    "name": "Le Domaine de l’Eden",
+    "category": "venues",
+    "kind": "rental",
+    "country": "MQ",
+    "city": "Le Robert",
+    "url": "https://www.domainedeleden.com/salle-concert-festival.php",
+    "description": "Contact the venue about booking its equipped concert space for a show or festival."
+  },
+  {
+    "name": "Caudan Arts Centre",
+    "category": "venues",
+    "kind": "rental",
+    "country": "MU",
+    "city": "Port Louis",
+    "url": "https://caudan.com/caudan-arts-centre/venues/",
+    "description": "Explore venue hire for concerts, rehearsals and performing arts events."
+  },
+  {
+    "name": "Crowne Plaza Managua · Convention Centre",
+    "category": "venues",
+    "kind": "rental",
+    "country": "NI",
+    "city": "Managua",
+    "url": "https://www.ihg.com/crowneplaza/hotels/es/es/managua/mgaha/hoteldetail/events-facilities",
+    "description": "Ask for a quote for a hall with auditorium seating and audiovisual support."
+  },
+  {
+    "name": "Centro de Bellas Artes Luis A. Ferré",
+    "category": "venues",
+    "kind": "rental",
+    "country": "PR",
+    "city": "San Juan",
+    "url": "https://www.cba.pr.gov/alquiler.html",
+    "description": "Review venue rental information and technical support for stage productions."
+  },
+  {
+    "name": "Gran Teatro José Asunción Flores",
+    "category": "venues",
+    "kind": "rental",
+    "country": "PY",
+    "city": "Asunción",
+    "url": "https://www.bcp.gov.py/en/web/institucional/el-banco1",
+    "description": "Find the central bank’s cultural centre and its rental procedure for the theatre and convention hall."
+  },
+  {
+    "name": "Nave Cine Metro",
+    "category": "venues",
+    "kind": "rental",
+    "country": "SV",
+    "city": "San Salvador",
+    "url": "https://navecinemetro.org/tour-virtual",
+    "description": "Tour the space online and enquire about hiring it for concerts and performances."
+  },
+  {
+    "name": "Queen’s Hall",
+    "category": "venues",
+    "kind": "rental",
+    "country": "TT",
+    "city": "Port of Spain",
+    "url": "https://queenshalltt.com/bookings/book-an-event/",
+    "description": "Enter proposed rehearsal and performance dates and check the technical information sheet."
+  },
+  {
+    "name": "Peace Memorial Hall",
+    "category": "venues",
+    "kind": "rental",
+    "country": "VC",
+    "city": "Kingstown",
+    "url": "https://tourism.gov.vc/tourism/index.php/46-culture-department/peace-memorial-hall",
+    "description": "Review the ministry’s published concert rates and contact the hall about dates."
+  },
+  {
+    "name": "Centro Cultural de Arte Moderno",
+    "category": "venues",
+    "kind": "rental",
+    "country": "VE",
+    "city": "Caracas",
+    "url": "https://centroculturalam.com/alquileres/",
+    "description": "Compare spaces for music and theatre and send a venue hire enquiry."
+  },
+  {
+    "name": "VIMSIA · Amphitheater",
+    "category": "venues",
+    "kind": "rental",
+    "country": "VI",
+    "city": "St Thomas",
+    "url": "https://www.vimsia.org/eventspace",
+    "description": "Review rental pricing and use the event form to request the amphitheatre."
+  }
+]

@@ -53,7 +53,7 @@ Open [Musik Values locally](http://127.0.0.1:4386/). Run these commands from the
 | `pnpm refresh:romania` | Check the Romanian artist directory on Bandcamp, SoundCloud and YouTube. A full pass can take several minutes |
 | `pnpm refresh:romania --scheduled` | Run the lighter six-hour cycle, including the next group of Bandcamp pages |
 | `pnpm tasks:romania` | Regenerate the per-scene work queue and checks in [ROMANIA.md](ROMANIA.md) from local data |
-| `pnpm coverage:market` | Regenerate [Market coverage](MARKET.md) by country and category from local data |
+| `pnpm coverage:market` | Regenerate [Market coverage](MARKET.md) and [venue directory checks](VENUES.md) from saved evidence |
 | `pnpm archive:romania` | Continue checking public Bandcamp discographies, up to 80 pages per run |
 | `node scripts/romania-soundcloud.ts --covers` | Look for missing track artwork on public SoundCloud pages |
 | `pnpm refresh --backfill-images` | Check up to 12 missing article previews per publisher origin during a manual refresh |

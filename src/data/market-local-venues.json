@@ -1,0 +1,210 @@
+[
+  {
+    "name": "Kabul Star Hotel",
+    "category": "venues",
+    "also": [
+      "live"
+    ],
+    "kind": "rental",
+    "country": "AF",
+    "city": "Kabul",
+    "url": "https://kabulstarhotel.af/resort/conference_hall/",
+    "description": "Review the hall’s PA, projector and stage facilities. Confirm permitted uses before planning an event."
+  },
+  {
+    "name": "Universidade de Cabo Verde · Centro de Convenções",
+    "category": "venues",
+    "kind": "rental",
+    "country": "CV",
+    "city": "Praia",
+    "url": "https://www.unicv.edu.cv/pt/unicv/527-servicos-e-gabinetes/servicos-de-gestao-patrimonial/espacos-para-realizacao-de-eventos",
+    "description": "Ask about auditorium reservations for concerts, shows and workshops."
+  },
+  {
+    "name": "Highland Paradise Cultural Centre",
+    "category": "venues",
+    "kind": "rental",
+    "country": "CK",
+    "city": "Rarotonga",
+    "url": "https://www.highlandparadise.co.ck/functions-special-events/",
+    "description": "Contact the team about a private function or cultural programme."
+  },
+  {
+    "name": "Centro Cultural de España en Malabo",
+    "category": "venues",
+    "also": [
+      "rehearsal"
+    ],
+    "kind": "rental",
+    "country": "GQ",
+    "city": "Malabo",
+    "url": "https://ccemalabo.aecid.es/web/cc-malabo/cesi%C3%B3n-de-espacios",
+    "description": "Cultural groups can request space in writing for rehearsals and workshops. Check the application details."
+  },
+  {
+    "name": "Hotel Asmara Palace",
+    "category": "venues",
+    "kind": "rental",
+    "country": "ER",
+    "city": "Asmara",
+    "url": "https://musicinafrica.net/directory-professional/hotel-asmara-palace/",
+    "description": "Use the Music In Africa listing to enquire about the space for entertainment events."
+  },
+  {
+    "name": "Guam Museum",
+    "category": "venues",
+    "kind": "rental",
+    "country": "GU",
+    "url": "https://www.guammuseumfoundation.org/facilities-rental-at-the-guam-museum/",
+    "description": "Submit the facilities request form with your date, audience size and technical needs."
+  },
+  {
+    "name": "Riviera Royal Hotel · Salle Nimba",
+    "category": "venues",
+    "kind": "rental",
+    "country": "GN",
+    "city": "Conakry",
+    "url": "https://rivieraroyalhotel.com/fr/conference",
+    "description": "Compare theatre and cabaret layouts and check the room’s projection facilities."
+  },
+  {
+    "name": "Espinas Palace · Amphitheatre",
+    "category": "venues",
+    "kind": "rental",
+    "country": "IR",
+    "city": "Tehran",
+    "url": "https://espinashotels.com/palace/%D8%B3%D8%A7%D9%84%D9%86-%D8%A2%D9%85%D9%81%DB%8C-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1%D8%8C-%D9%85%D8%AC%D9%87%D8%B2-%D8%A8%D9%87-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85-%D9%87%D8%A7%DB%8C-%D8%B5%D9%88%D8%AA%DB%8C/",
+    "description": "Review the concert auditorium’s sound system, seating plan and technical specifications."
+  },
+  {
+    "name": "Mary’s Motel",
+    "category": "venues",
+    "kind": "rental",
+    "country": "KI",
+    "city": "Tarawa",
+    "url": "https://www.marysmoteltarawa.com/en/",
+    "description": "Contact the motel about the conference room for a small workshop. Check audio playback rules."
+  },
+  {
+    "name": "Corinthia Tripoli",
+    "category": "venues",
+    "kind": "rental",
+    "country": "LY",
+    "city": "Tripoli",
+    "url": "https://www.corinthia.com/en-gb/tripoli/meetings-and-events/",
+    "description": "Check room dimensions and ask the events desk about staging and audio equipment."
+  },
+  {
+    "name": "Centre International des Conférences Moktar Ould Daddah",
+    "category": "venues",
+    "kind": "rental",
+    "country": "MR",
+    "city": "Nouakchott",
+    "url": "https://apcm.mr/fr/batiments",
+    "description": "Review rooms at the former Palais du Peuple and request technical details for an event."
+  },
+  {
+    "name": "Island Hopper Hotel",
+    "category": "venues",
+    "kind": "rental",
+    "country": "FM",
+    "city": "Kosrae",
+    "url": "https://islandhopperhotel.com/eventscatering/",
+    "description": "Ask the events team about capacity, access and sound restrictions for a private gathering."
+  },
+  {
+    "name": "Eigigu · Civic Center",
+    "category": "venues",
+    "kind": "rental",
+    "country": "NR",
+    "url": "https://www.eigigugroup.com/",
+    "description": "Contact the operator about space for cultural gatherings, meetings and community events."
+  },
+  {
+    "name": "Royal Court Hotel · Royal Hall",
+    "category": "venues",
+    "kind": "rental",
+    "country": "PS",
+    "city": "Ramallah",
+    "url": "https://www.rcshotel.com/en/page/royal-hall",
+    "description": "Request a workshop or private event booking and confirm what audio equipment is included."
+  },
+  {
+    "name": "Moresby Arts Theatre",
+    "category": "venues",
+    "also": [
+      "live"
+    ],
+    "kind": "rental",
+    "country": "PG",
+    "city": "Port Moresby",
+    "url": "https://www.moresbyartstheatre.org/hire",
+    "description": "Choose an auditorium for concerts or auditions. The theatre lists a lighting booth and sound system."
+  },
+  {
+    "name": "Samaan Suites",
+    "category": "venues",
+    "kind": "rental",
+    "country": "SO",
+    "city": "Mogadishu",
+    "url": "https://www.samaansuites.com/halls",
+    "description": "Compare hall layouts and rental packages for an industry meeting or workshop."
+  },
+  {
+    "name": "AFEX Rivercamp",
+    "category": "venues",
+    "kind": "rental",
+    "country": "SS",
+    "city": "Juba",
+    "url": "https://www.river-camp.com/meetings-and-events",
+    "description": "Compare indoor rooms with riverside event spaces. Ask about weather cover and PA rules."
+  },
+  {
+    "name": "Hotel Marina",
+    "category": "venues",
+    "kind": "rental",
+    "country": "SD",
+    "city": "Port Sudan",
+    "url": "https://www.marinahotelportsudan.com/meetings-events",
+    "description": "Check event room sizes and enquire about facilities for a music workshop."
+  },
+  {
+    "name": "Ebla Hotel",
+    "category": "venues",
+    "kind": "rental",
+    "country": "SY",
+    "city": "Damascus",
+    "url": "https://eblahotel.com/halls/",
+    "description": "Review the halls and check current operations, capacity and audio requirements with the hotel."
+  },
+  {
+    "name": "Ýyldyz Hotel",
+    "category": "venues",
+    "kind": "rental",
+    "country": "TM",
+    "city": "Ashgabat",
+    "url": "https://yyldyzhotel.gov.tm/en/services/conference",
+    "description": "Compare event halls and ask about presentation facilities for a listening session."
+  },
+  {
+    "name": "Hôtel Lomipeau",
+    "category": "venues",
+    "kind": "rental",
+    "country": "WF",
+    "city": "Wallis",
+    "url": "https://wallis-futuna.travel/a-voir-a-faire/hebergements/19-lomipeau",
+    "description": "Use the tourism office’s listing to contact the hotel about its meeting room and playback facilities."
+  },
+  {
+    "name": "Al-Shaibany · Events Building",
+    "category": "venues",
+    "also": [
+      "live"
+    ],
+    "kind": "rental",
+    "country": "YE",
+    "city": "Sana’a",
+    "url": "https://alshaibany.com/public/en",
+    "description": "Check hall arrangements and the integrated lighting and sound system for a private event."
+  }
+]

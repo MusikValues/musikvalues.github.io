@@ -1,6 +1,6 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
-import {market,marketByCountry,categories,kinds} from '../src/lib/market.ts'
+import {market,marketByCountry,categories,kinds,venueAudit} from '../src/lib/market.ts'
 import {marketMap,mapTerms,marketArea,marketText} from '../src/lib/market-filters.ts'
 import {countries} from '../src/lib/countries.ts'
 import {countryCode} from '../src/lib/visitor.ts'
@@ -25,9 +25,10 @@ test('Market countries have independent categories and separate map searches',()
   assert.deepEqual(Object.keys(mapTerms).sort(),Object.keys(categories).sort())
   const searches=new Set<string>()
   for(const c of countries){
-    const local=market.filter(m=>marketArea(m.country,c.code,true))
+    const local=market.filter(m=>marketArea(m.country,c.code,true,m.countries))
     assert.deepEqual(local.map(m=>m.id),(marketByCountry[c.code]??[]).map(m=>m.id))
-    assert.equal(market.filter(m=>marketArea(m.country,c.code,false)).length,local.length+marketByCountry['*']!.length)
+    const abroad=marketByCountry['*']!.filter(m=>!m.countries||m.countries.includes(c.code))
+    assert.equal(market.filter(m=>marketArea(m.country,c.code,false,m.countries)).length,local.length+abroad.length)
     for(const key of Object.keys(categories)){
       const url=new URL(marketMap(c.name,key))
       assert.equal(url.searchParams.get('query'),mapTerms[key]+', '+c.name)
@@ -38,4 +39,41 @@ test('Market countries have independent categories and separate map searches',()
   assert.equal(searches.size,countries.length*Object.keys(categories).length)
   assert.equal(marketText('São Paulo / București'),'sao paulo   bucuresti')
   assert.ok(marketArea('NL','',false)&&!marketArea('NL','*',true))
+})
+
+test('Destination policies only appear for supported markets and never count as local shops',()=>{
+  const known=new Set(countries.map(c=>c.code))
+  const sellers=market.filter(m=>m.countries)
+  assert.ok(sellers.length)
+  for(const s of sellers){
+    assert.equal(s.country,'*')
+    assert.ok(s.deliveryUrl?.startsWith('https://'))
+    assert.equal(new Set(s.countries).size,s.countries!.length)
+    assert.ok(s.countries!.length&&s.countries!.every(c=>known.has(c)))
+    for(const c of known){
+      assert.equal(marketArea(s.country,c,false,s.countries),s.countries!.includes(c))
+      assert.equal(marketArea(s.country,c,true,s.countries),false)
+    }
+  }
+})
+
+test('Venue directory evidence matches the destination and includes a real example when confirmed',()=>{
+  const listed=market.filter(m=>/^(www\.)?(cvent|tagvenue)\.com$/.test(new URL(m.url).hostname))
+  assert.equal(venueAudit.size,listed.length)
+  for(const code of ['RO','NL']){
+    assert.ok(listed.some(m=>m.country===code&&m.audit?.status==='listings'))
+  }
+  for(const row of listed){
+    assert.ok(row.audit&&row.tags.includes('venues'),row.name)
+    assert.equal(row.audit.country,row.country)
+    assert.equal(row.audit.url,row.url)
+    assert.ok(['listings','guide','index'].includes(row.audit.status))
+    assert.equal(!!row.audit.example,row.audit.status==='listings')
+    if(row.audit.status==='listings')assert.ok(row.audit.heading)
+    if(row.audit.status==='index'){
+      const local=marketByCountry[row.country]??[]
+      assert.ok(local.some(m=>m.tags.includes('venues')&&!m.related&&m.audit?.status!=='index'),
+        'Provide an independent venue source for '+row.country)
+    }
+  }
 })

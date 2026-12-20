@@ -1,0 +1,428 @@
+[
+  {
+    "name": "Windward Pianos & Music Sales",
+    "category": "parts",
+    "country": "LC",
+    "city": "Castries",
+    "kind": "new",
+    "url": "https://www.daddario.com/en-eu/pages/international-distributors#:~:text=Castries%2C%20Saint%20Lucia",
+    "description": "Use the D’Addario listing for Castries to ask about spare strings and instrument accessories."
+  },
+  {
+    "name": "Shop.nc · Yamaha AG01 software bundle",
+    "category": "software",
+    "also": ["studio"],
+    "country": "NC",
+    "city": "Nouméa",
+    "kind": "new",
+    "url": "https://shop.nc/micro-usb-live-streaming.html",
+    "description": "The retailer lists Cubase AI and WaveLab Cast with the USB microphone. Confirm the software bundle and pickup availability before ordering."
+  },
+  {
+    "name": "BAHAMASOUND · Microphone cables",
+    "category": "parts",
+    "kind": "new",
+    "country": "BS",
+    "url": "https://bahamasound.com/index.php/product-category/microphones/microphone-cables/",
+    "description": "Compare balanced XLR leads and jack adapters by length and connector."
+  },
+  {
+    "name": "Livewire Music",
+    "category": "parts",
+    "kind": "new",
+    "country": "BB",
+    "url": "https://livewiremusicnow.com/barbados-leading-music-cables-store/",
+    "description": "Choose between guitar, microphone and speaker leads and compare audio adapters."
+  },
+  {
+    "name": "The Guitar Shop Phnom Penh",
+    "category": "parts",
+    "kind": "new",
+    "country": "KH",
+    "city": "Phnom Penh",
+    "url": "https://theguitarshoppnh.com/accessories/p/xlr-to-ts-635-mic-cable",
+    "description": "Check the XLR to 6.35 mm TS microphone cable and confirm compatibility with your input."
+  },
+  {
+    "name": "Sala de Ensayo CODA",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "CR",
+    "city": "San José",
+    "url": "https://salaensayocoda.com/",
+    "description": "Check room details and booking options in Barrio La California."
+  },
+  {
+    "name": "Sound Selection",
+    "category": "parts",
+    "also": [
+      "instruments"
+    ],
+    "kind": "new",
+    "country": "HT",
+    "city": "Port-au-Prince",
+    "url": "https://flashhaiti.com/business/detail/Sound-Selection",
+    "description": "Use the shop listing to enquire about instrument cables, stands and accessories."
+  },
+  {
+    "name": "Music Jam Space",
+    "category": "rehearsal",
+    "also": [
+      "recording",
+      "live"
+    ],
+    "kind": "rental",
+    "country": "NP",
+    "city": "Kathmandu",
+    "url": "https://musicjamspace.com/",
+    "description": "Check practice room booking, recording options and PA hire for indoor or outdoor shows."
+  },
+  {
+    "name": "Bluroom Studios",
+    "category": "recording",
+    "also": [
+      "rehearsal",
+      "services"
+    ],
+    "kind": "rental",
+    "country": "PA",
+    "city": "Panama City",
+    "url": "https://www.bluroomstudios.com/es",
+    "description": "Compare studio recording, rehearsal rooms and mixing services."
+  },
+  {
+    "name": "Billow Ma",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "kind": "rental",
+    "country": "PY",
+    "city": "Asunción",
+    "url": "https://luigimanzoni.com/billow-ma/",
+    "description": "Arrange tracking and production at the studio in Sajonia."
+  },
+  {
+    "name": "Elite Center",
+    "category": "recording",
+    "kind": "rental",
+    "country": "PR",
+    "url": "https://www.elitecenterpr.com/service-page/audio-music-studio-1",
+    "description": "Choose an audio booking to record vocals in the studio."
+  },
+  {
+    "name": "FennecMusic & Beaux-Arts",
+    "category": "rehearsal",
+    "also": [
+      "recording"
+    ],
+    "kind": "rental",
+    "country": "DZ",
+    "url": "https://www.fennecflow.online/site-web/fennecmusic/",
+    "description": "Select the two-hour rehearsal or recording studio rental option."
+  },
+  {
+    "name": "Department of Culture · MakerSpace",
+    "category": "rehearsal",
+    "also": [
+      "recording"
+    ],
+    "kind": "rental",
+    "country": "BM",
+    "url": "https://culture.bm/get-involved/makerspace/",
+    "description": "Check access to rehearsal and recording facilities at CedarBridge Academy."
+  },
+  {
+    "name": "Swee Lee Brunei · Behringer UMC202HD",
+    "category": "studio",
+    "kind": "rental",
+    "country": "BN",
+    "url": "https://www.sweelee.com.bn/products/behringer-u-phoria-umc202hd-usb-audio-interface",
+    "description": "Check availability and input specifications for a two-channel recording interface."
+  },
+  {
+    "name": "Smart Deals Cayman · AUX cable",
+    "category": "parts",
+    "kind": "new",
+    "country": "KY",
+    "url": "https://smartdeals.ky/product/cable-audio-cable-3-5-aux-with-volume-and-mic/",
+    "description": "Review the 3.5 mm audio lead with inline microphone and volume control."
+  },
+  {
+    "name": "Just Praise",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "GP",
+    "city": "Le Moule",
+    "url": "https://www.justpraise971.fr/service-page/r%C3%A9p%C3%A9tition-studio-horaire-1",
+    "description": "Request an hourly booking for the band rehearsal room."
+  },
+  {
+    "name": "Mocambo Sala de Ensayos",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "NI",
+    "city": "Managua",
+    "url": "https://www.bizlaza.com/NI/Managua/283836038465644/Mocambo-Sala-de-Ensayos",
+    "description": "Contact the community rehearsal space to confirm current opening hours and eligibility."
+  },
+  {
+    "name": "The Israel Centre",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "ZM",
+    "city": "Lusaka",
+    "url": "https://www.bizlaza.com/ZM/Lusaka/331975286978407/The-Israel-Centre--Rehearsal-Room",
+    "description": "Check the listing for instruments in the room and confirm rates for band practice."
+  },
+  {
+    "name": "Hendrix Studio",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "RU",
+    "city": "Moscow",
+    "url": "https://hendrixstudio.ru/baze_list/",
+    "description": "Choose a rehearsal location and check equipment and vacancies by room."
+  },
+  {
+    "name": "Sheikh Jaber Al-Ahmed Cultural Centre",
+    "category": "rehearsal",
+    "also": [
+      "venues"
+    ],
+    "kind": "rental",
+    "country": "KW",
+    "city": "Kuwait City",
+    "url": "https://www.jacc-kw.com/venue-hire/",
+    "description": "Apply to hire the Studio Theatre for rehearsals or enquire about a recital hall."
+  },
+  {
+    "name": "Sipan Hotel",
+    "category": "venues",
+    "kind": "rental",
+    "country": "IQ",
+    "city": "Erbil",
+    "url": "https://www.sipanhotels.com/meeting-events/",
+    "description": "Compare the halls for a music industry meeting and confirm sound restrictions."
+  },
+  {
+    "name": "Hôtel Christopher",
+    "category": "venues",
+    "kind": "rental",
+    "country": "BL",
+    "url": "https://www.hotelchristopher.com/en/mariage-and-private-event/",
+    "description": "Check options for private events and ask about amplification and curfews."
+  },
+  {
+    "name": "sWatt",
+    "category": "rehearsal",
+    "also": [
+      "recording"
+    ],
+    "kind": "rental",
+    "country": "MU",
+    "city": "Moka",
+    "url": "https://www.swatt.ltd/studio",
+    "description": "Enquire about studio rental for band practice, a jam session or a demo recording."
+  },
+  {
+    "name": "TÞM · Icelandic Rehearsal Studios",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "IS",
+    "url": "https://www.tonaslod.is/en/",
+    "description": "Contact the rehearsal centre for a room that suits your band’s volume and schedule."
+  },
+  {
+    "name": "Sound Master",
+    "category": "recording",
+    "also": [
+      "rehearsal",
+      "live",
+      "services"
+    ],
+    "kind": "rental",
+    "country": "KG",
+    "city": "Bishkek",
+    "url": "https://soundmaster.kg/",
+    "description": "Compare vocal and instrumental recording, rehearsal space, stage hire and PA rental."
+  },
+  {
+    "name": "Arcanum",
+    "category": "rehearsal",
+    "kind": "rental",
+    "country": "KZ",
+    "city": "Almaty",
+    "url": "https://arcanum.kz/repbaza",
+    "description": "Check rehearsal room booking, equipment and prepaid blocks of practice time."
+  },
+  {
+    "name": "Black Cat Estudio",
+    "category": "rehearsal",
+    "also": [
+      "recording"
+    ],
+    "kind": "rental",
+    "country": "PE",
+    "city": "Lima",
+    "url": "https://www.blackcatestudio.com/es/musica",
+    "description": "Book the room in San Borja for band practice or request multitrack recording."
+  },
+  {
+    "name": "Westaf Records",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "kind": "rental",
+    "country": "SN",
+    "city": "Dakar",
+    "url": "https://westafrecords.com/reservation",
+    "description": "Compare studio bookings with vocal recording, mixing and mastering packages."
+  },
+  {
+    "name": "VIVACE Music Training Center",
+    "category": "rehearsal",
+    "also": [
+      "recording",
+      "services"
+    ],
+    "kind": "rental",
+    "country": "MN",
+    "url": "https://vivacemusic.mn/services",
+    "description": "Enquire about hourly practice space, recording sessions and performing musicians."
+  },
+  {
+    "name": "KIMATIX",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "kind": "rental",
+    "country": "UZ",
+    "city": "Tashkent",
+    "url": "https://kimatix.uz/",
+    "description": "Plan vocal and instrument tracking or request a mix and release preparation."
+  },
+  {
+    "name": "Ecos Estudio",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "kind": "rental",
+    "country": "BO",
+    "city": "La Paz",
+    "url": "https://www.ecosestudio.com/es",
+    "description": "Ask about recording a session, mixing or mastering with the engineer."
+  },
+  {
+    "name": "Derrick Files Studio",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "kind": "rental",
+    "country": "UG",
+    "city": "Kampala",
+    "url": "https://www.derrickfiles.com/recording-production/",
+    "description": "Discuss studio session time and mixing with the production team."
+  },
+  {
+    "name": "Masterkey Studios",
+    "category": "recording",
+    "kind": "rental",
+    "country": "IS",
+    "city": "Seltjarnarnes",
+    "url": "https://masterkey.is/studio/visit/",
+    "description": "Share the scope of your recording project with the studio and request session dates."
+  },
+  {
+    "name": "Noinamik",
+    "category": "recording",
+    "also": [
+      "rehearsal"
+    ],
+    "kind": "rental",
+    "country": "BD",
+    "city": "Dhaka",
+    "url": "https://www.noinamik.com/",
+    "description": "Choose a band practice slot or request a full tracking session in Banani."
+  },
+  {
+    "name": "SEN Studio",
+    "category": "recording",
+    "kind": "rental",
+    "country": "KZ",
+    "city": "Almaty",
+    "url": "https://senstudio.kz/tvorcheskie-prostranstva-sen/studija-zvukozapisi-v-almaty/",
+    "description": "Check studio rental details and contact the team to arrange a recording session."
+  },
+  {
+    "name": "I E E Electronics S R L",
+    "category": "parts",
+    "country": "BO",
+    "kind": "new",
+    "city": "La Paz",
+    "url": "https://www.daddario.com/en-eu/pages/international-distributors#:~:text=La%20Paz%2C%20Bolivia",
+    "description": "Look up the D’Addario dealer under La Paz, Bolivia to ask about replacement strings and instrument accessories."
+  },
+  {
+    "name": "American Music Guam",
+    "category": "parts",
+    "country": "GU",
+    "kind": "new",
+    "city": "Dededo",
+    "url": "https://www.daddario.com/en-eu/pages/international-distributors#:~:text=Dededo%2C%20Guam",
+    "description": "Look up the D’Addario dealer under Dededo, Guam to ask about replacement strings and instrument accessories."
+  },
+  {
+    "name": "Le Diapason",
+    "country": "MQ",
+    "category": "rehearsal",
+    "city": "La Trinité",
+    "also": [
+      "instruments"
+    ],
+    "kind": "rental",
+    "url": "https://www.le-diapason.fr/copie-de-accueil",
+    "description": "Contact the music school for rehearsal rooms, sheet music and instrument hire."
+  },
+  {
+    "name": "Dona · Audio cables",
+    "country": "UZ",
+    "category": "parts",
+    "kind": "new",
+    "url": "https://dona.uz/ru/c/audio-cables/",
+    "description": "Compare microphone cables and adapters by length and connector."
+  },
+  {
+    "name": "Jumia Uganda · XLR",
+    "country": "UG",
+    "category": "parts",
+    "kind": "new",
+    "url": "https://www.jumia.ug/mlp-xlr/",
+    "description": "Compare XLR connectors, microphone leads and audio adapters across sellers."
+  },
+  {
+    "name": "Music House",
+    "country": "JO",
+    "category": "rehearsal",
+    "city": "Amman",
+    "kind": "rental",
+    "url": "https://www.musichouseamman.com/services",
+    "description": "Request a jam room for individual practice or a band session."
+  },
+  {
+    "name": "FiveSix",
+    "country": "JO",
+    "category": "recording",
+    "city": "Amman",
+    "also": [
+      "services"
+    ],
+    "kind": "rental",
+    "url": "https://fivesixaudio.com/recording-studio-amman",
+    "description": "Ask about hourly vocal sessions with a recording engineer in Abdoun."
+  }
+]
