@@ -4879,10 +4879,11 @@
     "category": "instruments",
     "kind": "new",
     "url": "https://mea.yamaha.com/en/distributors/3-africa/sudan-en.html",
-    "description": "Find the Yamaha distributor for musical instruments and professional audio in Sudan. The page also lists service contacts.",
+    "description": "Yamaha lists Media One for instruments and pro audio in Sudan. Contact the Sudan Music Centre service desk in Omdurman about replacement parts and confirm current operations.",
     "also": [
       "live",
-      "services"
+      "services",
+      "parts"
     ]
   },
   {
@@ -5185,9 +5186,10 @@
     "category": "instruments",
     "kind": "new",
     "url": "https://mea.yamaha.com/en/distributors/3-africa/eswatini.html",
-    "description": "Find the Yamaha distributor for musical instruments and professional audio in Eswatini.",
+    "description": "Yamaha names Global Music Instruments in South Africa for Eswatini. Ask about studio monitors, stage sound and instruments.",
     "also": [
-      "live"
+      "live",
+      "studio"
     ]
   },
   {
@@ -5724,7 +5726,11 @@
     "category": "live",
     "kind": "new",
     "url": "https://line6.com/find/distributor/#:~:text=Holy%20See%20%28Vatican%20City%20State%29",
-    "description": "Ask YAMAHA Music Europe GmbH about guitar amps, wireless systems and stage equipment. Line 6 lists this distributor for Vatican City."
+    "description": "Line 6 lists Yamaha Music Europe for Vatican City. Ask about Helix recording interfaces, amplifiers or replacement Variax digital cables.",
+    "also": [
+      "studio",
+      "parts"
+    ]
   },
   {
     "name": "Roland · Venezuela",

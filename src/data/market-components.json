@@ -77,7 +77,10 @@
     "kind": "new",
     "country": "CF",
     "url": "https://www.paxt.com/countries#:~:text=Central%20African%20Republic",
-    "description": "PAXT works with resellers and integrators in Central African Republic. Ask the team about studio monitors and recording interfaces."
+    "description": "Contact the regional distributor about studio equipment, PA speakers and live mixing desks for the Central African Republic.",
+    "also": [
+      "live"
+    ]
   },
   {
     "name": "PAXT · Côte d’Ivoire",
@@ -125,7 +128,10 @@
     "kind": "new",
     "country": "ER",
     "url": "https://www.paxt.com/countries#:~:text=Eritrea",
-    "description": "Focusrite lists PAXT as its distributor for Eritrea. Contact PAXT for a local audio interface reseller."
+    "description": "Ask the regional distributor for an Eritrean reseller of studio interfaces, stage mixers or PA speakers.",
+    "also": [
+      "live"
+    ]
   },
   {
     "name": "PAXT · Ethiopia",

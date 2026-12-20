@@ -174,11 +174,12 @@
     "country": "SJ",
     "city": "Longyearbyen",
     "url": "https://www.lokalstyre.no/engelsk/longyearbyen-local-council/services/culture-sports-and-leisure/the-cultural-center",
-    "description": "Ask about the recording studio, practice rooms, stage hire and rental of sound and lighting equipment.",
+    "description": "Ask about the recording studio, practice rooms and stage. The centre also rents sound and lighting gear. Confirm which recording equipment is available separately.",
     "also": [
       "recording",
       "rehearsal",
-      "live"
+      "live",
+      "studio"
     ]
   },
   {

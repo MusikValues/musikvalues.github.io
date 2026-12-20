@@ -1,7 +1,7 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {market,marketByCountry,categories,kinds,venueAudit,excludedVenues} from '../src/lib/market.ts'
-import {marketMap,mapTerms,marketArea,marketText} from '../src/lib/market-filters.ts'
+import {marketMap,mapTerms,marketArea,marketText,marketSuggestion} from '../src/lib/market-filters.ts'
 import {countries} from '../src/lib/countries.ts'
 import {countryCode} from '../src/lib/visitor.ts'
 import regionalApps from '../src/data/market-regional-apps.json' with {type:'json'}
@@ -35,6 +35,30 @@ test('Room listings distinguish community access, remote recording and bookable 
     assert.ok(listing.tags.includes('recording')&&listing.tags.includes('rehearsal'),name)
     assert.equal(listing.kind,kind)
   }
+})
+
+test('Country sources separate field recordings, visiting crews and restricted facilities',()=>{
+  for(const item of market){
+    if(item.evidence){
+      assert.equal(new URL(item.evidence.url).protocol,'https:')
+      assert.ok(item.evidence.label.trim()&&item.evidence.url!==item.url)
+    }
+    if(item.kind==='field')assert.ok(item.tags.includes('records')&&!item.related)
+    if(item.kind==='location')assert.ok(item.tags.includes('recording')&&!item.tags.includes('studio'))
+  }
+  assert.ok(marketByCountry.TF?.some(m=>m.kind==='restricted'&&m.tags.includes('rehearsal')))
+  assert.ok(marketByCountry.TF?.some(m=>m.kind==='field'))
+  assert.ok(marketByCountry.HM?.some(m=>m.related))
+  assert.ok(marketByCountry.CX?.some(m=>m.kind==='location'&&m.evidence))
+  assert.ok(marketByCountry.PW?.some(m=>['recording','studio','parts'].every(k=>m.tags.includes(k))))
+})
+
+test('Market suggestions preserve the selected place, accents and category',()=>{
+  const link=new URL(marketSuggestion('São Tomé & Príncipe',categories.parts))
+  assert.equal(link.protocol,'mailto:')
+  assert.match(link.searchParams.get('subject')!,/São Tomé & Príncipe · Parts & cables$/)
+  assert.ok(link.searchParams.get('body')!.includes('Category: Parts & cables\n'))
+  assert.equal(link.searchParams.size,2)
 })
 
 test('Market countries have independent categories and separate map searches',()=>{

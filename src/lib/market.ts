@@ -41,19 +41,24 @@ import africaRooms from '../data/market-rooms-africa.json' with {type:'json'}
 import americasRooms from '../data/market-rooms-americas.json' with {type:'json'}
 import eurasiaRooms from '../data/market-rooms-eurasia.json' with {type:'json'}
 import pacificRooms from '../data/market-rooms-pacific.json' with {type:'json'}
+import moreGear from '../data/market-more-gear.json' with {type:'json'}
+import moreRecords from '../data/market-more-records.json' with {type:'json'}
+import moreRecording from '../data/market-more-recording.json' with {type:'json'}
+import moreRehearsal from '../data/market-more-rehearsal.json' with {type:'json'}
 import {countryName} from './visitor.ts'
 
 export const categories:Record<string,string>={
   instruments:'Instruments & synths',studio:'Studio gear',dj:'DJ gear & software',live:'Live sound',
-  parts:'Parts & cables',records:'Records',software:'Software',recording:'Recording studios',
-  rehearsal:'Rehearsal rooms',venues:'Venues',services:'Music services'
+  parts:'Parts & cables',records:'Records & field recordings',software:'Software',recording:'Studios & recording services',
+  rehearsal:'Rehearsal rooms & groups',venues:'Venues',services:'Music services'
 }
 export const kinds:Record<string,string>={
   new:'New gear',used:'Second-hand',rental:'Rent or book',exchange:'Trade',digital:'Digital',service:'Hire a professional',
-  programme:'Student & community access',remote:'Remote session',directory:'Directory'
+  programme:'Student & community access',remote:'Remote session',location:'Location recording',
+  field:'Field recording',restricted:'Restricted access',directory:'Directory'
 }
 export const venueAudit=new Map(venueEvidence.map(v=>[v.url,v]))
-type Listing={name:string;category:string;also?:string[];kind:string;country:string;city?:string;url:string;description:string;related?:boolean;countries?:string[];deliveryUrl?:string;imported?:boolean}
+type Listing={name:string;category:string;also?:string[];kind:string;country:string;city?:string;url:string;description:string;related?:boolean;countries?:string[];deliveryUrl?:string;imported?:boolean;evidence?:{label:string;url:string}}
 function listing(row:Listing){
   const place=row.country==='*'?'International':[row.city,countryName(row.country)].filter(Boolean).join(', ')
   const location=row.related?'Related to '+place+' · External source':place
@@ -61,6 +66,7 @@ function listing(row:Listing){
   const tags=[row.category,...row.also??[]]
   const audit=venueAudit.get(row.url)
   const source=row.imported?'Imported product · Regional storefront':
+    row.kind==='location'?'On-location service · Check travel and access':
     row.kind==='digital'&&row.category==='instruments'?'Virtual instrument':
     audit?.status==='index'?'Venue directory · Listings unconfirmed':
     audit?.status==='guide'?'Planning guide':audit?'Venue directory · Listings found':
@@ -74,6 +80,7 @@ const rows:Listing[]=[...gear,...spaces,...africa,...americas,...asia,...europe,
   ...extra,...venuesA,...venuesB,...venuesC,...venuesD,
   ...localSources,...localEquipment,...localRooms,...localArtists,...regionalApps,
   ...africaRooms,...americasRooms,...eurasiaRooms,...pacificRooms,
+  ...moreGear,...moreRecords,...moreRecording,...moreRehearsal,
   ...delivery.map(r=>({...r,country:'*'})),...recordings.map(r=>({...r,related:true}))]
 const hosts=new Map<string,number>()
 // Keep failed checks in the audit without sending people to empty results.

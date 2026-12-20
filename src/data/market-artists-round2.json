@@ -554,11 +554,12 @@
   {
     "name": "TTI · School of Music and Performing Arts",
     "category": "services",
-    "kind": "service",
+    "also": ["rehearsal"],
+    "kind": "programme",
     "country": "TO",
     "city": "Nuku’alofa",
     "url": "https://tti.to/index.php/program-courses/school-of-business-5",
-    "description": "Review admission requirements and study options in musical performance and composition."
+    "description": "Review admission to the performance and composition programmes. Ask about large ensemble rehearsals for enrolled students."
   },
   {
     "name": "Schola Puerorum della Cappella Sistina",
@@ -571,10 +572,17 @@
   {
     "name": "SolFa Music Samoa",
     "category": "services",
-    "kind": "service",
+    "kind": "programme",
     "country": "WS",
     "url": "https://solfamusic.org/",
-    "description": "Ask about openings in piano, choral singing, violin, viola or cello programmes."
+    "description": "Ask about orchestra rehearsals for enrolled students, choral singing and lessons in piano, violin, viola or cello.",
+    "also": [
+      "rehearsal"
+    ],
+    "evidence": {
+      "label": "Student rehearsals · Pacific Media Network",
+      "url": "https://pmn.co.nz/read/arts/music-education-in-samoa-gets-special-mentoring-from-aotearoa"
+    }
   },
   {
     "name": "Shkolla e Muzikës Amadeus",

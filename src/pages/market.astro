@@ -5,8 +5,8 @@ import Thumbnail from '../components/Thumbnail.astro'
 import Icon from '../components/Icon.astro'
 import {market,marketByCountry,categories,kinds} from '../lib/market'
 import {countries} from '../lib/countries'
-import {contactLink} from '../lib/support'
-const submit=contactLink('Market suggestion')+'&body='+encodeURIComponent('Name or item:\nCategory:\nCity and country:\nPublic listing URL:\nShort description:\n')
+import {marketSuggestion} from '../lib/market-filters'
+const submit=marketSuggestion()
 const primary=market.filter(m=>m.audit?.status!=='index')
 ---
 <Site active="market" title="Market" description="Browse instruments, new and used gear, vinyl, music software, rehearsal rooms, studios and venues by country.">
@@ -17,7 +17,7 @@ const primary=market.filter(m=>m.audit?.status!=='index')
       <p>Find a second-hand synth, a room for tonight’s rehearsal or an engineer to master your next record.</p>
       <div class="actions">
         <a href="#sell">Sell your gear <Icon name="right"/></a>
-        <a href={submit}>Suggest a listing <Icon name="out"/></a>
+        <a href={submit} data-suggest>Suggest a listing <Icon name="out"/></a>
       </div>
     </div>
     <MarketArt/>
@@ -53,8 +53,9 @@ const primary=market.filter(m=>m.audit?.status!=='index')
   </div>
   <section id="explore" hidden>
     <strong id="search-place"></strong>
+    <a id="missing-source" href={submit} data-suggest hidden></a>
     <p id="map-note">These searches open Google Maps. Results vary and are separate from the listings below.</p>
-    <div>{Object.entries(categories).map(([id,name])=><a target="_blank" rel="noopener noreferrer" data-map={id}>{name} ↗</a>)}</div>
+    <div>{Object.entries(categories).map(([id,name])=><a target="_blank" rel="noopener noreferrer" data-map={id} data-label={name}>{name} ↗</a>)}</div>
   </section>
   <div id="market-list">
     {market.map((m,i)=><article hidden={i>=36} data-country={m.country} data-category={m.tags.join(' ')} data-kind={m.kind} data-related={m.related?'yes':undefined} data-imported={m.imported?'yes':undefined}
@@ -69,6 +70,7 @@ const primary=market.filter(m=>m.audit?.status!=='index')
       </div>
       {m.source&&<strong class="source">{m.source}</strong>}
       <p>{m.description}</p>
+      {m.evidence&&<a class="evidence" target="_blank" rel="noopener noreferrer" href={m.evidence.url}>{m.evidence.label} ↗</a>}
       {m.audit?.example&&(m.audit.example.startsWith('https://')?
         <a class="evidence" target="_blank" rel="noopener noreferrer" href={m.audit.example}>See a room in this directory ↗</a>:
         <small class="evidence">Listed venue · {m.audit.example}</small>)}
@@ -80,13 +82,13 @@ const primary=market.filter(m=>m.audit?.status!=='index')
   <aside id="sell">
     <h2>Sell your gear or share a space</h2>
     <p>List instruments and equipment on <a href="https://reverb.com/selling" target="_blank" rel="noopener noreferrer">Reverb ↗</a> or see how to sell records on <a href="https://support.discogs.com/hc/en-us/articles/360001562473-How-To-Sell-Music-On-Discogs" target="_blank" rel="noopener noreferrer">Discogs ↗</a>. Check the platform’s fees and country coverage before listing.</p>
-    <p>Already have a public listing for gear, a room or a service? <a href={submit}>Email it for review ↗</a> with the city and a short description. Leave out private addresses and payment details. Bookings, sales and payments take place on external sites.</p>
+    <p>Already have a public listing for gear, a room or a service? <a href={submit} data-suggest>Email it for review ↗</a> with the city and a short description. Leave out private addresses and payment details. Bookings, sales and payments take place on external sites.</p>
   </aside>
 </Site>
 <script>
   import {code,place} from '../lib/scope'
   import {countryName} from '../lib/visitor'
-  import {marketMap,marketText,marketArea} from '../lib/market-filters'
+  import {marketMap,marketText,marketArea,marketSuggestion} from '../lib/market-filters'
   const form=document.querySelector<HTMLFormElement>('#market-form')!
   const field=(name:string)=>form.elements.namedItem(name) as HTMLInputElement
   const buttons=Array.from(form.querySelectorAll<HTMLButtonElement>('.topics button'))
@@ -100,6 +102,10 @@ const primary=market.filter(m=>m.audit?.status!=='index')
   const status=document.querySelector<HTMLElement>('.summary [role=status]')!
   const explore=document.getElementById('explore')!
   const maps=Array.from(explore.querySelectorAll<HTMLAnchorElement>('[data-map]'))
+  const suggestions=document.querySelectorAll<HTMLAnchorElement>('[data-suggest]')
+  const missing=document.querySelector<HTMLAnchorElement>('#missing-source')!
+  const coverage=new Set(entries.filter(row=>!row.related&&!row.unchecked&&row.country!=='*')
+    .flatMap(row=>row.tags.map(tag=>row.country+'/'+tag)))
   let visible:typeof entries=[]
   function showNext(){
     const start=grid.childElementCount
@@ -133,6 +139,11 @@ const primary=market.filter(m=>m.audit?.status!=='index')
     const area=code||location
     const country=area&&area!=='*'?area:''
     const label=code?place:country?countryName(country):''
+    const categoryName=maps.find(a=>a.dataset.map===category)?.dataset.label??''
+    const suggestion=marketSuggestion(label,categoryName)
+    for(const a of suggestions)a.href=suggestion
+    missing.hidden=!country||!category||coverage.has(country+'/'+category)
+    if(!missing.hidden)missing.textContent='Suggest a source for '+label+' · '+categoryName+' ↗'
     const candidates=entries.filter(row=>marketArea(row.country,area,local||!!location,row.destinations)
       &&(unchecked||!row.unchecked)
       &&(!domestic||(!row.imported&&!row.destinations))
@@ -210,6 +221,7 @@ const primary=market.filter(m=>m.audit?.status!=='index')
   #explore p{color:var(--fade);display:inline;margin-left:12px}
   #explore div{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:6px}
   #explore a{color:var(--mint)}#explore a:hover{text-decoration:underline}
+  #missing-source:not([hidden]){display:block;width:fit-content;margin:6px 0}
   .summary{gap:8px 20px;flex-wrap:wrap;margin:16px 0;color:var(--fade);font-size:16px}
   .summary strong{color:var(--paper)}.summary span:last-child{margin-left:auto}
   #market-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(345px,100%),1fr));gap:4px 32px}

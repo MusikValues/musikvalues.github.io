@@ -1,4 +1,13 @@
+import {contactLink} from './support.ts'
+
 // External discovery tools are separate from the catalog and its coverage figures.
+export function marketSuggestion(country='',category=''){
+  const scope=[country,category].filter(Boolean).join(' · ')
+  const subject=scope?'Market suggestion · '+scope:'Market suggestion'
+  const body=['Name or item: ',country?'Country or territory: '+country:'Country or territory: ',
+    'City: ',category?'Category: '+category:'Category: ','Public listing URL: ','Short description: '].join('\n')
+  return contactLink(subject)+'&body='+encodeURIComponent(body)
+}
 export const mapTerms:Record<string,string>={
   instruments:'musical instrument and synthesizer shops',studio:'recording equipment stores',
   dj:'DJ equipment stores',live:'PA and stage sound rental',parts:'audio cables and electronic components',

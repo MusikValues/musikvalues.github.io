@@ -39,8 +39,8 @@ const summary=[
     return `| [${categories[k]}](https://musikvalues.github.io/market/?country=world&category=${k}) | ${count} | ${areas.length-count} |`
   }),
   '', '## Room access','',
-  'These counts include international listings. Some spaces are reserved for students, members or programme participants. Remote sessions count towards recording coverage and do not imply access to a physical room. Confirm eligibility and dates with the provider.','',
-  '| Type of offer | Rehearsal rooms | Recording studios |','|---|---:|---:|',
+  'These counts include international listings. Some spaces are reserved for students, members or station personnel. A directory can document a facility without confirming public hire. Remote sessions and travelling sound crews count towards recording services. Confirm eligibility, travel and dates with the provider.','',
+  '| Type of offer | Rehearsal rooms & groups | Studios & recording services |','|---|---:|---:|',
   ...Object.entries(kinds).filter(([kind])=>market.some(m=>m.kind===kind&&m.tags.some(t=>t==='rehearsal'||t==='recording'))).map(([kind,label])=>{
     const cells=['rehearsal','recording'].map(category=>{
       const count=market.filter(m=>m.kind===kind&&m.tags.includes(category)).length
@@ -48,12 +48,20 @@ const summary=[
     })
     return `| ${label} | ${cells.join(' | ')} |`
   }),
-  '', '## Country-specific links by category','',
+  '', '## Recordings and access','',
+  `[Field recordings](https://musikvalues.github.io/market/?country=world&category=records&kind=field) include ${market.filter(m=>m.kind==='field').length} links to audio captured in the named territories, including free archives and licensed wildlife recordings. Review usage rights at the source. Works merely inspired by a place remain separate from coverage.`,'',
+  'A regional storefront or distributor may operate abroad. A country link documents a connection to the destination, artist or place of recording. Public access, stock and present-day shipping can change.','',
+  '## Country-specific links by category','',
   '| Country or territory | Links | Categories | '+keys.map(k=>categories[k]).join(' | ')+' |',
   '|---|'+'---:|'.repeat(keys.length+2),
   ...areas.map(a=>`| [${a.name}](https://musikvalues.github.io/market/?country=${a.code}&local=1) | ${a.total} | ${a.covered}/${keys.length} | ${a.counts.join(' | ')} |`),
   '', '## Remaining research by category','',
-  'Each link opens the country and category with international suggestions enabled. The lists below exclude categories already served by a regional storefront.','',
+  'Each link opens the country and category with international suggestions enabled. Use “Suggest a source” to share a public listing for that place. The lists below exclude categories already served by a regional storefront.','',
+  '### Gaps by country or territory','',
+  '| Country or territory | Needs a dedicated source | Of which shipping terms are available |','|---|---:|---:|',
+  ...areas.filter(a=>a.covered<keys.length).sort((a,b)=>a.covered-b.covered).map(a=>
+    `| [${a.name}](https://musikvalues.github.io/market/?country=${a.code}) | ${keys.length-a.covered} | ${a.delivery.length} |`),
+  '',
   ...keys.flatMap((k,i)=>{
     const gaps=areas.filter(a=>!a.counts[i])
     return gaps.length?[`### ${categories[k]} (${gaps.length})`,'',gaps.map(a=>`[${a.name}](https://musikvalues.github.io/market/?country=${a.code}&category=${k})`).join(' · '),'']:[]

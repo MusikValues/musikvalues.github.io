@@ -1,0 +1,230 @@
+[
+  {
+    "name": "Villa Rockstar · Eden Rock",
+    "category": "recording",
+    "kind": "directory",
+    "country": "BL",
+    "city": "Saint Jean",
+    "url": "https://www.villascaribbean.com/villas/rockstar-st-barths",
+    "description": "The villa agent lists a recording studio experience for guests. Confirm what is included before booking a stay. Standalone studio hire is unconfirmed."
+  },
+  {
+    "name": "Veloce’s Studio",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "kind": "service",
+    "country": "BQ",
+    "city": "Kralendijk",
+    "url": "https://soundbetter.com/profiles/138788-veloce%27s-studio",
+    "description": "Ask Jean-Carlo Ramirez about mixing, beats and remixes at his Bonaire studio. Confirm whether sessions are in person or remote."
+  },
+  {
+    "name": "6CKI · Voice of the Cocos (Keeling) Islands",
+    "category": "recording",
+    "also": [
+      "services"
+    ],
+    "kind": "programme",
+    "country": "CC",
+    "url": "https://www.cocoscrc.net/community-groups.html",
+    "description": "Use the community directory to contact the studio about presenting a music show or recording a short station ID. Ask when the next volunteer session takes place.",
+    "evidence": {
+      "label": "Station activities · The Atoll",
+      "url": "https://www.cocoscrc.net/uploads/5/6/1/5/56151227/24_february_2023.pdf#page=6"
+    }
+  },
+  {
+    "name": "Motone Productions",
+    "category": "recording",
+    "also": [
+      "live",
+      "services"
+    ],
+    "kind": "location",
+    "country": "CK",
+    "city": "Rarotonga",
+    "url": "https://www.motone.biz/about",
+    "description": "Contact the team about location sound and audio production for film, or live engineering for bands on Rarotonga and Aitutaki."
+  },
+  {
+    "name": "Leo Dolgan · Christmas Island field recording",
+    "category": "recording",
+    "kind": "location",
+    "country": "CX",
+    "url": "https://www.leodolgan.es/en/",
+    "description": "This Spain-based production mixer recorded island soundscapes for Island of the Hungry Ghosts. Ask about new location work, travel and recording permissions.",
+    "evidence": {
+      "label": "Soundtrack credits · PAN",
+      "url": "https://p-a-n.org/release/aaron-cupples-island-of-the-hungry-ghosts-ost-pan-110/"
+    }
+  },
+  {
+    "name": "Micronesian Productions",
+    "category": "recording",
+    "kind": "service",
+    "country": "FM",
+    "city": "Pohnpei",
+    "url": "https://www.micronesianproductions.com/",
+    "description": "Contact the production team about recording community messages, narration and sound for audiovisual projects.",
+    "evidence": {
+      "label": "Radio production · The Kaselehlie Press",
+      "url": "https://kpress.fm/issues/KPress-Vol17-Iss03-16Jan17-WEB.pdf#page=3"
+    }
+  },
+  {
+    "name": "Tamara Stubbs · Expedition sound",
+    "category": "recording",
+    "kind": "location",
+    "country": "GS",
+    "url": "https://www.tamarastubbs.com/overview",
+    "description": "Contact the visiting location recordist about expedition audio. Her filming credits include South Georgia and the South Sandwich Islands. Confirm permits, travel and availability."
+  },
+  {
+    "name": "Emerge Film Solutions · North Korea",
+    "category": "recording",
+    "kind": "location",
+    "country": "KP",
+    "url": "https://emergefilmsolutions.com/country/north-korea/",
+    "description": "The agency lists sound operators for authorised shoots only. Confirm current access restrictions, permissions and crew availability before planning a recording."
+  },
+  {
+    "name": "Six9Too Productions · Power 103.5 FM",
+    "category": "recording",
+    "kind": "service",
+    "country": "MH",
+    "city": "Majuro",
+    "url": "https://www.six9too.com/media-production-packages",
+    "description": "Listen to sample radio spots and contact the Majuro producers to record an event announcement or commercial."
+  },
+  {
+    "name": "Montserrat Arts Council · Riddim Tree Studios",
+    "category": "recording",
+    "kind": "programme",
+    "country": "MS",
+    "url": "https://zjbradio.com/montserrat-arts-council-announces-new-music-production-assistance-initiative/",
+    "description": "Local calypso and soca artists can find the production assistance notice on ZJB Radio. Ask Joel “Bluff” Watts about current eligibility for vocal recording and release support."
+  },
+  {
+    "name": "Radio Norfolk · Production recording",
+    "category": "recording",
+    "kind": "service",
+    "country": "NF",
+    "url": "https://www.nirc.gov.au/Your-council/Council-services/Broadcasting",
+    "description": "Ask the council broadcaster about recording a sponsorship message with an announcer and confirm the current production fee.",
+    "evidence": {
+      "label": "Council production plan",
+      "url": "https://www.nirc.gov.au/files/assets/public/v/1/your-council/documents/adopted___2024_25_operational_plan_27062024.pdf#page=52"
+    }
+  },
+  {
+    "name": "Nauru Media · Public studio enquiries",
+    "category": "recording",
+    "kind": "directory",
+    "country": "NR",
+    "city": "Yaren",
+    "url": "https://pina.com.fj/pina-members/nauru-television/",
+    "description": "Contact the broadcaster through the Pacific Islands News Association about public access to its broadcast studio. Music tracking has not been confirmed.",
+    "evidence": {
+      "label": "Public studio report · Nauru Finance",
+      "url": "https://naurufinance.info/wp-content/uploads/2023/06/2023-24-BP2_Final.pdf#page=48"
+    }
+  },
+  {
+    "name": "Music for Refugees · Nauru",
+    "category": "services",
+    "kind": "programme",
+    "country": "NR",
+    "url": "https://www.musicforrefugees.org/index.html",
+    "description": "The charity lists Nauru among its music education projects in detention centres. Ask about current teaching needs before offering instruments or volunteer time."
+  },
+  {
+    "name": "Broadcasting Corporation of Niue · Radio Sunshine",
+    "category": "recording",
+    "kind": "directory",
+    "country": "NU",
+    "city": "Alofi South",
+    "url": "https://tvniue.com/about/",
+    "description": "Contact the team at the Fonuakula broadcast studios about local recording projects. Check access with the broadcaster before arranging a visit."
+  },
+  {
+    "name": "Atmösphérik · Saint-Pierre et Miquelon La 1ère",
+    "category": "recording",
+    "kind": "programme",
+    "country": "PM",
+    "city": "Saint-Pierre",
+    "url": "https://www.francetvpro.fr/contenu-de-presse/dj-souilletek",
+    "description": "See how the broadcaster records local DJ sets on location and find the production credits and media contact. Participation is by programme selection."
+  },
+  {
+    "name": "Roll ’em Productions · Palau",
+    "category": "recording",
+    "also": [
+      "studio",
+      "parts"
+    ],
+    "kind": "directory",
+    "country": "PW",
+    "city": "Koror",
+    "url": "https://palauyp.com/2020/index_160.html",
+    "description": "Use the Video Production Services listing to contact the team about its audio booth and rentals. Ask which microphones, XLR cables and stage connectors are currently available."
+  },
+  {
+    "name": "Fantom Island Studios",
+    "category": "recording",
+    "kind": "service",
+    "country": "SH",
+    "url": "https://fantomislandstudios.bandcamp.com/",
+    "description": "Listen to music produced on St Helena and use the studio contact link to ask independent producer James Fantom about recording a local artist."
+  },
+  {
+    "name": "Aria Studio · Andrea Trinchi",
+    "category": "recording",
+    "kind": "directory",
+    "country": "SM",
+    "url": "https://sm.linkedin.com/in/andrea-trinchi-716127144",
+    "description": "Contact the San Marino sound engineer about recording, dubbing and voice-over work. Confirm the session location directly."
+  },
+  {
+    "name": "Emerge Film Solutions · São Tomé and Príncipe",
+    "category": "recording",
+    "kind": "location",
+    "country": "ST",
+    "url": "https://emergefilmsolutions.com/country/sao-tome-and-principe/",
+    "description": "Request a sound operator for a location shoot. The agency advises bringing key crew and recording equipment from abroad."
+  },
+  {
+    "name": "Mix & Master TCI",
+    "category": "recording",
+    "kind": "directory",
+    "country": "TC",
+    "city": "Providenciales",
+    "url": "https://www.engineering10.com/TC/Providenciales/183471991985899/Mix-%26-Master-TCI",
+    "description": "Call the Studio City team about recording songs, spoken word and voice-overs, or mixing and mastering an existing take."
+  },
+  {
+    "name": "Emerge Film Solutions · French Southern and Antarctic Lands",
+    "category": "recording",
+    "kind": "location",
+    "country": "TF",
+    "url": "https://emergefilmsolutions.com/country/france/#:~:text=the%20Crozet%20Islands%2C%20Kerguelen%20Islands",
+    "description": "See the overseas territories section for production crew enquiries. Ask whether a visiting sound operator can join a permitted expedition and what equipment must travel with the crew."
+  },
+  {
+    "name": "Emerge Film Solutions · Tuvalu",
+    "category": "recording",
+    "kind": "location",
+    "country": "TV",
+    "url": "https://emergefilmsolutions.com/country/tuvalu/",
+    "description": "Ask for a production sound operator for a Tuvalu shoot. Crews must travel in, so confirm transport and equipment with the agency."
+  },
+  {
+    "name": "Vatican Media · Vatican Radio",
+    "category": "recording",
+    "kind": "service",
+    "country": "VA",
+    "url": "https://www.comunicazione.va/en/vatican-media.html",
+    "description": "Broadcasters and documentary producers can contact Vatican Media about Vatican Radio audio productions, archived sound and co-production arrangements. Studio access is institutional."
+  }
+]

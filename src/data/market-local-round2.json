@@ -32,7 +32,11 @@
     "city": "Grytviken",
     "kind": "service",
     "url": "https://gov.gs/getting-married/",
-    "description": "Read the official arrangements for weddings at Grytviken and ask the organisers about ceremony music. Access requires advance planning."
+    "description": "Read the official ceremony arrangements and ask about permission for music. The church has hosted carol concerts and other musical performances.",
+    "evidence": {
+      "label": "Concerts · Government visitor report",
+      "url": "https://gov.gs/wp-content/uploads/2025/05/Annual-Visitor-Report-23-24.pdf#page=8"
+    }
   },
   {
     "name": "Governatorato · Coordinamento Eventi",
@@ -47,9 +51,12 @@
     "category": "venues",
     "country": "IO",
     "city": "Diego Garcia",
-    "kind": "rental",
+    "kind": "restricted",
     "url": "https://www.navymwrdiegogarcia.com/programs/962055e3-5dc5-433c-8618-f7957ac861df",
-    "description": "The MWR events room offers audiovisual support and live music. Reservations are restricted to eligible users with authorised access to Diego Garcia."
+    "description": "The MWR events room offers audiovisual support and live music. Reservations are restricted to eligible users with authorised access to Diego Garcia.",
+    "also": [
+      "live"
+    ]
   },
   {
     "name": "August REC100 · Isleden Guyane",

@@ -582,5 +582,44 @@
       "VU",
       "WF"
     ]
+  },
+  {
+    "name": "Bourne Electronics · Maonocaster AU-AM200-S1",
+    "category": "studio",
+    "kind": "new",
+    "url": "https://bourneelectronics.com.au/products/am4224",
+    "description": "Review the microphone and four-channel recording kit. Check the delivery section on the product page and request a freight quote.",
+    "deliveryUrl": "https://bourneelectronics.com.au/products/am4224#:~:text=Where%20we%20ship",
+    "countries": [
+      "CC",
+      "CX",
+      "NF"
+    ]
+  },
+  {
+    "name": "Bourne Electronics · Dynalink C5161",
+    "category": "live",
+    "kind": "new",
+    "url": "https://bourneelectronics.com.au/collections/speakers/products/c5161",
+    "description": "Compare the portable PA system with USB recording. Confirm island freight restrictions before ordering.",
+    "deliveryUrl": "https://bourneelectronics.com.au/collections/speakers/products/c5161#:~:text=Where%20we%20ship",
+    "countries": [
+      "CC",
+      "CX",
+      "NF"
+    ]
+  },
+  {
+    "name": "Bourne Electronics · Amphenol XLR lead",
+    "category": "parts",
+    "kind": "new",
+    "url": "https://bourneelectronics.com.au/products/p0700",
+    "description": "The Australian shop lists a one-metre, three-pin XLR microphone cable. See the delivery section for named territories.",
+    "deliveryUrl": "https://bourneelectronics.com.au/products/p0700#:~:text=Where%20we%20ship",
+    "countries": [
+      "CC",
+      "CX",
+      "NF"
+    ]
   }
 ]

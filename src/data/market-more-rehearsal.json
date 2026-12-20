@@ -1,0 +1,336 @@
+[
+  {
+    "name": "Antigua & Barbuda Youth Symphony Orchestra",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "AG",
+    "url": "https://millreeffund.org/ab-youth-symphony/",
+    "description": "Ask about auditions for the after-school orchestra. Players attend weekly rehearsals with their section and the full orchestra."
+  },
+  {
+    "name": "Anguilla Strings Programme",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "AI",
+    "url": "https://anguillafocus.com/youth-musicians-take-centre-stage-at-anguilla-strings-programme-concert/",
+    "description": "Ask the Volta Music Foundation about the next student intake. The 2026 programme included coached string rehearsals before a public concert."
+  },
+  {
+    "name": "American Samoa Community College · Concert Choir",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "AS",
+    "url": "https://amsamoa.edu/Departments_Offices/courseoffered/artcourses.html",
+    "description": "The college opens MUS 170 to students across campus. Ask about the rehearsal schedule and required concert appearances."
+  },
+  {
+    "name": "Play Studio Bhutan · Band practice room",
+    "category": "rehearsal",
+    "kind": "directory",
+    "country": "BT",
+    "city": "Thimphu",
+    "url": "https://www.medioq.com/BT/Thimphu/823729407719600/PLAY-Studio%2C-Bhutan",
+    "description": "Contact the studio in Upper Changzamtog about its band practice room. Check the backline and hourly rate before visiting."
+  },
+  {
+    "name": "Tauranga Vananga · National Auditorium",
+    "category": "rehearsal",
+    "also": [
+      "venues"
+    ],
+    "kind": "rental",
+    "country": "CK",
+    "city": "Rarotonga",
+    "url": "https://taurangavananga.com/contact-2/",
+    "description": "Use the ministry’s venue enquiry form for stage time at the auditorium where Te Maeva Nui teams have rehearsed. Check availability outside the festival.",
+    "evidence": {
+      "label": "Rehearsals · Cook Islands News",
+      "url": "https://www.cookislandsnews.com/internal/national/features/outer-islands/entertainment/art/manihiki-gears-up-for-te-maeva-nui/"
+    }
+  },
+  {
+    "name": "Possie Culcha Pan",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "DM",
+    "city": "Portsmouth",
+    "url": "https://dominicanewsonline.com/news/homepage/news/possie-culcha-pan-announces-rebranding-and-new-executive-team-to-preserve-steelpan-tradition-in-portsmouth/",
+    "description": "Use the membership contact to ask when Portsmouth residents can join steelpan practice. Confirm current age requirements and instrument access."
+  },
+  {
+    "name": "Community Choir · Infant and Junior School",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "FK",
+    "city": "Stanley",
+    "url": "https://www.gov.fk/publichealth/resource-centre/community-directory/",
+    "description": "Find the Community Choir in the government directory. The school music room hosts free Wednesday rehearsals during term time, with no audition."
+  },
+  {
+    "name": "College of Micronesia–FSM · National COM Choir",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "FM",
+    "city": "Pohnpei",
+    "url": "https://www.comfsm.fm/national/administration/VPIA/outlines/mu/mu105.pdf#page=2",
+    "description": "Read the MU 105 course outline for choral rehearsals and performances. Ask the college when students can enrol."
+  },
+  {
+    "name": "Angel Harps Steel Orchestra · Pan House",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "GD",
+    "city": "St George’s",
+    "url": "https://angelharpsgrenada.com/about-us/pan-house-project",
+    "description": "Contact the orchestra in Tanteen about practice sessions for its junior and senior groups and the Learners Programme."
+  },
+  {
+    "name": "Georgetown International Academy · Performing Arts",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "GY",
+    "city": "Georgetown",
+    "url": "https://giagy.com/performing-arts/",
+    "description": "Students can ask about rehearsals for the school musical, the upper school band and jazz ensemble."
+  },
+  {
+    "name": "International School of Choueifat · Music practice rooms",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "IQ",
+    "city": "Erbil",
+    "url": "https://iscerbil.sabis.net/en/our-school/campus-facilities",
+    "description": "The school provides practice rooms for individual music lessons and choirs. Ask the school about access for enrolled students."
+  },
+  {
+    "name": "Nevis Culturama Festival · Senior Kaiso",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "KN",
+    "city": "Nevis",
+    "url": "https://www.culturamanevis.com/",
+    "description": "Ask the festival about entry and band rehearsals for calypsonians. Previous contestants have rehearsed with the All Star Calypso Band at the Nevis Cultural Complex."
+  },
+  {
+    "name": "Pyongyang Grand Theatre",
+    "category": "rehearsal",
+    "also": [
+      "venues"
+    ],
+    "kind": "directory",
+    "country": "KP",
+    "city": "Pyongyang",
+    "url": "https://www.korart.sca.kp/index.php/company/detail?kind=3&language=english",
+    "description": "The theatre profile describes the auditorium, stage and practice rooms. This is a venue reference only. Public access and room hire are unconfirmed."
+  },
+  {
+    "name": "The Kingdom Voices",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "LS",
+    "city": "Maseru",
+    "url": "https://thekingdomvoices.co.ls/index.php",
+    "description": "Check the annual singing competition for auditions. Selected district finalists receive vocal coaching and rehearse in Maseru.",
+    "evidence": {
+      "label": "Choir profile · Public Eye",
+      "url": "https://publiceyenews.com/2025/05/20/unearthing-lesothos-vocal-gems/"
+    }
+  },
+  {
+    "name": "University of Tripoli · Department of Musical Arts",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "LY",
+    "city": "Tripoli",
+    "url": "https://www.uot.edu.ly/am/programdetails.php?id=181&lang=en",
+    "description": "Instrumental students rehearse together through the Ensemble I–III courses. Review the degree programme for entry requirements."
+  },
+  {
+    "name": "Saipan Community School · Band and choir",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "MP",
+    "city": "Saipan",
+    "url": "https://saipancommunityschool.com/",
+    "description": "Students can join the after-school band or choir. Ask the school about rehearsal days and enrolment."
+  },
+  {
+    "name": "Small Beginnings Youth Orchestra",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "MS",
+    "url": "https://montserratfocus.com/youth-orchestra-performs-musical-treat-for-st-patricks-festival/",
+    "description": "Ask about weekly attendance and practice arrangements for young musicians. The local report covers the orchestra’s work at the Montserrat Cultural Centre."
+  },
+  {
+    "name": "Norfolk Island Ukulele Delight Tour",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "NF",
+    "url": "https://uplifttoursandtravel.com/tours/norfolk-island-tours/norfolk-island-getaway-ukulele-tour/",
+    "description": "The August 2027 tour includes group jam sessions with island musicians. Access is part of the travel package, with no separate room booking."
+  },
+  {
+    "name": "Centre Culturel et Sportif · Annexe",
+    "category": "rehearsal",
+    "country": "PM",
+    "city": "Saint-Pierre",
+    "kind": "rental",
+    "url": "https://www.spm-tourisme.fr/profiter/lieux-culturels/centre-culturel-et-sportif/",
+    "description": "Contact the centre about the equipped rehearsal studio in its annex. Ask for the current group hire rates and available times.",
+    "evidence": {
+      "label": "Rehearsal space · Territorial report",
+      "url": "https://www.spm-ct975.fr/fileadmin/user_upload/pdf/RAPPORT_ACTIVITE/RA2022.pdf#page=46"
+    }
+  },
+  {
+    "name": "Palau Community College · MU 100 Concert Choir",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "PW",
+    "city": "Koror",
+    "url": "https://pcc.palau.edu/wp-content/uploads/2024/05/PCC-Catalog-2024-2028v1.pdf#page=120",
+    "description": "See the Concert Choir course on page 120 for student ensemble singing and repertoire from Palau and abroad. Ask the college about rehearsal times."
+  },
+  {
+    "name": "St Nicholas Anglican College · School Choir",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "SB",
+    "city": "Honiara",
+    "url": "https://www.schoolandcollegelistings.com/SB/Honiara/101664714897487/ST-Nicholas-Anglican-College",
+    "description": "The college posts rehearsal notices for school choir members. Check with the school for the current timetable."
+  },
+  {
+    "name": "The Salvation Army · St Helena band",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "SH",
+    "city": "St Helena",
+    "url": "https://www.warcryza.org/2026/06/04/territorial-leaders-visit-st-helena-island/",
+    "description": "The island’s Salvation Army organises band practice and community music sessions. Ask about participation and the current meeting place."
+  },
+  {
+    "name": "Istituto Musicale Sammarinese · Canto corale",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "SM",
+    "url": "https://www.ims.sm/attivita-canto-corale",
+    "description": "Find a group by age and register for weekly choir rehearsals. The institute may add sessions ahead of concerts."
+  },
+  {
+    "name": "Hargeysa Cultural Centre",
+    "category": "rehearsal",
+    "also": [
+      "recording",
+      "venues"
+    ],
+    "country": "SO",
+    "city": "Hargeysa",
+    "kind": "programme",
+    "url": "https://www.hargeysaculturalcenter.org/about-us/",
+    "description": "The smaller aqal performance space doubles as a rehearsal and recording room. Ask the centre about access and membership.",
+    "evidence": {
+      "label": "Centre hours and contact",
+      "url": "https://www.hargeysaculturalcenter.org/about-us/visitcontact/"
+    }
+  },
+  {
+    "name": "Our Lady Star of the Sea · St. Cecilia Choir",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "SS",
+    "city": "Juba",
+    "url": "https://www.olssjuba.org/st-cecilia-choir/",
+    "description": "New and experienced singers of all ages can ask the parish about joining regular rehearsals for Mass and special liturgies."
+  },
+  {
+    "name": "Orquestra Social Rizoma · São Tomé",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "ST",
+    "city": "São Tomé",
+    "url": "https://rizoma.art/?page_id=1698",
+    "description": "Ask the São Tomé team about group rehearsals and instrumental training for children and young people. The project also operates in Guinea-Bissau."
+  },
+  {
+    "name": "Anderson Media · Artist support",
+    "category": "rehearsal",
+    "kind": "service",
+    "country": "TC",
+    "city": "Providenciales",
+    "url": "https://andersonmediaav.com/entertainment/",
+    "description": "Ask the production team to coordinate rehearsals and sound checks for a booked event. Confirm the space with the venue."
+  },
+  {
+    "name": "TAAF · Station music rooms",
+    "category": "rehearsal",
+    "also": [
+      "instruments"
+    ],
+    "country": "TF",
+    "kind": "restricted",
+    "url": "https://taaf.fr/content/uploads/2025/05/Guide-hivernant-2025.pdf#page=42",
+    "description": "The 2025 mission guide lists guitars, drums and keyboards for practice at the stations. These facilities are for assigned personnel only."
+  },
+  {
+    "name": "Tajik National Conservatory · Rehearsal halls",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "TJ",
+    "city": "Dushanbe",
+    "url": "https://www.konservatoriya.tj/en/node/494",
+    "description": "Contact admissions about the equipped rehearsal halls for conservatory students, including those studying ensemble and orchestral conducting."
+  },
+  {
+    "name": "Talikilagi Hall",
+    "category": "venues",
+    "kind": "directory",
+    "country": "TK",
+    "city": "Nukunonu",
+    "url": "https://pmn.co.nz/read/pacific-region/alapati-pita-tavite-sworn-in-as-12th-ulu-o-tokelau",
+    "description": "This traditional meeting house hosted an inter-atoll celebration in March 2026. Ask the village council about access and permission for music. Public hire is unconfirmed."
+  },
+  {
+    "name": "Ashgabat School of Arts No. 2 · Children’s choir",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "TM",
+    "city": "Ashgabat",
+    "url": "https://turkmenistan.gov.tm/index.php/en/post/65212/opening-park-doskent-song-turkmen-and-uzbek",
+    "description": "The school has hosted on-site choir rehearsals for young singers. Ask about current admission and practice times."
+  },
+  {
+    "name": "Cappella Musicale Giulia · Basilica di San Pietro",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "VA",
+    "url": "https://www.basilicasanpietro.va/it/san-pietro/cappella-musicale-giulia",
+    "description": "Use the basilica’s choir contact to enquire about participation and rehearsals for liturgical services. No public room hire is advertised."
+  },
+  {
+    "name": "Chorale Nukualofa",
+    "category": "rehearsal",
+    "also": [
+      "services"
+    ],
+    "country": "WF",
+    "city": "Sigave",
+    "kind": "programme",
+    "url": "https://assoce.fr/waldec/W9F1000623/CHORALE-NUKUALOFA",
+    "description": "The association register lists choir rehearsals and musical education for children in Sigave. No timetable or direct contact is published."
+  },
+  {
+    "name": "كورال تعز · Taiz Choir",
+    "category": "rehearsal",
+    "kind": "programme",
+    "country": "YE",
+    "city": "Taiz",
+    "url": "https://www.aden-city.net/news/121418",
+    "description": "The choir rehearses Yemeni songs and trains singers in rhythm and notation. Ask the Mayyun Foundation about the next intake for local voices.",
+    "evidence": {
+      "label": "Training programme · Al-Mushahid",
+      "url": "https://almushahid.net/141809/"
+    }
+  }
+]
