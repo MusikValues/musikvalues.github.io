@@ -17,7 +17,9 @@ const work = [
     <p>A single record can take you from a local sound system to a whole family of styles. We want anyone to be able to follow that trail for free.</p>
     {profile ? <a class="action" href={profile.url} target="_blank" rel="noopener noreferrer">Support us on {profile.label} <Icon name="out"/></a>
       : <a class="action" href={contactLink('Supporting Musik Values')}>Talk to us about support <Icon name="out"/></a>}
-    <small>{profile ? 'You choose the amount and complete the payment on '+profile.label+'.' : 'Donations are not open yet. This link opens your email app.'}</small>
+    {profile?.url.replace(/\/$/,'') === 'https://ko-fi.com/teofilbarbu' ?
+      <small>Support goes to Teofil Barbu’s Ko-fi page. Choose <strong>One time</strong> for a single tip or <strong>Monthly</strong> for recurring support. Add “Musik Values” to your message so I know which project you’re supporting.</small>
+      : <small>{profile ? 'You choose the amount and complete the payment on '+profile.label+'.' : 'Donations are not open yet. This link opens your email app.'}</small>}
   </Hero>
   <section aria-labelledby="funds">
     <h2 id="funds">What your support would fund</h2>
@@ -39,7 +41,8 @@ const work = [
   .action,aside a{display:inline-flex;align-items:center;gap:12px;margin-top:18px;font-size:18px;font-weight:bold}
   .action{background:var(--red);color:var(--ink);padding:10px 17px;border-radius:4px}
   .action:hover{background:var(--paper)}
-  small{display:block;margin-top:10px;color:var(--fade);font-size:16px}
+  small{display:block;margin-top:10px;color:var(--fade);font-size:16px;max-width:54ch}
+  small strong{color:var(--paper)}
   section,aside{border-top:1px solid var(--rule);padding:26px 0}
   ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4%;padding:0;list-style:none;margin:23px 0}
   li span{color:var(--red);font-size:16px;letter-spacing:.07em}
