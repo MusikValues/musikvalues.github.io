@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Musik Values • Beta scorecard</title>
+<style>
+:root{--type:"Times New Roman",Times,serif}
+*{box-sizing:border-box}body{margin:0 auto;width:min(94%,1060px);background:#f7f5ee;color:#171918;font:17px/1.5 var(--type)}
+header,footer,.status,.summary,.checks{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}
+header{margin:30px 0 15px}header b{font-size:23px;letter-spacing:normal}header b:before{content:"";display:inline-block;width:28px;height:16px;background:repeating-linear-gradient(90deg,#ff5939 0 4px,transparent 4px 7px);transform:skew(-22deg);margin-right:12px}
+h1{font-size:clamp(34px,5vw,55px);line-height:1.04;letter-spacing:normal;margin:28px 0 15px}p{max-width:780px;color:#434940;margin:0 0 22px}
+.status{background:#171918;color:#f7f5ee;padding:18px 22px}.status strong{font-size:23px;color:#69ddc3}
+button,select{font:inherit;border:1px solid #96978d;border-radius:4px;padding:7px 10px;background:transparent;color:inherit;cursor:pointer}
+button{color:white;background:#165947;border:none;font-weight:700;padding:11px 18px}
+.summary{margin:0 0 14px;padding:14px 0;border-bottom:1px solid #bec5ba;font-size:14px;gap:10px}.summary b{font-size:20px;display:block}
+.done{color:#165947}.wrap{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap}td,th{text-align:left;padding:7px 10px 7px 1px;border-bottom:1px solid #d5d8d1}td:last-child{padding-right:0}
+thead th{font-size:14px}tbody th{font:15px var(--type);color:#9e371c}
+select{font-size:15px;width:100%}select:valid{border-color:#549686;background:#e1eee9}select:invalid{color:#666}
+.checks{margin:22px 0;align-items:flex-start}.checks label{max-width:305px;display:flex;gap:9px;font-size:15px}.checks input{width:18px;height:18px;flex-shrink:0;accent-color:#165947}
+footer{padding:18px 0 38px;border-top:1px solid #b1baad}small{max-width:700px}
+@media print{body{width:100%;font-size:11px}header,h1,.checks{margin:7px 0}h1{font-size:25px}p,.summary{margin-bottom:5px}.summary b{font-size:15px}td,th{padding:3px}select,select:invalid,select:valid{font-size:11px;appearance:none;border:0;padding:2px;background:none;color:black}thead th,.checks label{font-size:11px}.checks label{max-width:30%}.wrap{overflow:visible}.status,.status strong{color:#171918;background:none;font-size:16px;padding:0}footer{display:none}}
+</style>
+</head>
+<body>
+<header><b>Musik Values</b><span>Beta pilot &nbsp; / &nbsp; 12 sessions</span></header>
+<h1>Can people find a useful source?</h1>
+<p>Use one row per volunteer. Count an unaided find when the person opens a relevant source within 120 seconds. Check whether they can retrieve a bookmark and explain how a direct link differs from a broader reference. Ask about voluntary returns after 48 hours.</p>
+<div class="status" role="status"><strong id="verdict">Collecting evidence</strong><span id="progress"></span></div>
+<div class="summary" id="summary"></div>
+<div class="wrap">
+<table aria-label="Pilot outcomes">
+<thead><tr><th>Trial</th><th>Device</th><th>Found in 2 min</th><th>Retrieved save</th><th>Recognised scope</th><th>Returned in 48h</th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+<div class="checks">
+<label><input type="checkbox" id="links">24 priority links checked and zero unresolved blockers</label>
+<label><input type="checkbox" id="feeds">Two news runs passed or a manual update owner is ready</label>
+<label><input type="checkbox" id="release">Public release approved and no new spending required</label>
+</div>
+<footer><small id="storage">Use anonymous results only. This file sends nothing. Entries stay in this browser when local storage is available. Print an aggregate copy before moving the file or changing browsers.</small><button id="print" type="button">Print or save PDF</button></footer>
+<script>
+const columns=['Device','Found in 2 minutes','Retrieved save','Recognised scope','Returned in 48 hours']
+const key='musik-values:pilot-v1'
+const find=id=>document.getElementById(id)
+const checks=Array.from(document.querySelectorAll('input'))
+function read(){
+  try{return JSON.parse(localStorage.getItem(key))||{}}catch{return {}}
+}
+const old=read()
+const rows=Array.from({length:12},(_,i)=>{
+ const tr=document.querySelector('tbody').insertRow()
+ const label=document.createElement('th')
+ label.scope='row'
+ label.textContent=String(i+1).padStart(2,'0')
+ tr.append(label)
+ return columns.map((col,j)=>{
+   const s=document.createElement('select')
+   s.required=true
+   s.setAttribute('aria-label','Trial '+(i+1)+' '+col)
+   const values=j===0?['Phone','Desktop','Tablet']:j===4?['Yes','No','No reply']:['Yes','No']
+   s.add(new Option('Pending',''))
+   for(const v of values)s.add(new Option(v,v))
+   const v=old.rows?.[i]?.[j]
+   if(values.includes(v))s.value=v
+   tr.insertCell().append(s)
+   return s
+ })
+})
+for (const c of checks)c.checked=old[c.id]===true
+function assess(results,ready){
+ const completed=results.filter(row=>row.every(Boolean)).length
+ const totals=[1,2,3,4].map(j=>results.filter(row=>row[j]==='Yes').length)
+ const passes=totals.every((v,i)=>v>=[9,9,9,4][i])
+ const missing=results.filter(row=>row[4]==='No reply').length
+ const verdict=completed<12?'Collecting evidence':!passes?'Revise and retest':!ready?'Hold for release checks':'Ready for wider beta'
+ return {completed,totals,missing,verdict}
+}
+function update(){
+ const values=rows.map(row=>row.map(s=>s.value))
+ const {completed,totals,missing,verdict}=assess(values,checks.every(c=>c.checked))
+ find('verdict').textContent=verdict
+ find('progress').textContent=completed+' of 12 complete · '+missing+' follow-ups unanswered'
+ const summary=find('summary')
+ summary.replaceChildren()
+ for(let i=0;i<4;i++){
+   const el=document.createElement('span')
+   const target=[9,9,9,4][i]
+   el.textContent=columns[i+1]
+   const b=document.createElement('b')
+   b.textContent=totals[i]+' / 12 · goal '+target
+   if(totals[i]>=target)b.className='done'
+   el.append(b)
+   summary.append(el)
+ }
+ try{localStorage.setItem(key,JSON.stringify({rows:values,...Object.fromEntries(checks.map(c=>[c.id,c.checked]))}))}
+ catch{find('storage').textContent='Browser storage is unavailable. Print a PDF before closing this page to keep your anonymous results.'}
+}
+document.addEventListener('change',update)
+find('print').onclick=()=>window.print()
+update()
+</script>
+</body></html>

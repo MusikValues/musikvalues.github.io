@@ -1,0 +1,51 @@
+---
+import {colors} from '../lib/catalog'
+import {listenLink,musicFor,type Shelf} from '../lib/music'
+import Thumbnail from './Thumbnail.astro'
+interface Props {genre:string; shelf:Shelf; groupReferences?:boolean; limit?:number}
+const {genre,shelf,groupReferences,limit}=Astro.props
+const all=musicFor(genre)[shelf]
+const tracks=limit?all.filter(p=>p.direct).slice(0,limit):all
+const references=groupReferences&&tracks.some(p=>p.direct)?tracks.filter(p=>!p.direct):[]
+const visible=references.length?tracks.filter(p=>p.direct):tracks
+---
+<div class="cuts">
+  {visible.map(pick=>{
+    const link=listenLink(pick)
+    const Tag=link?'a':'div'
+    const seed=Array.from(pick.artist+genre).reduce((n,c)=>n+c.charCodeAt(0),0)
+    return <div class="cut" data-lookup={!pick.direct||undefined}>
+      <Tag class="recording" {...link&&{href:link.url,target:'_blank',rel:'noopener noreferrer'}}>
+        {pick.direct?<Thumbnail item={pick.direct}/>:<span aria-hidden="true" class="thumb vinyl"
+          style={{'--tint':colors[seed%colors.length],'--angle':seed%180+'deg'}}/>}
+        <span>
+          <strong>{pick.artist}</strong>
+          {pick.title&&<span class="release">{pick.title}</span>}
+          <small>{link?link.label+' ↗':'Reference only'}</small>
+        </span>
+      </Tag>
+    </div>
+  })}
+</div>
+{references.length>0&&<details>
+  <summary>Additional credits without a recording link ({references.length})</summary>
+  {references.map(p=><p>{[p.artist,p.title].filter(Boolean).join(' — ')}</p>)}
+</details>}
+<style>
+  details{color:var(--fade);margin-top:16px;font-size:15px}
+  summary{cursor:pointer;width:fit-content}
+  summary:hover{color:var(--mint)}
+  details p{margin:5px 0}
+  .cuts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:22px 26px;min-width:0}
+  .cut{min-width:0;line-height:1.24;overflow-wrap:anywhere}
+  .recording{display:flex;gap:14px;align-items:flex-start;width:fit-content;overflow-wrap:anywhere}
+  .cut :global(.thumb){width:58px;margin-top:3px}
+  .vinyl{background:repeating-linear-gradient(var(--angle),var(--tint) 0 5px,#141413 5px 7px)}
+  .vinyl:before{height:85%}
+  strong,.release{display:block}
+  strong{font-size:19px}
+  .release{font-style:italic;color:#d9d7d0;margin-top:2px}
+  small{font-size:14px;color:var(--fade);margin-top:5px}
+  .cut:not([data-lookup]) small{color:var(--mint)}
+  @media(max-width:690px){.cuts{gap:17px}.cut :global(.thumb){width:52px}}
+</style>

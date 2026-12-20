@@ -1,0 +1,345 @@
+{
+  "checked": "2026-12-19T03:09:28.753Z",
+  "dates": {
+    "https://www.youtube.com/watch?v=y0iJ63daf2E": {
+      "date": "2021-06-05",
+      "dateType": "release"
+    },
+    "https://www.youtube.com/watch?v=YB72GFSCduY": {
+      "date": "2019-10-09",
+      "dateType": "release"
+    },
+    "https://www.youtube.com/watch?v=cIkHmtJlPRc": {
+      "date": "2025-12-17",
+      "dateType": "release"
+    },
+    "https://www.youtube.com/watch?v=68jsVLsofco": {
+      "date": "2022-08-08",
+      "dateType": "upload"
+    },
+    "https://www.youtube.com/watch?v=FtfSDACgb6A": {
+      "date": "2022-12-30",
+      "dateType": "release"
+    },
+    "https://www.youtube.com/watch?v=cjE9OBlNVoY": {
+      "date": "2015-03-15",
+      "dateType": "upload"
+    },
+    "https://www.youtube.com/watch?v=7GNYzSZrFhI": {
+      "date": "2022-11-16",
+      "dateType": "upload"
+    },
+    "https://www.youtube.com/watch?v=HVrJM8sCvLs": {
+      "date": "2014-01-28",
+      "dateType": "upload"
+    },
+    "https://www.youtube.com/watch?v=Mk86vS1mQYE": {
+      "date": "2011-04-09",
+      "dateType": "upload"
+    },
+    "https://www.youtube.com/watch?v=pxi_O0VCG_Y": {
+      "date": "2011-01-28",
+      "dateType": "upload"
+    },
+    "https://www.youtube.com/watch?v=ifYqXukEvKI": {
+      "date": "2020-03-26",
+      "dateType": "upload"
+    },
+    "https://www.youtube.com/watch?v=3v6ayyZ3Lns": {
+      "date": "2021-08-01",
+      "dateType": "upload"
+    }
+  },
+  "additions": [
+    {
+      "artist": "El Negro",
+      "title": "Plus Infinit",
+      "genre": "reggae",
+      "scene": "dub",
+      "source": "https://www.youtube.com/@elnegroromania",
+      "url": "https://www.youtube.com/watch?v=vHAgrcS9sbU",
+      "note": "Bogdan Negroiu wrote the music and lyrics. Injektah produced, mixed and mastered the recording.",
+      "date": "2026-11-05",
+      "dateType": "release",
+      "format": "Track",
+      "image": "https://i.ytimg.com/vi/vHAgrcS9sbU/mqdefault.jpg"
+    },
+    {
+      "artist": "vremir",
+      "title": "Banya",
+      "genre": "free-tekno",
+      "scene": "tekno",
+      "source": "https://www.youtube.com/@vremirbence6056",
+      "url": "https://www.youtube.com/watch?v=XwJXjhlTMY8",
+      "city": "Cluj-Napoca",
+      "note": "The Cluj-Napoca producer describes this eight-minute recording as heavy acid tribe.",
+      "date": "2026-11-03",
+      "dateType": "upload",
+      "format": "Track",
+      "image": "https://i.ytimg.com/vi/XwJXjhlTMY8/mqdefault.jpg"
+    },
+    {
+      "artist": "Formația Albatros x Steven Roho x Gabriella",
+      "title": "De la prima mea vedere",
+      "genre": "manele",
+      "scene": "roots",
+      "source": "https://www.youtube.com/@FormatiaAlbatros",
+      "url": "https://www.youtube.com/watch?v=rBrebOMYb3w",
+      "note": "Albatros revisits the song with Steven Roho and Gabriella in this 2026 video.",
+      "date": "2026-10-27",
+      "dateType": "upload",
+      "format": "Track",
+      "image": "https://i.ytimg.com/vi/rBrebOMYb3w/mqdefault.jpg"
+    },
+    {
+      "artist": "El Negro feat. Ras Dawa",
+      "title": "Om Bun (Sfinx dub edit)",
+      "genre": "dub",
+      "scene": "dub",
+      "source": "https://www.youtube.com/@elnegroromania",
+      "url": "https://www.youtube.com/watch?v=OstLqmhqETo",
+      "note": "Ras Dawa joins El Negro for a dub edit of the Sfinx song.",
+      "date": "2026-10-21",
+      "dateType": "upload",
+      "format": "Track",
+      "image": "https://i.ytimg.com/vi/OstLqmhqETo/mqdefault.jpg"
+    },
+    {
+      "artist": "vremir",
+      "title": "Hop on Tribe",
+      "genre": "free-tekno",
+      "scene": "tekno",
+      "source": "https://www.youtube.com/@vremirbence6056",
+      "url": "https://www.youtube.com/watch?v=SMSOYvI_BP8",
+      "city": "Cluj-Napoca",
+      "note": "A nearly nine-minute tribe track from the Cluj-Napoca member of SZPDK Sound System.",
+      "date": "2026-10-20",
+      "dateType": "upload",
+      "format": "Track",
+      "image": "https://i.ytimg.com/vi/SMSOYvI_BP8/mqdefault.jpg"
+    },
+    {
+      "artist": "KZM",
+      "title": "Wanna be GOA (Live Extract)",
+      "genre": "goa-trance",
+      "scene": "tekno",
+      "source": "https://www.youtube.com/@barbarcrew9129",
+      "url": "https://www.youtube.com/watch?v=TeLXT3F3nmU",
+      "city": "Timișoara",
+      "note": "Barbar SoundSystem tags this short Goa trance performance with the Electribe 2.",
+      "date": "2026-10-11",
+      "dateType": "upload",
+      "format": "Live",
+      "image": "https://i.ytimg.com/vi/TeLXT3F3nmU/mqdefault.jpg"
+    },
+    {
+      "artist": "KZM",
+      "title": "The Asian Hannibal",
+      "genre": "frenchcore",
+      "scene": "tekno",
+      "source": "https://www.youtube.com/@barbarcrew9129",
+      "url": "https://www.youtube.com/watch?v=LXxhB3Ts_pI",
+      "city": "Timișoara",
+      "note": "KZM released this four-minute Frenchcore track on Barbar SoundSystem’s channel.",
+      "date": "2026-09-01",
+      "dateType": "upload",
+      "format": "Track",
+      "image": "https://i.ytimg.com/vi/LXxhB3Ts_pI/mqdefault.jpg"
+    },
+    {
+      "artist": "Implant Pentru Refuz",
+      "title": "Printre Umbre (Live at Expirat, feat. Dan Byron)",
+      "url": "https://www.youtube.com/watch?v=uieLYHuUZ7E",
+      "source": "https://www.youtube.com/@ImplantPentruRefuzTM",
+      "genre": "acoustic-rock",
+      "scene": "heavy",
+      "city": "Timișoara",
+      "note": "Dan Byron joined the Timișoara band for this acoustic performance at Expirat on 29 January 2026.",
+      "date": "2026-09-01",
+      "dateType": "upload",
+      "format": "Live",
+      "image": "https://i.ytimg.com/vi/uieLYHuUZ7E/mqdefault.jpg"
+    },
+    {
+      "artist": "El Negro",
+      "title": "Mi-e dor de tine (Live at Berăria H)",
+      "genre": "reggae",
+      "scene": "dub",
+      "source": "https://www.youtube.com/@elnegroromania",
+      "url": "https://www.youtube.com/watch?v=FgrNBa0GuQs",
+      "note": "This ten-minute performance comes from the band’s 2024 concert at Berăria H.",
+      "date": "2026-08-18",
+      "dateType": "upload",
+      "format": "Live",
+      "image": "https://i.ytimg.com/vi/FgrNBa0GuQs/mqdefault.jpg"
+    },
+    {
+      "artist": "El Negro",
+      "title": "Dau Muzica Mai Tare (Live at Berăria H)",
+      "genre": "reggae",
+      "scene": "dub",
+      "source": "https://www.youtube.com/@elnegroromania",
+      "url": "https://www.youtube.com/watch?v=3v8Hp44E22c",
+      "note": "The band shared this song from its 2024 Berăria H show in August 2026.",
+      "date": "2026-08-11",
+      "dateType": "upload",
+      "format": "Live",
+      "image": "https://i.ytimg.com/vi/3v8Hp44E22c/mqdefault.jpg"
+    },
+    {
+      "artist": "KZM",
+      "title": "Synthetic 23% (Live Extract)",
+      "genre": "free-tekno",
+      "scene": "tekno",
+      "source": "https://www.youtube.com/@barbarcrew9129",
+      "url": "https://www.youtube.com/watch?v=w49xcjvM634",
+      "city": "Timișoara",
+      "note": "A five-minute excerpt from a KZM performance, published by the Timișoara crew.",
+      "date": "2026-08-03",
+      "dateType": "upload",
+      "format": "Live",
+      "image": "https://i.ytimg.com/vi/w49xcjvM634/mqdefault.jpg"
+    },
+    {
+      "artist": "KZM",
+      "title": "Smoked Bonsai",
+      "genre": "free-tekno",
+      "scene": "tekno",
+      "source": "https://www.youtube.com/@barbarcrew9129",
+      "url": "https://www.youtube.com/watch?v=bGpRVIynjMY",
+      "city": "Timișoara",
+      "note": "Barbar SoundSystem credits the track to KZM and tags it as tribecore.",
+      "date": "2026-07-27",
+      "dateType": "upload",
+      "format": "Track",
+      "image": "https://i.ytimg.com/vi/bGpRVIynjMY/mqdefault.jpg"
+    },
+    {
+      "artist": "El Negro",
+      "title": "Călător",
+      "genre": "reggae",
+      "scene": "dub",
+      "source": "https://www.youtube.com/@elnegroromania",
+      "url": "https://www.youtube.com/watch?v=Tnnpv8nPYYk",
+      "note": "Cristian Chelsoi plays guitar on this song written by Bogdan Negroiu.",
+      "date": "2026-07-20",
+      "dateType": "upload",
+      "format": "Track",
+      "image": "https://i.ytimg.com/vi/Tnnpv8nPYYk/mqdefault.jpg"
+    },
+    {
+      "artist": "El Negro",
+      "title": "contrasens",
+      "genre": "reggae",
+      "scene": "dub",
+      "source": "https://www.youtube.com/@elnegroromania",
+      "url": "https://www.youtube.com/watch?v=LwjXlmG9iu4",
+      "note": "Bogdan Negroiu sings over a riddim by Tudor Plesca.",
+      "date": "2026-07-04",
+      "dateType": "upload",
+      "format": "Track",
+      "image": "https://i.ytimg.com/vi/LwjXlmG9iu4/mqdefault.jpg"
+    },
+    {
+      "artist": "Costică Scarlat & Nicolae Feraru",
+      "title": "Bucharest, 1982",
+      "genre": "romanian-folk",
+      "scene": "roots",
+      "source": "https://www.youtube.com/@ThePastruga",
+      "url": "https://www.youtube.com/watch?v=3C7V_sI2ixs",
+      "city": "Bucharest",
+      "note": "In this 1982 recording from Feraru’s own collection, Scarlat plays violin and Feraru plays țambal.",
+      "date": "2026-06-26",
+      "dateType": "upload",
+      "format": "Live",
+      "image": "https://i.ytimg.com/vi/3C7V_sI2ixs/mqdefault.jpg"
+    },
+    {
+      "artist": "KZM",
+      "title": "This is the Live",
+      "genre": "hardtek",
+      "scene": "tekno",
+      "source": "https://www.youtube.com/@barbarcrew9129",
+      "url": "https://www.youtube.com/watch?v=BU5GhPw0MXU",
+      "city": "Timișoara",
+      "note": "A five-minute hardtek cut from the founder of Barbar SoundSystem.",
+      "date": "2026-05-17",
+      "dateType": "upload",
+      "format": "Track",
+      "image": "https://i.ytimg.com/vi/BU5GhPw0MXU/mqdefault.jpg"
+    },
+    {
+      "artist": "KZM",
+      "title": "Serious Man",
+      "genre": "hardtek",
+      "scene": "tekno",
+      "source": "https://www.youtube.com/@barbarcrew9129",
+      "url": "https://www.youtube.com/watch?v=j_ktrGQBnKE",
+      "city": "Timișoara",
+      "note": "KZM’s two-and-a-half-minute hardtek single also carries a Frenchcore tag.",
+      "date": "2026-05-03",
+      "dateType": "upload",
+      "format": "Track",
+      "image": "https://i.ytimg.com/vi/j_ktrGQBnKE/mqdefault.jpg"
+    },
+    {
+      "artist": "El Negro",
+      "title": "p r a f",
+      "genre": "reggae",
+      "scene": "dub",
+      "source": "https://www.youtube.com/@elnegroromania",
+      "url": "https://www.youtube.com/watch?v=PABQwESQDMU",
+      "note": "The LUNAtech SOUND video credits Bogdan Negroiu with the music, lyrics and arrangement.",
+      "date": "2026-04-28",
+      "dateType": "release",
+      "format": "Track",
+      "image": "https://i.ytimg.com/vi/PABQwESQDMU/mqdefault.jpg"
+    },
+    {
+      "artist": "Implant Pentru Refuz",
+      "title": "Drumuri de dor",
+      "url": "https://www.youtube.com/watch?v=S4hrlByxUow",
+      "source": "https://www.youtube.com/@ImplantPentruRefuzTM",
+      "genre": "alternative-metal",
+      "scene": "heavy",
+      "city": "Timișoara",
+      "note": "The group introduced this song about tattoos and memory at Club Quantic on 20 March 2026.",
+      "date": "2026-03-20",
+      "dateType": "release",
+      "format": "Track",
+      "image": "https://i.ytimg.com/vi/S4hrlByxUow/mqdefault.jpg"
+    },
+    {
+      "artist": "Pistol cu Capse",
+      "title": "Cu Tremur",
+      "url": "https://www.youtube.com/watch?v=7pcFKuOlLas",
+      "source": "https://www.youtube.com/@TVPistolcucapse",
+      "genre": "punk",
+      "scene": "punk",
+      "city": "Bucharest",
+      "note": "Cosmin Olteanu recorded and produced this song. Emanuel Deaconu mixed and mastered it.",
+      "date": "2026-02-28",
+      "dateType": "release",
+      "format": "Track",
+      "image": "https://i.ytimg.com/vi/7pcFKuOlLas/mqdefault.jpg"
+    }
+  ],
+  "profiles": [
+    "https://www.youtube.com/@whitewallsofficial",
+    "https://www.youtube.com/@Pneumatix.sleepnot",
+    "https://www.youtube.com/@ThePastruga",
+    "https://www.youtube.com/@FormatiaAlbatros",
+    "https://www.youtube.com/@barbarcrew9129",
+    "https://www.youtube.com/@elnegroromania",
+    "https://www.youtube.com/@vremirbence6056",
+    "https://www.youtube.com/@BasskaRo",
+    "https://www.youtube.com/@BNBofficialTV",
+    "https://www.youtube.com/@TVPistolcucapse",
+    "https://www.youtube.com/@ImplantPentruRefuzTM",
+    "https://www.youtube.com/@trupaZOB",
+    "https://www.youtube.com/@NeavasileRomania",
+    "https://www.youtube.com/@ShukarFanfare",
+    "https://www.youtube.com/@Exolight",
+    "https://www.youtube.com/@NikolaussMusic"
+  ]
+}

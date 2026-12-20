@@ -1,0 +1,361 @@
+[
+  {
+    "id": "keys-the-dixieland-collection",
+    "title": "The Dixieland Collection",
+    "source": "Insanity Samples",
+    "url": "https://insanitysamples.com/products/dixieland-collection",
+    "note": "Explore sampled ensemble parts inspired by King Oliver and Louis Armstrong in this Kontakt library.",
+    "topics": [
+      "vst"
+    ],
+    "genres": [
+      "new-orleans-jazz"
+    ]
+  },
+  {
+    "id": "keys-the-beats-of-new-orleans",
+    "title": "The Beats of New Orleans",
+    "source": "Toontrack",
+    "url": "https://www.toontrack.com/product/the-beats-of-new-orleans-midi/",
+    "note": "Preview MIDI grooves for EZdrummer and Superior Drummer rooted in New Orleans traditions.",
+    "topics": [
+      "vst"
+    ],
+    "genres": [
+      "new-orleans-jazz"
+    ]
+  },
+  {
+    "id": "keys-jazz-big-band-3",
+    "title": "Jazz & Big Band 3",
+    "source": "Garritan",
+    "url": "https://www.garritan.com/products/jazz-big-band-3/",
+    "note": "Compare the articulations of brass, reeds and rhythm instruments in Garritan’s virtual ensemble.",
+    "topics": [
+      "vst"
+    ],
+    "genres": [
+      "jazz",
+      "swing"
+    ]
+  },
+  {
+    "id": "keys-swing-more",
+    "title": "Swing More!",
+    "source": "ProjectSAM",
+    "url": "https://projectsam.com/libraries/swing-more",
+    "note": "Hear how solo clarinet, vibraphone and big-band chord sets fit together in this sampled ensemble.",
+    "topics": [
+      "vst"
+    ],
+    "genres": [
+      "swing"
+    ]
+  },
+  {
+    "id": "keys-basic-jazz-midi",
+    "title": "Basic Jazz MIDI",
+    "source": "Toontrack",
+    "url": "https://www.toontrack.com/product/basic-jazz-midi/",
+    "note": "Audition traditional swing patterns played through Toontrack’s drum software.",
+    "topics": [
+      "vst"
+    ],
+    "genres": [
+      "swing"
+    ]
+  },
+  {
+    "id": "keys-wiring-a-floating-archtop-pickup",
+    "title": "Wiring a floating archtop pickup",
+    "source": "Jazz Guitar Online",
+    "url": "https://www.jazzguitar.be/forum/guitar-amps-gizmos/79426-first-time-wiring-pickup.html",
+    "note": "Follow a first-time pickup installation on a hollow-body Kay guitar.",
+    "topics": [
+      "diy",
+      "cables"
+    ],
+    "genres": [
+      "jazz"
+    ]
+  },
+  {
+    "id": "keys-making-an-archtop-pickup-assembly",
+    "title": "Making an archtop pickup assembly",
+    "source": "Jazz Guitar Online",
+    "url": "https://www.jazzguitar.be/forum/guitar-amps-gizmos/94405-making-mccarty-fingerrest-pickup.html",
+    "note": "Compare ways to connect a floating pickup, volume control, tailpiece and endpin jack.",
+    "topics": [
+      "diy",
+      "cables"
+    ],
+    "genres": [
+      "jazz"
+    ]
+  },
+  {
+    "id": "keys-addictive-drums-jazz-bundle",
+    "title": "Addictive Drums Jazz Bundle",
+    "source": "XLN Audio",
+    "url": "https://www.xlnaudio.com/products/addictive_drums_2/bundles/jazz_bundle",
+    "note": "Compare the ride cymbal and snare accents in the hard bop, swing and bebop grooves in this plug-in bundle.",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "hard-bop",
+      "bebop",
+      "swing"
+    ]
+  },
+  {
+    "id": "keys-modo-drum-jazzy",
+    "title": "MODO DRUM Jazzy",
+    "source": "IK Multimedia",
+    "url": "https://ikmultimedia.com/products/mdjazzy",
+    "note": "Explore a modeled four-piece kit built for the lighter dynamics of bebop.",
+    "topics": [
+      "vst"
+    ],
+    "genres": [
+      "bebop"
+    ]
+  },
+  {
+    "id": "keys-free-jazz-drums",
+    "title": "Free Jazz Drums",
+    "source": "Straight Ahead Samples",
+    "url": "https://www.straightaheadsamples.com/product-page/free-free-jazz-drums",
+    "note": "Try unconventional drum gestures in this library for full Kontakt 5 or later, incompatible with Kontakt Player.",
+    "topics": [
+      "vst"
+    ],
+    "genres": [
+      "free-jazz"
+    ]
+  },
+  {
+    "id": "keys-sun-ras-cosmic-keys",
+    "title": "Sun Ra’s cosmic keys",
+    "source": "Reverb",
+    "url": "https://reverb.com/news/sun-ras-cosmic-keys",
+    "note": "Explore the keyboard experiments and overdriven amplification behind Sun Ra’s electronic sound.",
+    "topics": [
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "free-jazz"
+    ]
+  },
+  {
+    "id": "keys-herbie-hancocks-modular-approach",
+    "title": "Herbie Hancock’s modular approach",
+    "source": "Arturia",
+    "url": "https://www.arturia.com/stories/herbie-hancock",
+    "note": "Learn how Hancock combines digital and analog ideas in Arturia’s Origin synthesizer.",
+    "topics": [
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "jazz-fusion"
+    ]
+  },
+  {
+    "id": "keys-pop-transcendence",
+    "title": "Pop Transcendence",
+    "source": "Arturia",
+    "url": "https://www.arturia.com/store/pop_transcendence",
+    "note": "Preview modern pop patches for Arturia’s software instruments and check instrument compatibility.",
+    "topics": [
+      "synths",
+      "vst"
+    ],
+    "genres": [
+      "pop"
+    ]
+  },
+  {
+    "id": "keys-bjork-tribute",
+    "title": "Björk Tribute",
+    "source": "Arturia",
+    "url": "https://www.arturia.com/store/presets-sound-banks/bjork_tribute",
+    "note": "Explore Arturia’s preset interpretations of Björk’s electronic textures and rhythms.",
+    "topics": [
+      "synths",
+      "vst"
+    ],
+    "genres": [
+      "art-pop"
+    ]
+  },
+  {
+    "id": "keys-running-up-that-hill-project",
+    "title": "Running Up That Hill project files",
+    "source": "Reverb Machine",
+    "url": "https://reverbmachine.com/project/kate-bush-running-up-that-hill/",
+    "note": "Inspect the software instruments needed for this paid Ableton remake, including CMI V and DX7 V.",
+    "topics": [
+      "synths",
+      "vst"
+    ],
+    "genres": [
+      "art-pop"
+    ]
+  },
+  {
+    "id": "keys-frank-oceans-layered-synth-sounds",
+    "title": "Frank Ocean’s layered synth sounds",
+    "source": "Reverb Machine",
+    "url": "https://reverbmachine.com/blog/frank-ocean-synth-sounds/",
+    "note": "Explore the software patches in reconstructions of “In My Room”, “Skyline To” and “Sideways”.",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "contemporary-rnb"
+    ]
+  },
+  {
+    "id": "keys-rebuilding-pyramids",
+    "title": "Rebuilding “Pyramids”",
+    "source": "Reverb Machine",
+    "url": "https://reverbmachine.com/blog/frank-ocean-pyramids-breakdown/",
+    "note": "Compare hardware sources with software emulations in this breakdown of Frank Ocean’s track.",
+    "topics": [
+      "synths",
+      "vst"
+    ],
+    "genres": [
+      "contemporary-rnb"
+    ]
+  },
+  {
+    "id": "keys-prophetic-soul",
+    "title": "Prophetic Soul",
+    "source": "Arturia",
+    "url": "https://www.arturia.com/store/presets-sound-banks/urban/prophetic_soul",
+    "note": "Explore Arturia’s neo-soul patches and the instruments needed to load them.",
+    "topics": [
+      "synths",
+      "vst"
+    ],
+    "genres": [
+      "rnb-soul",
+      "neo-soul"
+    ]
+  },
+  {
+    "id": "keys-future-soul-keys",
+    "title": "Future Soul Keys",
+    "source": "Arturia",
+    "url": "https://www.arturia.com/store/presets-sound-banks/hip-hop-rnb/soul/future_soul_keys",
+    "note": "Audition electric-piano and synthesizer textures for neo-soul in Analog Lab.",
+    "topics": [
+      "synths",
+      "vst"
+    ],
+    "genres": [
+      "neo-soul"
+    ]
+  },
+  {
+    "id": "keys-detroit-soul-for-ezkeys",
+    "title": "Detroit Soul for EZkeys",
+    "source": "Toontrack",
+    "url": "https://www.toontrack.com/product/detroit-soul-ezkeys-midi/",
+    "note": "Explore the hooks and chord changes in this Motown-inspired MIDI expansion.",
+    "topics": [
+      "vst"
+    ],
+    "genres": [
+      "motown"
+    ]
+  },
+  {
+    "id": "keys-soul-drums",
+    "title": "Soul Drums",
+    "source": "UVI",
+    "url": "https://www.uvi.net/soul-drums",
+    "note": "Compare vintage soul drum sounds with modern processing in UVI’s virtual kit.",
+    "topics": [
+      "vst"
+    ],
+    "genres": [
+      "motown",
+      "rnb-soul"
+    ]
+  },
+  {
+    "id": "keys-hitsville-eq-collection",
+    "title": "Hitsville EQ Collection",
+    "source": "Universal Audio",
+    "url": "https://www.uaudio.com/products/hitsville-eq-collection",
+    "note": "Hear software models of the equalizers used on Motown recordings.",
+    "topics": [
+      "vst"
+    ],
+    "genres": [
+      "motown"
+    ]
+  },
+  {
+    "id": "keys-memphis-soul-kit",
+    "title": "Memphis Soul Kit",
+    "source": "Drumdrops",
+    "url": "https://www.drum-drops.com/products/memphis-soul-kit",
+    "note": "Explore drum samples inspired by Royal Studios, with sampler presets in selected packs.",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "memphis-soul"
+    ]
+  },
+  {
+    "id": "keys-vintage-horns",
+    "title": "Vintage Horns",
+    "source": "Native Instruments",
+    "url": "https://www.native-instruments.com/products/vintage-horns",
+    "note": "Preview sampled horn sections designed around 1960s and 1970s soul and funk records.",
+    "topics": [
+      "vst"
+    ],
+    "genres": [
+      "rnb-soul",
+      "funk"
+    ]
+  },
+  {
+    "id": "keys-cory-wongs-stratocaster-wiring",
+    "title": "Cory Wong’s Stratocaster wiring",
+    "source": "Premier Guitar",
+    "url": "https://www.premierguitar.com/diy/mod-garage/cory-wong-stratocaster-wiring-pt-2",
+    "note": "Trace the switching connections in the funk guitarist’s signature pickup circuit.",
+    "topics": [
+      "diy",
+      "cables"
+    ],
+    "genres": [
+      "funk"
+    ]
+  },
+  {
+    "id": "keys-lumitron-resonant-filter",
+    "title": "Lumitron resonant filter",
+    "source": "Aion FX",
+    "url": "https://aionfx.com/project/lumitron-resonant-filter/",
+    "note": "Study the build documents for a Mu-Tron III adaptation that responds to picking dynamics.",
+    "topics": [
+      "diy"
+    ],
+    "genres": [
+      "funk"
+    ]
+  }
+]

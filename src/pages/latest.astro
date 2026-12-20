@@ -1,0 +1,125 @@
+---
+import {storyCountries} from '../lib/news-regions'
+import Site from '../layouts/Site.astro'
+import Icon from '../components/Icon.astro'
+import Thumbnail from '../components/Thumbnail.astro'
+import {stories,channels,lastChecked,timestamp,displayDate} from '../lib/news'
+import {desks,sectionDesks} from '../lib/feeds'
+import {path} from '../lib/path'
+import {families,sections} from '../lib/catalog'
+const successful=channels.filter(c=>c.success&&c.success===c.checked).length
+---
+<Site title="Latest" active="latest">
+  <div class="pagehead">
+    <div class="eyebrow">From the sources</div>
+    <h1>Latest<span class="local-only"> · <span data-place/></span></h1>
+    <p>{successful} of {channels.length} feeds refreshed · {lastChecked?timestamp(lastChecked):'Awaiting first refresh'} · <a href="#sources">Feed status</a> · <a href={path('soundnews/')}>SoundNews ↗</a></p>
+  </div>
+  <p class="local-only">Stories mentioning this country, its cities or its scenes. <a href="#local-releases">Jump to recordings ↓</a></p>
+  <div class="filters">
+    <label class="typebox"><Icon name="search"/><input type="search" id="q" aria-label="Search headlines" placeholder="Search headlines" autocomplete="off"/></label>
+    <select id="desk" aria-label="Filter by topic"><option value="">All topics</option>
+      <optgroup label="Sections">
+        {Object.entries(sections).map(([id,area])=><option value={'area-'+id}>{area.name}</option>)}
+      </optgroup>
+      <optgroup label="Topics">
+        {Object.entries(desks).map(([id,name])=><option value={id}>{name}</option>)}
+      </optgroup>
+    </select>
+    <select id="family" aria-label="Filter by genre coverage"><option value="">All genre feeds</option>
+      {families.map(f=><option value={f.id}>{f.name}</option>)}
+    </select>
+    <select id="source" aria-label="Publication"><option value="">All sources</option>
+      {channels.map(c=><option>{c.source}</option>)}
+    </select>
+    <button id="reset">Reset</button>
+    <span id="news-count" class="mono" aria-live="polite"></span>
+  </div>
+  <section id="headlines">
+    {stories.map((s,i)=><a href={s.url} target="_blank" rel="noopener noreferrer" data-countries={storyCountries(s).join(' ')} data-source={s.source} data-desk={s.desk}
+      data-areas={Object.entries(sectionDesks).filter(([,topics])=>topics.includes(s.desk)).map(([id])=>'area-'+id).join(' ')}
+      data-family={s.family} hidden={i>=20}>
+      <time datetime={s.date} title={timestamp(s.date)}>{displayDate(s.date)}</time>
+      <Thumbnail item={s}/>
+      <strong>{s.title}{s.url.endsWith('/sunny-side-festival-returns-to-malta-for-its-2027-edition/')&&<small>Featuring Priku from Romania</small>}</strong>
+      <div>{s.source}<small>{s.section}</small></div>
+      <Icon name="out"/>
+    </a>)}
+    <p class="notice" hidden>No headlines match these filters. Try another source or reset the filters.</p>
+  </section>
+  <button class="load-more">Show more ↓</button>
+  <section class="local-only" id="local-releases">
+    <div class="listbar"><h2>Latest recordings · <span data-place/></h2><a id="local-all">All recordings →</a></div>
+    <p>From the local archive, one selection per artist per day. Headline filters apply only to the news above.</p>
+    <div class="local-clips"></div>
+  </section>
+  <section id="sources">
+    <h2>Feed status</h2>
+    <p>We check public RSS and Atom feeds every six hours. Times are in UTC. If a feed fails, its last successful results stay available for up to 100 days from publication. Forum posts and research preprints appear alongside published work.</p>
+    <div class="channels">
+      {channels.map(c=><a href={c.url} target="_blank" rel="noopener noreferrer">
+        <Thumbnail item={c}/>
+        <span>
+        <strong>{c.source} ↗</strong>
+        <small>{c.checked?'Checked '+timestamp(c.checked):'Awaiting first check'}</small>
+        <small class:list={{warn:c.success!==c.checked}}>{c.success===c.checked&&c.success?'Updated':c.success?'Cached from '+timestamp(c.success):'Unavailable'}</small>
+        </span>
+      </a>)}
+    </div>
+  </section>
+</Site>
+<script>
+  import {archive,code,inScope,localList,place,region} from '../lib/scope'
+  if(code){
+    document.querySelector<HTMLAnchorElement>('#local-all')!.href=archive
+    document.querySelector('#headlines p')!.textContent='No matching headlines for '+place+' in the current feeds.'
+    void region.then(local=>{
+      if(!local)return
+      const clips=document.querySelector<HTMLElement>('.local-clips')!
+      if(local.recent.length)localList(clips,local.recent)
+      else clips.textContent='No dated recordings are available here yet.'
+    })
+  }
+  const url=new URL(location.href)
+  const search=document.querySelector<HTMLInputElement>('#q')!
+  const selectors=Array.from(document.querySelectorAll<HTMLSelectElement>('.filters select'))
+  const more=document.querySelector<HTMLButtonElement>('.load-more')!
+  const articles=Array.from(document.querySelectorAll<HTMLElement>('#headlines a'))
+  if(code)for(const select of selectors)for(const option of [...select.options]){
+    if(option.value&&!articles.some(row=>inScope(row)&&(row.dataset[select.id]===option.value||row.dataset.areas?.split(' ').includes(option.value))))option.remove()
+  }
+  const normalize=(text:string)=>text.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
+  const titles=articles.map(a=>normalize(a.querySelector('strong')!.textContent??''))
+  let limit=20
+  function refresh(){
+    let count=0
+    const query=search.value.trim()
+    if(query)url.searchParams.set('q',query)
+    else url.searchParams.delete('q')
+    const words=normalize(query).split(/\s+/)
+    for(const select of selectors){
+      if(select.value)url.searchParams.set(select.id,select.value)
+      else url.searchParams.delete(select.id)
+    }
+    for(const [index,article] of articles.entries()){
+      const matches=inScope(article)&&selectors.every(sel=>!sel.value||sel.value===article.dataset[sel.id]||
+        (sel.id==='desk'&&article.dataset.areas?.split(' ').includes(sel.value)))&&words.every(word=>titles[index].includes(word))
+      article.hidden=!matches||++count>limit
+    }
+    more.hidden=limit>=count
+    document.querySelector<HTMLElement>('#headlines p')!.hidden=!!count
+    document.getElementById('news-count')!.textContent=count+(count===1?' headline':' headlines')
+    url.hash=''
+    history.replaceState(null,'',url.pathname+url.search+location.hash)
+  }
+  for(const select of selectors){
+    const value=url.searchParams.get(select.id)
+    if(value&&Array.from(select.options).some(o=>o.value===value))select.value=value
+    select.onchange=()=>{limit=20;refresh()}
+  }
+  search.value=url.searchParams.get('q')??''
+  search.oninput=()=>{limit=20;refresh()}
+  document.getElementById('reset')!.onclick=()=>{selectors.forEach(s=>s.value='');search.value='';limit=20;refresh()}
+  more.onclick=()=>{limit+=20;refresh()}
+  refresh()
+</script>

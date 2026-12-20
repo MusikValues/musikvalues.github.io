@@ -1,0 +1,2775 @@
+{
+  "DE": [
+    {
+      "name": "Ván Records",
+      "host": "vanrecords",
+      "label": true
+    },
+    {
+      "name": "FMP/Free Music Production",
+      "host": "destination-out",
+      "label": true
+    },
+    {
+      "name": "ECM Records",
+      "host": "ecmrecords",
+      "label": true
+    },
+    {
+      "name": "!K7 Music",
+      "host": "k7records",
+      "label": true
+    },
+    {
+      "name": "Lifeforce Records",
+      "host": "lifeforcerecords",
+      "label": true
+    },
+    {
+      "name": "Cocoon Recordings",
+      "host": "cocoonrecordings",
+      "label": true
+    },
+    {
+      "name": "Nuclear Blast",
+      "host": "nuclearblast",
+      "label": true
+    },
+    {
+      "name": "Bureau B",
+      "host": "bureaub",
+      "label": true
+    }
+  ],
+  "FR": [
+    {
+      "name": "Tigersushi Records",
+      "host": "tigersushirecords",
+      "label": true
+    },
+    {
+      "name": "Yolk",
+      "host": "yolkrecords",
+      "label": true
+    },
+    {
+      "name": "Ultimae Records",
+      "host": "ultimae",
+      "label": true
+    },
+    {
+      "name": "Listenable Records",
+      "host": "listenable-records",
+      "label": true
+    },
+    {
+      "name": "Data Airlines",
+      "host": "dataairlines",
+      "label": true
+    },
+    {
+      "name": "Audiotrauma Records",
+      "host": "audiotrauma2",
+      "label": true
+    },
+    {
+      "name": "Profil de Face",
+      "host": "profildeface",
+      "label": true
+    },
+    {
+      "name": "Bedroom Research",
+      "host": "bedroomresearch",
+      "label": true
+    }
+  ],
+  "BE": [
+    {
+      "name": "Sub Rosa",
+      "host": "subrosalabel",
+      "label": true
+    },
+    {
+      "name": "R&S Records",
+      "host": "randsrecords",
+      "label": true
+    },
+    {
+      "name": "Crammed Discs",
+      "host": "crammed-discs",
+      "label": true
+    },
+    {
+      "name": "Genet Records",
+      "host": "genetrecords",
+      "label": true
+    },
+    {
+      "name": "Stick to the Core",
+      "host": "sticktothecore",
+      "label": true
+    },
+    {
+      "name": "Hypertension Records",
+      "host": "hypertensionrecords",
+      "label": true
+    },
+    {
+      "name": "Home Records",
+      "host": "homerecordsbe",
+      "label": true
+    },
+    {
+      "name": "Unfathomless",
+      "host": "unfathomless",
+      "label": true
+    }
+  ],
+  "US": [
+    {
+      "name": "Resonance Records",
+      "host": "resonancerecordsjazz",
+      "label": true
+    },
+    {
+      "name": "The End Records",
+      "host": "theendrecords",
+      "label": true
+    },
+    {
+      "name": "anticon.",
+      "host": "anticon",
+      "label": true
+    },
+    {
+      "name": "The Null Corporation",
+      "host": "thenullcorporation",
+      "label": true
+    },
+    {
+      "name": "Triple Crown Records",
+      "host": "triplecrownrecords",
+      "label": true
+    },
+    {
+      "name": "A-F Records",
+      "host": "a-frecords",
+      "label": true
+    },
+    {
+      "name": "SideOneDummy Records",
+      "host": "sideonedummy",
+      "label": true
+    },
+    {
+      "name": "Brainfeeder",
+      "host": "brainfeeder",
+      "label": true
+    }
+  ],
+  "GB": [
+    {
+      "name": "Another Timbre",
+      "host": "anothertimbre",
+      "label": true
+    },
+    {
+      "name": "Warp",
+      "host": "warprecords",
+      "label": true
+    },
+    {
+      "name": "4AD",
+      "host": "4adofficial",
+      "label": true
+    },
+    {
+      "name": "Mute Records",
+      "host": "muterecords",
+      "label": true
+    },
+    {
+      "name": "New European Recordings",
+      "host": "neweuropeanrecordings",
+      "label": true
+    },
+    {
+      "name": "Hotflush Recordings",
+      "host": "hotflush",
+      "label": true
+    },
+    {
+      "name": "Peaceville Records",
+      "host": "peaceville",
+      "label": true
+    },
+    {
+      "name": "One Little Independent Records",
+      "host": "olirecords",
+      "label": true
+    }
+  ],
+  "SE": [
+    {
+      "name": "Gazell",
+      "host": "gazellrecords",
+      "label": true
+    },
+    {
+      "name": "Endtime Productions",
+      "host": "endtimeproductions",
+      "label": true
+    },
+    {
+      "name": "Bolero Records",
+      "host": "bolerorecordings",
+      "label": true
+    },
+    {
+      "name": "Progress Productions",
+      "host": "progressproductions",
+      "label": true
+    },
+    {
+      "name": "Black Lodge Records",
+      "host": "blacklodgerecords",
+      "label": true
+    },
+    {
+      "name": "Adrian Recordings",
+      "host": "adrianrecordings",
+      "label": true
+    },
+    {
+      "name": "I Hate Records",
+      "host": "ihate",
+      "label": true
+    },
+    {
+      "name": "XKatedral",
+      "host": "xkatedral",
+      "label": true
+    }
+  ],
+  "CA": [
+    {
+      "name": "Empreintes DIGITALes",
+      "host": "empreintesdigitales",
+      "label": true
+    },
+    {
+      "name": "Constellation",
+      "host": "constellation",
+      "label": true
+    },
+    {
+      "name": "Altar Records",
+      "host": "altar",
+      "label": true
+    },
+    {
+      "name": "PRC Music",
+      "host": "prcmusic",
+      "label": true
+    },
+    {
+      "name": "Sexy Sloth Records",
+      "host": "sexysloth",
+      "label": true
+    },
+    {
+      "name": "L-Abe",
+      "host": "l-abe",
+      "label": true
+    },
+    {
+      "name": "PASA Musik",
+      "host": "pasamusik",
+      "label": true
+    },
+    {
+      "name": "Mortification Records",
+      "host": "mortificationrecords",
+      "label": true
+    }
+  ],
+  "NO": [
+    {
+      "name": "Fysisk Format",
+      "host": "fysiskformat",
+      "label": true
+    },
+    {
+      "name": "Indie Recordings",
+      "host": "indierecordings",
+      "label": true
+    },
+    {
+      "name": "Smalltown Supersound",
+      "host": "smalltownsupersoundofficial",
+      "label": true
+    },
+    {
+      "name": "Sparkwood Records",
+      "host": "sparkwoodrecords",
+      "label": true
+    },
+    {
+      "name": "Hubro",
+      "host": "hubromusic",
+      "label": true
+    },
+    {
+      "name": "By Norse Music",
+      "host": "bynorse",
+      "label": true
+    },
+    {
+      "name": "1349",
+      "host": "1349som",
+      "label": false
+    },
+    {
+      "name": "Carpathian Forest",
+      "host": "carpathianforest",
+      "label": false
+    }
+  ],
+  "AT": [
+    {
+      "name": "Napalm Records",
+      "host": "napalmrecords",
+      "label": true
+    },
+    {
+      "name": "Feathered Coyote Records",
+      "host": "featheredcoyoterecords",
+      "label": true
+    },
+    {
+      "name": "Tosca",
+      "host": "toscak7",
+      "label": false
+    },
+    {
+      "name": "Summoning",
+      "host": "summoning",
+      "label": false
+    },
+    {
+      "name": "Abigor",
+      "host": "luzifer",
+      "label": false
+    },
+    {
+      "name": "Kreuzweg Ost",
+      "host": "kreuzwegost",
+      "label": false
+    },
+    {
+      "name": "Dornenreich",
+      "host": "dornenreich",
+      "label": false
+    },
+    {
+      "name": "Amestigon",
+      "host": "amestigon",
+      "label": false
+    }
+  ],
+  "PL": [
+    {
+      "name": "Agonia Records",
+      "host": "agoniarecords",
+      "label": true
+    },
+    {
+      "name": "Splitterkor Rekords Dziwko!!!",
+      "host": "skrdcrew",
+      "label": true
+    },
+    {
+      "name": "Fundacja Słuchaj",
+      "host": "sluchaj",
+      "label": true
+    },
+    {
+      "name": "Onionwave",
+      "host": "onionwave",
+      "label": true
+    },
+    {
+      "name": "The Very Polish Cut Outs",
+      "host": "theverypolishcutouts",
+      "label": true
+    },
+    {
+      "name": "BAS",
+      "host": "bas-kolektyw",
+      "label": true
+    },
+    {
+      "name": "Antigama",
+      "host": "antigamaband",
+      "label": false
+    },
+    {
+      "name": "Besatt",
+      "host": "godzovwarproductions",
+      "label": false
+    }
+  ],
+  "FI": [
+    {
+      "name": "Kahvi Collective",
+      "host": "kahvicollective",
+      "label": true
+    },
+    {
+      "name": "Fonal Records",
+      "host": "fonal",
+      "label": true
+    },
+    {
+      "name": "Svart Records",
+      "host": "svartrecords",
+      "label": true
+    },
+    {
+      "name": "Mean Seed Records",
+      "host": "meanseed",
+      "label": true
+    },
+    {
+      "name": "Saturnal Records",
+      "host": "saturnalrecs",
+      "label": true
+    },
+    {
+      "name": "Alakulttuuritalo",
+      "host": "alakulttuuritalo",
+      "label": true
+    },
+    {
+      "name": "Palatsi",
+      "host": "palatsi",
+      "label": true
+    },
+    {
+      "name": "Skorpioni",
+      "host": "skorpioni",
+      "label": true
+    }
+  ],
+  "RU": [
+    {
+      "name": "MetalAgen Records",
+      "host": "metalagen",
+      "label": true
+    },
+    {
+      "name": "Other Voices Records",
+      "host": "othervoicesrecords",
+      "label": true
+    },
+    {
+      "name": "Vertigo Records",
+      "host": "vertigorecords",
+      "label": true
+    },
+    {
+      "name": "ODDOT",
+      "host": "oddot",
+      "label": true
+    },
+    {
+      "name": "MNMN Records NetLabel",
+      "host": "mnmn-rec",
+      "label": true
+    },
+    {
+      "name": "Teapression Waves",
+      "host": "teapressionwaves",
+      "label": true
+    },
+    {
+      "name": "Fuselab",
+      "host": "fuselab",
+      "label": true
+    },
+    {
+      "name": "Cold Sounds",
+      "host": "coldsounds",
+      "label": true
+    }
+  ],
+  "ES": [
+    {
+      "name": "Elefant Records",
+      "host": "elefantrecords",
+      "label": true
+    },
+    {
+      "name": "BCore Disc",
+      "host": "bcoredisc",
+      "label": true
+    },
+    {
+      "name": "Austrohúngaro",
+      "host": "austrohungaro",
+      "label": true
+    },
+    {
+      "name": "Propaganda pel Fet!",
+      "host": "propagandapelfet",
+      "label": true
+    },
+    {
+      "name": "Bankrobber",
+      "host": "bankrobberbcn",
+      "label": true
+    },
+    {
+      "name": "El Genio Equivocado",
+      "host": "elgenioequivocado",
+      "label": true
+    },
+    {
+      "name": "Sirulita Records",
+      "host": "sirulita",
+      "label": true
+    },
+    {
+      "name": "El Palmas",
+      "host": "elpalmasmusic",
+      "label": true
+    },
+    {
+      "name": "Guillotina",
+      "host": "guillotinapunkhc",
+      "label": false
+    }
+  ],
+  "AU": [
+    {
+      "name": "Clan Analogue",
+      "host": "clananalogue",
+      "label": true
+    },
+    {
+      "name": "Lost and Lonesome Recording Co.",
+      "host": "lostandlonesome",
+      "label": true
+    },
+    {
+      "name": "Valve Records",
+      "host": "consumevalve",
+      "label": true
+    },
+    {
+      "name": "Shit Wank Records",
+      "host": "shitwankrecords",
+      "label": true
+    },
+    {
+      "name": "Bird's Robe Records",
+      "host": "birdsrobe",
+      "label": true
+    },
+    {
+      "name": "Sunset Grid",
+      "host": "sunsetgrid",
+      "label": true
+    },
+    {
+      "name": "Merkaba Music",
+      "host": "merkabamusic1",
+      "label": true
+    },
+    {
+      "name": "LKR Records",
+      "host": "lkrrecords",
+      "label": true
+    }
+  ],
+  "IL": [
+    {
+      "name": "Anova Music",
+      "host": "anovamusic",
+      "label": true
+    },
+    {
+      "name": "NaNa Disc",
+      "host": "nanadisc",
+      "label": true
+    },
+    {
+      "name": "Helicon",
+      "host": "heliconmusic",
+      "label": true
+    },
+    {
+      "name": "Thunder Jam Records",
+      "host": "thunderjamrecords",
+      "label": true
+    },
+    {
+      "name": "Astral Project",
+      "host": "astralprojection",
+      "label": false
+    },
+    {
+      "name": "Betzefer",
+      "host": "betzefer",
+      "label": false
+    },
+    {
+      "name": "Hadag Nahash",
+      "host": "hadagnachash",
+      "label": false
+    },
+    {
+      "name": "Monotonix",
+      "host": "monotonix",
+      "label": false
+    }
+  ],
+  "IT": [
+    {
+      "name": "Cruz del Sur Music",
+      "host": "cruzdelsurmusic",
+      "label": true
+    },
+    {
+      "name": "Rude Records",
+      "host": "ruderecords",
+      "label": true
+    },
+    {
+      "name": "Scarlet Records",
+      "host": "scarletrecords",
+      "label": true
+    },
+    {
+      "name": "Auand Records",
+      "host": "auand",
+      "label": true
+    },
+    {
+      "name": "Minotauro Records",
+      "host": "minotaurorecords",
+      "label": true
+    },
+    {
+      "name": "Garrincha Dischi",
+      "host": "garrinchadischi",
+      "label": true
+    },
+    {
+      "name": "Dornwald Records",
+      "host": "dornwaldrec",
+      "label": true
+    },
+    {
+      "name": "Avant!",
+      "host": "avantrecords",
+      "label": true
+    }
+  ],
+  "LT": [
+    {
+      "name": "NoBusiness Records",
+      "host": "nobusinessrecords",
+      "label": true
+    },
+    {
+      "name": "Žalvarinis",
+      "host": "zalvarinis",
+      "label": false
+    },
+    {
+      "name": "Siela",
+      "host": "siela",
+      "label": false
+    },
+    {
+      "name": "Vilkduja",
+      "host": "vilkduja",
+      "label": false
+    },
+    {
+      "name": "Mountainside",
+      "host": "mountainside-lt",
+      "label": false
+    },
+    {
+      "name": "Driezhas",
+      "host": "driezhas",
+      "label": false
+    },
+    {
+      "name": "Katarsis",
+      "host": "katarsisgyvas",
+      "label": false
+    },
+    {
+      "name": "Kamanių šilelis",
+      "host": "kamaniusilelis",
+      "label": false
+    }
+  ],
+  "CZ": [
+    {
+      "name": "Polí5",
+      "host": "poli5",
+      "label": true
+    },
+    {
+      "name": "YUKU",
+      "host": "yukumusic",
+      "label": true
+    },
+    {
+      "name": "The Plastic People of the Universe",
+      "host": "theplasticpeopleoftheuniverse",
+      "label": false
+    },
+    {
+      "name": "Master's Hammer",
+      "host": "mastershammer",
+      "label": false
+    },
+    {
+      "name": "Umbrtka",
+      "host": "umbrtka",
+      "label": false
+    },
+    {
+      "name": "DVA",
+      "host": "dva2",
+      "label": false
+    },
+    {
+      "name": "JIG-AI",
+      "host": "jig-ai",
+      "label": false
+    },
+    {
+      "name": "!T.O.O.H.!",
+      "host": "tooh1",
+      "label": false
+    }
+  ],
+  "AR": [
+    {
+      "name": "Lo-Fi Records",
+      "host": "lofirecords",
+      "label": true
+    },
+    {
+      "name": "ZZK Records",
+      "host": "zzkrecords",
+      "label": true
+    },
+    {
+      "name": "Shagrada Medra",
+      "host": "shagradamedra",
+      "label": true
+    },
+    {
+      "name": "Beto Vázquez Infinity",
+      "host": "betovazquezinfinity",
+      "label": false
+    },
+    {
+      "name": "Kumbia Queers",
+      "host": "kumbiaqueers",
+      "label": false
+    },
+    {
+      "name": "Karamelo Santo",
+      "host": "karamelosanto",
+      "label": false
+    },
+    {
+      "name": "Boom Boom Kid",
+      "host": "bbkidz",
+      "label": false
+    },
+    {
+      "name": "Las Kellies",
+      "host": "kellies",
+      "label": false
+    }
+  ],
+  "PT": [
+    {
+      "name": "Thisco",
+      "host": "thisco",
+      "label": true
+    },
+    {
+      "name": "Berbotu Records",
+      "host": "berbotu",
+      "label": true
+    },
+    {
+      "name": "Dead Combo",
+      "host": "deadcombo",
+      "label": false
+    },
+    {
+      "name": "Heavenwood",
+      "host": "heavenwood",
+      "label": false
+    },
+    {
+      "name": "Holocausto Canibal",
+      "host": "holocaustocanibal",
+      "label": false
+    },
+    {
+      "name": "Papercutz",
+      "host": "papercutz",
+      "label": false
+    },
+    {
+      "name": "X-Wife",
+      "host": "x-wife",
+      "label": false
+    },
+    {
+      "name": "MAU (Man And Unable)",
+      "host": "mau-music",
+      "label": false
+    }
+  ],
+  "KR": [
+    {
+      "name": "Magic Strawberry Sound",
+      "host": "msbsound",
+      "label": true
+    },
+    {
+      "name": "No Respect for Beauty",
+      "host": "norespectforbeauty",
+      "label": false
+    },
+    {
+      "name": "Vidulgi OoyoO",
+      "host": "vidulgiooyoo",
+      "label": false
+    },
+    {
+      "name": "Eastern sidekick",
+      "host": "easternsidekick",
+      "label": false
+    },
+    {
+      "name": "S.I.D-Sound",
+      "host": "sid-sound",
+      "label": false
+    },
+    {
+      "name": "Messgram",
+      "host": "messgram",
+      "label": false
+    },
+    {
+      "name": "Leenalchi",
+      "host": "leenalchi",
+      "label": false
+    },
+    {
+      "name": "Dongyang Gozupa",
+      "host": "dongyanggozupa",
+      "label": false
+    }
+  ],
+  "NZ": [
+    {
+      "name": "A Low Hum",
+      "host": "alowhum",
+      "label": true
+    },
+    {
+      "name": "Noa Records",
+      "host": "noarecords",
+      "label": true
+    },
+    {
+      "name": "Ulcerate",
+      "host": "ulcerate",
+      "label": false
+    },
+    {
+      "name": "Salmonella Dub",
+      "host": "salmonelladub",
+      "label": false
+    },
+    {
+      "name": "Kerretta",
+      "host": "kerretta",
+      "label": false
+    },
+    {
+      "name": "Bailter Space",
+      "host": "bailterspace",
+      "label": false
+    },
+    {
+      "name": "The Black Seeds",
+      "host": "theblackseeds",
+      "label": false
+    },
+    {
+      "name": "Fat Freddy's Drop",
+      "host": "fatfreddysdrop",
+      "label": false
+    }
+  ],
+  "JP": [
+    {
+      "name": "KAKUBARHYTHM",
+      "host": "kakubarhythm",
+      "label": true
+    },
+    {
+      "name": "TRASH-UP!! RECORDS",
+      "host": "trashuprecords",
+      "label": true
+    },
+    {
+      "name": "Virgin Babylon Records",
+      "host": "virginbabylonrecords",
+      "label": true
+    },
+    {
+      "name": "Chill Mountain Rec",
+      "host": "chillmountain1",
+      "label": true
+    },
+    {
+      "name": "HiTNEX TRAX",
+      "host": "hitnex",
+      "label": true
+    },
+    {
+      "name": "Remodel",
+      "host": "remodelremodel",
+      "label": true
+    },
+    {
+      "name": "Black Smoker Records",
+      "host": "blacksmokerrecords",
+      "label": true
+    },
+    {
+      "name": "Jūsangatsu no Mushi",
+      "host": "jusangatsu",
+      "label": true
+    }
+  ],
+  "CO": [
+    {
+      "name": "Polen Records",
+      "host": "polenrecords",
+      "label": true
+    },
+    {
+      "name": "Vitam et Mortem",
+      "host": "vitametmortem",
+      "label": false
+    },
+    {
+      "name": "Bomba Estéreo",
+      "host": "bombaestereo",
+      "label": false
+    },
+    {
+      "name": "Internal Suffering",
+      "host": "internalsuffering",
+      "label": false
+    },
+    {
+      "name": "Nosferatu",
+      "host": "nosferatucolombia",
+      "label": false
+    },
+    {
+      "name": "Legend Maker",
+      "host": "legendmaker",
+      "label": false
+    },
+    {
+      "name": "Witchtrap",
+      "host": "witchtrap666",
+      "label": false
+    },
+    {
+      "name": "Filmmaker",
+      "host": "filmmaker",
+      "label": false
+    }
+  ],
+  "GR": [
+    {
+      "name": "No Remorse Records",
+      "host": "noremorserecords",
+      "label": true
+    },
+    {
+      "name": "Cosmicleaf Records",
+      "host": "cosmicleaf",
+      "label": true
+    },
+    {
+      "name": "OSM tapes",
+      "host": "osmtapes",
+      "label": true
+    },
+    {
+      "name": "Feelgood Records",
+      "host": "feelgoodrecords1",
+      "label": true
+    },
+    {
+      "name": "Subways Music",
+      "host": "subwaysmusic",
+      "label": true
+    },
+    {
+      "name": "Zemial",
+      "host": "zemial",
+      "label": false
+    },
+    {
+      "name": "Agatus",
+      "host": "agatus",
+      "label": false
+    },
+    {
+      "name": "Necromantia",
+      "host": "necromantia",
+      "label": false
+    }
+  ],
+  "CH": [
+    {
+      "name": "MIR",
+      "host": "mirmirmir",
+      "label": false
+    },
+    {
+      "name": "Mouthwatering Records",
+      "host": "mouthwateringrecords",
+      "label": true
+    },
+    {
+      "name": "Light of Other Days",
+      "host": "lightofotherdays",
+      "label": true
+    },
+    {
+      "name": "Hannibal's Records",
+      "host": "hannibalsrecords",
+      "label": true
+    },
+    {
+      "name": "Swiss Dark Nights",
+      "host": "swissdarknights",
+      "label": true
+    },
+    {
+      "name": "Michael Ghelfi Studios",
+      "host": "michaelghelfi",
+      "label": true
+    },
+    {
+      "name": "Messiah",
+      "host": "messiah1984",
+      "label": false
+    },
+    {
+      "name": "Samael",
+      "host": "samael",
+      "label": false
+    },
+    {
+      "name": "Fräkmündt",
+      "host": "frakmundt-ch",
+      "label": false
+    }
+  ],
+  "DK": [
+    {
+      "name": "Posh Isolation",
+      "host": "poshisolation",
+      "label": true
+    },
+    {
+      "name": "Penlight Publications",
+      "host": "penlightpublications",
+      "label": true
+    },
+    {
+      "name": "Iron Fire",
+      "host": "ironfire",
+      "label": false
+    },
+    {
+      "name": "The Blue Van",
+      "host": "thebluevan",
+      "label": false
+    },
+    {
+      "name": "Manticora",
+      "host": "manticora",
+      "label": false
+    },
+    {
+      "name": "WhoMadeWho",
+      "host": "whomadewho",
+      "label": false
+    },
+    {
+      "name": "Konkhra",
+      "host": "konkhra",
+      "label": false
+    },
+    {
+      "name": "Royal Hunt",
+      "host": "royalhunt",
+      "label": false
+    }
+  ],
+  "CL": [
+    {
+      "name": "Ovnimoon Records",
+      "host": "ovnimoonrecords",
+      "label": true
+    },
+    {
+      "name": "Witch Spectra",
+      "host": "witchspectra",
+      "label": true
+    },
+    {
+      "name": "No Problema Tapes",
+      "host": "noproblematapes",
+      "label": true
+    },
+    {
+      "name": "Criminal",
+      "host": "criminalchile",
+      "label": false
+    },
+    {
+      "name": "Mar de Grises",
+      "host": "mardegrises",
+      "label": false
+    },
+    {
+      "name": "Poema Arcanus",
+      "host": "poemaarcanvs",
+      "label": false
+    },
+    {
+      "name": "Yajaira",
+      "host": "yajaira1",
+      "label": false
+    },
+    {
+      "name": "Keko Yoma",
+      "host": "kekoyoma",
+      "label": false
+    }
+  ],
+  "TR": [
+    {
+      "name": "Tektosag Records",
+      "host": "tektosagrecords",
+      "label": true
+    },
+    {
+      "name": "Baba Zula",
+      "host": "baba-zula",
+      "label": false
+    },
+    {
+      "name": "Moribund Oblivion",
+      "host": "moribundoblivion",
+      "label": false
+    },
+    {
+      "name": "Cenotaph",
+      "host": "cenotaph666",
+      "label": false
+    },
+    {
+      "name": "Sabhankra",
+      "host": "sabhankra",
+      "label": false
+    },
+    {
+      "name": "Cloud Theory",
+      "host": "cloudtheoryofficial",
+      "label": false
+    },
+    {
+      "name": "Boş Boş Bakanlar",
+      "host": "bosbosbakanlarband",
+      "label": false
+    },
+    {
+      "name": "90BPM",
+      "host": "90-bpm",
+      "label": false
+    }
+  ],
+  "LV": [
+    {
+      "name": "Beverina Productions",
+      "host": "beverina",
+      "label": true
+    },
+    {
+      "name": "Tribes of the City",
+      "host": "tribesofthecity",
+      "label": false
+    },
+    {
+      "name": "Sanctimony",
+      "host": "sanctimony",
+      "label": false
+    },
+    {
+      "name": "Eschatos",
+      "host": "eschatoslv",
+      "label": false
+    },
+    {
+      "name": "Auļi",
+      "host": "aulietnotranss",
+      "label": false
+    },
+    {
+      "name": "Varang Nord",
+      "host": "varangnord",
+      "label": false
+    },
+    {
+      "name": "Tesa",
+      "host": "tesa",
+      "label": false
+    },
+    {
+      "name": "Forgotten Wolf",
+      "host": "forgottenwolf",
+      "label": false
+    }
+  ],
+  "HR": [
+    {
+      "name": "Innerspace Records",
+      "host": "innerspacerecords",
+      "label": true
+    },
+    {
+      "name": "UnderCode",
+      "host": "undercode",
+      "label": false
+    },
+    {
+      "name": "Infernal Tenebra",
+      "host": "infernaltenebra",
+      "label": false
+    },
+    {
+      "name": "Manntra",
+      "host": "manntra",
+      "label": false
+    },
+    {
+      "name": "BrudBBB",
+      "host": "brudbbb",
+      "label": false
+    },
+    {
+      "name": "Nipplepeople",
+      "host": "nipplepeople",
+      "label": false
+    },
+    {
+      "name": "Snovi",
+      "host": "worldsupontheland",
+      "label": false
+    },
+    {
+      "name": "Emphasis",
+      "host": "emphasiscakovec",
+      "label": false
+    }
+  ],
+  "IE": [
+    {
+      "name": "Pear",
+      "host": "pearlabel",
+      "label": true
+    },
+    {
+      "name": "Narolane Records",
+      "host": "narolane",
+      "label": true
+    },
+    {
+      "name": "Villagers",
+      "host": "wearevillagers",
+      "label": false
+    },
+    {
+      "name": "The Minutes",
+      "host": "theminutes",
+      "label": false
+    },
+    {
+      "name": "The Walls",
+      "host": "thewalls",
+      "label": false
+    },
+    {
+      "name": "Mael Mórdha",
+      "host": "maelmordha",
+      "label": false
+    },
+    {
+      "name": "Mourning Beloveth",
+      "host": "mourning-beloveth",
+      "label": false
+    },
+    {
+      "name": "God Is an Astronaut",
+      "host": "god-is-an-astronaut",
+      "label": false
+    }
+  ],
+  "UA": [
+    {
+      "name": "Suck Puck Recordz",
+      "host": "suckpuckrecordz",
+      "label": true
+    },
+    {
+      "name": "Robustfellow",
+      "host": "robustfellow",
+      "label": true
+    },
+    {
+      "name": "Moon Koradji Records",
+      "host": "moonkoradjirecords",
+      "label": true
+    },
+    {
+      "name": "Kroda",
+      "host": "kroda",
+      "label": false
+    },
+    {
+      "name": "Nokturnal Mortum",
+      "host": "nokturnalmortum1",
+      "label": false
+    },
+    {
+      "name": "Drudkh",
+      "host": "drudkh",
+      "label": false
+    },
+    {
+      "name": "ANNA",
+      "host": "annametal",
+      "label": false
+    },
+    {
+      "name": "Blood of Kingu",
+      "host": "bloodofkingu",
+      "label": false
+    }
+  ],
+  "PS": [
+    {
+      "name": "BLTNM",
+      "host": "bltnm",
+      "label": true
+    }
+  ],
+  "BR": [
+    {
+      "name": "Bichano Records",
+      "host": "bichanorecords",
+      "label": true
+    },
+    {
+      "name": "Azymuth",
+      "host": "azymuth",
+      "label": false
+    },
+    {
+      "name": "Violator",
+      "host": "violatorthrash",
+      "label": false
+    },
+    {
+      "name": "Pecadores",
+      "host": "pecadores",
+      "label": false
+    },
+    {
+      "name": "Overdose",
+      "host": "overdosebrazil",
+      "label": false
+    },
+    {
+      "name": "Eminence",
+      "host": "eminencebr",
+      "label": false
+    },
+    {
+      "name": "Os Mutantes",
+      "host": "osmutantes",
+      "label": false
+    },
+    {
+      "name": "Tuatha de Danann",
+      "host": "tuathadedanann",
+      "label": false
+    }
+  ],
+  "NG": [
+    {
+      "name": "stereOOxid",
+      "host": "stereooxid",
+      "label": true
+    },
+    {
+      "name": "Monomono",
+      "host": "monomono",
+      "label": false
+    }
+  ],
+  "SK": [
+    {
+      "name": "DnB Doctor",
+      "host": "dnbdoctor",
+      "label": true
+    },
+    {
+      "name": "The Ills",
+      "host": "ills",
+      "label": false
+    },
+    {
+      "name": "Galadriel",
+      "host": "galadriel-map",
+      "label": false
+    },
+    {
+      "name": "Concubia Nocte",
+      "host": "tryznaproduction",
+      "label": false
+    },
+    {
+      "name": "Khadaver",
+      "host": "khadaver",
+      "label": false
+    },
+    {
+      "name": "Abyss Above",
+      "host": "abyssabove",
+      "label": false
+    },
+    {
+      "name": "Keosz",
+      "host": "keosz",
+      "label": false
+    },
+    {
+      "name": "Abortion",
+      "host": "abortionofficial",
+      "label": false
+    }
+  ],
+  "MT": [
+    {
+      "name": "Ultralow Music",
+      "host": "ultralowmusic",
+      "label": true
+    },
+    {
+      "name": "Abysmal Torment",
+      "host": "willowtip",
+      "label": false
+    },
+    {
+      "name": "Angelcrypt",
+      "host": "angelcrypt",
+      "label": false
+    },
+    {
+      "name": "The Busker",
+      "host": "thebusker",
+      "label": false
+    }
+  ],
+  "BG": [
+    {
+      "name": "Mozyk",
+      "host": "mozyk",
+      "label": true
+    },
+    {
+      "name": "Oratnitza",
+      "host": "oratnitza",
+      "label": false
+    },
+    {
+      "name": "Babyface Clan",
+      "host": "babyfaceclan",
+      "label": false
+    },
+    {
+      "name": "Man Of No Ego",
+      "host": "manofnoego",
+      "label": false
+    },
+    {
+      "name": "Metalwings",
+      "host": "metalwings",
+      "label": false
+    }
+  ],
+  "IS": [
+    {
+      "name": "Skálmöld",
+      "host": "skalmold",
+      "label": false
+    },
+    {
+      "name": "Múm",
+      "host": "mumband",
+      "label": false
+    },
+    {
+      "name": "Seabear",
+      "host": "seabear",
+      "label": false
+    },
+    {
+      "name": "Sigur Rós",
+      "host": "sigurros",
+      "label": false
+    },
+    {
+      "name": "Sólstafir",
+      "host": "solstafir",
+      "label": false
+    },
+    {
+      "name": "Vonbrigði",
+      "host": "vonbrigdi",
+      "label": false
+    },
+    {
+      "name": "GusGus",
+      "host": "gusgus",
+      "label": false
+    },
+    {
+      "name": "Agent Fresco",
+      "host": "agentfresco",
+      "label": false
+    }
+  ],
+  "HU": [
+    {
+      "name": "Amber Smith",
+      "host": "ambersmith",
+      "label": false
+    },
+    {
+      "name": "Amorf Ördögök",
+      "host": "amorf",
+      "label": false
+    },
+    {
+      "name": "Sear Bliss",
+      "host": "searblisshhr",
+      "label": false
+    },
+    {
+      "name": "The Moon and the Nightspirit",
+      "host": "the-moon-and-the-nightspirit",
+      "label": false
+    },
+    {
+      "name": "Erik Sumo band",
+      "host": "eriksumoband",
+      "label": false
+    },
+    {
+      "name": "Fool Moon",
+      "host": "foolmoon",
+      "label": false
+    },
+    {
+      "name": "Christian Epidemic",
+      "host": "christianepidemic",
+      "label": false
+    },
+    {
+      "name": "Péterfy Bori & Love Band",
+      "host": "peterfybori",
+      "label": false
+    }
+  ],
+  "MD": [
+    {
+      "name": "Zdob și Zdub",
+      "host": "zdobsizdub",
+      "label": false
+    },
+    {
+      "name": "Infected Rain",
+      "host": "infectedrain",
+      "label": false
+    },
+    {
+      "name": "Via Dacă",
+      "host": "viadaca",
+      "label": false
+    }
+  ],
+  "LI": [
+    {
+      "name": "Elis",
+      "host": "elis",
+      "label": false
+    }
+  ],
+  "MX": [
+    {
+      "name": "Amduscia",
+      "host": "amduscia",
+      "label": false
+    },
+    {
+      "name": "Rodrigo y Gabriela",
+      "host": "rodrigoygabriela",
+      "label": false
+    },
+    {
+      "name": "Le Butcherettes",
+      "host": "lebutcherettes",
+      "label": false
+    },
+    {
+      "name": "Humus",
+      "host": "humusbandmx",
+      "label": false
+    },
+    {
+      "name": "Masacre 68",
+      "host": "massacre68",
+      "label": false
+    },
+    {
+      "name": "Cenotaph",
+      "host": "cenotaphmx",
+      "label": false
+    },
+    {
+      "name": "Larva",
+      "host": "larvamx",
+      "label": false
+    },
+    {
+      "name": "Tercer Mundo",
+      "host": "tercermundo",
+      "label": false
+    }
+  ],
+  "CN": [
+    {
+      "name": "Cold Fairyland",
+      "host": "coldfairyland",
+      "label": false
+    },
+    {
+      "name": "Hanggai",
+      "host": "hanggai",
+      "label": false
+    },
+    {
+      "name": "FM3",
+      "host": "buddhamachine",
+      "label": false
+    },
+    {
+      "name": "Black Kirin",
+      "host": "blackkirin1",
+      "label": false
+    },
+    {
+      "name": "Zuriaake",
+      "host": "zuriaakecn",
+      "label": false
+    },
+    {
+      "name": "Hiperson",
+      "host": "hiperson",
+      "label": false
+    },
+    {
+      "name": "Nine Treasures",
+      "host": "ninetreasures",
+      "label": false
+    },
+    {
+      "name": "Hualun",
+      "host": "hualun",
+      "label": false
+    }
+  ],
+  "CU": [
+    {
+      "name": "Buena Vista Social Club",
+      "host": "buenavistasocialclub",
+      "label": false
+    }
+  ],
+  "ZA": [
+    {
+      "name": "Dear Reader",
+      "host": "dearreadermusic",
+      "label": false
+    },
+    {
+      "name": "Qkumba Zoo",
+      "host": "qkumbazoo",
+      "label": false
+    },
+    {
+      "name": "Fetish",
+      "host": "fetish",
+      "label": false
+    },
+    {
+      "name": "Zombies ate my Girlfriend",
+      "host": "zombiesatemygirlfriend",
+      "label": false
+    },
+    {
+      "name": "Xavlegbmaofffassssitimiwoamndutroabcwapwaeiippohfffx",
+      "host": "xavleg",
+      "label": false
+    },
+    {
+      "name": "The Brother Moves On",
+      "host": "thebrothermoveson",
+      "label": false
+    },
+    {
+      "name": "Bantu Continua Uhuru Consciousness",
+      "host": "bcuc",
+      "label": false
+    },
+    {
+      "name": "Junkyard Lipstick",
+      "host": "junkyardlipstick",
+      "label": false
+    }
+  ],
+  "CR": [
+    {
+      "name": "Editus",
+      "host": "edituscr",
+      "label": false
+    },
+    {
+      "name": "El Parque",
+      "host": "elparque1",
+      "label": false
+    },
+    {
+      "name": "Heresy",
+      "host": "heresycr",
+      "label": false
+    },
+    {
+      "name": "Cocofunka",
+      "host": "cocofunka",
+      "label": false
+    },
+    {
+      "name": "Time's Forgotten",
+      "host": "timesforgotten",
+      "label": false
+    },
+    {
+      "name": "Shinnobu",
+      "host": "shinnobu",
+      "label": false
+    },
+    {
+      "name": "Advent of Bedlam",
+      "host": "adventofbedlam",
+      "label": false
+    }
+  ],
+  "JM": [
+    {
+      "name": "The Skatalites",
+      "host": "theskatalites",
+      "label": false
+    },
+    {
+      "name": "Roots Radics",
+      "host": "rootsradics",
+      "label": false
+    }
+  ],
+  "EE": [
+    {
+      "name": "Goresoerd",
+      "host": "goresoerd",
+      "label": false
+    },
+    {
+      "name": "Forgotten Sunrise",
+      "host": "forgottensunrise",
+      "label": false
+    },
+    {
+      "name": "Ans. Andur",
+      "host": "ansandur",
+      "label": false
+    },
+    {
+      "name": "Imandra Lake",
+      "host": "imandralake",
+      "label": false
+    },
+    {
+      "name": "Indivision",
+      "host": "indivisiondnb",
+      "label": false
+    },
+    {
+      "name": "Kurjam",
+      "host": "kurjam",
+      "label": false
+    },
+    {
+      "name": "Neoandertals",
+      "host": "neoandertals",
+      "label": false
+    }
+  ],
+  "IN": [
+    {
+      "name": "Bhayanak Maut",
+      "host": "bhayanak-maut",
+      "label": false
+    },
+    {
+      "name": "Kryptos",
+      "host": "kryptos",
+      "label": false
+    },
+    {
+      "name": "Skyharbor",
+      "host": "skyharbor",
+      "label": false
+    },
+    {
+      "name": "Demonic Resurrection",
+      "host": "demonicresurrection",
+      "label": false
+    },
+    {
+      "name": "Heathen Beast",
+      "host": "heathenbeast",
+      "label": false
+    },
+    {
+      "name": "ṏḶḭṼḕṙ ṙ.",
+      "host": "oliver-r",
+      "label": false
+    },
+    {
+      "name": "Midhaven",
+      "host": "midhaven",
+      "label": false
+    },
+    {
+      "name": "Bloodywood",
+      "host": "bloodywood",
+      "label": false
+    }
+  ],
+  "RS": [
+    {
+      "name": "Nežni Dalibor",
+      "host": "neznidalibor",
+      "label": false
+    },
+    {
+      "name": "Repetitor",
+      "host": "repetitor",
+      "label": false
+    },
+    {
+      "name": "Consecration",
+      "host": "consecration",
+      "label": false
+    },
+    {
+      "name": "Six Pack",
+      "host": "sixpackserbia",
+      "label": false
+    },
+    {
+      "name": "Tales of Dark",
+      "host": "talesofdark",
+      "label": false
+    },
+    {
+      "name": "Čovek Bez Sluha",
+      "host": "covekbezsluha",
+      "label": false
+    },
+    {
+      "name": "Draconic",
+      "host": "draconic",
+      "label": false
+    },
+    {
+      "name": "Deca Loših Muzičara",
+      "host": "decalosihmuzicara",
+      "label": false
+    }
+  ],
+  "VE": [
+    {
+      "name": "Desorden Público",
+      "host": "desordenpublico",
+      "label": false
+    },
+    {
+      "name": "Arkangel",
+      "host": "arkangelvenezuela",
+      "label": false
+    },
+    {
+      "name": "Winds of May",
+      "host": "509234457",
+      "label": false
+    },
+    {
+      "name": "Laberinto",
+      "host": "laberinto1",
+      "label": false
+    },
+    {
+      "name": "Cultura Tres",
+      "host": "culturatres",
+      "label": false
+    }
+  ],
+  "ML": [
+    {
+      "name": "Tamikrest",
+      "host": "tamikrest",
+      "label": false
+    },
+    {
+      "name": "Songhoy Blues",
+      "host": "songhoyblues",
+      "label": false
+    }
+  ],
+  "FO": [
+    {
+      "name": "Yggdrasil",
+      "host": "kristianblak-yggdrasil",
+      "label": false
+    },
+    {
+      "name": "Hamferð",
+      "host": "hamferd",
+      "label": false
+    },
+    {
+      "name": "Iron Lungs",
+      "host": "ironlungs",
+      "label": false
+    }
+  ],
+  "SG": [
+    {
+      "name": "Wormrot",
+      "host": "wormrot",
+      "label": false
+    },
+    {
+      "name": "Pleasantry",
+      "host": "pleasantry",
+      "label": false
+    },
+    {
+      "name": "Paint The Sky Red",
+      "host": "painttheskyred",
+      "label": false
+    },
+    {
+      "name": "sub:shaman",
+      "host": "subshaman",
+      "label": false
+    },
+    {
+      "name": "Paper Divers",
+      "host": "paperdivers",
+      "label": false
+    },
+    {
+      "name": "Amberhill",
+      "host": "amberhill",
+      "label": false
+    },
+    {
+      "name": "Diorama",
+      "host": "dioramaonline",
+      "label": false
+    }
+  ],
+  "CD": [
+    {
+      "name": "Konono Nº1",
+      "host": "konono1",
+      "label": false
+    },
+    {
+      "name": "Kasai Allstars",
+      "host": "kasaiallstars",
+      "label": false
+    },
+    {
+      "name": "Kintueni Yombe",
+      "host": "kintueniyombe",
+      "label": false
+    },
+    {
+      "name": "KOKOKO!",
+      "host": "kokokomusic",
+      "label": false
+    },
+    {
+      "name": "Audax Musica",
+      "host": "placidejr",
+      "label": false
+    }
+  ],
+  "SI": [
+    {
+      "name": "Borghesia",
+      "host": "borghesiaebm",
+      "label": false
+    },
+    {
+      "name": "Carnaval",
+      "host": "carnycarnaval",
+      "label": false
+    },
+    {
+      "name": "Silence",
+      "host": "silencezone",
+      "label": false
+    },
+    {
+      "name": "Dickless Tracy",
+      "host": "dicklesstracy",
+      "label": false
+    },
+    {
+      "name": "SUR",
+      "host": "surproject",
+      "label": false
+    },
+    {
+      "name": "Demolition Group",
+      "host": "demolitiongroup",
+      "label": false
+    },
+    {
+      "name": "persons from porlock",
+      "host": "personsfromporlock",
+      "label": false
+    },
+    {
+      "name": "2b",
+      "host": "2bband",
+      "label": false
+    }
+  ],
+  "EG": [
+    {
+      "name": "Massive Scar Era",
+      "host": "massivescarera",
+      "label": false
+    },
+    {
+      "name": "Mythos",
+      "host": "mythosband",
+      "label": false
+    },
+    {
+      "name": "Crescent",
+      "host": "crescenteg",
+      "label": false
+    },
+    {
+      "name": "Riverwood",
+      "host": "riverwood",
+      "label": false
+    },
+    {
+      "name": "El Tanbura",
+      "host": "eltanbura",
+      "label": false
+    }
+  ],
+  "BA": [
+    {
+      "name": "Dubioza kolektiv",
+      "host": "dubiozakolektiv",
+      "label": false
+    },
+    {
+      "name": "Divanhana",
+      "host": "divanhana",
+      "label": false
+    }
+  ],
+  "AD": [
+    {
+      "name": "Persefone",
+      "host": "persefone1",
+      "label": false
+    }
+  ],
+  "NL": [
+    {
+      "name": "Carach Angren",
+      "host": "carachangren",
+      "label": false
+    },
+    {
+      "name": "Orange Sunshine",
+      "host": "orangesunshine",
+      "label": false
+    },
+    {
+      "name": "Ex Libris",
+      "host": "exlibrisofficial",
+      "label": false
+    },
+    {
+      "name": "Blackbriar",
+      "host": "blackbriarmusic",
+      "label": false
+    },
+    {
+      "name": "Stonehawk",
+      "host": "stonehawk",
+      "label": false
+    },
+    {
+      "name": "Osewoudt",
+      "host": "osewoudtnl",
+      "label": false
+    },
+    {
+      "name": "Teethgrinder",
+      "host": "teethgrinderlfr",
+      "label": false
+    },
+    {
+      "name": "Graceless",
+      "host": "graceless-deathmetal",
+      "label": false
+    }
+  ],
+  "PE": [
+    {
+      "name": "Voz Propia",
+      "host": "vozpropia",
+      "label": false
+    },
+    {
+      "name": "Space Bee",
+      "host": "spacebee",
+      "label": false
+    },
+    {
+      "name": "Emergency Blanket",
+      "host": "emergencyblanket",
+      "label": false
+    },
+    {
+      "name": "Desarme",
+      "host": "desarmehc",
+      "label": false
+    },
+    {
+      "name": "Dios Hastío",
+      "host": "dioshastio",
+      "label": false
+    },
+    {
+      "name": "Psicorragia",
+      "host": "psicorragia",
+      "label": false
+    },
+    {
+      "name": "Ni Voz Ni Voto",
+      "host": "nivoznivoto",
+      "label": false
+    },
+    {
+      "name": "D'mente Común",
+      "host": "dmentecomun",
+      "label": false
+    }
+  ],
+  "JO": [
+    {
+      "name": "Bilocate",
+      "host": "bilocate",
+      "label": false
+    },
+    {
+      "name": "47Soul",
+      "host": "47soul",
+      "label": false
+    }
+  ],
+  "BY": [
+    {
+      "name": "Gods Tower",
+      "host": "godstower",
+      "label": false
+    },
+    {
+      "name": "Super Besse",
+      "host": "superbesse",
+      "label": false
+    },
+    {
+      "name": "Pragnavit",
+      "host": "possessionproductions",
+      "label": false
+    },
+    {
+      "name": "Molchat Doma",
+      "host": "domamolchat",
+      "label": false
+    },
+    {
+      "name": "Naviband",
+      "host": "naviband",
+      "label": false
+    },
+    {
+      "name": "Bristeil",
+      "host": "bristeil",
+      "label": false
+    },
+    {
+      "name": "Nürnberg",
+      "host": "nurnbergminsk",
+      "label": false
+    },
+    {
+      "name": "Shaman Jungle",
+      "host": "shamanjungle-amazing",
+      "label": false
+    }
+  ],
+  "BH": [
+    {
+      "name": "Narjahanam",
+      "host": "narjahanam",
+      "label": false
+    }
+  ],
+  "KE": [
+    {
+      "name": "Sauti Sol",
+      "host": "penya",
+      "label": false
+    }
+  ],
+  "UY": [
+    {
+      "name": "The Supersónicos",
+      "host": "thesupersonicos",
+      "label": false
+    },
+    {
+      "name": "El Club de Tobi",
+      "host": "elclubdetobi",
+      "label": false
+    },
+    {
+      "name": "Motosierra",
+      "host": "motosierra",
+      "label": false
+    }
+  ],
+  "EC": [
+    {
+      "name": "Can Can",
+      "host": "can-can",
+      "label": false
+    },
+    {
+      "name": "Umbral",
+      "host": "umbral-ecuador",
+      "label": false
+    },
+    {
+      "name": "Cadáver Exquisito",
+      "host": "cadaverexquisito",
+      "label": false
+    },
+    {
+      "name": "Nohuman Gore",
+      "host": "nohumangore",
+      "label": false
+    },
+    {
+      "name": "Operación Canguro",
+      "host": "ocgrind",
+      "label": false
+    }
+  ],
+  "LU": [
+    {
+      "name": "Hal Flavin",
+      "host": "halflavin",
+      "label": false
+    },
+    {
+      "name": "Heartbeat Parade",
+      "host": "heartbeatparade",
+      "label": false
+    },
+    {
+      "name": "Miaow Miaow",
+      "host": "miaowmiaow",
+      "label": false
+    },
+    {
+      "name": "Toxkäpp!",
+      "host": "toxkapp",
+      "label": false
+    },
+    {
+      "name": "Fracture",
+      "host": "fracture3",
+      "label": false
+    },
+    {
+      "name": "De Läb",
+      "host": "delabmusic",
+      "label": false
+    },
+    {
+      "name": "Monophona",
+      "host": "monophona",
+      "label": false
+    },
+    {
+      "name": "Black Candle",
+      "host": "blackcandle666",
+      "label": false
+    }
+  ],
+  "KH": [
+    {
+      "name": "Cambodian Space Project",
+      "host": "cambodianspaceproject",
+      "label": false
+    }
+  ],
+  "PR": [
+    {
+      "name": "Cultura Profética",
+      "host": "culturaprofeticaoficial",
+      "label": false
+    }
+  ],
+  "UG": [
+    {
+      "name": "The Tabs Ug",
+      "host": "thetabsug",
+      "label": false
+    }
+  ],
+  "HK": [
+    {
+      "name": "Instinct of Sight",
+      "host": "instinctofsight",
+      "label": false
+    },
+    {
+      "name": "RubberBand",
+      "host": "rubberbandhk",
+      "label": false
+    },
+    {
+      "name": "Evocation",
+      "host": "evocation666",
+      "label": false
+    }
+  ],
+  "BW": [
+    {
+      "name": "Wrust",
+      "host": "wrust",
+      "label": false
+    }
+  ],
+  "AL": [
+    {
+      "name": "Thunder Way",
+      "host": "thunderway",
+      "label": false
+    }
+  ],
+  "ID": [
+    {
+      "name": "Sajama Cut",
+      "host": "sajamacut",
+      "label": false
+    },
+    {
+      "name": "West Java Syndicate",
+      "host": "westjavasyndicate",
+      "label": false
+    },
+    {
+      "name": "Saturday Night Karaoke",
+      "host": "saturdaynightkaraoke",
+      "label": false
+    },
+    {
+      "name": "Thee Marloes",
+      "host": "theemarloes",
+      "label": false
+    },
+    {
+      "name": "Senyawa",
+      "host": "senyawa",
+      "label": false
+    },
+    {
+      "name": "Crayon Case",
+      "host": "crayoncase",
+      "label": false
+    },
+    {
+      "name": "Tornrot",
+      "host": "tornrothc",
+      "label": false
+    },
+    {
+      "name": "Ali",
+      "host": "aliradio",
+      "label": false
+    }
+  ],
+  "GE": [
+    {
+      "name": "ΘVMΣG∆ƆV℟SΣ",
+      "host": "ovmegacvrse",
+      "label": false
+    },
+    {
+      "name": "Psychonaut 4",
+      "host": "psychonaut4",
+      "label": false
+    },
+    {
+      "name": "Mother on Mondays",
+      "host": "motheronmondays",
+      "label": false
+    },
+    {
+      "name": "Circus Mircus",
+      "host": "circusmircus",
+      "label": false
+    }
+  ],
+  "PH": [
+    {
+      "name": "((( O )))",
+      "host": "lllolll",
+      "label": false
+    },
+    {
+      "name": "December Avenue",
+      "host": "decemberavenue",
+      "label": false
+    },
+    {
+      "name": "Dominion",
+      "host": "dominionmusic",
+      "label": false
+    }
+  ],
+  "XK": [
+    {
+      "name": "Gillespie",
+      "host": "gillespieprishtina",
+      "label": false
+    },
+    {
+      "name": "Gipsy Groove",
+      "host": "gipsygroove",
+      "label": false
+    }
+  ],
+  "JE": [
+    {
+      "name": "Turquoise Days",
+      "host": "turquoisedays",
+      "label": false
+    }
+  ],
+  "MN": [
+    {
+      "name": "Growl of Clown",
+      "host": "thegrowlofclown",
+      "label": false
+    },
+    {
+      "name": "Uuhai",
+      "host": "uuhai",
+      "label": false
+    },
+    {
+      "name": "The Hu",
+      "host": "thehu",
+      "label": false
+    }
+  ],
+  "VN": [
+    {
+      "name": "7UPPERCUTS",
+      "host": "7uppercuts",
+      "label": false
+    }
+  ],
+  "MK": [
+    {
+      "name": "Kulturno Umetnicki Rabotnici",
+      "host": "rabotnici",
+      "label": false
+    },
+    {
+      "name": "Foolish Green",
+      "host": "foolishgreen",
+      "label": false
+    }
+  ],
+  "AO": [
+    {
+      "name": "Os Modeloz",
+      "host": "osmodeloz",
+      "label": false
+    }
+  ],
+  "CY": [
+    {
+      "name": "Winter's Verge",
+      "host": "wintersverge",
+      "label": false
+    }
+  ],
+  "NE": [
+    {
+      "name": "Les Filles de Illighadad",
+      "host": "lesfillesdeillighadad",
+      "label": false
+    }
+  ],
+  "IR": [
+    {
+      "name": "Xerxes The Dark",
+      "host": "xerxesthedark",
+      "label": false
+    },
+    {
+      "name": "Shanbehzadeh Ensemble",
+      "host": "shanbehzadeh-music",
+      "label": false
+    },
+    {
+      "name": "Alphaxone",
+      "host": "alphaxone",
+      "label": false
+    },
+    {
+      "name": "Shattered Dreams",
+      "host": "shattereddreamsband",
+      "label": false
+    },
+    {
+      "name": "Sadistic Divine",
+      "host": "sadisticdivine",
+      "label": false
+    }
+  ],
+  "DZ": [
+    {
+      "name": "Imarhan",
+      "host": "imarhan",
+      "label": false
+    }
+  ],
+  "LB": [
+    {
+      "name": "Kimaera",
+      "host": "kimaera",
+      "label": false
+    },
+    {
+      "name": "Postcards",
+      "host": "postcardsmusic",
+      "label": false
+    },
+    {
+      "name": "Kaoteon",
+      "host": "kaoteon",
+      "label": false
+    }
+  ],
+  "SV": [
+    {
+      "name": "Aztillaz",
+      "host": "aztillaz",
+      "label": false
+    }
+  ],
+  "TH": [
+    {
+      "name": "Khun Narin",
+      "host": "khunnarin",
+      "label": false
+    },
+    {
+      "name": "Whispers",
+      "host": "whispers2027",
+      "label": false
+    }
+  ],
+  "TN": [
+    {
+      "name": "Bargou 08",
+      "host": "bargou08",
+      "label": false
+    },
+    {
+      "name": "Omination",
+      "host": "omination",
+      "label": false
+    }
+  ],
+  "MY": [
+    {
+      "name": "Tres Empre",
+      "host": "tresempre",
+      "label": false
+    }
+  ],
+  "HT": [
+    {
+      "name": "The Monkeys 3",
+      "host": "themonkeys3-tm3",
+      "label": false
+    }
+  ],
+  "AM": [
+    {
+      "name": "Tmbata",
+      "host": "tmbataorchestra",
+      "label": false
+    }
+  ],
+  "ME": [
+    {
+      "name": "DST",
+      "host": "drustvoskrivenihtalenata",
+      "label": false
+    }
+  ],
+  "ZM": [
+    {
+      "name": "Zone Fam",
+      "host": "zonefam",
+      "label": false
+    }
+  ],
+  "MA": [
+    {
+      "name": "Taqbir",
+      "host": "taqbir",
+      "label": false
+    }
+  ],
+  "NI": [
+    {
+      "name": "Vexo",
+      "host": "vexo",
+      "label": false
+    }
+  ],
+  "PY": [
+    {
+      "name": "Eeeks",
+      "host": "eeeks",
+      "label": false
+    }
+  ],
+  "AF": [
+    {
+      "name": "Almach",
+      "host": "almach",
+      "label": false
+    }
+  ],
+  "AZ": [
+    {
+      "name": "Ahmedowsky Trio",
+      "host": "ahmedowsky",
+      "label": false
+    }
+  ],
+  "TW": [
+    {
+      "name": "Efflore 白華",
+      "host": "effloretw",
+      "label": false
+    }
+  ]
+}

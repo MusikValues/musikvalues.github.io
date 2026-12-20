@@ -1,0 +1,46 @@
+---
+import Site from '../../layouts/Site.astro'
+import Directory from '../../components/Directory.astro'
+import StyleResearch from '../../components/StyleResearch.astro'
+import Listening from '../../components/Listening.astro'
+import SoundLink from '../../components/SoundLink.astro'
+import Ribbon from '../../components/Ribbon.astro'
+import Sleeve from '../../components/Sleeve.astro'
+import {genres,familyOf,labelOf,related,tintOf, type Genre} from '../../lib/catalog'
+import {updates} from '../../lib/news'
+import {path,genrePath} from '../../lib/path'
+import {indexEntries,type IndexEntry} from '../../lib/genre-index'
+import IndexPage from '../../components/IndexEntry.astro'
+export function getStaticPaths(){return [
+  ...genres.map(genre=>({params:{id:genre.id},props:{genre}})),
+  ...indexEntries.map(entry=>({params:{id:entry.id},props:{entry}}))
+]}
+type Props = {genre:Genre;entry?:never}|{entry:IndexEntry;genre?:never}
+const {genre:g,entry}=Astro.props
+const parent=g?familyOf(g.id):undefined
+const root=parent?.id===g?.id&&!!parent
+const more=g&&parent?related(g.id).filter(k=>k!==parent.id&&!parent.children.some(c=>root&&c.id===k)):[]
+---
+<Site active="genres" title={entry?.name??g!.name} description={entry?'Explore sources and music credits for '+entry.name+'.':g!.intro}>
+  {entry&&<IndexPage entry={entry}/>}
+  {g&&parent&&<>
+  <div class="profile" style={'--tint:'+tintOf(g.id)}>
+    <Sleeve id={g.id}/>
+    <div>
+      <div class="crumbs mono"><a href={path('genres/')}>Genres</a>{!root&&<> / <a href={genrePath(parent.id)}>{parent.name}</a></>}</div>
+      <h1>{g.name}</h1>
+      <p>{g.intro}</p>
+      <SoundLink name={g.name}/>
+      {more.length>0&&<div class="related">Related {more.map(id=><a href={genrePath(id)}>{labelOf(id)}</a>)}</div>}
+    </div>
+  </div>
+  {root&&<div class="children">
+    {parent.children.map(c=><a href={genrePath(c.id)}>{c.name}</a>)}
+    <a style="color:var(--mint)" href={path('genres/?view=all&family='+parent.id)}>Browse the full {parent.name} index →</a>
+  </div>}
+  <Ribbon feed={updates(g.id)} family={parent.id}/>
+  <Listening genre={g.id} name={g.name}/>
+  <StyleResearch genre={g.id} name={g.name}/>
+  <Directory genre={g.id}/>
+  </>}
+</Site>

@@ -1,0 +1,559 @@
+[
+  {
+    "id": "modelled-tambura-in-faust",
+    "title": "Tambura in Faust",
+    "source": "Oli Larkin · GitHub",
+    "url": "https://github.com/olilarkin/Tambura",
+    "note": "Inspect Oli Larkin’s waveguide patch for the four strings of a tanpura drone.",
+    "topics": [
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "south-asian",
+      "hindustani"
+    ]
+  },
+  {
+    "id": "modelled-orzasteel-pedal-steel-synthesizer",
+    "title": "OrzaSteel pedal steel synthesizer",
+    "source": "chuckfairy · GitHub",
+    "url": "https://github.com/chuckfairy/OrzaSteel",
+    "note": "Map pedals and knee levers to change individual pitches in a sustained chord using JACK.",
+    "topics": [
+      "synths",
+      "performance"
+    ],
+    "genres": [
+      "country"
+    ]
+  },
+  {
+    "id": "modelled-badbadnotgood-synth-sounds",
+    "title": "BADBADNOTGOOD synth sounds",
+    "source": "Reverb Machine",
+    "url": "https://reverbmachine.com/blog/badbadnotgood-synth-sounds/",
+    "note": "Rebuild the electric piano and bass patches from IV with filter and envelope settings.",
+    "topics": [
+      "synths",
+      "sound-design",
+      "vst"
+    ],
+    "genres": [
+      "jazz"
+    ]
+  },
+  {
+    "id": "modelled-golden-era-hip-hop",
+    "title": "Golden Era Hip Hop",
+    "source": "Arturia",
+    "url": "https://www.arturia.com/store/presets-sound-banks/hip-hop-rnb/boom-bap/golden_era_hip_hop",
+    "note": "Preview the keys and beat textures in Arturia’s commercial bank of 64 Analog Lab presets.",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "hip-hop",
+      "boom-bap"
+    ]
+  },
+  {
+    "id": "modelled-latin-keyboard-sets-on-the",
+    "title": "Latin keyboard sets on the EK-50 CSA",
+    "source": "Korg",
+    "url": "https://www.korg.com/us/products/synthesizers/ek_50_csa/",
+    "note": "Explore Korg’s arranger sounds and accompaniment styles for cumbia and ska.",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "latin",
+      "cumbia",
+      "ska"
+    ]
+  },
+  {
+    "id": "modelled-genesis-tribute",
+    "title": "Genesis Tribute",
+    "source": "Arturia",
+    "url": "https://www.arturia.com/store/genesis_tribute",
+    "note": "Hear a commercial set of 39 presets inspired by Tony Banks’s prog rock keyboard parts.",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "rock"
+    ]
+  },
+  {
+    "id": "modelled-orchestral-waves",
+    "title": "Orchestral Waves",
+    "source": "Arturia",
+    "url": "https://www.arturia.com/store/presets-sound-banks/cinematic-presets-sound-banks/neoclassical/orchestral_waves",
+    "note": "Preview commercial presets that layer strings, brass and woodwinds with synthesizers.",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "orchestral"
+    ]
+  },
+  {
+    "id": "modelled-industrial-djent-patches-for-serum",
+    "title": "Industrial djent patches for Serum",
+    "source": "The Noise Dept",
+    "url": "https://thenoisedept.com/products/core-bundle-presets-for-serum",
+    "note": "Audition the commercial Serum sound bank and check the breakdown of bass and lead presets.",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "metal",
+      "djent"
+    ]
+  },
+  {
+    "id": "modelled-a-ruckers-harpsichord-in-pianoteq",
+    "title": "A Ruckers harpsichord in Pianoteq",
+    "source": "Modartt",
+    "url": "https://www.modartt.com/harpsichord",
+    "note": "Hear a physical model based on a replica of the 1624 instrument.",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "baroque"
+    ]
+  },
+  {
+    "id": "modelled-swam-big-band",
+    "title": "SWAM Big Band",
+    "source": "Audio Modeling",
+    "url": "https://audiomodeling.com/bundles/swam-big-band-bundle",
+    "note": "Explore the modelled brass and saxophone instruments in this commercial big band collection.",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "jazz",
+      "swing"
+    ]
+  },
+  {
+    "id": "modelled-dub-pack-for-zencore",
+    "title": "Dub Pack for ZEN-Core",
+    "source": "Roland",
+    "url": "https://www.roland.com/us/products/rc_sdz045_dub_pack/",
+    "note": "Hear Roland’s patches for ambient reggae and check which hardware and software can play them.",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "reggae"
+    ]
+  },
+  {
+    "id": "modelled-tyler-the-creator-synth-sounds",
+    "title": "Tyler, the Creator synth sounds",
+    "source": "Reverb Machine",
+    "url": "https://reverbmachine.com/blog/tyler-the-creator-synth-sounds/",
+    "note": "Recreate the pulse widths and filter settings behind the chords on Foreword.",
+    "topics": [
+      "synths",
+      "sound-design",
+      "vst"
+    ],
+    "genres": [
+      "hip-hop"
+    ]
+  },
+  {
+    "id": "modelled-galdr-opensource-synthesizer",
+    "title": "Galdr open-source synthesizer",
+    "source": "Andrea Demurtas · GitHub",
+    "url": "https://github.com/andreademurtas/galdr",
+    "note": "Try the standalone instrument or study its JUCE source and FM oscillator controls.",
+    "topics": [
+      "synths",
+      "sound-design",
+      "vst"
+    ],
+    "genres": [
+      "black-metal"
+    ]
+  },
+  {
+    "id": "modelled-eastern-europe-keyboard-expansion",
+    "title": "Eastern Europe keyboard expansion",
+    "source": "Yamaha",
+    "url": "https://uk.yamaha.com/en/musical-instruments/keyboards/explore/vse/easterneurope/",
+    "note": "Find the cimbalom and gadulka voices in Yamaha’s collection of regional keyboard sounds.",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "folk",
+      "romanian-folk",
+      "bulgarian-folk"
+    ]
+  },
+  {
+    "id": "modelled-beyond-indie",
+    "title": "Beyond Indie",
+    "source": "Arturia",
+    "url": "https://www.arturia.com/store/beyond_indie",
+    "note": "Preview the blurred chords and layered keys in this commercial Analog Lab and AstroLab bank.",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "shoegaze"
+    ]
+  },
+  {
+    "id": "modelled-the-structural-dynamics-of-the",
+    "title": "The structural dynamics of the American five-string banjo",
+    "source": "PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14650029/",
+    "note": "See how a model links head tension and bridge mass to brightness and decay in this abstract.",
+    "topics": [
+      "synths",
+      "studies"
+    ],
+    "genres": [
+      "old-time",
+      "bluegrass"
+    ]
+  },
+  {
+    "id": "modelled-chorus-digitalis-concert-repertoire",
+    "title": "Chorus Digitalis concert repertoire",
+    "source": "Chorus Digitalis",
+    "url": "https://www.lam.jussieu.fr/Projets/Cantordigitalis/chorusdigitalis_en.php",
+    "note": "Explore a North Indian raga and Purcell’s Cold Genius performed with gesture-controlled voices.",
+    "topics": [
+      "synths",
+      "performance"
+    ],
+    "genres": [
+      "baroque",
+      "opera",
+      "hindustani"
+    ]
+  },
+  {
+    "id": "modelled-cantor-digitalis-voice-synthesizer",
+    "title": "Cantor Digitalis voice synthesizer",
+    "source": "Chorus Digitalis",
+    "url": "https://chorus-digitalis.lam.jussieu.fr/cantor-digitalis_eng.html",
+    "note": "Try the traditional Bulgarian voice preset with a stylus controlling pitch and vocal effort.",
+    "topics": [
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "bulgarian-folk"
+    ]
+  },
+  {
+    "id": "modelled-strum-gs2-modelled-rhythm-guitar",
+    "title": "Strum GS-2 modelled rhythm guitar",
+    "source": "Applied Acoustics Systems",
+    "url": "https://www.applied-acoustics.com/strum-gs-2/manual/",
+    "note": "Find the bluegrass pattern that alternates a bass note and a strum across the higher strings.",
+    "topics": [
+      "synths",
+      "sound-design",
+      "performance"
+    ],
+    "genres": [
+      "country",
+      "bluegrass"
+    ]
+  },
+  {
+    "id": "modelled-blues-reed-on-the-roland",
+    "title": "Blues Reed on the Roland V-STAGE",
+    "source": "Roland",
+    "url": "https://static.roland.com/manuals/v-stage_sound_list/en-US/288892939.html",
+    "note": "Look up the harmonica patch’s MIDI bank and program numbers in the synth tone list.",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "blues"
+    ]
+  },
+  {
+    "id": "modelled-salsa-keyboard-expansion",
+    "title": "Salsa keyboard expansion",
+    "source": "Yamaha",
+    "url": "https://usa.yamaha.com/products/contents/keyboards/vse/salsa/index.html",
+    "note": "Explore Cuban percussion voices and compare New York salsa, timba and salsa romántica settings.",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "salsa"
+    ]
+  },
+  {
+    "id": "modelled-colors-of-iberia",
+    "title": "Colors of Iberia",
+    "source": "Yamaha",
+    "url": "https://europe.yamaha.com/en/musical-instruments/keyboards/explore/vse/colors-of-iberia/",
+    "note": "Find the Portuguese guitar voice and the Fado and NovoFado arrangements for Yamaha keyboards.",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "fado"
+    ]
+  },
+  {
+    "id": "modelled-indian-devotional-pack-1",
+    "title": "Indian Devotional Pack 1",
+    "source": "Yamaha",
+    "url": "https://usa.yamaha.com/products/contents/keyboards/vse2/indian_devotional_pack1.html",
+    "note": "Check the Qawwali accompaniment setting and the voices included for compatible Yamaha keyboards.",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "qawwali"
+    ]
+  },
+  {
+    "id": "modelled-chicago-blues-organ-on-the",
+    "title": "Chicago Blues Organ on the Grandstage",
+    "source": "Korg",
+    "url": "https://cdn.korg.com/us/support/download/files/25838d1cff3128b8c82f17bd29b9a461.pdf#page=9",
+    "note": "Find the CX-3 organ patch and its rotary speed and balance controls on page 9 of the PDF.",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "chicago-blues"
+    ]
+  },
+  {
+    "id": "modelled-memphis-soul-v2-organ-on",
+    "title": "Memphis Soul V2 organ on the KRONOS",
+    "source": "Korg",
+    "url": "https://shop.korg.com/Services/Kronos_Sounds/docs/KRONOS_VNL_PRELOAD_V2_EFGS1.pdf#page=2",
+    "note": "Locate the drawbar organ program A044 on page 2 of Korg’s factory sound list PDF.",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "memphis-soul"
+    ]
+  },
+  {
+    "id": "modelled-philip-glass-on-how-now",
+    "title": "Philip Glass on How Now",
+    "source": "Philip Glass",
+    "url": "https://philipglass.com/compositions/how_now/",
+    "note": "Read why playing repetitive figures on synthesizers and winds called for a new ensemble technique.",
+    "topics": [
+      "synths",
+      "performance"
+    ],
+    "genres": [
+      "classical-minimalism"
+    ]
+  },
+  {
+    "id": "modelled-j-dillas-keyboards",
+    "title": "J Dilla’s keyboards",
+    "source": "Mixdown",
+    "url": "https://mixdownmag.com.au/features/gear-rundown-j-dilla/",
+    "note": "Follow the Minimoog bass on E=MC2 with Common and find Dilla’s later microKORG sounds.",
+    "topics": [
+      "synths",
+      "production"
+    ],
+    "genres": [
+      "instrumental-hip-hop",
+      "jazz-rap"
+    ]
+  },
+  {
+    "id": "modelled-dj-spinn-on-footwork-production",
+    "title": "DJ Spinn on footwork production",
+    "source": "Reverb",
+    "url": "https://reverb.com/news/dj-spinn-on-trends-in-hip-hop-production",
+    "note": "See how Spinn combines Omnisphere with iPad MIDI tools in his production setup.",
+    "topics": [
+      "synths",
+      "production"
+    ],
+    "genres": [
+      "footwork"
+    ]
+  },
+  {
+    "id": "modelled-when-malcolm-cecil-met-stevie",
+    "title": "When Malcolm Cecil met Stevie Wonder",
+    "source": "Red Bull Music Academy",
+    "url": "https://daily.redbullmusicacademy.com/2014/04/when-malcolm-met-stevie/",
+    "note": "Read Cecil’s account of the TONTO synthesizer and his first recording sessions with Wonder.",
+    "topics": [
+      "synths",
+      "production"
+    ],
+    "genres": [
+      "motown"
+    ]
+  },
+  {
+    "id": "modelled-celtic-keyboard-voices",
+    "title": "Celtic keyboard voices",
+    "source": "Yamaha",
+    "url": "https://usa.yamaha.com/musical-instruments/keyboards/explore/vse/celtic/index.html",
+    "note": "Find the low whistle, fiddle and uilleann pipes in Yamaha’s Celtic keyboard expansion.",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "irish-traditional"
+    ]
+  },
+  {
+    "id": "modelled-synth-bass-and-ghanas-burger",
+    "title": "Synth bass and Ghana’s burger highlife",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/music/2022/jul/05/everything-felt-new-the-cross-cultural-joy-of-ghanas-burger-highlife-music",
+    "note": "Listen for the synth bass on George Darko’s Akoo Te Brofo and hear how players adopted keyboards.",
+    "topics": [
+      "synths",
+      "production"
+    ],
+    "genres": [
+      "african",
+      "highlife"
+    ]
+  },
+  {
+    "id": "modelled-five-reggae-tracks-built-around",
+    "title": "Five reggae tracks built around synthesizers",
+    "source": "In Sheep’s Clothing",
+    "url": "https://insheepsclothinghifi.com/pressure-drop-five-synthesizer-infused-reggae-classics/",
+    "note": "Find Errol Reid’s synth work on Mad Professor’s side of his split album with Jah Shaka.",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "roots-reggae"
+    ]
+  },
+  {
+    "id": "modelled-damage-on-moog-liberation-keytars",
+    "title": "DAMAGE on Moog Liberation keytars",
+    "source": "DAMAGE",
+    "url": "https://damage.band/",
+    "note": "Watch the band play Jaywalk with two keytars and live drums in place of guitars.",
+    "topics": [
+      "synths",
+      "performance"
+    ],
+    "genres": [
+      "hardcore-punk"
+    ]
+  },
+  {
+    "id": "modelled-how-motion-city-soundtrack-added",
+    "title": "How Motion City Soundtrack added keyboards",
+    "source": "Whopperjaw",
+    "url": "https://whopperjaw.net/motion-city-soundtrack/",
+    "note": "Read which records inspired the band’s search for a Radio Shack Moog.",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "pop-punk"
+    ]
+  },
+  {
+    "id": "modelled-flesh-of-the-stars-on",
+    "title": "Flesh of the Stars on synthesizers in doom",
+    "source": "Heavy Blog Is Heavy",
+    "url": "https://www.heavyblogisheavy.com/2017/04/17/flesh-of-the-stars-the-heavy-blog-interview-pt-2/",
+    "note": "Hear why the band picks specific synth lines to fill frequency gaps in a heavy guitar mix.",
+    "topics": [
+      "synths",
+      "sound-design",
+      "mixing"
+    ],
+    "genres": [
+      "doom-metal"
+    ]
+  },
+  {
+    "id": "modelled-tony-allen-on-nepa",
+    "title": "Tony Allen on NEPA",
+    "source": "Ransom Note",
+    "url": "https://www.theransomnote.com/music/interviews/tony-allen-talks/",
+    "note": "Read how Allen introduced synthesizers and dub production into his own take on Afrobeat.",
+    "topics": [
+      "synths",
+      "production"
+    ],
+    "genres": [
+      "afrobeat"
+    ]
+  },
+  {
+    "id": "modelled-john-dwyer-on-his-favorite",
+    "title": "John Dwyer’s Ludwig Phase II guitar synthesizer",
+    "source": "Reverb News",
+    "url": "https://reverb.com/en-cz/news/find-of-the-week-john-dwyers-ludwig-phase-ii-guitar-synth",
+    "note": "A close look at an unusual guitar synthesizer from the Osees frontman’s collection.",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "garage-rock"
+    ]
+  },
+  {
+    "id": "modelled-sigh-on-keyboards-in-early",
+    "title": "Sigh on keyboards in early thrash",
+    "source": "Decibel",
+    "url": "https://www.decibelmagazine.com/2015/05/07/decibrity-playlist-sigh/",
+    "note": "Read Mirai Kawashima’s explanation of why early thrash riffs resisted keyboard harmonies.",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "thrash-metal"
+    ]
+  },
+  {
+    "id": "modelled-htonk-tack-piano",
+    "title": "H-Tonk Tack Piano",
+    "source": "Syntheway",
+    "url": "https://syntheway.com/H-Tonk-Tack-Piano.htm",
+    "note": "Compare the detuned Jangle Honky Tonk preset with the other sampled pianos in this commercial plug-in.",
+    "topics": [
+      "synths",
+      "vst"
+    ],
+    "genres": [
+      "honky-tonk"
+    ]
+  },
+  {
+    "id": "modelled-virtual-bandoneon",
+    "title": "Virtual bandoneon",
+    "source": "PSound",
+    "url": "https://www.psound.it/bandoneon.html",
+    "note": "Explore the separate reed and mechanical noise controls in this sampled Alfred Arnold instrument.",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "tango"
+    ]
+  }
+]

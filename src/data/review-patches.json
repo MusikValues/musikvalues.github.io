@@ -1,0 +1,282 @@
+[
+  {
+    "id": "review-patch-ambient-dub",
+    "title": "Ambient dub delays and chord stabs",
+    "source": "YouTube",
+    "note": "A crossover with dub techno. The walkthrough follows the effect chain that sends a short chord into several overlapping echoes.",
+    "url": "https://www.youtube.com/watch?v=_8dGQGJf4sg",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "ambient-dub"
+    ]
+  },
+  {
+    "id": "review-synth-ambient-dub",
+    "title": "Ambient dub on a modular system",
+    "source": "YouTube",
+    "note": "A live demonstration combining a Digitakt, modular synthesis and a Waldorf Iridium.",
+    "url": "https://www.youtube.com/watch?v=--YXOjFR2Os",
+    "topics": [
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "ambient-dub"
+    ]
+  },
+  {
+    "id": "review-patch-ambient-house",
+    "title": "Ambient house for Serum",
+    "source": "YouTube",
+    "note": "A demonstration of patches shared with ambient trap. Compare the long pad envelopes with the smaller moving figures.",
+    "url": "https://www.youtube.com/watch?v=EDeb4D0JNoo",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "ambient-house"
+    ]
+  },
+  {
+    "id": "review-patch-ambient-techno",
+    "title": "Sulfur for Serum",
+    "source": "YouTube",
+    "note": "An ambient techno preset demonstration with examples of modulation over sustained tones.",
+    "url": "https://www.youtube.com/watch?v=BEaRoy4LArk",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "ambient-techno"
+    ]
+  },
+  {
+    "id": "review-patch-atmospheric-drum-and-bass",
+    "title": "Timeshift for Serum",
+    "source": "Loot Audio",
+    "note": "Oblivion Sound Lab’s atmospheric drum and bass patches revisit the sounds of early jungle and spacious sampler pads.",
+    "url": "https://www.lootaudio.com/category/presets/oblivion-sound-lab/timeshift-serum",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "atmospheric-drum-and-bass"
+    ]
+  },
+  {
+    "id": "review-patch-bass-house",
+    "title": "A bass house drop from a single preset",
+    "source": "YouTube",
+    "note": "A producer varies one Serum patch across the drop to show how the bass can carry several parts.",
+    "url": "https://www.youtube.com/watch?v=SiZvfbR7Bfo",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "bass-house"
+    ]
+  },
+  {
+    "id": "review-patch-big-room-house",
+    "title": "A big room lead in Serum",
+    "source": "YouTube",
+    "note": "Listen for the sharp attack and broad unison sound that help a short festival hook stand out.",
+    "url": "https://www.youtube.com/watch?v=4GVRloMygyQ",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "big-room-house"
+    ]
+  },
+  {
+    "id": "review-patch-breakbeat-hardcore",
+    "title": "The rave hoover in a synthesizer",
+    "source": "KVR Audio",
+    "note": "A demonstration of five hoover patches in Alphatron Oscillion. Compare their pitch movement with the stabs in breakbeat hardcore.",
+    "url": "https://www.kvraudio.com/video/hoover-synth-sound-alphatron-oscillion-subtractive-synthesizer-vst-vst3-audio-unit---rave-techno-hardcore-techno-gabber-trance-hard-house-and-hard-nrg-windows-mac-roland-alpha-juno-19041",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "breakbeat-hardcore"
+    ]
+  },
+  {
+    "id": "review-synth-breakbeat-hardcore",
+    "title": "Eight steps to a breakbeat hardcore track",
+    "source": "YouTube",
+    "note": "A reconstruction of the early rave sound in Ableton, including the relationship between the fast breaks and the pitched stabs.",
+    "url": "https://www.youtube.com/watch?v=VT2GyiRDoI8",
+    "topics": [
+      "composition",
+      "sound-design"
+    ],
+    "genres": [
+      "breakbeat-hardcore"
+    ]
+  },
+  {
+    "id": "review-patch-electro-house",
+    "title": "Mord Fustang style chords in Serum",
+    "source": "YouTube",
+    "note": "The tutorial follows a stack of synth voices into the clipped, dense chords used in electro house.",
+    "url": "https://www.youtube.com/watch?v=TCy7l_qq92g",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "electro-house"
+    ]
+  },
+  {
+    "id": "review-patch-future-garage",
+    "title": "Future garage FM tones in Serum",
+    "source": "YouTube",
+    "note": "A short FM synthesis walkthrough inspired by Burial and Four Tet, with a focus on the changing overtones of a soft note.",
+    "url": "https://www.youtube.com/watch?v=zJH3cAOCu9g",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "future-garage"
+    ]
+  },
+  {
+    "id": "review-patch-happy-hardcore",
+    "title": "Happy hardcore sounds in Serum",
+    "source": "YouTube",
+    "note": "A preset demonstration for fast rave arrangements. Listen for the length of each lead note at full tempo.",
+    "url": "https://www.youtube.com/watch?v=E7FSHcM--k8",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "happy-hardcore"
+    ]
+  },
+  {
+    "id": "review-patch-hard-trance",
+    "title": "Hard trance for Serum",
+    "source": "YouTube",
+    "note": "A bank of hard trance patches played in sequence. Compare the brightness of the attack with the sustained note underneath.",
+    "url": "https://www.youtube.com/watch?v=8fV8tZS8S0U",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "hard-trance"
+    ]
+  },
+  {
+    "id": "review-patch-microhouse",
+    "title": "Microhouse patches in Serum 2",
+    "source": "Loopsy",
+    "note": "A commercial collection for several styles of house including microhouse. Listen for short patterns that leave space for sample edits.",
+    "url": "https://loopsy.store/products/zara-house-for-serum-2",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "microhouse"
+    ]
+  },
+  {
+    "id": "review-synth-microhouse",
+    "title": "Small textures for microhouse",
+    "source": "YouTube",
+    "note": "A dedicated microhouse demonstration in Ableton traces the transformation of short sounds into a rhythmic texture.",
+    "url": "https://www.youtube.com/watch?v=xBNaCJYWduE",
+    "topics": [
+      "sound-design"
+    ],
+    "genres": [
+      "microhouse"
+    ]
+  },
+  {
+    "id": "review-patch-progressive-trance",
+    "title": "Cosmic Gate style trance in Serum and Spire",
+    "source": "YouTube",
+    "note": "Follow the atmosphere and melodic parts of a progressive trance track built with two software synthesizers.",
+    "url": "https://www.youtube.com/watch?v=v9unUuk3qDU",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "progressive-trance"
+    ]
+  },
+  {
+    "id": "review-patch-speed-garage",
+    "title": "Speed garage in Serum and Ableton Live",
+    "source": "YouTube",
+    "note": "A production walkthrough showing the relationship between the bass patch and the swung drum pattern.",
+    "url": "https://www.youtube.com/watch?v=CjcOAHcndVU",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "speed-garage"
+    ]
+  },
+  {
+    "id": "review-patch-tropical-house",
+    "title": "Tropical house for Serum",
+    "source": "YouTube",
+    "note": "A patch preview for tropical house. Compare the envelope of each pluck with the sustained chords behind it.",
+    "url": "https://www.youtube.com/watch?v=5DujWrOPtNU",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "tropical-house"
+    ]
+  },
+  {
+    "id": "review-patch-witch-house",
+    "title": "Witch house synth tones",
+    "source": "YouTube",
+    "note": "A walkthrough using Massive and Nexus to build the dark, sustained sounds that fill the gaps between drum hits.",
+    "url": "https://www.youtube.com/watch?v=kSmxBFTCGSw",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "witch-house"
+    ]
+  }
+]

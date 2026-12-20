@@ -1,0 +1,14 @@
+---
+import {path} from '../lib/path'
+import {science} from '../lib/soundnews'
+interface Props {name:string}
+const {name}=Astro.props
+const phrase=(s:string)=>' '+s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim()+' '
+const match=name.length>=5&&science.some(s=>phrase(s.title).includes(phrase(name)))
+---
+<div class="related sound">
+  <a href="#style-research">Studies &amp; discoveries ↓</a>
+  <a href={path('soundnews/')}>SoundNews →</a>
+  {match&&<a href={path('soundnews/?format=all&q='+encodeURIComponent(name))}>Search for “{name}” in sound research →</a>}
+</div>
+<style>.sound a{color:var(--mint)}.sound a:hover{text-decoration:underline}</style>

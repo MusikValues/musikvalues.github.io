@@ -1,0 +1,22 @@
+[
+  {
+    "id": "plan-rocksteady",
+    "genres": [
+      "2-tone"
+    ],
+    "topics": [
+      "diy",
+      "soundsystem",
+      "cables"
+    ]
+  },
+  {
+    "id": "stage-acidcore",
+    "genres": [
+      "acidcore"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  }
+]

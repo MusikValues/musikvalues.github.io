@@ -1,0 +1,928 @@
+[
+  {
+    "id": "2-tone",
+    "name": "2 Tone",
+    "parent": "reggae-dub",
+    "aliases": [
+      "Two Tone",
+      "2 Tone ska"
+    ],
+    "intro": "Offbeat guitar and organ meet the blunt attack of British punk in the multiracial bands that gathered around Coventry’s 2 Tone label.",
+    "artist": "The Specials",
+    "focus": "organ and guitar offbeats",
+    "note": "The organ plays across the offbeat guitar while the lead voice moves between melody and speech.",
+    "related": [
+      "ska",
+      "post-punk"
+    ],
+    "picks": {
+      "diy": "bench-multicore",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-multicore",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-guitar",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "2-step",
+    "name": "2-step garage",
+    "parent": "electronic",
+    "aliases": [
+      "2-step",
+      "two-step garage",
+      "2 step UKG"
+    ],
+    "intro": "A missing kick leaves space for a shuffling snare, syncopated bass and sung fragments in this strand of UK garage.",
+    "artist": "Artful Dodger",
+    "focus": "skipping kick drums",
+    "note": "Re-Rewind on stage. Follow the sung pickup against the missing kick on the second beat.",
+    "related": [
+      "uk-garage",
+      "speed-garage"
+    ],
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-midi",
+      "soundsystem": "box-cubo-sub",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "3-step",
+    "name": "3-step",
+    "parent": "electronic",
+    "aliases": [
+      "3Step",
+      "three step house"
+    ],
+    "intro": "South African producers stretch a three-kick pattern across four beats, setting layered percussion against a bass line that moves around it.",
+    "artist": "Thakzin",
+    "focus": "three kicks in four beats",
+    "note": "Listen for the repeating three-kick figure underneath longer layers of percussion.",
+    "related": [
+      "afro-house",
+      "amapiano"
+    ],
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "project-jack",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-percussion",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "aak",
+    "name": "Aak",
+    "parent": "classical",
+    "aliases": [
+      "Korean aak",
+      "Munmyo jeryeak"
+    ],
+    "intro": "Korean court musicians preserve a ritual repertory of sustained tones, tuned bells and stone chimes for Confucian ceremonies.",
+    "artist": "National Gugak Center",
+    "focus": "ritual ensemble attacks",
+    "note": "A performance of the Korean Confucian shrine repertoire. Follow the spaces between the sustained ensemble notes.",
+    "related": [
+      "orchestral"
+    ],
+    "picks": {
+      "diy": "bench-ortf",
+      "synths": "project-ob",
+      "vst": "project-sfz",
+      "cables": "bench-multicore",
+      "soundsystem": "box-smt212",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "abhang",
+    "name": "Abhang",
+    "parent": "south-asian",
+    "aliases": [
+      "Abhanga",
+      "Marathi abhang"
+    ],
+    "intro": "Marathi devotional poems addressed to Vitthal take musical form in a soloist’s ornamented verse and a recurring communal response.",
+    "artist": "Bhimsen Joshi",
+    "focus": "the returning refrain",
+    "note": "Hear the different ways the singer returns to the devotional refrain of Majhe Maher Pandhari.",
+    "related": [
+      "hindustani",
+      "baul"
+    ],
+    "picks": {
+      "diy": "bench-piezo",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-xlr",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "aboio",
+    "name": "Aboio",
+    "parent": "latin",
+    "aliases": [
+      "Brazilian cattle calls",
+      "canto de vaqueiro"
+    ],
+    "intro": "Brazilian cattle herders draw out syllables in calls that carry over long distances. The vocal contours also enter recorded songs.",
+    "artist": "Elomar",
+    "focus": "breath length and pitch",
+    "note": "A vaqueiro draws the voice across the open vowels of an aboio. Listen to the pitch turning at the end of each breath.",
+    "related": [
+      "samba",
+      "baul"
+    ],
+    "picks": {
+      "diy": "bench-xlr",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-multicore",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-percussion",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "abstract-hip-hop",
+    "name": "Abstract hip-hop",
+    "parent": "hip-hop",
+    "aliases": [
+      "abstract hip hop",
+      "Abstract hip hop",
+      "abstract rap"
+    ],
+    "intro": "Unusual sample juxtapositions and dense, oblique lyrics ask the ear to find a pulse across shifting layers.",
+    "artist": "Aesop Rock",
+    "focus": "rhymes across bar lines",
+    "note": "The live vocal keeps changing the length of its phrases against a short, fixed beat.",
+    "related": [
+      "alternative-hip-hop",
+      "instrumental-hip-hop"
+    ],
+    "picks": {
+      "diy": "project-radio",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-headphones",
+      "soundsystem": "box-g-sub",
+      "recording": "project-midi",
+      "mixing": "project-tape",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "acholitronix",
+    "name": "Acholitronix",
+    "parent": "african",
+    "aliases": [
+      "Electronic Acholi",
+      "Acholi electronic music"
+    ],
+    "intro": "Musicians in northern Uganda rework Acholi dance and wedding songs with programmed rhythms, keyboards and rapid vocal exchanges.",
+    "artist": "Otim Alpha",
+    "focus": "repeating dance cycles",
+    "note": "A Nyege Nyege performance that brings the movement of Acholi wedding music to a programmed dance rhythm.",
+    "related": [
+      "afrobeat",
+      "experimental"
+    ],
+    "picks": {
+      "diy": "bench-multicore",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-multicore",
+      "soundsystem": "box-fr215",
+      "recording": "project-percussion",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "acid-breaks",
+    "name": "Acid breaks",
+    "parent": "electronic",
+    "aliases": [
+      "Acid breakbeat"
+    ],
+    "intro": "A sliding, resonant acid phrase runs across the chopped kicks and snares of breakbeat music.",
+    "artist": "Bassbin Twins",
+    "focus": "bass slides and drum breaks",
+    "note": "Listen for the bass sequence coming across the gaps in a broken drum beat.",
+    "related": [
+      "breakbeat",
+      "acid-house"
+    ],
+    "picks": {
+      "diy": "bench-drummic",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-insert",
+      "soundsystem": "box-es18bph",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "acid-jazz",
+    "name": "Acid jazz",
+    "parent": "jazz",
+    "aliases": [
+      "Acid jazz movement"
+    ],
+    "intro": "London club selectors, live bands and record labels brought jazz improvisation into the same room as funk, soul and hip-hop grooves.",
+    "artist": "Jamiroquai",
+    "focus": "electric piano and bass",
+    "note": "Trace the handoff between bass, keyboards and drums across the transitions of a full concert.",
+    "related": [
+      "jazz-fusion",
+      "funk"
+    ],
+    "picks": {
+      "diy": "bench-di",
+      "synths": "project-dexed",
+      "vst": "project-dexed",
+      "cables": "bench-patch",
+      "soundsystem": "box-fr215",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-side"
+    }
+  },
+  {
+    "id": "acid-rock",
+    "name": "Acid rock",
+    "parent": "rock",
+    "aliases": [
+      "Heavy psychedelia"
+    ],
+    "intro": "Amplified blues figures stretch into long improvisations with distortion, feedback and shifting guitar effects.",
+    "artist": "Jimi Hendrix",
+    "focus": "feedback and pitch",
+    "note": "Listen for the changing relationship between a picked note, amplifier distortion and the feedback that follows.",
+    "related": [
+      "psych-rock",
+      "blues-rock"
+    ],
+    "picks": {
+      "diy": "project-pedal",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-patch",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "acid-trance",
+    "name": "Acid trance",
+    "parent": "electronic",
+    "aliases": [
+      "303 trance"
+    ],
+    "intro": "Interlocking acid sequences give a steady trance rhythm a changing melodic surface through filter sweeps, slides and accents.",
+    "artist": "Hardfloor",
+    "focus": "interlocking acid patterns",
+    "note": "The duo brings its intertwined acid lines to MTV’s Party Zone. Follow the way each pattern changes against the other.",
+    "related": [
+      "trance",
+      "acid-techno"
+    ],
+    "picks": {
+      "diy": "bench-clock",
+      "synths": "project-surge",
+      "vst": "project-surge",
+      "cables": "project-trs",
+      "soundsystem": "box-hd215",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "acidcore",
+    "name": "Acidcore",
+    "parent": "electronic",
+    "aliases": [
+      "Acid core"
+    ],
+    "intro": "Hard, distorted drum patterns push against the narrow, resonant sweep of acid bass lines in free-party and hardcore sets.",
+    "artist": "RADZE",
+    "focus": "kick tails under resonance",
+    "note": "An acidcore set with a distorted kick under a resonant, moving bass line.",
+    "related": [
+      "hardtek",
+      "acid-techno"
+    ],
+    "picks": {
+      "diy": "project-drum",
+      "synths": "project-drum",
+      "vst": "project-drive",
+      "cables": "bench-midi",
+      "soundsystem": "box-usb",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "acoustic-rock",
+    "name": "Acoustic rock",
+    "parent": "rock",
+    "aliases": [
+      "Unplugged rock"
+    ],
+    "intro": "Acoustic guitars, quieter drums and close vocals keep the weight of a rock arrangement while exposing individual attacks.",
+    "artist": "Nirvana",
+    "focus": "unplugged guitar dynamics",
+    "note": "The band plays The Man Who Sold the World. Notice how it keeps the weight of the riff with a smaller instrumental palette.",
+    "related": [
+      "grunge",
+      "alternative-rock"
+    ],
+    "picks": {
+      "diy": "bench-baffle",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-multicore",
+      "soundsystem": "box-fr215",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "afoxe",
+    "name": "Afoxé",
+    "parent": "latin",
+    "aliases": [
+      "afoxê",
+      "Afoxe",
+      "ijexá procession"
+    ],
+    "intro": "In the street processions of Bahia, interlocking percussion and collective singing carry the ijexá rhythm into Carnival.",
+    "artist": "Filhos de Gandhy",
+    "focus": "bell and drum cycles",
+    "note": "Follow the bell and drum figures under the response of the singers in this Bahian afoxé performance.",
+    "related": [
+      "samba",
+      "afro-cuban-jazz"
+    ],
+    "picks": {
+      "diy": "bench-xlr",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-multicore",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-percussion",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "afro-trap",
+    "name": "Afro trap",
+    "parent": "hip-hop",
+    "aliases": [
+      "Afro-trap"
+    ],
+    "intro": "French-language rap flows over trap percussion and dance rhythms drawn from contemporary African pop.",
+    "artist": "MHD",
+    "focus": "accented vocal pickups",
+    "note": "Two early Afro Trap songs performed side by side. Listen for changes in the placement of the vocal accents.",
+    "related": [
+      "trap",
+      "afrobeats"
+    ],
+    "picks": {
+      "diy": "project-drum",
+      "synths": "project-kick",
+      "vst": "project-kick",
+      "cables": "bench-midi",
+      "soundsystem": "box-x1",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "afro-cuban-jazz",
+    "name": "Afro-Cuban jazz",
+    "parent": "jazz",
+    "aliases": [
+      "Afro Cuban jazz",
+      "Cubop"
+    ],
+    "intro": "Clave patterns, hand percussion and repeating piano phrases give horns and improvisers a common rhythmic frame.",
+    "artist": "Dizzy Gillespie",
+    "focus": "horn figures against clave",
+    "note": "Manteca brings the horn theme and piano figures back over an Afro-Cuban pulse.",
+    "related": [
+      "bebop",
+      "salsa"
+    ],
+    "picks": {
+      "diy": "bench-di",
+      "synths": "project-dexed",
+      "vst": "project-dexed",
+      "cables": "bench-patch",
+      "soundsystem": "box-fr215",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-side"
+    }
+  },
+  {
+    "id": "alte",
+    "name": "Alté",
+    "parent": "african",
+    "aliases": [
+      "Nigerian alté",
+      "Alte Nigeria"
+    ],
+    "intro": "Nigeria’s alternative scene brings together singers, beatmakers and visual artists working across R&B, rap, pop and electronic music.",
+    "artist": "Odunsi (The Engine)",
+    "focus": "shared vocal hooks",
+    "note": "A recorded collaboration that moves the lead between different voices without breaking the rhythm.",
+    "related": [
+      "afrobeats",
+      "alternative-hip-hop"
+    ],
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-dexed",
+      "vst": "project-dexed",
+      "cables": "bench-midi",
+      "soundsystem": "box-cubo-sub",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "alternative-hip-hop",
+    "name": "Alternative hip-hop",
+    "parent": "hip-hop",
+    "aliases": [
+      "alternative hip hop",
+      "Alternative rap"
+    ],
+    "intro": "Distinctive voices, unconventional song forms and samples from widely separated musical traditions open up new settings for rap.",
+    "artist": "A Tribe Called Quest",
+    "focus": "the relationship between bass and speech",
+    "note": "A medley on SoulStage shows how the vocal patterns carry from one beat into the next.",
+    "related": [
+      "jazz-rap",
+      "abstract-hip-hop"
+    ],
+    "picks": {
+      "diy": "project-stereo",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-headphones",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-bv",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "ambient-dub",
+    "name": "Ambient dub",
+    "parent": "electronic",
+    "aliases": [
+      "Ambient dub music"
+    ],
+    "intro": "Echo and long decays leave traces of a dub bass pulse in a spacious electronic mix.",
+    "artist": "Higher Intelligence Agency",
+    "focus": "echo trails",
+    "note": "Follow the repeating low pulse as the producer moves the upper layers in and out of focus.",
+    "related": [
+      "dub",
+      "ambient"
+    ],
+    "picks": {
+      "diy": "project-spring",
+      "synths": "project-surge",
+      "vst": "project-matrix",
+      "cables": "bench-insert",
+      "soundsystem": "box-18-super-scooper",
+      "recording": "project-guitar",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "ambient-house",
+    "name": "Ambient house",
+    "parent": "electronic",
+    "aliases": [
+      "Ambient house music"
+    ],
+    "intro": "House records, environmental sounds and speech fragments flow together in extended pieces shaped by chill-out rooms.",
+    "artist": "The Orb",
+    "focus": "spoken samples over the groove",
+    "note": "A live Little Fluffy Clouds. Listen for the changing musical setting around the familiar speech fragments.",
+    "related": [
+      "ambient",
+      "house"
+    ],
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-midi",
+      "soundsystem": "box-cubo-kick-15",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "ambient-techno",
+    "name": "Ambient techno",
+    "parent": "electronic",
+    "aliases": [
+      "Ambient techno music"
+    ],
+    "intro": "Fine-grained drum patterns and slowly changing chords bring the pulse of techno into music for extended listening.",
+    "artist": "B12",
+    "focus": "long chords over small drum changes",
+    "note": "The performer builds a continuous piece from sequenced textures and understated drum changes.",
+    "related": [
+      "ambient",
+      "idm"
+    ],
+    "picks": {
+      "diy": "project-drum",
+      "synths": "project-kick",
+      "vst": "project-kick",
+      "cables": "bench-euro",
+      "soundsystem": "box-hd15",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "atmospheric-drum-and-bass",
+    "name": "Atmospheric drum and bass",
+    "parent": "electronic",
+    "aliases": [
+      "Atmospheric DnB",
+      "atmospheric jungle"
+    ],
+    "intro": "Fast, detailed drum breaks move against spacious pads and bass phrases that unfold over much longer intervals.",
+    "artist": "LTJ Bukem",
+    "focus": "pad length and break speed",
+    "note": "A London radio set from February 1996. Compare the long, sustained chords with the quick subdivisions of the breaks.",
+    "related": [
+      "jungle",
+      "liquid-dnb"
+    ],
+    "picks": {
+      "diy": "bench-drummic",
+      "synths": "project-vital",
+      "vst": "project-vital",
+      "cables": "bench-insert",
+      "soundsystem": "box-x1",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "bass-house",
+    "name": "Bass house",
+    "parent": "electronic",
+    "aliases": [
+      "Basshouse"
+    ],
+    "intro": "A firm house kick alternates with bass riffs whose changing texture carries much of the hook.",
+    "artist": "Jauz",
+    "focus": "the spaces between bass notes",
+    "note": "A DJ set featuring music by JOYRYDE, Habstrakt and Jauz. Follow the space between the kick and bass phrases.",
+    "related": [
+      "electro-house",
+      "house"
+    ],
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-midi",
+      "soundsystem": "box-cubo-kick-15",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "big-room-house",
+    "name": "Big room house",
+    "parent": "electronic",
+    "aliases": [
+      "Big room EDM"
+    ],
+    "intro": "Festival arrangements use long rises and short, widely spaced lead figures to make the return of the kick easy to anticipate.",
+    "artist": "Martin Garrix",
+    "focus": "rests in the lead hook",
+    "note": "The crowd at Tomorrowland answers a lead figure reduced to short, widely spaced notes.",
+    "related": [
+      "electro-house",
+      "progressive-house"
+    ],
+    "picks": {
+      "diy": "bench-clock",
+      "synths": "project-surge",
+      "vst": "project-surge",
+      "cables": "project-trs",
+      "soundsystem": "box-hd215",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "breakbeat-hardcore",
+    "name": "Breakbeat hardcore",
+    "parent": "electronic",
+    "aliases": [
+      "Hardcore breakbeat",
+      "old skool rave"
+    ],
+    "intro": "Early British rave records combine accelerated breaks, bright sampled stabs and bass lines built for large systems.",
+    "artist": "Altern 8",
+    "focus": "stabs and break edits",
+    "note": "A DJ performance built on sped-up breaks, sudden cuts and short rave hooks.",
+    "related": [
+      "jungle",
+      "happy-hardcore"
+    ],
+    "picks": {
+      "diy": "bench-drummic",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-insert",
+      "soundsystem": "box-es18bph",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "electro-house",
+    "name": "Electro house",
+    "parent": "electronic",
+    "aliases": [
+      "Electrohouse"
+    ],
+    "intro": "Distorted bass and clipped lead phrases sit close to the kick, with conspicuous changes in level and timbre on each beat.",
+    "artist": "Benny Benassi",
+    "focus": "bass movement under the kick",
+    "note": "An orchestral version of Benny Benassi’s electro house riff reveals its rhythmic shape.",
+    "related": [
+      "bass-house",
+      "french-house"
+    ],
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-midi",
+      "soundsystem": "box-cubo-kick-15",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "future-garage",
+    "name": "Future garage",
+    "parent": "electronic",
+    "aliases": [
+      "Futuregarage"
+    ],
+    "intro": "The staggered drums of garage meet distant voices, textured noise and chords that seem to hang between beats.",
+    "artist": "Burial",
+    "focus": "the changing space around a vocal",
+    "note": "A live cover brings out the relationship between the vocal fragments and the uneven drum accents in Burial’s track.",
+    "related": [
+      "2-step",
+      "dubstep"
+    ],
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-midi",
+      "soundsystem": "box-cubo-sub",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "happy-hardcore",
+    "name": "Happy hardcore",
+    "parent": "electronic",
+    "aliases": [
+      "Happycore"
+    ],
+    "intro": "Fast kicks, bright leads and singable refrains move between breakbeat and four-on-the-floor patterns.",
+    "artist": "Hixxy",
+    "focus": "melodic pickups",
+    "note": "A 1998 set from Human Nature. Listen for the shift back from a sung refrain to the full-speed beat.",
+    "related": [
+      "breakbeat-hardcore",
+      "gabber"
+    ],
+    "picks": {
+      "diy": "project-drum",
+      "synths": "project-kick",
+      "vst": "project-kick",
+      "cables": "project-speak",
+      "soundsystem": "box-hd215",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "hard-trance",
+    "name": "Hard trance",
+    "parent": "electronic",
+    "aliases": [
+      "Hardtrance"
+    ],
+    "intro": "Driving kick and bass figures sustain long buildups under sharp, insistent lead melodies.",
+    "artist": "Scot Project",
+    "focus": "the lead phrase after a breakdown",
+    "note": "A club set with sharply edged leads over a steady kick. Listen to how the tension changes at the breakdown.",
+    "related": [
+      "trance",
+      "acid-trance"
+    ],
+    "picks": {
+      "diy": "bench-clock",
+      "synths": "project-surge",
+      "vst": "project-surge",
+      "cables": "project-trs",
+      "soundsystem": "box-hd215",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "microhouse",
+    "name": "Microhouse",
+    "parent": "electronic",
+    "aliases": [
+      "Micro house"
+    ],
+    "intro": "Tiny cuts of recorded sound take the place of conventional percussion and chord parts within a steady house pulse.",
+    "artist": "Akufen",
+    "focus": "short samples in the groove",
+    "note": "A back-to-back set at Amnesia. Small changes to the percussion signal when one groove gives way to another.",
+    "related": [
+      "house",
+      "minimal-techno"
+    ],
+    "picks": {
+      "diy": "project-turing",
+      "synths": "project-helm",
+      "vst": "project-helm",
+      "cables": "bench-euro",
+      "soundsystem": "box-hd15",
+      "recording": "project-midi",
+      "mixing": "project-matrix",
+      "mastering": "project-side"
+    }
+  },
+  {
+    "id": "progressive-trance",
+    "name": "Progressive trance",
+    "parent": "electronic",
+    "aliases": [
+      "Prog trance"
+    ],
+    "intro": "Repeated melodic figures shift gradually as new layers enter, connecting long stretches of uninterrupted dance rhythm.",
+    "artist": "Above & Beyond",
+    "focus": "layered melody entrances",
+    "note": "The Utrecht set develops long melodic lines over a continuous dance pulse.",
+    "related": [
+      "trance",
+      "progressive-house"
+    ],
+    "picks": {
+      "diy": "bench-clock",
+      "synths": "project-surge",
+      "vst": "project-surge",
+      "cables": "project-trs",
+      "soundsystem": "box-hd215",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "speed-garage",
+    "name": "Speed garage",
+    "parent": "electronic",
+    "aliases": [
+      "Speedgarage"
+    ],
+    "intro": "Pitched vocals, heavy bass slides and a swung four-beat groove connect British garage with jungle’s low end.",
+    "artist": "Double 99",
+    "focus": "bass slides under swung hats",
+    "note": "Listen for the swing of the upper percussion against sliding bass notes in this crossover DJ set.",
+    "related": [
+      "uk-garage",
+      "2-step"
+    ],
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-midi",
+      "soundsystem": "box-cubo-sub",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "tropical-house",
+    "name": "Tropical house",
+    "parent": "electronic",
+    "aliases": [
+      "Trop house"
+    ],
+    "intro": "A relaxed house rhythm leaves room for plucked melodic hooks, airy percussion and vocal refrains.",
+    "artist": "Kygo",
+    "focus": "plucked lead phrases",
+    "note": "Listen to the changing patterns of the bright plucked lead against a slower house beat.",
+    "related": [
+      "house",
+      "deep-house"
+    ],
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-midi",
+      "soundsystem": "box-cubo-kick-15",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "witch-house",
+    "name": "Witch house",
+    "parent": "electronic",
+    "aliases": [
+      "Witchhouse"
+    ],
+    "intro": "Slowed voices, saturated synthesizers and drum-machine hits blur the edges of rap, industrial music and dark electronic pop.",
+    "artist": "Salem",
+    "focus": "stretched vocal textures",
+    "note": "A live performance of slowed vocals and wide synthesizer lines against heavy programmed drums.",
+    "related": [
+      "industrial",
+      "cloud-rap"
+    ],
+    "picks": {
+      "diy": "bench-clock",
+      "synths": "project-ob",
+      "vst": "project-ob",
+      "cables": "bench-midi",
+      "soundsystem": "box-es18bph",
+      "recording": "project-midi",
+      "mixing": "project-matrix",
+      "mastering": "project-side"
+    }
+  }
+]

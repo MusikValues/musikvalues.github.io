@@ -1,0 +1,1059 @@
+{
+  "genres": [
+    {
+      "id": "electronic",
+      "name": "Electronic",
+      "intro": "Explore how producers turn samples and synthesized sounds into dance tracks and ambient pieces.",
+      "aliases": [
+        "electronica",
+        "electronic music",
+        "EDM"
+      ],
+      "children": [
+        {
+          "id": "techno",
+          "name": "Techno",
+          "intro": "A steady kick anchors layers of rhythm that shift as sounds enter, recede and change shape.",
+          "aliases": []
+        },
+        {
+          "id": "dub-techno",
+          "name": "Dub techno",
+          "intro": "Short chord stabs bloom into long echoes against a steady techno pulse.",
+          "aliases": [
+            "dubtechno"
+          ]
+        },
+        {
+          "id": "house",
+          "name": "House",
+          "intro": "A four-on-the-floor kick and offbeat hi-hats carry the bass lines and vocal hooks of Chicago house.",
+          "aliases": [
+            "house music"
+          ]
+        },
+        {
+          "id": "deep-house",
+          "name": "Deep house",
+          "intro": "Warm chords and rounded bass leave room for small shifts in the timing of claps and hats.",
+          "aliases": [
+            "deep house music"
+          ]
+        },
+        {
+          "id": "ambient",
+          "name": "Ambient",
+          "intro": "A sustained note, a field recording or a slow change in texture can shape an entire piece.",
+          "aliases": [
+            "ambient music"
+          ]
+        },
+        {
+          "id": "trance",
+          "name": "Trance",
+          "intro": "Repeating synth figures build tension before a breakdown gives way to the returning kick.",
+          "aliases": [
+            "trance music"
+          ]
+        },
+        {
+          "id": "drum-and-bass",
+          "name": "Drum and bass",
+          "intro": "Fast, tightly edited drums play against bass lines that can feel half as fast.",
+          "aliases": [
+            "drum & bass",
+            "drum n bass",
+            "DnB",
+            "D&B"
+          ]
+        },
+        {
+          "id": "jungle",
+          "name": "Jungle",
+          "intro": "Chopped drum breaks, deep bass and sound system vocals meet in the UK rave tradition.",
+          "aliases": [
+            "jungle music"
+          ]
+        },
+        {
+          "id": "uk-garage",
+          "name": "UK garage",
+          "intro": "Shuffled hats, clipped vocals and syncopated kicks give two-step garage its bounce.",
+          "aliases": [
+            "UKG"
+          ]
+        },
+        {
+          "id": "dubstep",
+          "name": "Dubstep",
+          "intro": "Early South London dubstep drew space and weight from dub and its syncopation from garage.",
+          "aliases": [
+            "dub step"
+          ]
+        },
+        {
+          "id": "idm",
+          "name": "IDM",
+          "intro": "Detailed drum edits and unusual synth textures reward close listening to each repeat.",
+          "aliases": [
+            "intelligent dance music",
+            "braindance"
+          ]
+        },
+        {
+          "id": "breakbeat",
+          "name": "Breakbeat",
+          "intro": "Sampled or programmed drum breaks put syncopation at the center of the track.",
+          "aliases": [
+            "breaks",
+            "breakbeats"
+          ]
+        },
+        {
+          "id": "electro",
+          "name": "Electro",
+          "intro": "Syncopated drum machines and clipped synth bass bring funk phrasing to electronic grooves.",
+          "aliases": [
+            "electro funk",
+            "electro-funk"
+          ]
+        },
+        {
+          "id": "grime",
+          "name": "Grime",
+          "intro": "Sparse, angular beats leave space for rapid MC exchanges rooted in London’s pirate radio scene.",
+          "aliases": [
+            "UK grime"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hip-hop",
+      "name": "Hip-hop",
+      "intro": "Hear how MCs, DJs and beatmakers play with the timing of a rhyme, a scratch or a sampled break.",
+      "aliases": [
+        "hip hop",
+        "hiphop",
+        "rap"
+      ],
+      "children": [
+        {
+          "id": "boom-bap",
+          "name": "Boom bap",
+          "intro": "A punchy kick and a cracking snare mark out the groove under chopped samples.",
+          "aliases": [
+            "boom bap hip hop",
+            "boombap"
+          ]
+        },
+        {
+          "id": "trap",
+          "name": "Trap",
+          "intro": "Long 808 bass notes and quick changes in hi-hat subdivisions frame a sparse snare pattern.",
+          "aliases": [
+            "trap rap",
+            "Southern trap"
+          ]
+        },
+        {
+          "id": "drill",
+          "name": "Drill",
+          "intro": "Chicago drill and its UK descendants pair stark loops with distinctive rap cadences and bass rhythms.",
+          "aliases": [
+            "UK drill",
+            "Chicago drill"
+          ]
+        },
+        {
+          "id": "instrumental-hip-hop",
+          "name": "Instrumental hip-hop",
+          "intro": "The beat takes the lead as a producer builds sections from sample cuts, drum fills and silence.",
+          "aliases": [
+            "instrumental hip hop",
+            "instrumental beats"
+          ]
+        },
+        {
+          "id": "lo-fi-hip-hop",
+          "name": "Lo-fi hip-hop",
+          "intro": "Loose drum timing and hazy melodic loops give the beat a relaxed feel.",
+          "aliases": [
+            "lofi hip hop",
+            "lo-fi beats",
+            "lofi beats",
+            "chillhop"
+          ]
+        },
+        {
+          "id": "jazz-rap",
+          "name": "Jazz rap",
+          "intro": "MCs trade phrases with jazz samples, live players or both.",
+          "aliases": [
+            "jazz hip hop",
+            "jazz hop"
+          ]
+        },
+        {
+          "id": "g-funk",
+          "name": "G-funk",
+          "intro": "West Coast producers pair a rolling funk bass line with bright, high synth melodies.",
+          "aliases": [
+            "g funk",
+            "gfunk"
+          ]
+        },
+        {
+          "id": "turntablism",
+          "name": "Turntablism",
+          "intro": "DJs use the record, platter and crossfader to play rhythms and reshape phrases in real time.",
+          "aliases": [
+            "scratching",
+            "beat juggling"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reggae-dub",
+      "name": "Reggae & dub",
+      "intro": "Explore Jamaican rhythm sections, sound system sessions and the many ways a single riddim can be voiced and remixed.",
+      "aliases": [
+        "reggae and dub",
+        "Jamaican music"
+      ],
+      "children": [
+        {
+          "id": "ska",
+          "name": "Ska",
+          "intro": "Walking bass and bright horn lines meet sharply accented offbeats in early Jamaican ska.",
+          "aliases": [
+            "Jamaican ska"
+          ]
+        },
+        {
+          "id": "rocksteady",
+          "name": "Rocksteady",
+          "intro": "A slower pulse gives the electric bass and close vocal harmonies room to stand out.",
+          "aliases": [
+            "rock steady"
+          ]
+        },
+        {
+          "id": "reggae",
+          "name": "Reggae",
+          "intro": "Bass and drums lock together while short guitar and keyboard chords mark the offbeats.",
+          "aliases": [
+            "reggae music"
+          ]
+        },
+        {
+          "id": "roots-reggae",
+          "name": "Roots reggae",
+          "intro": "Deep grooves carry songs about spiritual life, social justice and resistance.",
+          "aliases": [
+            "roots"
+          ]
+        },
+        {
+          "id": "dub",
+          "name": "Dub",
+          "intro": "Dub engineers play the mixing desk, muting instruments and sending isolated phrases into echo and reverb.",
+          "aliases": [
+            "dub reggae"
+          ]
+        },
+        {
+          "id": "dancehall",
+          "name": "Dancehall",
+          "intro": "Deejays and singers trade distinct vocal styles over riddims shared across many versions.",
+          "aliases": [
+            "dancehall reggae",
+            "digital dancehall"
+          ]
+        },
+        {
+          "id": "lovers-rock",
+          "name": "Lovers rock",
+          "intro": "Black British singers and producers brought soul harmonies and romantic lyrics to reggae rhythms.",
+          "aliases": [
+            "lovers’ rock",
+            "lovers' rock",
+            "lover's rock"
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "butler-beat",
+      "title": "Turning the beat around",
+      "source": "Music Theory Online",
+      "url": "https://mtosmt.org/issues/mto.01.7.6/mto.01.7.6.butler.php",
+      "note": "Mark J. Butler shows how layered rhythms can change where you hear the downbeat.",
+      "genres": [
+        "electronic"
+      ],
+      "topics": [
+        "studies",
+        "composition"
+      ]
+    },
+    {
+      "id": "emeapp-instruments",
+      "title": "The EMEAPP instrument collection",
+      "source": "Google Arts & Culture",
+      "url": "https://artsandculture.google.com/partner/emeapp",
+      "note": "Browse vintage synthesizers, effects and instruments used on stage.",
+      "genres": [
+        "electronic"
+      ],
+      "topics": [
+        "archives",
+        "synths",
+        "innovation"
+      ]
+    },
+    {
+      "id": "ambivalent-mastering",
+      "title": "Ambivalent on mastering",
+      "source": "Attack Magazine",
+      "url": "https://www.attackmagazine.com/features/long-read/surviving-the-loudness-wars-ambivalent-on-mastering/",
+      "note": "A producer explains how he prepares a mix for mastering and weighs loudness against dynamics.",
+      "genres": [
+        "electronic",
+        "techno"
+      ],
+      "topics": [
+        "mastering",
+        "mixing"
+      ]
+    },
+    {
+      "id": "abayomi-techno",
+      "title": "Melodic techno with Abayomi",
+      "source": "Ableton",
+      "url": "https://www.ableton.com/en/blog/made-in-ableton-live-abayomi/",
+      "note": "Watch Abayomi combine analog hardware with sequencing and synthesis in Live.",
+      "genres": [
+        "techno"
+      ],
+      "topics": [
+        "production",
+        "sound-design",
+        "synths"
+      ]
+    },
+    {
+      "id": "detroit-mirrors",
+      "title": "The sound of Detroit techno",
+      "source": "GROOVE Magazin Berlin",
+      "url": "https://artsandculture.google.com/story/detroit-techno-the-sound-house-of-mirrors/HgXhYTvfI8DPyw",
+      "note": "Explore Detroit’s electronic sound through photographs and stories from the scene.",
+      "genres": [
+        "techno"
+      ],
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "techno-structure",
+      "title": "How do you turn a techno loop into a track?",
+      "source": "Elektronauts",
+      "url": "https://www.elektronauts.com/t/simple-tips-in-techno-structure/151609",
+      "note": "Producers share ways to pace changes, introduce parts and keep an arrangement moving.",
+      "genres": [
+        "techno"
+      ],
+      "topics": [
+        "composition",
+        "discussions"
+      ]
+    },
+    {
+      "id": "techno-production-group",
+      "title": "r/TechnoProduction",
+      "source": "Reddit",
+      "url": "https://www.reddit.com/r/TechnoProduction/",
+      "note": "Exchange feedback on tracks and compare studio techniques with other techno producers.",
+      "genres": [
+        "techno"
+      ],
+      "topics": [
+        "groups",
+        "production"
+      ]
+    },
+    {
+      "id": "analog-rytm-dub",
+      "title": "Dub techno on the Analog Rytm",
+      "source": "SOUND7 · Elektronauts",
+      "url": "https://www.elektronauts.com/t/making-a-dub-techno-track-on-the-analog-rytm-in-20-minutes/211333",
+      "note": "Follow a 20-minute hardware session that blends synthesized sounds and samples.",
+      "genres": [
+        "dub-techno"
+      ],
+      "topics": [
+        "production",
+        "performance",
+        "discussions"
+      ]
+    },
+    {
+      "id": "chicago-drums",
+      "title": "Chicago house drums of the 1980s",
+      "source": "Attack Magazine",
+      "url": "https://www.attackmagazine.com/technique/beat-dissected/80s-style-chicago-house/",
+      "note": "Hear how processing and a touch of room reverb bring different drum machine samples together.",
+      "genres": [
+        "house"
+      ],
+      "topics": [
+        "production",
+        "mixing"
+      ]
+    },
+    {
+      "id": "deep-house-swing",
+      "title": "Swing in deep house",
+      "source": "Attack Magazine",
+      "url": "https://www.attackmagazine.com/technique/beat-dissected/dusted-deep-house/",
+      "note": "Listen for how moving the claps slightly ahead of the beat changes the groove.",
+      "genres": [
+        "deep-house"
+      ],
+      "topics": [
+        "production",
+        "composition"
+      ]
+    },
+    {
+      "id": "octatrack-club",
+      "title": "Making house and techno on the Octatrack",
+      "source": "Elektronauts",
+      "url": "https://www.elektronauts.com/t/octatrack-techno-house-thread/114301",
+      "note": "Compare sampling and sequencing ideas from producers using the same hardware.",
+      "genres": [
+        "house",
+        "techno"
+      ],
+      "topics": [
+        "discussions",
+        "production"
+      ]
+    },
+    {
+      "id": "ambient-one-sample",
+      "title": "An ambient track from one sample",
+      "source": "Ableton",
+      "url": "https://www.ableton.com/en/blog/made-in-ableton-live-s1gns-of-l1fe/",
+      "note": "S1gns Of L1fe uses chance and modulation to turn a single sound into percussion, pads and melody.",
+      "genres": [
+        "ambient"
+      ],
+      "topics": [
+        "composition",
+        "sound-design"
+      ]
+    },
+    {
+      "id": "trance-artists",
+      "title": "Trance producers on their studio habits",
+      "source": "EDMProd",
+      "url": "https://www.edmprod.com/how-to-make-trance/",
+      "note": "Artists share practical ways to learn a synth, develop a sound and judge a mix.",
+      "genres": [
+        "trance"
+      ],
+      "topics": [
+        "production",
+        "synths",
+        "mixing"
+      ]
+    },
+    {
+      "id": "stranjah-breaks",
+      "title": "Slicing breaks with STRANJAH",
+      "source": "Ableton",
+      "url": "https://www.ableton.com/en/blog/made-in-ableton-live-stranjah/",
+      "note": "Follow a drum and bass track from the first sliced break to a processed drum groove.",
+      "genres": [
+        "drum-and-bass"
+      ],
+      "topics": [
+        "production",
+        "mixing"
+      ]
+    },
+    {
+      "id": "side-brain-jungle",
+      "title": "Ambient jungle with Side Brain",
+      "source": "Ableton",
+      "url": "https://www.ableton.com/en/blog/make-a-classic-sounding-jungle-track-with-drum-sampler/",
+      "note": "Hear how Drum Sampler effects transform breakbeats, pads and vocals in Live.",
+      "genres": [
+        "jungle",
+        "ambient"
+      ],
+      "topics": [
+        "production",
+        "sound-design"
+      ]
+    },
+    {
+      "id": "jungle-dj-tips",
+      "title": "Mixing jungle on two decks",
+      "source": "r/jungle",
+      "url": "https://www.reddit.com/r/jungle/comments/1yklrop/more_advanced_dj_tips/",
+      "note": "DJs compare ways to match phrases and cut between two breaks with the fader.",
+      "genres": [
+        "jungle"
+      ],
+      "topics": [
+        "performance",
+        "discussions"
+      ]
+    },
+    {
+      "id": "ukg-rimshots",
+      "title": "Programming a UK garage beat",
+      "source": "Attack Magazine",
+      "url": "https://www.attackmagazine.com/technique/beat-dissected/uk-garage/",
+      "note": "Build a light, syncopated drum part with short kicks, layered rimshots and hats.",
+      "genres": [
+        "uk-garage"
+      ],
+      "topics": [
+        "production",
+        "sound-design"
+      ]
+    },
+    {
+      "id": "dubstep-origins",
+      "title": "From dark garage to dubstep",
+      "source": "MusicRadar",
+      "url": "https://www.musicradar.com/news/the-beginners-guide-to-dubstep",
+      "note": "Trace the meeting of Jamaican sound system bass and UK garage rhythms in South London.",
+      "genres": [
+        "dubstep",
+        "uk-garage"
+      ],
+      "topics": [
+        "archives",
+        "soundsystem"
+      ]
+    },
+    {
+      "id": "dubstep-forum",
+      "title": "Dubstep forum archive",
+      "source": "Dubstepforum.com",
+      "url": "https://www.dubstepforum.com/forum/",
+      "note": "Browse archived production threads, radio shows and DJ mixes from the early scene.",
+      "genres": [
+        "dubstep"
+      ],
+      "topics": [
+        "forums",
+        "archives"
+      ]
+    },
+    {
+      "id": "idm-albums",
+      "title": "50 IDM albums to explore",
+      "source": "Pitchfork",
+      "url": "https://pitchfork.com/features/lists-and-guides/10011-the-50-best-idm-albums-of-all-time/",
+      "note": "A guided listening list connects early Warp releases with later experiments in rhythm and texture.",
+      "genres": [
+        "idm"
+      ],
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "breaks-history",
+      "title": "The history of sampled breaks",
+      "source": "MusicRadar",
+      "url": "https://www.musicradar.com/news/the-history-of-breaks",
+      "note": "Follow the drum break from hip-hop turntables to UK rave, jungle and drum and bass.",
+      "genres": [
+        "breakbeat",
+        "jungle",
+        "drum-and-bass",
+        "hip-hop"
+      ],
+      "topics": [
+        "archives",
+        "production"
+      ]
+    },
+    {
+      "id": "cybotron-drums",
+      "title": "The electro rhythm of “Clear”",
+      "source": "Attack Magazine",
+      "url": "https://www.attackmagazine.com/technique/beat-dissected/how-to-make-an-electro-beat-inspired-by-cybotrons-clear/",
+      "note": "Revisit Cybotron’s syncopated groove with an 808 kit and stock effects in Ableton Live.",
+      "genres": [
+        "electro"
+      ],
+      "topics": [
+        "production",
+        "composition"
+      ]
+    },
+    {
+      "id": "grime-beats",
+      "title": "Programming grime beats",
+      "source": "MusicRadar",
+      "url": "https://www.musicradar.com/tuition/tech/dirty-grime-production-tips-150369",
+      "note": "Compare grime’s hard drum accents and bass lines with the swing of UK garage.",
+      "genres": [
+        "grime"
+      ],
+      "topics": [
+        "production",
+        "sound-design"
+      ]
+    },
+    {
+      "id": "dub-diaspora-djs",
+      "title": "Analyzing DJ sets in grime and dubstep",
+      "source": "Journal of Popular Music Studies",
+      "url": "https://online.ucpress.edu/jpms/article/38/1/66/217707/Analyzing-DJ-Performance-in-the-Dub-DiasporaCase",
+      "note": "Researchers trace DJ and MC performances with track lists, tempo maps and spectrograms.",
+      "genres": [
+        "grime",
+        "dubstep"
+      ],
+      "topics": [
+        "studies",
+        "performance"
+      ]
+    },
+    {
+      "id": "citizen-dj",
+      "title": "Citizen DJ",
+      "source": "Library of Congress",
+      "url": "https://citizen-dj.labs.loc.gov/",
+      "note": "Browse archive recordings and combine short samples with beats in a browser sequencer.",
+      "genres": [
+        "hip-hop"
+      ],
+      "topics": [
+        "archives",
+        "production",
+        "innovation"
+      ]
+    },
+    {
+      "id": "mcflow",
+      "title": "MCFlow rap transcriptions",
+      "source": "Computational Cognitive Musicology Lab",
+      "url": "https://github.com/Computational-Cognitive-Musicology-Lab/MCFlow",
+      "note": "Compare the rhythms and phrasing of 124 rap performances in a research dataset.",
+      "genres": [
+        "hip-hop"
+      ],
+      "topics": [
+        "studies",
+        "archives",
+        "composition"
+      ]
+    },
+    {
+      "id": "hip-hop-vocal-takes",
+      "title": "Recording rap vocals and building beats",
+      "source": "MusicRadar",
+      "url": "https://www.musicradar.com/tuition/tech/24-hip-hop-tips-for-better-beats-and-vocals-537314",
+      "note": "Compare microphone positions, pop filters and vocal compression while recording an MC.",
+      "genres": [
+        "hip-hop"
+      ],
+      "topics": [
+        "recording",
+        "production"
+      ]
+    },
+    {
+      "id": "rap-mix",
+      "title": "Mixing rap vocals and beats",
+      "source": "iZotope",
+      "url": "https://izotope.com/community/blog/8-tips-for-mixing-rap-and-hip-hop",
+      "note": "Learn where to use vocal delays, adjust formants and check for clipping.",
+      "genres": [
+        "hip-hop"
+      ],
+      "topics": [
+        "mixing",
+        "sound-design"
+      ]
+    },
+    {
+      "id": "rap-reference-mixes",
+      "title": "Eight hip-hop reference mixes",
+      "source": "iZotope",
+      "url": "https://izotope.com/community/blog/8-killer-reference-mixes-for-hip-hop",
+      "note": "Compare the tonal balance of eight tracks, including Kendrick Lamar’s “King Kunta.”",
+      "genres": [
+        "hip-hop"
+      ],
+      "topics": [
+        "mixing"
+      ]
+    },
+    {
+      "id": "making-hip-hop",
+      "title": "r/makinghiphop",
+      "source": "Reddit",
+      "url": "https://www.reddit.com/r/makinghiphop/",
+      "note": "Meet MCs and beatmakers, find collaborators and join weekly feedback threads.",
+      "genres": [
+        "hip-hop"
+      ],
+      "topics": [
+        "groups"
+      ]
+    },
+    {
+      "id": "boom-bap-drums",
+      "title": "Boom bap drums of the 1990s",
+      "source": "Attack Magazine",
+      "url": "https://www.attackmagazine.com/technique/beat-dissected/90s-boom-bap-hip-hop/",
+      "note": "Break down the sampled kick and snare pattern behind a classic boom bap beat.",
+      "genres": [
+        "boom-bap"
+      ],
+      "topics": [
+        "production"
+      ]
+    },
+    {
+      "id": "boom-bap-clock",
+      "title": "A ten-minute boom bap challenge",
+      "source": "Splice",
+      "url": "https://splice.com/blog/boom-bap-10-minutes/",
+      "note": "Follow a producer adding string stabs, sub bass and vinyl noise to a beat in ten minutes.",
+      "genres": [
+        "boom-bap"
+      ],
+      "topics": [
+        "composition",
+        "production"
+      ]
+    },
+    {
+      "id": "fl-trap",
+      "title": "Trap in FL Studio",
+      "source": "Splice",
+      "url": "https://splice.com/blog/how-to-make-trap-beat-fl-studio/",
+      "note": "Hear how the 808 follows the kick while hi-hats and snares add detail.",
+      "genres": [
+        "trap"
+      ],
+      "topics": [
+        "production",
+        "composition"
+      ]
+    },
+    {
+      "id": "drill-bounce",
+      "title": "Two ways to use UK drill samples",
+      "source": "Splice",
+      "url": "https://splice.com/blog/using-uk-drill-samples-music/",
+      "note": "Compare a classic UK drill rhythm with a second producer’s approach to melodic samples.",
+      "genres": [
+        "drill"
+      ],
+      "topics": [
+        "production",
+        "composition"
+      ]
+    },
+    {
+      "id": "dilla-donuts",
+      "title": "How J Dilla built Donuts",
+      "source": "Red Bull Music Academy",
+      "url": "https://daily.redbullmusicacademy.com/2016/02/dilla-life-is-a-donut-feature/",
+      "note": "Trace the tiny cuts and rearranged samples that carry an entire instrumental album.",
+      "genres": [
+        "instrumental-hip-hop"
+      ],
+      "topics": [
+        "composition",
+        "production"
+      ]
+    },
+    {
+      "id": "jamie-blake-push",
+      "title": "Lo-fi hip-hop on Push",
+      "source": "Ableton",
+      "url": "https://www.ableton.com/en/blog/beat-generation-making-lo-fi-hip-hop-on-the-new-push/",
+      "note": "Jamie Blake uses expressive pads to shape the drums, instruments and effects as he plays.",
+      "genres": [
+        "lo-fi-hip-hop"
+      ],
+      "topics": [
+        "performance",
+        "production"
+      ]
+    },
+    {
+      "id": "flash-routine",
+      "title": "A 1983 turntable routine",
+      "source": "DJ TechTools",
+      "url": "https://djtechtools.com/2014/09/20/routine-grand-master-flash-tutorial-1983/",
+      "note": "Watch Grandmaster Flash demonstrate early turntable techniques in an archival performance.",
+      "genres": [
+        "turntablism"
+      ],
+      "topics": [
+        "performance",
+        "archives"
+      ]
+    },
+    {
+      "id": "rob-swift-lessons",
+      "title": "Rob Swift on teaching turntablism",
+      "source": "DJ TechTools",
+      "url": "https://djtechtools.com/2017/04/14/5-powerful-lessons-rob-swifts-turntablism-classes/",
+      "note": "Rob Swift shares five lessons from teaching DJs how to practice and perform.",
+      "genres": [
+        "turntablism"
+      ],
+      "topics": [
+        "performance"
+      ]
+    },
+    {
+      "id": "blue-note-rap",
+      "title": "Blue Note records in hip-hop",
+      "source": "uDiscover Music",
+      "url": "https://www.udiscovermusic.com/stories/blue-note-and-hip-hop-influence/",
+      "note": "Trace how A Tribe Called Quest and other artists drew on the Blue Note jazz catalog.",
+      "genres": [
+        "jazz-rap"
+      ],
+      "topics": [
+        "archives",
+        "production"
+      ]
+    },
+    {
+      "id": "warren-g-funk",
+      "title": "Warren G’s G-funk sound",
+      "source": "uDiscover Music",
+      "url": "https://www.udiscovermusic.com/stories/warren-g-regulate-g-funk-era-album-feature/",
+      "note": "Explore the synth melodies and West Coast production behind Warren G’s debut album.",
+      "genres": [
+        "g-funk"
+      ],
+      "topics": [
+        "production",
+        "archives"
+      ]
+    },
+    {
+      "id": "reggae-listeners",
+      "title": "r/reggae",
+      "source": "Reddit",
+      "url": "https://www.reddit.com/r/reggae/",
+      "note": "Share a favorite recording or ask listeners for reggae recommendations.",
+      "genres": [
+        "reggae-dub"
+      ],
+      "topics": [
+        "groups"
+      ]
+    },
+    {
+      "id": "jah-troopers",
+      "title": "Jah Troopers sound system tapes",
+      "source": "Jah Troopers",
+      "url": "https://jahtroopersmusic.com/audio_archives/",
+      "note": "Explore the role of cassette tapes in preserving live sound system sessions.",
+      "genres": [
+        "reggae-dub",
+        "dancehall"
+      ],
+      "topics": [
+        "archives",
+        "soundsystem",
+        "recording"
+      ]
+    },
+    {
+      "id": "dubroom-production",
+      "title": "Dub and reggae production forum",
+      "source": "DUBROOM.org",
+      "url": "https://www.tapatalk.com/groups/dubroom/dub-reggae-production-forum-f130/",
+      "note": "Browse discussions about studio hardware, software and performing dub.",
+      "genres": [
+        "reggae-dub",
+        "dub",
+        "reggae"
+      ],
+      "topics": [
+        "forums",
+        "production"
+      ]
+    },
+    {
+      "id": "jamaica-ska",
+      "title": "The Skatalites and the rise of ska",
+      "source": "World Music Network",
+      "url": "https://worldmusic.net/blogs/guide-to-world-music/the-music-of-jamaica-from-roots-to-ragga",
+      "note": "Follow Jamaica’s early ska bands and horn players through a wider history of the island’s music.",
+      "genres": [
+        "ska"
+      ],
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "rocksteady-bass",
+      "title": "How rocksteady changed the rhythm section",
+      "source": "Red Bull Music Academy",
+      "url": "https://daily.redbullmusicacademy.com/2013/11/rock-steady-beginnings/",
+      "note": "Compare the bass playing and smaller studio groups that took Jamaican music from ska to reggae.",
+      "genres": [
+        "rocksteady",
+        "ska"
+      ],
+      "topics": [
+        "composition",
+        "archives"
+      ]
+    },
+    {
+      "id": "marley-guitar",
+      "title": "Bob Marley’s rhythm guitar",
+      "source": "Guitar World",
+      "url": "https://www.guitarworld.com/lessons/bob-marley-reggae-rhythm-guitar",
+      "note": "Learn how short offbeat chords fit around a one-drop drum pattern.",
+      "genres": [
+        "reggae",
+        "roots-reggae"
+      ],
+      "topics": [
+        "performance"
+      ]
+    },
+    {
+      "id": "black-uhuru-guitar",
+      "title": "Single-note lines in Black Uhuru",
+      "source": "Guitar World",
+      "url": "https://www.guitarworld.com/lessons/reggae-guitar-black-uhuru",
+      "note": "Practice locking a guitar melody to the rhythm section and adding movement with a phaser.",
+      "genres": [
+        "reggae",
+        "roots-reggae"
+      ],
+      "topics": [
+        "performance",
+        "sound-design"
+      ]
+    },
+    {
+      "id": "roots-to-dancehall",
+      "title": "From roots to dancehall",
+      "source": "Red Bull Music Academy",
+      "url": "https://daily.redbullmusicacademy.com/2013/01/roots-to-dancehall/",
+      "note": "Follow the changes that Barrington Levy and other artists brought to Kingston’s sound.",
+      "genres": [
+        "roots-reggae",
+        "dancehall"
+      ],
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "king-tubby-console",
+      "title": "King Tubby at the mixing desk",
+      "source": "Red Bull Music Academy",
+      "url": "https://daily.redbullmusicacademy.com/2018/08/the-roots-of-dub/",
+      "note": "Follow a live dub mix through channel mutes, tape echo and the console’s high-pass filter.",
+      "genres": [
+        "dub"
+      ],
+      "topics": [
+        "mixing",
+        "performance",
+        "sound-design"
+      ]
+    },
+    {
+      "id": "dub-session-view",
+      "title": "Perform a dub remix",
+      "source": "Ableton",
+      "url": "https://www.ableton.com/en/education/teaching-resources/classroom-activities/performance-dub-remix/",
+      "note": "Practice triggering clips and riding effects in Session View with a classroom exercise.",
+      "genres": [
+        "dub"
+      ],
+      "topics": [
+        "performance",
+        "mixing"
+      ]
+    },
+    {
+      "id": "abbey-dub",
+      "title": "Dub and the mixing board in Jamaica",
+      "source": "Wayne State University",
+      "url": "https://digitalcommons.wayne.edu/oa_dissertations/2198/",
+      "note": "Eric J. Abbey’s dissertation examines the link between studio technology and Jamaican dub culture.",
+      "genres": [
+        "dub"
+      ],
+      "topics": [
+        "studies",
+        "innovation"
+      ]
+    },
+    {
+      "id": "dancehall-guide",
+      "title": "A listening guide to dancehall",
+      "source": "Red Bull Music Academy",
+      "url": "https://daily.redbullmusicacademy.com/2019/07/essential-guide-to-dancehall/",
+      "note": "Explore the artists, sound clashes and recordings that shaped Jamaican dancehall.",
+      "genres": [
+        "dancehall"
+      ],
+      "topics": [
+        "performance",
+        "archives"
+      ]
+    },
+    {
+      "id": "computer-rise",
+      "title": "From drum machines to “Sleng Teng”",
+      "source": "Red Bull Music Academy",
+      "url": "https://daily.redbullmusicacademy.com/2012/06/computer-rise/",
+      "note": "Trace the changing role of producers as digital instruments entered Jamaican studios.",
+      "genres": [
+        "dancehall",
+        "reggae-dub"
+      ],
+      "topics": [
+        "production",
+        "innovation"
+      ]
+    },
+    {
+      "id": "lovers-rock-britain",
+      "title": "The rise of lovers rock",
+      "source": "TRENCH",
+      "url": "https://artsandculture.google.com/story/lover-39-s-rock/7gWBaUSK8HDnLw",
+      "note": "Meet the people and record labels behind the romantic sound of 1970s British reggae.",
+      "genres": [
+        "lovers-rock"
+      ],
+      "topics": [
+        "archives"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "musik-values",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=24.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1",
+    "build": "astro build && node scripts/check-site.ts && node scripts/share-preview.mjs --prepare",
+    "preview:share": "node scripts/share-preview.mjs",
+    "preview": "astro preview --host 127.0.0.1",
+    "check": "astro check",
+    "refresh": "node scripts/refresh.ts",
+    "refresh:romania": "node scripts/refresh-romania.ts",
+    "archive:romania": "node scripts/romania-archive.ts --scheduled",
+    "tasks:romania": "node scripts/romania-tasks.ts",
+    "archive:world": "node scripts/world-collect.ts",
+    "review:world": "node scripts/world-import.ts",
+    "tasks:world": "node scripts/world-tasks.ts",
+    "coverage:science": "node scripts/science-coverage.ts",
+    "coverage": "node scripts/coverage.ts",
+    "listening": "node scripts/listening-coverage.ts",
+    "gaps": "node scripts/genre-gaps.ts",
+    "test": "node --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "astro": "7.5.2",
+    "fast-xml-parser": "^5.12.1"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^24.19.5",
+    "typescript": "5.9.3"
+  }
+}

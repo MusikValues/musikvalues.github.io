@@ -1,0 +1,663 @@
+[
+  {
+    "id": "paper-electronic-0",
+    "title": "Peak experiences on the dance floor",
+    "source": "Music Perception · 2019",
+    "url": "https://doi.org/10.1525/mp.2019.36.4.371",
+    "note": "How do listeners describe a particularly intense moment in a dance track?",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "electronic"
+    ]
+  },
+  {
+    "id": "paper-techno-1",
+    "title": "Detroit techno and digital culture",
+    "source": "Dancecult · 2011",
+    "url": "https://doi.org/10.12801/1947-5403.2011.02.01.02",
+    "note": "Read a cultural analysis of the connection between Detroit techno and visions of a technological future.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "techno"
+    ]
+  },
+  {
+    "id": "paper-dub-techno-0",
+    "title": "The sound of noise in dub techno",
+    "source": "Dancecult · 2024",
+    "url": "https://doi.org/10.12801/1947-5403.2024.16.01.05",
+    "note": "Follow the role of noise as part of the music, from the surface texture to the sense of distance.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "dub-techno"
+    ]
+  },
+  {
+    "id": "paper-ambient-1",
+    "title": "Ambient landscapes from Eno to Inoue",
+    "source": "Journal of Popular Music Studies · 2009",
+    "url": "https://doi.org/10.1111/j.1533-1598.2009.01208.x",
+    "note": "Compare the musical spaces associated with Brian Eno and Tetsu Inoue.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "ambient"
+    ]
+  },
+  {
+    "id": "paper-drum-and-bass-3",
+    "title": "The British drum and bass economy",
+    "source": "Geoforum · 2008",
+    "url": "https://doi.org/10.1016/j.geoforum.2008.03.003",
+    "note": "Look at how the UK scene organised the production and circulation of its music.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "drum-and-bass"
+    ]
+  },
+  {
+    "id": "paper-breakbeat-2",
+    "title": "Swing in classic drum breaks",
+    "source": "Music Perception · 2017",
+    "url": "https://doi.org/10.1525/mp.2017.34.3.291",
+    "note": "Study the rhythm of drum breaks sampled in hip-hop. Compare the placement of the hits with a straight pulse.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "breakbeat",
+      "hip-hop"
+    ]
+  },
+  {
+    "id": "paper-grime-0",
+    "title": "Grime as ethnography",
+    "source": "European Journal of Cultural Studies · 2013",
+    "url": "https://doi.org/10.1177/1367549413491937",
+    "note": "Read how UK grime recordings can document neighbourhood life through the voices of MCs.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "grime"
+    ]
+  },
+  {
+    "id": "paper-acid-house-1",
+    "title": "Acid house and Psychic TV",
+    "source": "Preternature: Critical and Historical Studies on the Preternatural · 2021",
+    "url": "https://doi.org/10.5325/preternature.10.2.0249",
+    "note": "A case study of the imagery and beliefs associated with the group’s acid house recordings.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "acid-house"
+    ]
+  },
+  {
+    "id": "paper-tech-house-0",
+    "title": "Who decides what counts as tech house?",
+    "source": "Dancecult · 2025",
+    "url": "https://doi.org/10.12801/1947-5403.2025.17.01.02",
+    "note": "Explore debates about authenticity and the genre labels used for club music on social media.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "tech-house"
+    ]
+  },
+  {
+    "id": "paper-psytrance-3",
+    "title": "Listening on a dark psytrance floor",
+    "source": "Dancecult · 2009",
+    "url": "https://doi.org/10.12801/1947-5403.2009.01.01.10",
+    "note": "Read an interpretation of how dancers experience intensity at the darker end of psytrance.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "psytrance"
+    ]
+  },
+  {
+    "id": "paper-goa-trance-3",
+    "title": "Goa trance and festival spaces",
+    "source": "Cultural Studies Review · 2011",
+    "url": "https://doi.org/10.5130/csr.v17i1.1982",
+    "note": "Compare the role of place in Goa trance gatherings and at Burning Man.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "goa-trance"
+    ]
+  },
+  {
+    "id": "paper-footwork-0",
+    "title": "How Chicago footwork uses space",
+    "source": "Dancecult · 2021",
+    "url": "https://doi.org/10.12801/1947-5403.2021.13.01.13",
+    "note": "Read about the relationship between the music, dancers and the spaces in which battles take place.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "footwork"
+    ]
+  },
+  {
+    "id": "paper-hip-hop-1",
+    "title": "Sampling as musical analysis",
+    "source": "ZGMTH · 2025",
+    "url": "https://doi.org/10.31751/1221",
+    "note": "Consider how choosing and cutting a fragment can reveal a producer’s interpretation of a record.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "hip-hop",
+      "instrumental-hip-hop"
+    ]
+  },
+  {
+    "id": "paper-boom-bap-0",
+    "title": "Boom bap and trap in Belo Horizonte",
+    "source": "Dancecult · 2019",
+    "url": "https://doi.org/10.12801/1947-5403.2019.11.01.11",
+    "note": "Compare how generations of rappers in a Brazilian scene relate to these two sounds.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "boom-bap",
+      "trap"
+    ]
+  },
+  {
+    "id": "paper-lo-fi-hip-hop-0",
+    "title": "Beats for concentration",
+    "source": "IASPM Journal · 2019",
+    "url": "https://doi.org/10.5429/2079-3871(2019)v9i2.4en",
+    "note": "Explore the tension between attentive listening and music designed to accompany other work.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "lo-fi-hip-hop"
+    ]
+  },
+  {
+    "id": "paper-jazz-rap-0",
+    "title": "Jazz rap and cultural status",
+    "source": "Journal of Musicology · 2010",
+    "url": "https://doi.org/10.1525/jm.2010.27.4.435",
+    "note": "Trace how jazz references shaped the critical reception of hip-hop.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "jazz-rap"
+    ]
+  },
+  {
+    "id": "paper-turntablism-0",
+    "title": "Turntablism and recorded materials",
+    "source": "Popular Music · 2007",
+    "url": "https://doi.org/10.1017/s0261143008001499",
+    "note": "Consider how a DJ changes the musical function of an existing record.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "turntablism"
+    ]
+  },
+  {
+    "id": "paper-swing-0",
+    "title": "Timing inside a swing rhythm section",
+    "source": "Ethnomusicology · 1995",
+    "url": "https://doi.org/10.2307/852199",
+    "note": "Examine the small differences between the placement of notes across a jazz rhythm section.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "swing",
+      "jazz"
+    ]
+  },
+  {
+    "id": "paper-indie-rock-2",
+    "title": "What is indie rock?",
+    "source": "Popular Music and Society · 2005",
+    "url": "https://doi.org/10.1080/0300776042000300972",
+    "note": "Consider how a label for independent music came to describe a sound.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "indie-rock"
+    ]
+  },
+  {
+    "id": "paper-garage-rock-0",
+    "title": "Latino musicians in garage rock",
+    "source": "Popular Music and Society · 2008",
+    "url": "https://doi.org/10.1080/03007760701579977",
+    "note": "Trace Latino participation and influence in garage rock history.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "garage-rock"
+    ]
+  },
+  {
+    "id": "paper-reggae-1",
+    "title": "Psalms in Rastafari reggae",
+    "source": "Religion and the Arts · 2012",
+    "url": "https://doi.org/10.1163/156852912x651054",
+    "note": "Explore how Jamaican songwriters interpret and adapt the language of the Psalms.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "reggae",
+      "roots-reggae"
+    ]
+  },
+  {
+    "id": "paper-dancehall-2",
+    "title": "Body image in Jamaican dancehall",
+    "source": "Fat Studies · 2012",
+    "url": "https://doi.org/10.1080/21604851.2012.650033",
+    "note": "A close look at the messages about appearance carried by dancehall lyrics.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "dancehall"
+    ]
+  },
+  {
+    "id": "paper-classical-1",
+    "title": "Comparing multichannel microphone arrays",
+    "source": "Journal of the Audio Engineering Society · 2023",
+    "url": "https://doi.org/10.17743/jaes.2022.0091",
+    "note": "Study how different microphone layouts capture classical music in a recording session.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "classical",
+      "orchestral"
+    ]
+  },
+  {
+    "id": "paper-gregorian-chant-0",
+    "title": "Unison in Gregorian chant",
+    "source": "The Musical Quarterly · 1944",
+    "url": "https://doi.org/10.1093/mq/xxx.2.205",
+    "note": "A historical discussion of singing chant together on a single melodic line.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "gregorian-chant"
+    ]
+  },
+  {
+    "id": "paper-renaissance-polyphony-2",
+    "title": "Analysing Renaissance polyphony",
+    "source": "Early Music · 2000",
+    "url": "https://doi.org/10.1093/earlyj/xxviii.2.316",
+    "note": "Explore approaches to studying the simultaneous movement of several voices.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "renaissance-polyphony"
+    ]
+  },
+  {
+    "id": "paper-pop-1",
+    "title": "Synthesized space in pop production",
+    "source": "The Journal of the Acoustical Society of America · 2000",
+    "url": "https://doi.org/10.1121/1.4743399",
+    "note": "Read about the creation of depth and spatial effects in pop records.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "pop"
+    ]
+  },
+  {
+    "id": "paper-hyperpop-2",
+    "title": "How hyperpop became a genre online",
+    "source": "Cultural Sociology · 2024",
+    "url": "https://doi.org/10.1177/17499755241264905",
+    "note": "Investigate how Wikipedia editors negotiate the boundaries of a new style.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "hyperpop"
+    ]
+  },
+  {
+    "id": "paper-death-metal-2",
+    "title": "Understanding death metal vocals",
+    "source": "Music Perception · 2018",
+    "url": "https://doi.org/10.1525/mp.2018.35.5.527",
+    "note": "Read an experiment on how experience with the style affects the intelligibility of extreme vocals.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "death-metal"
+    ]
+  },
+  {
+    "id": "paper-doom-metal-0",
+    "title": "Emotional responses to death-doom",
+    "source": "Metal Music Studies · 2017",
+    "url": "https://doi.org/10.1386/mms.3.2.201_1",
+    "note": "An investigation into what fans find rewarding in a deliberately bleak sound.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "doom-metal"
+    ]
+  },
+  {
+    "id": "paper-djent-2",
+    "title": "Technology and metal since the 1980s",
+    "source": "Metal Music Studies · 2017",
+    "url": "https://doi.org/10.1386/mms.3.2.251_1",
+    "note": "Trace changes in how metal musicians use production technology, including the emergence of djent.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "djent",
+      "metal"
+    ]
+  },
+  {
+    "id": "paper-blues-1",
+    "title": "The blues as dance music",
+    "source": "Black Music Research Journal · 1990",
+    "url": "https://doi.org/10.2307/779534",
+    "note": "Examine the connection between the movements of dancers and the way the blues is played.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "blues"
+    ]
+  },
+  {
+    "id": "paper-folk-0",
+    "title": "Call and response in Romanian folk music",
+    "source": "Yearbook of the International Folk Music Council · 1979",
+    "url": "https://doi.org/10.2307/767563",
+    "note": "Read a study of alternation between singers in traditional Romanian performance.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "folk",
+      "romanian-folk"
+    ]
+  },
+  {
+    "id": "paper-bulgarian-folk-2",
+    "title": "Characteristics of Bulgarian folk music",
+    "source": "International Journal of Literature and Arts · 2014",
+    "url": "https://doi.org/10.11648/j.ijla.s.2014020501.16",
+    "note": "Explore a historical account of musical features in Bulgarian folk traditions.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "bulgarian-folk"
+    ]
+  },
+  {
+    "id": "paper-old-time-1",
+    "title": "Old-time dancing in Appalachia",
+    "source": "Dance Research Journal · 1989",
+    "url": "https://doi.org/10.1017/s0149767700010718",
+    "note": "Look at the social dances that give the instrumental repertoire its rhythmic setting.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "old-time"
+    ]
+  },
+  {
+    "id": "paper-sea-shanties-2",
+    "title": "Origins of sea shanties",
+    "source": "Music and Letters · 1937",
+    "url": "https://doi.org/10.1093/ml/xviii.3.259",
+    "note": "Explore how work at sea shaped the structure and function of these songs.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "sea-shanties"
+    ]
+  },
+  {
+    "id": "paper-reggaeton-0",
+    "title": "Speech rhythm in reggaeton",
+    "source": "ATeM Archiv für Textmusikforschung · 2020",
+    "url": "https://doi.org/10.15203/atem_2019_1.07",
+    "note": "Read about stress, pitch and phrasing in the vocal delivery of reggaeton songs.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "reggaeton"
+    ]
+  },
+  {
+    "id": "paper-salsa-0",
+    "title": "Who hears the clave in salsa?",
+    "source": "Acta Psychologica · 2014",
+    "url": "https://doi.org/10.1016/j.actpsy.2014.07.005",
+    "note": "Examine how expertise affects a listener’s perception of the clave pattern.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "salsa"
+    ]
+  },
+  {
+    "id": "paper-salsa-1",
+    "title": "Salsa beat estimation dataset",
+    "source": "Transactions of the International Society for Music Information Retrieval · 2024",
+    "url": "https://doi.org/10.5334/tismir.183",
+    "note": "A research dataset for comparing automatic beat tracking with annotated salsa recordings.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "salsa",
+      "latin"
+    ]
+  },
+  {
+    "id": "paper-cumbia-1",
+    "title": "Cuban influences on Panamanian cumbia",
+    "source": "Diagonal: An Ibero-American Music Review · 2021",
+    "url": "https://doi.org/10.5070/d86355327",
+    "note": "Trace the relationship between danzón and cumbia through Panamanian popular recordings.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "cumbia"
+    ]
+  },
+  {
+    "id": "paper-hardcore-punk-1",
+    "title": "Rhythm, riffs and timbre in extreme hardcore",
+    "source": "Music Theory Online · 2019",
+    "url": "https://doi.org/10.30535/mto.25.1.5",
+    "note": "A study of the challenges that very fast music poses for transcription and analysis.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "hardcore-punk"
+    ]
+  },
+  {
+    "id": "paper-post-punk-0",
+    "title": "Analysing post-punk through “Total Trash”",
+    "source": "Journal of Popular Music Studies · 1993",
+    "url": "https://doi.org/10.1111/j.1533-1598.1993.tb00081.x",
+    "note": "Consider how noise and instrumental texture can shape musical form.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "post-punk"
+    ]
+  },
+  {
+    "id": "paper-pop-punk-0",
+    "title": "What makes pop punk sound rebellious?",
+    "source": "Punk & Post-Punk · 2021",
+    "url": "https://doi.org/10.1386/punk_00032_1",
+    "note": "Explore how pop punk musicians present deviance through music and performance.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "pop-punk"
+    ]
+  },
+  {
+    "id": "paper-riot-grrrl-2",
+    "title": "Riot grrrl from within",
+    "source": "Signs: Journal of Women in Culture and Society · 1998",
+    "url": "https://doi.org/10.1086/495289",
+    "note": "Examine the internal politics of the movement and its musical communities.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "riot-grrrl"
+    ]
+  },
+  {
+    "id": "paper-country-0",
+    "title": "Why Nashville became a recording centre",
+    "source": "Popular Music and Society · 1994",
+    "url": "https://doi.org/10.1080/03007769408591571",
+    "note": "Explore the factors that helped concentrate the country music industry in Nashville.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "country"
+    ]
+  },
+  {
+    "id": "paper-amapiano-0",
+    "title": "A psychoacoustic approach to amapiano",
+    "source": "The Journal of the Acoustical Society of America · 2023",
+    "url": "https://doi.org/10.1121/10.0018079",
+    "note": "Follow a graphical analysis of how listeners can group the pulses of an amapiano track.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "amapiano"
+    ]
+  },
+  {
+    "id": "paper-afrobeat-2",
+    "title": "James Brown, Fela Kuti and Afrobeat",
+    "source": "American Studies · 2013",
+    "url": "https://doi.org/10.1353/ams.2013.0124",
+    "note": "Trace the exchange of rhythmic ideas between American funk and Nigerian Afrobeat.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "afrobeat",
+      "african",
+      "funk"
+    ]
+  },
+  {
+    "id": "paper-highlife-1",
+    "title": "Osoode and highlife in Ghana",
+    "source": "African Music : Journal of the International Library of African Music · 2026",
+    "url": "https://doi.org/10.21504/amj.v14i1.3038",
+    "note": "Read about the adaptation of a Ghanaian musical tradition in highlife.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "highlife"
+    ]
+  },
+  {
+    "id": "paper-gnawa-2",
+    "title": "Who defines Gnawa music?",
+    "source": "International Journal of Middle East Studies · 2023",
+    "url": "https://doi.org/10.1017/s0020743823001010",
+    "note": "Consider how racial categories and musical classification influence descriptions of the tradition.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "gnawa"
+    ]
+  },
+  {
+    "id": "paper-south-asian-2",
+    "title": "Music in the South Asian diaspora",
+    "source": "Genealogy · 2026",
+    "url": "https://doi.org/10.3390/genealogy10040122",
+    "note": "Read an analysis of performance, migration and the construction of identity.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "south-asian"
+    ]
+  },
+  {
+    "id": "paper-baul-0",
+    "title": "Baul music as oral tradition",
+    "source": "International Journal of Humanities and Social Science Invention · 2025",
+    "url": "https://doi.org/10.35629/7722-14019194",
+    "note": "Read about the transmission of songs through performers and communities in Bengal.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "baul"
+    ]
+  }
+]

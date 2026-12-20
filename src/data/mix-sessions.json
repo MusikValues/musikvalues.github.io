@@ -1,0 +1,1453 @@
+[
+  {
+    "id": "sessions-new-orleans-jazz",
+    "title": "Leroy Jones · Back To My Roots",
+    "source": "Bandcamp · Credits",
+    "url": "https://leroyjonesjazz.bandcamp.com/album/back-to-my-roots",
+    "note": "Leroy Jones produced these New Orleans sessions, with Tim Stambaugh at the desk and Joe Doherty mastering.",
+    "genres": [
+      "new-orleans-jazz",
+      "jazz"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-swing",
+    "title": "The Schwings Band · Swing Cantabile",
+    "source": "Bandcamp · Credits",
+    "url": "https://theschwingsband.bandcamp.com/track/swing-cantabile",
+    "note": "Gediminas Svilas handled the Vilnius sessions from recording through mastering.",
+    "genres": [
+      "swing"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-bebop",
+    "title": "Crosscurrents · Vol. I",
+    "source": "Bandcamp · Credits",
+    "url": "https://crosscurrents.bandcamp.com/album/vol-i",
+    "note": "André Fernandes tracked, mixed and mastered the group at Lisbon’s Estúdio Timbuktu.",
+    "genres": [
+      "bebop"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-modal-jazz",
+    "title": "The last recording session for Kind of Blue",
+    "source": "Miles Davis",
+    "url": "https://www.milesdavis.com/news/60-years-ago-miles-davis-completes-kind-of-blue/",
+    "note": "Read how the sextet cut All Blues and Flamenco Sketches from sketches without prior rehearsals.",
+    "genres": [
+      "modal-jazz"
+    ],
+    "topics": [
+      "recording",
+      "composition"
+    ]
+  },
+  {
+    "id": "sessions-free-jazz",
+    "title": "“A” Trio · Folk",
+    "source": "Bandcamp · Credits",
+    "url": "https://raedyassin.bandcamp.com/album/folk",
+    "note": "Rainer Robben handled the Lebanese improvisers’ session at Audio Cue Studio in Berlin.",
+    "genres": [
+      "free-jazz"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-jazz-fusion",
+    "title": "Daimon Brunton · The New Sound",
+    "source": "Bandcamp · Credits",
+    "url": "https://daimonbrunton.bandcamp.com/album/the-new-sound",
+    "note": "The notes explain four-part writing and credit Myles Mumford with recording, mixing and mastering.",
+    "genres": [
+      "jazz-fusion"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "composition"
+    ]
+  },
+  {
+    "id": "sessions-delta-blues",
+    "title": "Ivor S.K. · Delta Pines",
+    "source": "Bandcamp · Credits",
+    "url": "https://ivorsk.bandcamp.com/album/delta-pines",
+    "note": "Ivor S.K. credits Ziv for the mix and Dave Dempsey at The Wav Ranch for the master.",
+    "genres": [
+      "delta-blues",
+      "blues"
+    ],
+    "topics": [
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-piedmont-blues",
+    "title": "LOOK’EE HERE! · Sumthin’ Like Dat!",
+    "source": "Bandcamp · Credits",
+    "url": "https://lookeehere.bandcamp.com/album/sumthin-like-dat",
+    "note": "The vintage blues ensemble credits Randy Block with both mixing and mastering.",
+    "genres": [
+      "piedmont-blues"
+    ],
+    "topics": [
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-chicago-blues",
+    "title": "Mud Morganfield · Deep Mud",
+    "source": "Bandcamp · Credits",
+    "url": "https://mud-morganfield.bandcamp.com/album/deep-mud",
+    "note": "The credits trace the Chicago sessions at Joy Ride Studio and additional mastering in Brookfield.",
+    "genres": [
+      "chicago-blues"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-hill-country-blues",
+    "title": "GravelRoad · Duty To Warn",
+    "source": "Bandcamp · Credits",
+    "url": "https://gravelroad.bandcamp.com/album/duty-to-warn",
+    "note": "Jack Endino recorded, mixed and mastered GravelRoad’s blend of hill country blues and heavy rock.",
+    "genres": [
+      "hill-country-blues"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-texas-blues",
+    "title": "Walter T. Higgs · Just A Few Miles To Go",
+    "source": "Bandcamp · Credits",
+    "url": "https://walterthiggs.bandcamp.com/album/just-a-few-miles-to-go",
+    "note": "The Austin sessions moved from Arlyn to Wire Studio before Jerry Tubb mastered the record at Terra Nova.",
+    "genres": [
+      "texas-blues"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-gregorian-chant",
+    "title": "Donna Stewart & Mignarda · Adoro Te",
+    "source": "Bandcamp · Credits",
+    "url": "https://mignarda.bandcamp.com/album/adoro-te-gregorian-chant-hymns-marian-antiphons",
+    "note": "Ron Andrico and Donna Stewart mixed and mastered the live chant recording from Cleveland.",
+    "genres": [
+      "gregorian-chant"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-renaissance-polyphony",
+    "title": "Mignarda · Harmonia Caelestis",
+    "source": "Bandcamp · Credits",
+    "url": "https://mignarda.bandcamp.com/album/harmonia-caelestis-16th-century-spanish-motets-for-voice-lute",
+    "note": "Will Russell engineered these Spanish motets for voice and lute at Electric Wilburland.",
+    "genres": [
+      "renaissance-polyphony"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-baroque",
+    "title": "Emi Ferguson & Ruckus · Fly the Coop",
+    "source": "Bandcamp · Credits",
+    "url": "https://emiferguson.bandcamp.com/album/fly-the-coop-bach-sonatas-and-preludes-high-res-88k-24bit",
+    "note": "Emi Ferguson and Dave Snyder mixed the Bach sessions before Alan Silverman mastered them.",
+    "genres": [
+      "baroque"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-opera",
+    "title": "Alberto Carretero · Renacer",
+    "source": "Bandcamp · Credits",
+    "url": "https://albertocarretero.bandcamp.com/album/renacer-lp",
+    "note": "The opera credits name Alfred Reiter as recording, mixing and mastering engineer.",
+    "genres": [
+      "opera"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-classical-minimalism",
+    "title": "Erik Hall · Music for 18 Musicians",
+    "source": "Bandcamp · Credits",
+    "url": "https://erikhall.bandcamp.com/album/music-for-18-musicians-steve-reich",
+    "note": "Hall recorded Reich’s work at home before mixing in Chicago and mastering in Detroit.",
+    "genres": [
+      "classical-minimalism"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-romanian-folk",
+    "title": "Corina Sîrghi · Danube",
+    "source": "Bandcamp · Credits",
+    "url": "https://corinasirghi.bandcamp.com/album/danube",
+    "note": "The Bucharest session credits identify Ieronim Pogorilovschi as co-producer, mixer and mastering engineer.",
+    "genres": [
+      "romanian-folk"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-bulgarian-folk",
+    "title": "Kathryn Mitchell and Friends · Kreinah Po Pato",
+    "source": "Bandcamp · Credits",
+    "url": "https://kathrynmitchell.bandcamp.com/album/kreinah-po-pato",
+    "note": "Viktor Yordanov recorded, mixed and mastered this Bulgarian folk arrangement in Plovdiv.",
+    "genres": [
+      "bulgarian-folk"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-irish-traditional",
+    "title": "DUACH · Duach",
+    "source": "Bandcamp · Credits",
+    "url": "https://duach.bandcamp.com/album/duach",
+    "note": "The credits identify three live tracks from Switzerland and Liam King’s mixing and mastering work.",
+    "genres": [
+      "irish-traditional",
+      "folk"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-old-time",
+    "title": "T&T · Sally in the Garden / Waiting for Nancy",
+    "source": "Bandcamp · Credits",
+    "url": "https://tntcajun.bandcamp.com/track/sally-in-the-garden-waiting-for-nancy",
+    "note": "A Kentucky living room hosted this live medley, with Andrew Taylor handling the mix and master.",
+    "genres": [
+      "old-time"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-sea-shanties",
+    "title": "Key O' Sea · Adriarctic Ground",
+    "source": "Bandcamp · Credits",
+    "url": "https://keyosea.bandcamp.com/album/adriarctic-ground",
+    "note": "Four traditional shanties meet other songs in these sessions mixed by P. Rob Pianezza.",
+    "genres": [
+      "sea-shanties"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-fado",
+    "title": "Telmo Pires · Através do Fado",
+    "source": "Bandcamp · Credits",
+    "url": "https://telmopires.bandcamp.com/album/atrav-s-do-fado",
+    "note": "Davide Zaccaria handled production, recording, mixing and mastering at Saafran Studio.",
+    "genres": [
+      "fado"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-bluegrass",
+    "title": "Crying Uncle Bluegrass Band · Monroe Bridge",
+    "source": "Bandcamp · Credits",
+    "url": "https://cryinguncle.bandcamp.com/album/monroe-bridge",
+    "note": "The Berkeley session credits pair producer Keith Little with engineer David Luke.",
+    "genres": [
+      "bluegrass",
+      "country"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-western-swing",
+    "title": "VOLK · Boutique Western Swing Compositions",
+    "source": "Bandcamp · Credits",
+    "url": "https://livevolk.bandcamp.com/album/boutique-western-swing-compositions",
+    "note": "The musicians describe recording live to two-inch tape and keeping the mix and master analog.",
+    "genres": [
+      "western-swing"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-honky-tonk",
+    "title": "The Honky Tonk Zeros · The Honky Tonk Zeros",
+    "source": "Bandcamp · Credits",
+    "url": "https://thehonkytonkzeros.bandcamp.com/album/the-honky-tonk-zeros",
+    "note": "Jordan Wilding mixed the band’s self-titled recording and Wayne Cochrane mastered it.",
+    "genres": [
+      "honky-tonk"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-nashville-sound",
+    "title": "Jimmy Touzel · Lonesome Lullabies",
+    "source": "Bandcamp · Credits",
+    "url": "https://jimmytouzel.bandcamp.com/album/lonesome-lullabies",
+    "note": "Touzel details the Nashville sound influence, tape mix, plate reverb and Carl Saff’s mastering.",
+    "genres": [
+      "nashville-sound"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "sessions-bakersfield-sound",
+    "title": "Sean Burns & Lost Country · A Bakersfield Half-Dozen",
+    "source": "Bandcamp · Credits",
+    "url": "https://seanburns.bandcamp.com/album/a-bakersfield-half-dozen",
+    "note": "Scott Franchuk mixed and mastered the band’s Bakersfield selections at Riverdale Recorders.",
+    "genres": [
+      "bakersfield-sound"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-ska",
+    "title": "Western Standard Time Ska Orchestra · Unshackled / Bedouin Ska",
+    "source": "Bandcamp · Credits",
+    "url": "https://westernstandardtimeskaorchestra.bandcamp.com/album/unshackled-bedouin-ska",
+    "note": "Solomon Jabby handled the mix and master for these two orchestral ska tracks.",
+    "genres": [
+      "ska"
+    ],
+    "topics": [
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-rocksteady",
+    "title": "Cosmic Shuffling · Hope For Longer Days",
+    "source": "Bandcamp · Credits",
+    "url": "https://fruitsrecords.bandcamp.com/album/hope-for-longer-days",
+    "note": "The credits trace the mix from Roberto Sánchez in Santander to Adi Flück’s vinyl cut in Bern.",
+    "genres": [
+      "rocksteady"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-roots-reggae",
+    "title": "Sylford Walker · Time Has Come",
+    "source": "Bandcamp · Credits",
+    "url": "https://sunvibesmusic.bandcamp.com/album/time-has-come",
+    "note": "The credits connect vocal sessions in Jamaica with musicians in Mexico and a master at Gideon Bass.",
+    "genres": [
+      "roots-reggae",
+      "reggae",
+      "reggae-dub"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-dub",
+    "title": "Akali Dubworks · Rebel",
+    "source": "Bandcamp · Credits",
+    "url": "https://akalidubworks.bandcamp.com/album/rebel",
+    "note": "Akali Dubworks produced and mixed this dub release before sending it to Pressure Mastering.",
+    "genres": [
+      "dub"
+    ],
+    "topics": [
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-dancehall",
+    "title": "Restart Riddim · Various artists",
+    "source": "Bandcamp · Credits",
+    "url": "https://karamanti.bandcamp.com/album/restart-riddim",
+    "note": "AudioTraxx Production mixed and mastered the songs on this shared riddim in Old Harbor, Jamaica.",
+    "genres": [
+      "dancehall"
+    ],
+    "topics": [
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-lovers-rock",
+    "title": "Prince Fatty feat. Hollie Cook · You Know I’m No Good",
+    "source": "Bandcamp · Credits",
+    "url": "https://princefatty.bandcamp.com/album/you-know-im-no-good-feat-hollie-cook",
+    "note": "Prince Fatty recorded, produced and mixed Hollie Cook’s cover, with Noah Priddle mastering.",
+    "genres": [
+      "lovers-rock"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-reggaeton",
+    "title": "Daddy Yankee & Bad Bunny · X Última Vez",
+    "source": "Apple Music · Credits",
+    "url": "https://music.apple.com/us/song/1646697256",
+    "note": "The credits list La Paciencia and OMB among the recording engineers and Michael Fuller for mastering.",
+    "genres": [
+      "reggaeton"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-salsa",
+    "title": "Sabor y Control · Dispara Ya",
+    "source": "Bandcamp · Credits",
+    "url": "https://nyctrust.bandcamp.com/track/dispara-ya",
+    "note": "The salsa session moved from Lima to Eric Banta in Brooklyn and Frank Merritt at The Carvery in London.",
+    "genres": [
+      "salsa",
+      "latin"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-cumbia",
+    "title": "Los Pirañas · Toma Tu Jabón Kapax",
+    "source": "Bandcamp · Credits",
+    "url": "https://lospiranas.bandcamp.com/album/toma-tu-jab-n-kapax",
+    "note": "Eblis Álvarez handled the recording, mix and master of this Bogotá session.",
+    "genres": [
+      "cumbia"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-bossa-nova",
+    "title": "Geovane Santos · Jobim",
+    "source": "Bandcamp · Credits",
+    "url": "https://geovanesantos.bandcamp.com/album/jobim",
+    "note": "Gio Blackmon engineered this New Orleans tribute to Jobim, produced by Geovane Santos.",
+    "genres": [
+      "bossa-nova"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-tango",
+    "title": "Graciano 4 Cuarteto · Tango Inmersivo",
+    "source": "Bandcamp · Credits",
+    "url": "https://graciano4cuarteto.bandcamp.com/album/tango-inmersivo",
+    "note": "The quartet’s release notes describe a tango album recorded, mixed and mastered in Dolby Atmos.",
+    "genres": [
+      "tango"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-amapiano",
+    "title": "Boddhi Satva & Tracie Cieara · Forever (Amapiano Main Mix)",
+    "source": "Bandcamp · Credits",
+    "url": "https://boddhisatvaofficial.bandcamp.com/track/forever-amapiano-main-mix",
+    "note": "Casey Graham recorded and mixed the vocals, with Martin Iveson credited for mastering.",
+    "genres": [
+      "amapiano"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-afrobeat",
+    "title": "The Public Opinion Afro Orchestra · Naming & Blaming",
+    "source": "Bandcamp · Credits",
+    "url": "https://tpoao.bandcamp.com/album/naming-blaming",
+    "note": "Tristan Ludowyk recorded and mixed the orchestra, with Lachlan Carrick at Moose Mastering.",
+    "genres": [
+      "afrobeat",
+      "african"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-highlife",
+    "title": "Ahemaa Nwomkro · Yebre Ma Owuo",
+    "source": "Bandcamp · Credits",
+    "url": "https://ahemaanwomkro.bandcamp.com/album/yebre-ma-owuo",
+    "note": "Max Weissenfeldt handled production, recording, mixing and mastering for this Kumasi highlife project.",
+    "genres": [
+      "highlife"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-gnawa",
+    "title": "Maalem Mahmoud Gania · Colours of the Night",
+    "source": "Bandcamp · Credits",
+    "url": "https://maalemmahmoudgania.bandcamp.com/album/colours-of-the-night",
+    "note": "The credits pair Ali Faraoui’s Casablanca mix with Julian Tardo’s master in Hove.",
+    "genres": [
+      "gnawa"
+    ],
+    "topics": [
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-hindustani",
+    "title": "Jaffar Hussain Randhawa · Raag Sultani",
+    "source": "Bandcamp · Credits",
+    "url": "https://honiunhoni.bandcamp.com/track/raag-sultani",
+    "note": "Daniyal Ahmed recorded and produced the raga, with Nizar Lalani mixing and mastering.",
+    "genres": [
+      "hindustani",
+      "south-asian"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-carnatic",
+    "title": "Roopa Mahadevan · Roopa in Six Yards: A Carnatic Playlist",
+    "source": "Bandcamp · Credits",
+    "url": "https://roopamahadevan.bandcamp.com/album/roopa-in-six-yards-a-carnatic-playlist",
+    "note": "The credits link sessions in Mumbai and Brooklyn with Ishit Kuberkar’s mix and master in Chennai.",
+    "genres": [
+      "carnatic"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-qawwali",
+    "title": "Rizwan-Muazzam Qawwali · At the Feet of the Beloved",
+    "source": "Bandcamp · Credits",
+    "url": "https://rizwanmuazzamqawwali.bandcamp.com/album/at-the-feet-of-the-beloved",
+    "note": "The group recorded in Faisalabad before Tim Oliver mixed and mastered the performances.",
+    "genres": [
+      "qawwali"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-baul",
+    "title": "Shikor Bangladesh All Stars · Shadho Ki Re Amar",
+    "source": "Bandcamp · Credits",
+    "url": "https://funkiwala.bandcamp.com/track/shadho-ki-re-amar",
+    "note": "The credits trace this Baul performance from Echo Bass in Dhaka to mixing and mastering in London.",
+    "genres": [
+      "baul"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-psych-rock",
+    "title": "Red Lama · Memory Terrain",
+    "source": "Bandcamp · Credits",
+    "url": "https://redlamaband.bandcamp.com/album/memory-terrain",
+    "note": "Red Lama and Nikolaj Nielsen shared the mix and production, with Brian Mørk Hansen mastering.",
+    "genres": [
+      "psych-rock",
+      "rock"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-prog-rock",
+    "title": "Ice Age · Waves Of Loss And Power",
+    "source": "Bandcamp · Credits",
+    "url": "https://lasersedge.bandcamp.com/album/waves-of-loss-and-power",
+    "note": "The band’s notes identify Rich Mouser as both mixing and mastering engineer.",
+    "genres": [
+      "prog-rock"
+    ],
+    "topics": [
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-grunge",
+    "title": "Malfunkshun · Glow",
+    "source": "Bandcamp · Credits",
+    "url": "https://malfunkshun333.bandcamp.com/album/glow",
+    "note": "The credits track the drums to New York and Don Gunn’s mix and master to Seattle.",
+    "genres": [
+      "grunge"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-indie-rock",
+    "title": "Some Remain · Feel Low",
+    "source": "Bandcamp · Credits",
+    "url": "https://someremain.bandcamp.com/album/feel-low-2",
+    "note": "Some Remain recorded the music, then shared production and mixing with Jamie Hyland.",
+    "genres": [
+      "indie-rock"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-shoegaze",
+    "title": "Midsommar · The dream we had",
+    "source": "Bandcamp · Credits",
+    "url": "https://midsommarofficial.bandcamp.com/album/the-dream-we-had",
+    "note": "Mikhail Kurochkin mixed and mastered these recordings from Mustache Ministry Studio.",
+    "genres": [
+      "shoegaze"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-garage-rock",
+    "title": "The Routes · Shake Five",
+    "source": "Bandcamp · Credits",
+    "url": "https://theroutesjp.bandcamp.com/album/shake-five",
+    "note": "The Routes recorded the release themselves, with Christopher Jack mixing and mastering.",
+    "genres": [
+      "garage-rock"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-thrash-metal",
+    "title": "Sacrifix · The Limit Of Thrash",
+    "source": "Bandcamp · Credits",
+    "url": "https://sacrifix.bandcamp.com/album/the-limit-of-thrash",
+    "note": "The album pairs producer Frank Gasparotto with mixing and mastering engineer Marco Nunes.",
+    "genres": [
+      "thrash-metal"
+    ],
+    "topics": [
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-death-metal",
+    "title": "Blood Mortized · The Demon, the Angel, the Disease",
+    "source": "Bandcamp · Credits",
+    "url": "https://chaos-records.bandcamp.com/album/the-demon-the-angel-the-disease",
+    "note": "The credits separate the Norwegian drum sessions from Linus Nirbrant’s work at Audiogrind Studios.",
+    "genres": [
+      "death-metal"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-black-metal",
+    "title": "Dødsferd · Dødsferd",
+    "source": "Bandcamp · Credits",
+    "url": "https://dodsferdofficial.bandcamp.com/album/d-dsferd",
+    "note": "The 2004 recording, mix and master all took place at Encore Studio in Athens.",
+    "genres": [
+      "black-metal"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-doom-metal",
+    "title": "Surgery of Doom · Dominion",
+    "source": "Bandcamp · Credits",
+    "url": "https://surgeryofdoom.bandcamp.com/album/dominion",
+    "note": "The release notes date the recording, mixing and mastering sessions to the first months of 2023.",
+    "genres": [
+      "doom-metal"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-djent",
+    "title": "AURAS · Panacea (Instrumental)",
+    "source": "Bandcamp · Credits",
+    "url": "https://auras.bandcamp.com/album/panacea-instrumental",
+    "note": "Chris Cosentino took the instrumental through recording, mixing and mastering at Citadel Studio.",
+    "genres": [
+      "djent"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-hardcore-punk",
+    "title": "Stressed Out · Rebirth",
+    "source": "Bandcamp · Credits",
+    "url": "https://stressedoutnj.bandcamp.com/album/rebirth",
+    "note": "Pete Steinkopf produced and mixed the Little Eden sessions, with Alan Douches mastering.",
+    "genres": [
+      "hardcore-punk",
+      "punk"
+    ],
+    "topics": [
+      "recording",
+      "production",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-post-punk",
+    "title": "Basic Shapes · Low energy",
+    "source": "Bandcamp · Credits",
+    "url": "https://basicshapespunk.bandcamp.com/album/low-energy",
+    "note": "Alex Veckerlé recorded and mixed the 13 tracks, with Mikey Young handling the master.",
+    "genres": [
+      "post-punk"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-pop-punk",
+    "title": "Small Talk · What's Left",
+    "source": "Bandcamp · Credits",
+    "url": "https://smalltalk519.bandcamp.com/album/whats-left",
+    "note": "Hunter Bennett shares production credits with Alex Telfer and handled the mix and master.",
+    "genres": [
+      "pop-punk"
+    ],
+    "topics": [
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-riot-grrrl",
+    "title": "Death Pill · Sologamy",
+    "source": "Bandcamp · Credits",
+    "url": "https://deathpillgrrrlz.bandcamp.com/album/sologamy",
+    "note": "The Ukrainian trio credits Dmytro Bastanov with the mix and master for this riot grrrl crossover.",
+    "genres": [
+      "riot-grrrl"
+    ],
+    "topics": [
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-midwest-emo",
+    "title": "Kule · Keep Up, Lose Everything",
+    "source": "Bandcamp · Credits",
+    "url": "https://bekule.bandcamp.com/album/keep-up-lose-everything",
+    "note": "The band traces its Madison sessions from Luke Ferkovich’s guitar and vocal takes to the final master.",
+    "genres": [
+      "midwest-emo"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-synth-pop",
+    "title": "Future Analog · Hope Vol 1",
+    "source": "Bandcamp · Credits",
+    "url": "https://futureanalog.bandcamp.com/album/hope-vol-1",
+    "note": "Future Analog performed, mixed and mastered the album over a two-year production period.",
+    "genres": [
+      "synth-pop"
+    ],
+    "topics": [
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-dream-pop",
+    "title": "Powder Pink & Sweet · Blue Sunshine",
+    "source": "Bandcamp · Credits",
+    "url": "https://powderpinkandsweet.bandcamp.com/track/blue-sunshine",
+    "note": "The group and Gavin Ross shared recording and mixing duties before Arthur Rizk mastered the release.",
+    "genres": [
+      "dream-pop"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-k-pop",
+    "title": "i-dle · TOMBOY",
+    "source": "Apple Music · Credits",
+    "url": "https://music.apple.com/us/song/1802621240",
+    "note": "The single credits distinguish the vocal recording team from Kwon Nam Woo’s mastering role.",
+    "genres": [
+      "k-pop"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-hyperpop",
+    "title": "Tiefling · The Broken Toys",
+    "source": "Bandcamp · Credits",
+    "url": "https://tiefling.bandcamp.com/album/the-broken-toys",
+    "note": "Jack Salvucci wrote, played and recorded every part before mixing and mastering the album.",
+    "genres": [
+      "hyperpop"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "composition"
+    ]
+  },
+  {
+    "id": "sessions-art-pop",
+    "title": "Recording The Sensual World with Kate Bush",
+    "source": "Sound On Sound · mu:zines",
+    "url": "https://www.muzines.benhall.co.uk/articles/the-sensual-world-of-kate-bush/5793",
+    "note": "Del Palmer describes the Fairlight drum patterns, piano choices and tape sound behind the album.",
+    "genres": [
+      "art-pop"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "production",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "sessions-funk",
+    "title": "Doombalaya · Cold Train Funk",
+    "source": "Bandcamp · Credits",
+    "url": "https://doombalaya.bandcamp.com/track/cold-train-funk",
+    "note": "The Parlor Studios sessions credit three mixers, including mastering engineer Chris Finney.",
+    "genres": [
+      "funk"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-motown",
+    "title": "Marvin Gaye · What’s Going On, 40th anniversary",
+    "source": "MusicBrainz · Reissue notes",
+    "url": "https://musicbrainz.org/release/749424b6-cd72-4216-b5d4-440831c80c37",
+    "note": "The reissue notes distinguish the remastered album, an early test mix and the original Detroit mix.",
+    "genres": [
+      "motown"
+    ],
+    "topics": [
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-memphis-soul",
+    "title": "Al Green · I Found a Reason",
+    "source": "Bandcamp · Credits",
+    "url": "https://algreen.bandcamp.com/track/i-found-a-reason",
+    "note": "The credits trace the session from Memphis Magnetic Recording Co. to Clay Jones’s Mississippi mix.",
+    "genres": [
+      "memphis-soul"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-neo-soul",
+    "title": "Kaia Laurielle · Waves",
+    "source": "Bandcamp · Credits",
+    "url": "https://kaialaurielle.bandcamp.com/album/waves",
+    "note": "Benvolio produced, recorded and mixed the track before Tim Debney mastered it.",
+    "genres": [
+      "neo-soul"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-contemporary-rnb",
+    "title": "Summer Walker, SZA & Cardi B · No Love (Extended Version)",
+    "source": "Apple Music · Credits",
+    "url": "https://music.apple.com/us/song/1615478014",
+    "note": "The engineering credits distinguish recording, stereo and immersive mixing, and mastering.",
+    "genres": [
+      "contemporary-rnb",
+      "rnb-soul"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-boom-bap",
+    "title": "C.Facts · Who Really Got the Skills",
+    "source": "Bandcamp · Credits",
+    "url": "https://cfacts.bandcamp.com/track/who-really-got-the-skills",
+    "note": "C.Facts outlines a beat made on an MPC 2000 XL and mixed and mastered in Ableton Live.",
+    "genres": [
+      "boom-bap"
+    ],
+    "topics": [
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-trap",
+    "title": "Future · Jersey",
+    "source": "Apple Music · Credits",
+    "url": "https://music.apple.com/us/song/1776964323",
+    "note": "Metro Boomin shares production with Southside and handles mixing, with Chris Athens mastering.",
+    "genres": [
+      "trap"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-drill",
+    "title": "Chief Keef · Love Sosa",
+    "source": "Apple Music · Credits",
+    "url": "https://music.apple.com/us/song/1702613677",
+    "note": "The credits connect Young Chop’s production with James Hunt’s mix and Chris Bellman’s master.",
+    "genres": [
+      "drill"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-instrumental-hip-hop",
+    "title": "Omas · Plying Trade",
+    "source": "Bandcamp · Credits",
+    "url": "https://soundweightrecords.bandcamp.com/album/plying-trade-2",
+    "note": "Omas recorded, produced and mixed this instrumental record, with Ken Long handling the master.",
+    "genres": [
+      "instrumental-hip-hop"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-lo-fi-hip-hop",
+    "title": "AQUIFER · Lo-Fi Hip Hop Chills 2 Beat 2",
+    "source": "Bandcamp · Credits",
+    "url": "https://aquifer1.bandcamp.com/album/lo-fi-hip-hop-chills-2-beat-2",
+    "note": "The credits list James Fisher across the recording, production, mixing and mastering stages.",
+    "genres": [
+      "lo-fi-hip-hop"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-jazz-rap",
+    "title": "Electric Sheep Collective · Nope-Hope",
+    "source": "Bandcamp · Credits",
+    "url": "https://electricsheepcollective.bandcamp.com/album/nope-hope",
+    "note": "Francesco Di Marco captured the live session at 8 Hertz Audio before Luigi Lusini mixed and mastered it.",
+    "genres": [
+      "jazz-rap"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-g-funk",
+    "title": "Killah Toni · West Coast",
+    "source": "Bandcamp · Credits",
+    "url": "https://killahtoni.bandcamp.com/track/west-coast",
+    "note": "The credits place the session at Pool Room Studio and name Tha Jesta as producer, mixer and mastering engineer.",
+    "genres": [
+      "g-funk"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-turntablism",
+    "title": "D-Styles · Phantazmagorea",
+    "source": "Bandcamp · Credits",
+    "url": "https://d-styles.bandcamp.com/album/phantazmagorea",
+    "note": "The scratches, arrangement and production are by D-Styles, with Daddy Kev mixing and Ken Lee mastering.",
+    "genres": [
+      "turntablism"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-massey",
+    "title": "Restoring Jazz at Massey Hall",
+    "source": "Craft Recordings",
+    "note": "The reissue notes explain Charles Mingus’s bass overdubs and Paul Blakemore’s 24-bit restoration.",
+    "url": "https://craftrecordings.com/blogs/news/hot-house-the-complete-jazz-at-massey-hall-recordings",
+    "genres": [
+      "bebop"
+    ],
+    "topics": [
+      "recording",
+      "mastering",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-legacy",
+    "title": "Kind of Blue studio sequences",
+    "source": "Miles Davis",
+    "note": "Trace the session order, alternate takes and Irving Townsend’s role in the Columbia sessions.",
+    "url": "https://milesdavis.com/albums/kind-of-blue-legacy-edition/",
+    "genres": [
+      "modal-jazz"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-showell",
+    "title": "Miles Showell on the Rolling Stones",
+    "source": "Abbey Road",
+    "note": "Showell explains his half-speed vinyl masters of Sticky Fingers, Some Girls and Exile on Main St.",
+    "url": "https://www.abbeyroad.com/news/miles-showell-on-remastering-the-rolling-stones-2736",
+    "genres": [
+      "rock"
+    ],
+    "topics": [
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-albini",
+    "title": "Nirvana · In Utero anniversary mixes",
+    "source": "Nirvana",
+    "note": "Compare the track listings for Steve Albini’s original mixes and the 2013 versions.",
+    "url": "https://www.nirvana.com/releases-archive/in-utero-20th/",
+    "genres": [
+      "grunge"
+    ],
+    "topics": [
+      "mixing"
+    ]
+  },
+  {
+    "id": "sessions-wilson",
+    "title": "Oscar Wilson · One Room Blues",
+    "source": "Bandcamp · Credits",
+    "note": "Sam Burckhardt and Joel Paterson produced the Chicago sessions, engineered by Alex Hall.",
+    "url": "https://samburckhardt.bandcamp.com/album/one-room-blues",
+    "genres": [
+      "chicago-blues"
+    ],
+    "topics": [
+      "recording",
+      "production",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-choir",
+    "title": "London Bulgarian Choir · Songs of Forbidden Love",
+    "source": "Bandcamp · Credits",
+    "note": "The choir names its production team and credits Ivan Kovachev with mixing and mastering.",
+    "url": "https://londonbulgarianchoir.bandcamp.com/album/songs-of-forbidden-love",
+    "genres": [
+      "bulgarian-folk"
+    ],
+    "topics": [
+      "production",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-stout",
+    "title": "Jonathan Stout and his Campus Five · Let It Snow",
+    "source": "Bandcamp · Credits",
+    "url": "https://campusfive.bandcamp.com/album/let-it-snow",
+    "note": "Stout and Hilary Alexander produced the sessions, with Wally Hersom editing, mixing and mastering.",
+    "genres": [
+      "swing"
+    ],
+    "topics": [
+      "recording",
+      "production",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-williams",
+    "title": "Jimmy Lee Williams · Hoot Your Belly",
+    "source": "Bandcamp · Credits",
+    "url": "https://jimmyleewilliams.bandcamp.com/album/hoot-your-belly",
+    "note": "The credits distinguish Williams’s arrangements from Matthew Johnson and Bruce Watson’s production.",
+    "genres": [
+      "piedmont-blues"
+    ],
+    "topics": [
+      "production",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-akchote",
+    "title": "Noël Akchoté · Gregorian Chants, Vol. 2",
+    "source": "Bandcamp · Credits",
+    "url": "https://noelakchote.bandcamp.com/album/gregorian-chants-vol-2-early-music-series",
+    "note": "The guitarist credits his own production on a Paris recording of chant adapted for acoustic guitar.",
+    "genres": [
+      "gregorian-chant"
+    ],
+    "topics": [
+      "production",
+      "recording"
+    ]
+  },
+  {
+    "id": "sessions-jackson",
+    "title": "Kenny Jackson and Friends · Over the Mountain",
+    "source": "Bandcamp · Credits",
+    "url": "https://kennyjackson.bandcamp.com/album/over-the-mountain",
+    "note": "Kenny Jackson produced the album and Tim Brown took the recording through mastering.",
+    "genres": [
+      "old-time"
+    ],
+    "topics": [
+      "production",
+      "recording",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-palomo",
+    "title": "Robert Palomo · Heave Me Hearties All",
+    "source": "Bandcamp · Credits",
+    "url": "https://robertpalomo-singer-songwriter.bandcamp.com/track/heave-me-hearties-all",
+    "note": "The song credits identify Palomo as both performer and producer of this modern shanty.",
+    "genres": [
+      "sea-shanties"
+    ],
+    "topics": [
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-endino",
+    "title": "Nirvana’s first demo sessions",
+    "source": "Nirvana",
+    "url": "https://www.nirvana.com/timelines/",
+    "note": "The band’s chronology places the ten-song demo with Seattle producer Jack Endino.",
+    "genres": [
+      "grunge"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "sessions-sonico",
+    "title": "SONICO · Rovira 100",
+    "source": "Bandcamp · Credits",
+    "url": "https://sonico.bandcamp.com/album/rovira-100",
+    "note": "The credits trace the production by El Antitango Records through editing in Belgium and mastering in Argentina.",
+    "genres": [
+      "tango"
+    ],
+    "topics": [
+      "mixing",
+      "production",
+      "mastering"
+    ]
+  },
+  {
+    "id": "sessions-quartet",
+    "title": "A Carnatic Quartet · Sound of ACQ, Vol. 1",
+    "source": "Bandcamp · Credits",
+    "url": "https://acarnaticquartet.bandcamp.com/album/sound-of-acq-volume-1",
+    "note": "Shreya Devnath and Praveen Sparsh share arrangement and production credits.",
+    "genres": [
+      "carnatic"
+    ],
+    "topics": [
+      "recording",
+      "production",
+      "mixing",
+      "mastering"
+    ]
+  }
+]

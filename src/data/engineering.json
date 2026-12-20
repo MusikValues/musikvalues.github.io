@@ -1,0 +1,1256 @@
+[
+  {
+    "id": "eng-van-gelder",
+    "title": "Rudy Van Gelder’s living room studio",
+    "source": "Smithsonian",
+    "url": "https://americanhistory.si.edu/explore/stories/miles-davis-rudy-van-gelder-and-living-room-recording-studio-part-2-2",
+    "note": "Trace how Van Gelder’s attention to mic placement shaped Miles Davis’s early recordings.",
+    "genres": [
+      "jazz"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-miles-wilder",
+    "title": "Returning to the three-track tapes of Kind of Blue",
+    "source": "Stereophile",
+    "url": "https://www.stereophile.com/content/fifth-element-34",
+    "note": "See how Mark Wilder derived a stereo image from the three-channel safety masters.",
+    "genres": [
+      "modal-jazz"
+    ],
+    "topics": [
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "eng-big-band",
+    "title": "Recording a big band",
+    "source": "Jazz at Lincoln Center",
+    "url": "https://jazz.org/wp-content/uploads/2024/04/Recording_Your_Band.pdf",
+    "note": "Compare microphone layouts for different concert spaces in this illustrated PDF.",
+    "genres": [
+      "swing"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-jazz-stereo",
+    "title": "Building a stereo image for jazz",
+    "source": "AudioTechnology",
+    "url": "https://www.audiotechnology.com/features/recording-jazz",
+    "note": "Learn how to control a piano’s width and apparent distance within an ensemble mix.",
+    "genres": [
+      "jazz"
+    ],
+    "topics": [
+      "recording",
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-selwyn-jazz",
+    "title": "Mixing the Selwyn Jazz big band",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/session-notes-selwyn-jazz-part-2",
+    "note": "Blend spot mics into a room recording while preserving the acoustic balance of the band.",
+    "genres": [
+      "swing"
+    ],
+    "topics": [
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-tone-poet",
+    "title": "Mastering Blue Note’s Tone Poet reissues",
+    "source": "Blue Note Records",
+    "url": "https://www.bluenote.com/spotlight/blue-note-tone-poetry-and-audiophilia/",
+    "note": "Producer Joe Harley explains the choices behind the label’s vinyl reissues with Kevin Gray.",
+    "genres": [
+      "jazz"
+    ],
+    "topics": [
+      "mastering"
+    ]
+  },
+  {
+    "id": "eng-bruce-watson",
+    "title": "Bruce Watson and the Fat Possum sessions",
+    "source": "Tape Op",
+    "url": "https://tapeop.com/interviews/40/bruce-watson",
+    "note": "Follow Watson from making home demos to recording the musicians of northern Mississippi.",
+    "genres": [
+      "hill-country-blues"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "eng-clarksdale",
+    "title": "Recording blues in Clarksdale",
+    "source": "Mix",
+    "url": "https://www.mixonline.com/recording/delta-recording-se-367062",
+    "note": "Explore how Jimbo Mathus approached recording in the Mississippi Delta.",
+    "genres": [
+      "delta-blues"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "eng-pride-and-joy",
+    "title": "Inside Stevie Ray Vaughan’s “Pride and Joy”",
+    "source": "Mix",
+    "url": "https://www.mixonline.com/recording/classic-track-stevie-ray-vaughan-pride-and-joy-367582",
+    "note": "See how the engineers captured the band and added room sound to the drums.",
+    "genres": [
+      "texas-blues"
+    ],
+    "topics": [
+      "recording",
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-nessun-dorma",
+    "title": "Capturing Pavarotti’s “Nessun dorma”",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/classic-tracks-luciano-pavarotti-nessun-dorma",
+    "note": "Explore the balance between the soloist, orchestra and natural hall ambience.",
+    "genres": [
+      "opera"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-harpsichord",
+    "title": "Recording a harpsichord and piano in stereo",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/recording-piano-harpsichord",
+    "note": "Compare the results of a coincident microphone setup on two very different keyboards.",
+    "genres": [
+      "baroque"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-classical-album",
+    "title": "Editing and mastering a classical album",
+    "source": "iZotope",
+    "url": "https://izotope.com/community/blog/classical-music-a-walkthrough-of-recording-mixing-and-mastering-an-album",
+    "note": "Follow a project through take selection, splicing, mixing and final mastering.",
+    "genres": [
+      "classical"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "eng-steve-reich",
+    "title": "Steve Reich on tape and multitracking",
+    "source": "Tape Op",
+    "url": "https://tapeop.com/interviews/15/steve-reich",
+    "note": "Reich discusses the role of recording technology in his writing and studio work.",
+    "genres": [
+      "classical-minimalism"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "eng-ishna",
+    "title": "Recording Ishna at Cold Comfort Farm",
+    "source": "AEA Ribbon Mics",
+    "url": "https://aearibbonmics.com/recording-ishna-at-cold-comfort-farm-with-robert-l-smith-and-aea-ribbons/",
+    "note": "See how Robert L. Smith used ribbon microphones on an Irish ensemble’s album sessions.",
+    "genres": [
+      "irish-traditional"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-banjo",
+    "title": "Choosing a mic for banjo",
+    "source": "Sweetwater",
+    "url": "https://www.sweetwater.com/insync/recording-the-banjo/",
+    "note": "Compare microphone choices for different banjos, including tenor and plectrum instruments.",
+    "genres": [
+      "old-time",
+      "new-orleans-jazz"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-fiddle-bass",
+    "title": "Microphones for fiddle and bowed bass",
+    "source": "Recording Magazine",
+    "url": "https://www.recordingmag.com/resources/recording-info/mics-miking/fiddle-fiddle-big-and-little/",
+    "note": "Explore how microphone choice and position affect the tone of bowed string instruments.",
+    "genres": [
+      "old-time",
+      "irish-traditional"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-hugo-ribeiro",
+    "title": "Hugo Ribeiro and the Portuguese recording studio",
+    "source": "Museu do Fado",
+    "url": "https://www.museudofado.pt/index.php/en/fado/persolanity/hugo-ribeiro-en",
+    "note": "Trace the development of fado recording through the career of one of Portugal’s pioneering engineers.",
+    "genres": [
+      "fado"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-bluegrass-mics",
+    "title": "Inside a bluegrass tracking session",
+    "source": "Mix",
+    "url": "https://www.mixonline.com/recording/recording-bluegrass-instruments-365976",
+    "note": "Compare how engineers use stereo pairs and single mics to capture banjo and other acoustic instruments.",
+    "genres": [
+      "bluegrass"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-charlie-rich",
+    "title": "Charlie Rich’s “The Most Beautiful Girl”",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/classic-tracks-charlie-rich-most-beautiful-girl-world",
+    "note": "Follow the Nashville studio team that shaped Rich’s country crossover hit.",
+    "genres": [
+      "nashville-sound"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "eng-buck-owens",
+    "title": "Buck Owens and Don Rich in the studio",
+    "source": "Cocaine & Rhinestones",
+    "url": "https://cocaineandrhinestones.com/buck-owens-don-rich-open-up-your-heart",
+    "note": "Follow Owens’s early session work on the records that helped define the Bakersfield sound.",
+    "genres": [
+      "bakersfield-sound"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-still-the-king",
+    "title": "Recording Asleep at the Wheel’s Still the King",
+    "source": "Mix",
+    "url": "https://www.mixonline.com/recording/asleep-wheel-still-king-425351",
+    "note": "See how a live room was set up for swing sessions and how the engineer blended upright bass mics.",
+    "genres": [
+      "western-swing"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-shine-on",
+    "title": "Pink Floyd’s “Shine On You Crazy Diamond”",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/classic-tracks-pink-floyd-shine-you-crazy-diamond",
+    "note": "Follow the studio work behind the long opening sequence and the band’s layered arrangement.",
+    "genres": [
+      "prog-rock",
+      "psych-rock"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "eng-ride",
+    "title": "How Ride made “Leave Them All Behind”",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/artists/ride-take-us-back-to-the-making-of-their-shoegaze-classic-leave-them-all-behind-simon-gallup-from-the-cure-came-up-to-me-and-said-oh-i-must-stop-copying-your-basslines",
+    "note": "Trace a guitar signal from an Eventide harmonizer in the control room back through an amp.",
+    "genres": [
+      "shoegaze"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "eng-jack-white",
+    "title": "Jack White on working with tape",
+    "source": "Tape Op",
+    "url": "https://tapeop.com/interviews/82/jack-white-iii",
+    "note": "Explore how White uses track limits and microphone choices to shape a recording session.",
+    "genres": [
+      "garage-rock"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "eng-indie-rock",
+    "title": "Three mastering decisions for indie rock",
+    "source": "iZotope",
+    "url": "https://www.izotope.com/community/blog/3-tips-for-mastering-indie-rock",
+    "note": "Hear when a compressor helps a master and when the mix already has the right dynamics.",
+    "genres": [
+      "indie-rock"
+    ],
+    "topics": [
+      "mastering"
+    ]
+  },
+  {
+    "id": "eng-nevermind",
+    "title": "The drum sessions for Nirvana’s Nevermind",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/news/20-drum-facts-about-nirvana-nevermind-you-might-not-know",
+    "note": "Follow Dave Grohl and Butch Vig through the recording of the album’s drum parts.",
+    "genres": [
+      "grunge"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-master-of-puppets",
+    "title": "The Master of Puppets sessions",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/artists/producers-engineers/all-the-albums-i-did-with-metallica-were-recorded-on-24-track-analogue-tape-theres-not-a-computer-in-sight-how-flemming-rasmussen-produced-metallicas-classic-master-of-puppets",
+    "note": "Follow Metallica into Sweet Silence Studios with engineer Flemming Rasmussen.",
+    "genres": [
+      "thrash-metal"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "eng-scott-burns",
+    "title": "Scott Burns and Florida death metal",
+    "source": "Tape Op",
+    "url": "https://tapeop.com/interviews/173/scott-burns",
+    "note": "Learn how Burns brought clarity and impact to dense arrangements at Morrisound.",
+    "genres": [
+      "death-metal"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "eng-pytten",
+    "title": "Producing Norwegian black metal",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/producing-norwegian-black-metal-part-1",
+    "note": "Explore Eirik “Pytten” Hundvin’s first encounters with extreme metal in the studio.",
+    "genres": [
+      "black-metal"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "eng-dopethrone",
+    "title": "Making Electric Wizard’s Dopethrone",
+    "source": "Metal Hammer",
+    "url": "https://www.loudersound.com/features/electric-wizard-dopethrone-album-interview",
+    "note": "Read how the band’s arguments over production shaped the sound of the album.",
+    "genres": [
+      "doom-metal"
+    ],
+    "topics": [
+      "production"
+    ]
+  },
+  {
+    "id": "eng-periphery",
+    "title": "Recording drums with Periphery",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/news/drums/peripherys-guide-to-recording-drums-617594",
+    "note": "Hear why Nolly cuts the midrange to bring out the depth of a kick or tom.",
+    "genres": [
+      "djent"
+    ],
+    "topics": [
+      "recording",
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-basket-case",
+    "title": "Inside Green Day’s “Basket Case”",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/classic-tracks-green-day-basket-case",
+    "note": "Trace the recording decisions behind the guitar, drums and vocals on Dookie’s breakout single.",
+    "genres": [
+      "pop-punk"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "eng-blink182",
+    "title": "Producing blink-182’s California",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/inside-track-blink-182-california",
+    "note": "See how John Feldmann moves between tracking and mixing in his pop-punk sessions.",
+    "genres": [
+      "pop-punk"
+    ],
+    "topics": [
+      "recording",
+      "production",
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-inner-ear",
+    "title": "Don Zientara and the DC hardcore sessions",
+    "source": "Tape Op",
+    "url": "https://tapeop.com/interviews/8/don-zientara",
+    "note": "Visit Inner Ear Studios through its engineer’s accounts of recording Washington punk bands.",
+    "genres": [
+      "hardcore-punk"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-le-tigre",
+    "title": "Le Tigre on producing their own records",
+    "source": "Tape Op",
+    "url": "https://tapeop.com/interviews/28/le-tigre",
+    "note": "Explore how Kathleen Hanna’s band took control of the recording process after Bikini Kill.",
+    "genres": [
+      "riot-grrrl"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "eng-a-forest",
+    "title": "Recording The Cure’s “A Forest”",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/classic-tracks-the-cure-a-forest",
+    "note": "Follow Mike Hedges and the band through the studio work behind the song’s spacious sound.",
+    "genres": [
+      "post-punk"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "eng-bts",
+    "title": "Mixing BTS’s “Fake Love”",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/inside-track-bts-fake-love",
+    "note": "Follow James F Reynolds through the mix of the lead single from Love Yourself: Tear.",
+    "genres": [
+      "k-pop"
+    ],
+    "topics": [
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-pop-master",
+    "title": "Mastering pop music",
+    "source": "Mastering The Mix",
+    "url": "https://www.masteringthemix.com/blogs/learn/tips-for-mastering-pop-music",
+    "note": "Work through the final tonal balance and loudness decisions for a pop release.",
+    "genres": [
+      "pop"
+    ],
+    "topics": [
+      "mastering"
+    ]
+  },
+  {
+    "id": "eng-mancini",
+    "title": "Em Mancini on mastering with Ozone",
+    "source": "iZotope",
+    "url": "https://izotope.com/community/blog/mastering-with-em-mancini-and-ozone",
+    "note": "Hear how the engineer behind releases by Lizzo and Kendrick Lamar decides what a song needs.",
+    "genres": [
+      "pop",
+      "hip-hop"
+    ],
+    "topics": [
+      "mastering"
+    ]
+  },
+  {
+    "id": "eng-hyperpop",
+    "title": "Building extreme hyperpop textures",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/tutorials/music-production-tutorials/how-to-craft-extreme-hyperpop-textures-to-make-sophie-style-tunes",
+    "note": "Combine distortion stages and amp simulation to push a sound beyond gentle saturation.",
+    "genres": [
+      "hyperpop"
+    ],
+    "topics": [
+      "production",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "eng-depeche-mode",
+    "title": "Recording Depeche Mode’s “People Are People”",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/classic-tracks-depeche-mode-people-are-people",
+    "note": "Explore the sampling and studio techniques behind the single’s industrial percussion.",
+    "genres": [
+      "synth-pop"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "eng-vulnicura",
+    "title": "Mixing Björk’s Vulnicura",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/inside-track-bjorks-vulnicura",
+    "note": "Study the treatment of string recordings and delays that disappear between vocal lines.",
+    "genres": [
+      "art-pop"
+    ],
+    "topics": [
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-biophilia",
+    "title": "Mastering Björk’s Biophilia",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/people/mandy-parnell-mastering-bjorks-biophilia",
+    "note": "Mandy Parnell recalls adapting to late mix revisions and an unfamiliar mastering room.",
+    "genres": [
+      "art-pop"
+    ],
+    "topics": [
+      "mastering"
+    ]
+  },
+  {
+    "id": "eng-cocteau-twins",
+    "title": "Guitar effects inspired by Cocteau Twins",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/news/dream-pop-effects-pedal-tones",
+    "note": "Explore the pedal combinations behind Robin Guthrie’s spacious guitar textures.",
+    "genres": [
+      "dream-pop"
+    ],
+    "topics": [
+      "production",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "eng-whats-going-on",
+    "title": "Marvin Gaye’s “What’s Going On”",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/classic-tracks-marvin-gaye-whats-going",
+    "note": "Follow the overdubs that built up layers of percussion and vocals at Motown.",
+    "genres": [
+      "motown"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "eng-staple-singers",
+    "title": "The Staple Singers’ “I’ll Take You There”",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/classic-tracks-staple-singers-ill-take-you-there",
+    "note": "Trace the Stax single’s rhythm section and vocal sessions at Muscle Shoals.",
+    "genres": [
+      "memphis-soul"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "eng-black-messiah",
+    "title": "Inside D’Angelo’s Black Messiah",
+    "source": "Red Bull Music Academy",
+    "url": "https://daily.redbullmusicacademy.com/2015/05/behind-the-scenes-of-d-angelo-s-black-messiah/",
+    "note": "Russell Elevado, Ben Kane and Kendra Foster describe the collaboration behind the album.",
+    "genres": [
+      "neo-soul"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "eng-kill-bill",
+    "title": "Mixing SZA’s “Kill Bill”",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/inside-track-sza-kill-bill",
+    "note": "Follow the production team’s work on the vocals and backing track of the R&B single.",
+    "genres": [
+      "contemporary-rnb"
+    ],
+    "topics": [
+      "production",
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-le-freak",
+    "title": "Chic’s “Le Freak” in the studio",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/classic-tracks-chic-le-freak",
+    "note": "Learn how the team recorded vocals without guide tracks over a tightly rehearsed groove.",
+    "genres": [
+      "funk"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "eng-lil-baby",
+    "title": "Lil Baby’s “Sum 2 Prove”",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/inside-track-lil-baby-sum-2-prove",
+    "note": "Thomas “Tillie” Mann explains how he records vocals and fits them into an existing beat.",
+    "genres": [
+      "trap"
+    ],
+    "topics": [
+      "recording",
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-m1onthebeat",
+    "title": "M1onTheBeat’s UK drill sessions",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/news/m1onthebeat-interview",
+    "note": "See why the producer favors FL Studio for getting ideas down quickly on a laptop.",
+    "genres": [
+      "drill"
+    ],
+    "topics": [
+      "production"
+    ]
+  },
+  {
+    "id": "eng-lo-fi",
+    "title": "Six lo-fi mixing techniques",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/how-to/6-lo-fi-mixing-tricks-that-will-make-your-track-stand-out-in-the-club",
+    "note": "Try deliberately degrading drum and instrument sounds to add texture to a clean mix.",
+    "genres": [
+      "lo-fi-hip-hop"
+    ],
+    "topics": [
+      "mixing",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "eng-colin-wolfe",
+    "title": "Colin Wolfe on making The Chronic",
+    "source": "DubCNN",
+    "url": "https://www.dubcnn.com/2018/09/26/colin-wolfe-interview-september-2018/",
+    "note": "Read how Wolfe and Dr. Dre drew on Parliament and Funkadelic in the studio.",
+    "genres": [
+      "g-funk"
+    ],
+    "topics": [
+      "production"
+    ]
+  },
+  {
+    "id": "eng-bob-power",
+    "title": "Bob Power on engineering hip-hop",
+    "source": "Red Bull Music Academy",
+    "url": "https://daily.redbullmusicacademy.com/2014/07/bob-power-interview/",
+    "note": "Follow Power’s work at Calliope Studios and his collaboration with A Tribe Called Quest.",
+    "genres": [
+      "jazz-rap",
+      "boom-bap"
+    ],
+    "topics": [
+      "recording",
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-dj-shadow",
+    "title": "DJ Shadow on sampling beyond the MPC",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/news/dj-shadow-on-why-hell-never-go-back-to-the-mpc-i-got-the-newest-mpc-and-i-lasted-about-a-day-and-a-half-when-you-know-what-the-possibilities-are-now-and-you-try-to-go-back-in-time-it-doesnt-work",
+    "note": "Compare the memory limits of the Endtroducing sessions with Shadow’s later production tools.",
+    "genres": [
+      "instrumental-hip-hop"
+    ],
+    "topics": [
+      "production"
+    ]
+  },
+  {
+    "id": "eng-dj-step1",
+    "title": "Sampling and scratching with DJ Step1",
+    "source": "Ableton",
+    "url": "https://www.ableton.com/en/blog/dj-step1-scratch-sample-and-push/",
+    "note": "See how a battle mixer, Serato and Push work together in a scratch-based beatmaking setup.",
+    "genres": [
+      "turntablism"
+    ],
+    "topics": [
+      "production"
+    ]
+  },
+  {
+    "id": "eng-dub-mixing",
+    "title": "Dub mixing at the console",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/dub-mixing",
+    "note": "Learn how to build a new version of a track with fader moves and effects sends.",
+    "genres": [
+      "dub"
+    ],
+    "topics": [
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-perry-boyle",
+    "title": "Lee “Scratch” Perry and Daniel Boyle at the controls",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/people/lee-scratch-perry-daniel-boyle-recording-back-controls",
+    "note": "Follow the recording and dub production behind Back on the Controls.",
+    "genres": [
+      "dub",
+      "reggae"
+    ],
+    "topics": [
+      "recording",
+      "production",
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-i-shot-the-sheriff",
+    "title": "Bob Marley and the Wailers’ “I Shot the Sheriff”",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/classic-tracks-bob-marley-wailers-shot-sheriff",
+    "note": "Trace the session from recording in Kingston to the finishing work in London.",
+    "genres": [
+      "roots-reggae",
+      "reggae"
+    ],
+    "topics": [
+      "recording",
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-silly-games",
+    "title": "Making Janet Kay’s “Silly Games”",
+    "source": "Red Bull Music Academy",
+    "url": "https://daily.redbullmusicacademy.com/2014/08/key-tracks-janet-kay-silly-games/",
+    "note": "Learn how Dennis Bovell brought soul influences into a UK reggae production.",
+    "genres": [
+      "lovers-rock"
+    ],
+    "topics": [
+      "production"
+    ]
+  },
+  {
+    "id": "eng-dancehall",
+    "title": "Programming a dancehall drum pattern",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/how-to/how-to-program-dancehall-drum-patterns",
+    "note": "Build the dotted rhythmic figure at the center of a dancehall riddim.",
+    "genres": [
+      "dancehall"
+    ],
+    "topics": [
+      "production"
+    ]
+  },
+  {
+    "id": "eng-studio-one",
+    "title": "Ska and rocksteady at Studio One",
+    "source": "Hi-Fi News",
+    "url": "https://www.hifinews.com/content/studio-one-jamaica-page-2",
+    "note": "See how the room, equipment and working habits at Coxsone Dodd’s studio shaped Jamaican records.",
+    "genres": [
+      "ska",
+      "rocksteady"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "eng-reggaeton-vocal",
+    "title": "Mixing a reggaeton vocal",
+    "source": "Waves",
+    "url": "https://www.waves.com/how-to-mix-vocals-with-extra-reggaeton-flavor",
+    "note": "Bradley Denniston demonstrates how to add depth without losing the vocal’s rhythmic attack.",
+    "genres": [
+      "reggaeton"
+    ],
+    "topics": [
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-clara-maoupa",
+    "title": "Reimagining reggaeton with Clara! y Maoupa",
+    "source": "Ableton",
+    "url": "https://www.ableton.com/en/blog/clara-y-maoupa-reimagining-reggaeton/",
+    "note": "Follow the duo’s use of drum machines, synths and a Soundcraft console.",
+    "genres": [
+      "reggaeton"
+    ],
+    "topics": [
+      "production"
+    ]
+  },
+  {
+    "id": "eng-latin-percussion",
+    "title": "Mixing Latin percussion with JC Losada",
+    "source": "Waves",
+    "url": "https://www.waves.com/mixing-latin-percussion-masterclass-jc-losada",
+    "note": "Blend congas, bongos and timbales into one coherent rhythm section.",
+    "genres": [
+      "salsa"
+    ],
+    "topics": [
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-meridian-brothers",
+    "title": "Meridian Brothers on sampling and cumbia",
+    "source": "Ableton",
+    "url": "https://www.ableton.com/en/blog/sounds-in-context-meridian-brothers/",
+    "note": "Explore the band’s use of vocal processing and sampling alongside Colombian dance rhythms.",
+    "genres": [
+      "cumbia"
+    ],
+    "topics": [
+      "production"
+    ]
+  },
+  {
+    "id": "eng-getz-gilberto",
+    "title": "Revisiting Getz/Gilberto",
+    "source": "The Absolute Sound",
+    "url": "https://www.theabsolutesound.com/articles/getz-gilberto-revisited/",
+    "note": "Compare Phil Ramone’s original recording with later editions and a dry mono single mix.",
+    "genres": [
+      "bossa-nova"
+    ],
+    "topics": [
+      "recording",
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-tango",
+    "title": "Recording and mixing a tango band",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/session-notes-recording-tango-band",
+    "note": "Follow a twelve-song project from live tracking to the use of spring reverb in Logic.",
+    "genres": [
+      "tango"
+    ],
+    "topics": [
+      "recording",
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-amapiano",
+    "title": "Making an amapiano beat",
+    "source": "Native Instruments",
+    "url": "https://www.native-instruments.com/blogs/blog/amapiano-music",
+    "note": "Build a drum groove and fit the characteristic log drum part around it.",
+    "genres": [
+      "amapiano"
+    ],
+    "topics": [
+      "production"
+    ]
+  },
+  {
+    "id": "eng-fela-kuti",
+    "title": "Fela Kuti and Ginger Baker at Abbey Road",
+    "source": "Abbey Road Studios",
+    "url": "https://www.abbeyroad.com/news/fela-ransome-kuti-and-the-africa-70-with-ginger-baker-at-abbey-road-studios-the-story-behind-the-records-with-jeff-jarratt-2773",
+    "note": "Jeff Jarratt recalls organizing the recording team for Africa 70’s London sessions.",
+    "genres": [
+      "afrobeat"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "eng-ghana-film",
+    "title": "Highlife production at the Ghana Film Studio",
+    "source": "Popular Music",
+    "url": "https://www.cambridge.org/core/journals/popular-music/article/ghanaian-highlife-sound-recordings-of-the-1970s-the-legacy-of-francis-kwakye-and-the-ghana-film-studio/CC4AE025388AA3CA6ED5CCEC9C99AB4D",
+    "note": "This study examines how Francis Kwakye’s recording methods changed highlife in the 1970s.",
+    "genres": [
+      "highlife"
+    ],
+    "topics": [
+      "diy",
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "eng-gnawa-soul",
+    "title": "Shaping the sessions for Gnawa Soul",
+    "source": "World Music Central",
+    "url": "https://worldmusiccentral.org/the-entrancing-grooves-of-maalem-moktar-gania/",
+    "note": "Read how the production team turned extended guembri-led pieces into shorter songs in Essaouira.",
+    "genres": [
+      "gnawa"
+    ],
+    "topics": [
+      "production"
+    ]
+  },
+  {
+    "id": "eng-sitar",
+    "title": "Recording sitar with Arjun K. Verma",
+    "source": "IMRSV",
+    "url": "https://imrsv.music/latest/recording-at-imrsv-with-sitar-player-arjun-k-verma/",
+    "note": "Compare a Blumlein ribbon pair with spot mics placed around the sitar’s body and neck.",
+    "genres": [
+      "hindustani"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-tabla",
+    "title": "Immersive tabla recording",
+    "source": "Justin Gray",
+    "url": "https://justingraysound.com/blog/immersive-tabla-recording-behind-immersed-episode-20/",
+    "note": "Study how a ribbon, condensers and room microphones capture different parts of a tabla performance.",
+    "genres": [
+      "hindustani"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-sai-shravanam",
+    "title": "Sai Shravanam on recording Indian music",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/people/sai-shravanam-recording-indian-music",
+    "note": "Follow the engineer’s search for a convincing recorded tabla sound and his approach to classical sessions.",
+    "genres": [
+      "south-asian"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-carnatic",
+    "title": "Preserving dynamics in Indian classical music",
+    "source": "INDICA",
+    "url": "https://www.csp.indica.in/indian-music-is-dynamic-needs-sensitivity-while-recording/",
+    "note": "Explore why a recording engineer needs to understand the phrasing of Carnatic music.",
+    "genres": [
+      "carnatic"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-michael-brook",
+    "title": "Michael Brook on producing Nusrat Fateh Ali Khan",
+    "source": "Real World Records",
+    "url": "https://25.realworldrecords.com/michael-brook-producer/",
+    "note": "Explore how Brook adapted the singer’s live recording process for studio collaborations.",
+    "genres": [
+      "qawwali"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "eng-chain-of-light",
+    "title": "Recovering Chain of Light",
+    "source": "Real World Records",
+    "url": "https://realworldrecords.com/releases/chain-of-light/",
+    "note": "Read how Nusrat Fateh Ali Khan’s archival sessions became a newly mixed qawwali album.",
+    "genres": [
+      "qawwali"
+    ],
+    "topics": [
+      "recording",
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-nimai-chand",
+    "title": "Recording Nimai Chand Baul in Bolpur",
+    "source": "The Travelling Archive",
+    "url": "https://www.thetravellingarchive.org/record-session/bolpur-birbhum-25-november-2003-nimai-chand-baul/",
+    "note": "Listen to the field session alongside notes on the choice of singer and repertoire.",
+    "genres": [
+      "baul"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-miles-fusion",
+    "title": "Restoring Miles Davis’s electric sessions",
+    "source": "Mix",
+    "url": "https://www.mixonline.com/recording/miles-davis-365364",
+    "note": "Learn why Mark Wilder returned to multitrack tapes for reissues of Davis’s recordings.",
+    "genres": [
+      "jazz-fusion"
+    ],
+    "topics": [
+      "production",
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-savoy",
+    "title": "Transferring early bebop 78s",
+    "source": "Tape Op",
+    "url": "https://tapeop.com/interviews/157/transferring-early-bebop-78-rpm-records",
+    "note": "Dylan Utz compares old tape transfers with fresh transfers from commercial Charlie Parker discs.",
+    "genres": [
+      "bebop"
+    ],
+    "topics": [
+      "mastering"
+    ]
+  },
+  {
+    "id": "eng-alderson",
+    "title": "Richard Alderson’s free jazz sessions",
+    "source": "Tape Op",
+    "url": "https://tapeop.com/interviews/84/richard-alderson",
+    "note": "Explore the tape machines, mixers and custom console behind Alderson’s 1960s studio work.",
+    "genres": [
+      "free-jazz"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-peter-lowry",
+    "title": "Peter Lowry’s field sessions for Trix Records",
+    "source": "Big Road Blues",
+    "url": "https://sundayblues.org/?p=6144",
+    "note": "Learn how Lowry balanced musicians in homes and hotel rooms before the tape started rolling.",
+    "genres": [
+      "piedmont-blues"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-chess-drums",
+    "title": "Listening for drum mics on early Chess records",
+    "source": "Recording Magazine",
+    "url": "https://www.recordingmag.com/resources/recording-info/mics-miking/recording-drums-then-and-now/",
+    "note": "The Chicago section weighs conflicting accounts of the studio setup against what the records reveal.",
+    "genres": [
+      "chicago-blues"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-solesmes",
+    "title": "Recording the monks of Solesmes",
+    "source": "Tokafi",
+    "url": "https://www.tokafi.com/15questions/interview-with-fr-michael-bozell-solesmes/",
+    "note": "Father Michael Bozell describes the weeklong sessions and how the abbey church shapes the chant.",
+    "genres": [
+      "gregorian-chant"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-tallis-scholars",
+    "title": "The Tallis Scholars in stereo",
+    "source": "MusicWeb International",
+    "url": "https://www.musicweb-international.com/Sandh/2010/Jan-Jun10/gimell_interview2.htm",
+    "note": "Steve Smith and Peter Phillips explain how they balance singers around a single stereo microphone.",
+    "genres": [
+      "renaissance-polyphony"
+    ],
+    "topics": [
+      "diy",
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-decca-tree",
+    "title": "How the Decca Tree evolved",
+    "source": "AudioTechnology",
+    "url": "https://www.audiotechnology.com/features/how-the-decca-tree-grew",
+    "note": "Explore how early orchestral engineers adapted their microphone arrays and mixed down to stereo.",
+    "genres": [
+      "orchestral"
+    ],
+    "topics": [
+      "recording",
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-lautari",
+    "title": "Romanian lăutari and the limits of field recording",
+    "source": "Research Catalogue",
+    "url": "https://www.researchcatalogue.net/view/2623369/2623376",
+    "note": "Victor A. Stoichiță explores why the musicians he recorded preferred carefully arranged studio takes.",
+    "genres": [
+      "romanian-folk"
+    ],
+    "topics": [
+      "recording",
+      "production",
+      "cables"
+    ]
+  },
+  {
+    "id": "eng-balkanska",
+    "title": "Recording “Izlel e Delyo Haydutin” in a classroom",
+    "source": "Bulgarian National Radio",
+    "url": "https://bnrnews.bg/en/post/136952/izlel-e-delyo-haydutin-the-bulgarian-cosmic-tale",
+    "note": "See how the crew positioned Valya Balkanska and two bagpipers in a low-ceilinged room in 1968.",
+    "genres": [
+      "bulgarian-folk"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-shanty-sessions",
+    "title": "Recording a crew of shanty singers",
+    "source": "Ubisoft Game Makers",
+    "url": "https://ubistatic2-a.ubisoft.com/Ubisoft%20News/UbisoftGameMakersPodcast_Ep23_Sea%20Shanties_Transcript.pdf#page=12",
+    "note": "Read how the team chose voices for a convincing shipboard chorus in this podcast transcript (PDF, p. 12).",
+    "genres": [
+      "sea-shanties"
+    ],
+    "topics": [
+      "recording",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "eng-pete-anderson",
+    "title": "Pete Anderson on Dwight Yoakam’s debut",
+    "source": "BMI",
+    "url": "https://www.bmi.com/advice/tips_from_the_top_pete_anderson_on_the_making_of_dwight_yoakams_guitars_cadillacs_etc-_etc",
+    "note": "Follow a low-budget EP session through to tracking “Honky Tonk Man” at Capitol Studio B.",
+    "genres": [
+      "honky-tonk"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "eng-american-football",
+    "title": "American Football’s first album",
+    "source": "Life of the Record",
+    "url": "https://lifeoftherecord.com/american-football-notes",
+    "note": "Hear the band recall the sessions behind its 1999 debut, with a full interview transcript.",
+    "genres": [
+      "midwest-emo"
+    ],
+    "topics": [
+      "recording"
+    ]
+  }
+]

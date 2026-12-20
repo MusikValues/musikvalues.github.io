@@ -1,0 +1,583 @@
+[
+  {
+    "id": "rig-puppy",
+    "title": "Snarky Puppy’s 128-input session",
+    "source": "AudioTechnology",
+    "note": "Follow two Avid consoles through the monitor and audience mixes for a live studio album.",
+    "url": "https://www.audiotechnology.com/features/dog-days-recording-snarky-puppy",
+    "topics": [
+      "diy",
+      "recording",
+      "mixing",
+      "cables"
+    ],
+    "genres": [
+      "jazz",
+      "jazz-fusion"
+    ]
+  },
+  {
+    "id": "rig-frankfurt",
+    "title": "Spatial reinforcement at Frankfurt Opera",
+    "source": "AV.technology",
+    "note": "The team explains how d&b Soundscape anchors voices to the stage across a wide seating area.",
+    "url": "https://av.technology/projects/db-soundscape-at-the-frankfurt-opera",
+    "topics": [
+      "soundsystem"
+    ],
+    "genres": [
+      "classical",
+      "opera"
+    ]
+  },
+  {
+    "id": "rig-geffen",
+    "title": "The New York Philharmonic’s home system",
+    "source": "Meyer Sound",
+    "note": "Inspect how TIGRA line arrays fit into David Geffen Hall.",
+    "url": "https://meyersound.com/news/david-geffen-hall/",
+    "topics": [
+      "soundsystem"
+    ],
+    "genres": [
+      "orchestral"
+    ]
+  },
+  {
+    "id": "rig-rapparees",
+    "title": "The Rapparees’ input list",
+    "source": "The Rapparees",
+    "note": "The PDF separates fiddle XLR feeds from direct inputs for guitar, tenor guitar and banjo.",
+    "url": "https://www.magnetic-music.com/site/assets/files/6558/the_rapparees_techrider-summer_23.pdf",
+    "topics": [
+      "cables"
+    ],
+    "genres": [
+      "folk",
+      "irish-traditional"
+    ]
+  },
+  {
+    "id": "rig-lanef",
+    "title": "Sea Songs & Shanties stage plan",
+    "source": "La Nef",
+    "note": "This PDF maps vocal and percussion microphones alongside the violin’s XLR feed.",
+    "url": "https://lanefeng.com/wp-content/uploads/2024/02/la-nef_sea-songs-shanties_technical-rider-and-stage-plan.pdf?force_download=true",
+    "topics": [
+      "cables"
+    ],
+    "genres": [
+      "sea-shanties"
+    ]
+  },
+  {
+    "id": "rig-mountain",
+    "title": "Mountain Highway’s bluegrass stage plot",
+    "source": "Mountain Highway",
+    "note": "Check the bass preamp’s XLR connection and acoustic guitar DI in this one-page PDF.",
+    "url": "https://mountainhighway.com/files/stageplot.pdf",
+    "topics": [
+      "cables"
+    ],
+    "genres": [
+      "bluegrass",
+      "country"
+    ]
+  },
+  {
+    "id": "rig-currents",
+    "title": "Taking Currents on stage",
+    "source": "AudioTechnology",
+    "note": "Follow Tame Impala’s colour-coded talkback leads and the processing behind the drum sound.",
+    "url": "https://www.audiotechnology.com/features/wild-things-how-tame-impala-plays-currents-live",
+    "topics": [
+      "cables",
+      "sound-design",
+      "mixing"
+    ],
+    "genres": [
+      "psych-rock"
+    ]
+  },
+  {
+    "id": "rig-crimson",
+    "title": "King Crimson at Bass Concert Hall",
+    "source": "ProSoundWeb",
+    "note": "See how the Austin crew paired Electro-Voice X2-212 arrays with X12-218 subwoofers.",
+    "url": "https://www.prosoundweb.com/electro-voice-x-line-advance-reinforces-king-crimson-in-austin/",
+    "topics": [
+      "soundsystem"
+    ],
+    "genres": [
+      "prog-rock"
+    ]
+  },
+  {
+    "id": "rig-pearl",
+    "title": "Specifying Pearl Jam’s touring PA",
+    "source": "Mix",
+    "note": "Read how the band’s sound team keeps coverage consistent as local systems change.",
+    "url": "https://www.mixonline.com/live-sound/tours/specing-a-pearl-jam-p-a",
+    "topics": [
+      "soundsystem"
+    ],
+    "genres": [
+      "rock",
+      "grunge"
+    ]
+  },
+  {
+    "id": "rig-monkeys",
+    "title": "Arctic Monkeys at Brixton Academy",
+    "source": "ETNow",
+    "note": "Compare the tour’s NEXO Alpha cabinets with the GEO T array used for the finale.",
+    "url": "https://www.etnow.com/news/2006/5/arctic-monkeys-tour-with-nexo-alpha-use-geo-t-for-grand-finale",
+    "topics": [
+      "soundsystem"
+    ],
+    "genres": [
+      "indie-rock"
+    ]
+  },
+  {
+    "id": "rig-mbv",
+    "title": "Monitoring My Bloody Valentine",
+    "source": "Mix",
+    "note": "The engineer describes PA tuning and checking individual sources through a pre-fader monitor send.",
+    "url": "https://www.mixonline.com/live-sound/surviving-mixing-my-bloody-valentine-pro-audio-live-sound-sensaphonics-iem-monitors-hearing-protection-damage",
+    "topics": [
+      "soundsystem",
+      "mixing"
+    ],
+    "genres": [
+      "shoegaze"
+    ]
+  },
+  {
+    "id": "rig-metallica",
+    "title": "Metallica’s M72 stadium system",
+    "source": "Meyer Sound",
+    "note": "Explore the layout of 288 PANTHER loudspeakers around an in-the-round stage.",
+    "url": "https://meyersound.com/news/metallica-m72-world-tour/",
+    "topics": [
+      "soundsystem"
+    ],
+    "genres": [
+      "metal",
+      "thrash-metal"
+    ]
+  },
+  {
+    "id": "rig-greenday",
+    "title": "Green Day’s stadium sound",
+    "source": "Clair Global",
+    "note": "The touring team explains its choice of d&b GSL loudspeakers for the Saviors tour.",
+    "url": "https://www.clairglobal.com/press-articles/green-day-the-savior-tour",
+    "topics": [
+      "soundsystem"
+    ],
+    "genres": [
+      "punk",
+      "pop-punk"
+    ]
+  },
+  {
+    "id": "rig-mode",
+    "title": "Depeche Mode’s arena arrays",
+    "source": "ISP Audio",
+    "note": "See how the crew extends L-Acoustics K Series coverage to seats beside the stage.",
+    "url": "https://www.isp-audio.com/en/installation-case-studies/audio-event-stage/8576-britannia-row-productions-on-tour-with-the-band-depeche-mode",
+    "topics": [
+      "soundsystem"
+    ],
+    "genres": [
+      "synth-pop"
+    ]
+  },
+  {
+    "id": "rig-jin",
+    "title": "Jin’s RunSeokjin tour",
+    "source": "Cohesion",
+    "note": "Compare the mains, front fills and subwoofer placements in two touring configurations.",
+    "url": "https://cohesionaudio.com/case-studies/jin-runseokjin-ep-tour",
+    "topics": [
+      "soundsystem"
+    ],
+    "genres": [
+      "pop",
+      "k-pop"
+    ]
+  },
+  {
+    "id": "rig-badu",
+    "title": "Erykah Badu and the Cannabinoids",
+    "source": "Mix",
+    "note": "Follow the vocal microphone and theremin into a mix played through V-DOSC arrays.",
+    "url": "https://www.mixonline.com/live-sound/erykah-badu-and-cannabinoids-tour-profile-368171",
+    "topics": [
+      "soundsystem",
+      "mixing"
+    ],
+    "genres": [
+      "rnb-soul",
+      "neo-soul"
+    ]
+  },
+  {
+    "id": "rig-scott",
+    "title": "Travis Scott’s Circus Maximus system",
+    "source": "Mix",
+    "note": "The crew explains the stereo speaker clusters suspended above the video screen.",
+    "url": "https://www.mixonline.com/live-sound/tours/mixing-the-mayhem-of-travis-scotts-circus-maximus",
+    "topics": [
+      "soundsystem",
+      "mixing"
+    ],
+    "genres": [
+      "hip-hop",
+      "trap"
+    ]
+  },
+  {
+    "id": "rig-aba",
+    "title": "Aba Shanti-I on building a sound",
+    "source": "Sound System Culture",
+    "note": "Read how the crew approaches changes in amplification and loudspeaker technology.",
+    "url": "https://soundsystemculture.org/aba-shanti-i-interview/",
+    "topics": [
+      "soundsystem",
+      "discussions"
+    ],
+    "genres": [
+      "reggae-dub",
+      "reggae",
+      "roots-reggae"
+    ]
+  },
+  {
+    "id": "rig-shaka",
+    "title": "Jah Shaka on running a sound system",
+    "source": "Sound System Culture",
+    "note": "Shaka describes his approach to effects and the relationship between operator and audience.",
+    "url": "https://soundsystemculture.org/jah-shaka-interview/",
+    "topics": [
+      "soundsystem",
+      "discussions"
+    ],
+    "genres": [
+      "dub"
+    ]
+  },
+  {
+    "id": "rig-dancehall",
+    "title": "Tuning a Jamaican dancehall sound system",
+    "source": "Research Catalogue",
+    "note": "Julian Henriques documents how engineers listen and adjust a system during a session.",
+    "url": "https://www.researchcatalogue.net/view/223120/223121/2724/421",
+    "topics": [
+      "soundsystem",
+      "studies"
+    ],
+    "genres": [
+      "dancehall"
+    ]
+  },
+  {
+    "id": "rig-bunny",
+    "title": "Bad Bunny’s Most Wanted tour",
+    "source": "Cohesion",
+    "note": "See how ten loudspeaker clusters cover the audience around a moving stage.",
+    "url": "https://www.cohesionaudio.com/case-studies/bad-bunny-most-wanted-tour",
+    "topics": [
+      "soundsystem"
+    ],
+    "genres": [
+      "latin",
+      "reggaeton"
+    ]
+  },
+  {
+    "id": "rig-giraudo",
+    "title": "Pedro Giraudo Tango Quartet stage plot",
+    "source": "Pedro Giraudo",
+    "note": "Check the bass DI, XLR line and monitor positions in this PDF.",
+    "url": "https://www.pedrogiraudo.com/web/wp-content/uploads/2021/08/PG-Tango-Quartet-Stage-Plot.pdf",
+    "topics": [
+      "cables"
+    ],
+    "genres": [
+      "tango"
+    ]
+  },
+  {
+    "id": "rig-fela",
+    "title": "The Afrobeat orchestra in Fela!",
+    "source": "Mix",
+    "note": "The designers describe distributing the Broadway production across more than 80 speakers.",
+    "url": "https://www.mixonline.com/live-sound/fela-tour-profile-368193",
+    "topics": [
+      "soundsystem",
+      "mixing",
+      "cables"
+    ],
+    "genres": [
+      "african",
+      "afrobeat"
+    ]
+  },
+  {
+    "id": "rig-sitar",
+    "title": "Vatsal Dave’s sitar stage plot",
+    "source": "SitarBug",
+    "note": "The technical rider specifies the sitar pickup’s XLR line, microphone positions and monitors.",
+    "url": "https://www.sitarbug.com/presskit",
+    "topics": [
+      "cables",
+      "soundsystem"
+    ],
+    "genres": [
+      "south-asian",
+      "hindustani"
+    ]
+  },
+  {
+    "id": "rig-qawwal",
+    "title": "Kunaaal & Qawwals technical rider",
+    "source": "Nasya",
+    "note": "This PDF lists the console network cabling, PA requirements and individual channel assignments.",
+    "url": "https://nasya.co.in/pdf/kunaaal_qawwals_tech_rider.pdf",
+    "topics": [
+      "cables",
+      "soundsystem"
+    ],
+    "genres": [
+      "qawwali"
+    ]
+  },
+  {
+    "id": "rig-bow",
+    "title": "Building an amplified diddley bow",
+    "source": "Kevin M. Kraft",
+    "note": "The illustrated project shows the instrument’s bridge, pickup wiring and quarter-inch output.",
+    "url": "https://www.kevinmkraft.com/buildacigarboxdiddleybow",
+    "topics": [
+      "diy"
+    ],
+    "genres": [
+      "blues"
+    ]
+  },
+  {
+    "id": "rig-srv",
+    "title": "Stevie Ray Vaughan’s stage gear",
+    "source": "Premier Guitar",
+    "note": "Inspect Number One’s pickups and the speaker cabinets in Vaughan’s touring rig.",
+    "url": "https://www.premierguitar.com/gear/gear-galleries/stevie-ray-vaughan-gear",
+    "topics": [
+      "diy",
+      "sound-design"
+    ],
+    "genres": [
+      "texas-blues"
+    ]
+  },
+  {
+    "id": "rig-mason",
+    "title": "Brent Mason’s Telecaster wiring",
+    "source": "Premier Guitar",
+    "note": "A wiring diagram explains the country session player’s separate volume control for the middle pickup.",
+    "url": "https://www.premierguitar.com/diy/mod-garage/the-brent-mason-telecaster-wiring",
+    "topics": [
+      "diy"
+    ],
+    "genres": [
+      "country"
+    ]
+  },
+  {
+    "id": "rig-shoegaze",
+    "title": "Building a shoegaze reverb pedal",
+    "source": "Reddit · r/diypedals",
+    "note": "The builder demonstrates three FV-1 programs inspired by vintage rack effects.",
+    "url": "https://www.reddit.com/r/diypedals/comments/1xuwrpo/custom_shoegaze_reverb_pedal/",
+    "topics": [
+      "diy",
+      "sound-design",
+      "discussions"
+    ],
+    "genres": [
+      "shoegaze"
+    ]
+  },
+  {
+    "id": "rig-distortion",
+    "title": "A two-transistor metal distortion circuit",
+    "source": "Reddit · r/diypedals",
+    "note": "A breadboard project explores how to keep fast guitar attacks distinct under distortion.",
+    "url": "https://www.reddit.com/r/diypedals/comments/11bms5q/a_breadboard_project_for_your_weekend_an/",
+    "topics": [
+      "diy",
+      "sound-design",
+      "discussions"
+    ],
+    "genres": [
+      "metal"
+    ]
+  },
+  {
+    "id": "rig-doom",
+    "title": "Doom fuzz with switchable clipping",
+    "source": "Reddit · r/diypedals",
+    "note": "The builder discusses switching between diode pairs in a modified Fuzz Face circuit.",
+    "url": "https://www.reddit.com/r/diypedals/comments/1tdfx2b/doom_fuzz_based_on_fuzz_face_topology/",
+    "topics": [
+      "diy",
+      "sound-design",
+      "discussions"
+    ],
+    "genres": [
+      "doom-metal"
+    ]
+  },
+  {
+    "id": "rig-meshuggah",
+    "title": "Meshuggah’s guitar and bass rigs",
+    "source": "Premier Guitar · YouTube",
+    "note": "The band’s technician walks through the seven- and eight-string touring rigs in Chicago.",
+    "url": "https://www.youtube.com/watch?v=oAFJmgA2G5E",
+    "topics": [
+      "diy",
+      "sound-design"
+    ],
+    "genres": [
+      "djent"
+    ]
+  },
+  {
+    "id": "rig-gazeverb",
+    "title": "Reverb before distortion",
+    "source": "PedalPCB",
+    "note": "Builders compare reverb boards for a shoegaze signal chain with distortion after the ambience.",
+    "url": "https://forum.pedalpcb.com/threads/reverb-for-shoegazing.25986/",
+    "topics": [
+      "diy",
+      "sound-design",
+      "discussions"
+    ],
+    "genres": [
+      "shoegaze"
+    ]
+  },
+  {
+    "id": "rig-dilla",
+    "title": "J Dilla’s hardware and sampling setup",
+    "source": "RouteNote",
+    "note": "Trace Dilla’s sampling choices from the MPC to arrangement in Pro Tools.",
+    "url": "https://create.routenote.com/blog/producer-profile-j-dilla/",
+    "topics": [
+      "diy",
+      "production"
+    ],
+    "genres": [
+      "instrumental-hip-hop"
+    ]
+  },
+  {
+    "id": "rig-rca",
+    "title": "Technics SL-1200 RCA replacement",
+    "source": "Crossfadr",
+    "note": "A turntable repair guide covers failing plugs and shorts in the original audio leads.",
+    "url": "https://crossfadr.com/2011/11/16/replacing-the-rca-cables-on-a-technics-sl1200-turntable/",
+    "topics": [
+      "cables",
+      "diy"
+    ],
+    "genres": [
+      "turntablism"
+    ]
+  },
+  {
+    "id": "rig-siren",
+    "title": "Dub siren with 555 timers",
+    "source": "Instructables",
+    "note": "Compare the original siren schematic with a modified circuit and its onboard amplifier.",
+    "url": "https://www.instructables.com/Dub-Siren-555-Timer/",
+    "topics": [
+      "diy",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "dub"
+    ]
+  },
+  {
+    "id": "rig-despacito",
+    "title": "Cabling the Despacito sessions",
+    "source": "Mogami",
+    "note": "The cable manufacturer profiles the recording setup used by engineer Salda.",
+    "url": "https://www.mogamicable.com/blog/artists-spotlight/billboards-1-hit-despacito-recorded-with-all-mogami-cable/",
+    "topics": [
+      "cables",
+      "recording"
+    ],
+    "genres": [
+      "reggaeton"
+    ]
+  },
+  {
+    "id": "rig-swing",
+    "title": "Taxi-Brousse Swingtet stage connections",
+    "source": "Taxi-Brousse",
+    "note": "The rider separates XLR feeds for guitar, acoustic bass and vocals from monitor requirements.",
+    "url": "https://www.taxi-brousse.be/technical-rider",
+    "topics": [
+      "cables",
+      "soundsystem"
+    ],
+    "genres": [
+      "swing"
+    ]
+  },
+  {
+    "id": "rig-lofi",
+    "title": "Making a beat with two hardware samplers",
+    "source": "YouTube",
+    "note": "Follow a jazz piano sample and live guitar through the Roland SP-404A and BOSS SP-202.",
+    "url": "https://www.youtube.com/watch?v=n8fjYNW6nTg",
+    "topics": [
+      "diy",
+      "production"
+    ],
+    "genres": [
+      "lo-fi-hip-hop"
+    ]
+  },
+  {
+    "id": "rig-guembri",
+    "title": "Building a guembri with a preamp",
+    "source": "Simone Crowther · Medium",
+    "note": "The builder documents the wood and skin body, onboard equalizer and XLR and jack outputs.",
+    "url": "https://medium.com/%40legendness/guembri-the-craft-of-west-african-instrument-b66563f89029",
+    "topics": [
+      "diy",
+      "cables"
+    ],
+    "genres": [
+      "gnawa"
+    ]
+  },
+  {
+    "id": "rig-krishna",
+    "title": "T. M. Krishna’s Carnatic concert rider",
+    "source": "T. M. Krishna",
+    "note": "The PDF specifies stage monitoring and microphones for voice, violin and mridangam.",
+    "url": "https://tmkrishnaoffice.wordpress.com/wp-content/uploads/2017/07/concert-requirements.pdf",
+    "topics": [
+      "soundsystem"
+    ],
+    "genres": [
+      "carnatic"
+    ]
+  }
+]

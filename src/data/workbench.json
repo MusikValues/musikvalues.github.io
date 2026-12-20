@@ -1,0 +1,235 @@
+[
+  {
+    "id": "bench-midi",
+    "genres": [],
+    "title": "Five-pin MIDI connections",
+    "source": "MIDI Association",
+    "note": "The electrical specification and pin assignments for a traditional DIN MIDI link.",
+    "url": "https://midi.org/5-pin-din-electrical-specs",
+    "topics": [
+      "cables"
+    ]
+  },
+  {
+    "id": "bench-euro",
+    "genres": [],
+    "title": "Choosing patch leads for modular systems",
+    "source": "Learning Modular",
+    "note": "Compare common connector sizes, lengths and shapes before planning a modular patch.",
+    "url": "https://learningmodular.com/choosing-patch-cables/",
+    "topics": [
+      "cables"
+    ]
+  },
+  {
+    "id": "bench-multicore",
+    "genres": [],
+    "title": "A 12-way stage box",
+    "source": "YouTube",
+    "note": "An illustrated assembly of a stage snake with combination inputs for microphones and instruments.",
+    "url": "https://www.youtube.com/watch?v=wquo8M-fm98",
+    "topics": [
+      "cables",
+      "diy"
+    ]
+  },
+  {
+    "id": "bench-turntablism",
+    "genres": [
+      "turntablism"
+    ],
+    "title": "Technics SL-1200 and 1210 phono connections",
+    "source": "YouTube",
+    "note": "A video demonstration of a replacement RCA kit and the options for grounding a DJ deck.",
+    "url": "https://www.youtube.com/watch?v=HCLI-fLZIb8",
+    "topics": [
+      "cables",
+      "diy"
+    ]
+  },
+  {
+    "id": "bench-insert",
+    "genres": [],
+    "title": "Mixer inserts and Y leads",
+    "source": "Sound On Sound",
+    "note": "The insert section explains how a single socket can carry a processor’s send and return paths.",
+    "url": "https://www.soundonsound.com/sound-advice/audio-cables-wiring?amp=",
+    "topics": [
+      "cables"
+    ]
+  },
+  {
+    "id": "bench-patch",
+    "genres": [],
+    "title": "Compact pedalboard interconnects",
+    "source": "Pedalpatch",
+    "note": "A solderless kit illustrates the short connections between adjacent effects on a crowded board.",
+    "url": "https://www.pedalpatch.co.uk/product-page/solderless-patch-cable-kit",
+    "topics": [
+      "cables"
+    ]
+  },
+  {
+    "id": "bench-guitar",
+    "genres": [],
+    "title": "Shielded instrument cable",
+    "source": "Sound House",
+    "note": "A photo guide to the plugs and cable used between an electric instrument and its amplifier.",
+    "url": "https://www.soundhouse.co.jp/en/howto/guitar/cable/",
+    "topics": [
+      "cables"
+    ]
+  },
+  {
+    "id": "bench-headphones",
+    "genres": [],
+    "title": "Repairing a headphone plug",
+    "source": "iFixit",
+    "note": "A repair guide with photographs of the headphone cable and the replacement connector.",
+    "url": "https://www.ifixit.com/Guide/Headphone%2BJack%2BReplacement/133626",
+    "topics": [
+      "cables"
+    ]
+  },
+  {
+    "id": "bench-xlr",
+    "genres": [],
+    "title": "Wiring a balanced contact microphone",
+    "source": "Instructables",
+    "note": "A project with diagrams for two piezo elements connected to a balanced microphone cable.",
+    "url": "https://www.instructables.com/Balanced-piezo-contact-microphones/",
+    "topics": [
+      "cables",
+      "diy"
+    ]
+  },
+  {
+    "id": "bench-piezo",
+    "genres": [],
+    "title": "A contact microphone for resonant surfaces",
+    "source": "Make Magazine",
+    "note": "A small pickup project for hearing string vibration, wood and other resonant materials in isolation.",
+    "url": "https://makezine.com/projects/piezo-contact-mic/",
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "bench-mic",
+    "genres": [],
+    "title": "A ribbon microphone kit",
+    "source": "Austin Ribbon Microphones",
+    "note": "The kit documentation introduces ribbon construction for recording acoustic instruments and amplifiers.",
+    "url": "https://www.austinmics.com/austin-mic",
+    "topics": [
+      "diy"
+    ]
+  },
+  {
+    "id": "bench-ortf",
+    "genres": [],
+    "title": "A portable ORTF microphone",
+    "source": "A Sound Effect",
+    "note": "Field recordist Pasi Pitkänen explains the choices behind a home-built stereo microphone.",
+    "url": "https://www.asoundeffect.com/diy-microphone/",
+    "topics": [
+      "diy",
+      "recording"
+    ]
+  },
+  {
+    "id": "bench-baffle",
+    "genres": [],
+    "title": "A movable studio partition",
+    "source": "Acoustics First",
+    "note": "A portable acoustic screen for separating instruments that share a live room.",
+    "url": "https://acousticsfirst.info/2013/04/18/diy-how-to-build-a-studio-gobo/",
+    "topics": [
+      "diy"
+    ]
+  },
+  {
+    "id": "bench-di",
+    "genres": [],
+    "title": "Building a passive DI box",
+    "source": "Next Gen Musical",
+    "note": "A project guide and video show the components between an instrument output and the microphone input on a desk.",
+    "url": "https://nextgenguitars.ca/pages/whats-new.htmlbuild-your-own-passive-di-box-video-included/",
+    "topics": [
+      "diy"
+    ]
+  },
+  {
+    "id": "bench-drummic",
+    "genres": [],
+    "title": "A speaker as a bass drum microphone",
+    "source": "YouTube",
+    "note": "A drum recording project explores a second way to pick up the lowest part of the kick.",
+    "url": "https://www.youtube.com/watch?v=sQPkoWvQXS8",
+    "topics": [
+      "diy"
+    ]
+  },
+  {
+    "id": "bench-g-funk",
+    "genres": [
+      "g-funk"
+    ],
+    "title": "A talk box for California Love",
+    "source": "YouTube",
+    "note": "The builder demonstrates the finished talk box with the hook from 2Pac and Dr. Dre’s single.",
+    "url": "https://www.youtube.com/watch?v=vUgCoYEZBog",
+    "topics": [
+      "diy"
+    ]
+  },
+  {
+    "id": "bench-clock",
+    "genres": [],
+    "title": "A MIDI to control voltage converter",
+    "source": "elkayem · GitHub",
+    "note": "Code and schematics for connecting MIDI sequencing to an analogue modular instrument.",
+    "url": "https://github.com/elkayem/midi2cv",
+    "topics": [
+      "diy",
+      "synths"
+    ]
+  },
+  {
+    "id": "bench-midifoot",
+    "genres": [],
+    "title": "A MIDI foot controller for guitar effects",
+    "source": "Jim Kim",
+    "note": "An Arduino controller project for changing effects while both hands are playing.",
+    "url": "https://www.jimkim.de/guitar-projects/arduino-midi-controller-pedal-for-guitar-fx/",
+    "topics": [
+      "diy"
+    ]
+  },
+  {
+    "id": "bench-cross",
+    "genres": [
+      "turntablism"
+    ],
+    "title": "SC1000 portable scratch instrument",
+    "source": "rasteri · GitHub",
+    "note": "Open hardware and software for a compact digital deck designed for scratching.",
+    "url": "https://github.com/rasteri/SC1000",
+    "topics": [
+      "diy"
+    ]
+  },
+  {
+    "id": "bench-tape",
+    "genres": [],
+    "title": "Cassette loops and the Walkmellotron",
+    "source": "Adafruit",
+    "note": "A guide to making a loop within a larger project about controlling tape players with MIDI or voltage.",
+    "url": "https://learn.adafruit.com/walkmellotron/make-a-cassette-tape-loop",
+    "topics": [
+      "diy",
+      "synths"
+    ]
+  }
+]

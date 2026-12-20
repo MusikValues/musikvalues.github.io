@@ -1,0 +1,58 @@
+---
+import Site from '../../layouts/Site.astro'
+import Hero from '../../components/Hero.astro'
+import Tracks from '../../components/Tracks.astro'
+import SceneChoice from '../../components/SceneChoice.astro'
+import WorldArchive from '../../components/WorldArchive.astro'
+import {sceneFor} from '../../lib/world'
+import {countries} from '../../lib/countries'
+import {fullIndex} from '../../lib/genre-index'
+import {musicFor,shelves} from '../../lib/music'
+import {path,genrePath} from '../../lib/path'
+export function getStaticPaths(){
+  return countries.filter(c=>c.code!=='RO').map(c=>({params:{country:c.code.toLowerCase()},props:{c}}))
+}
+interface Props {c:typeof countries[number]}
+const {c}=Astro.props
+const local=sceneFor(c.code)
+const catalogs=new Map(c.profiles.filter(p=>p.label).map(p=>[p.host,{name:p.name,kind:'Label'}]))
+for(const p of local.profiles){
+  if(p.checked&&!p.release&&!catalogs.has(p.host))catalogs.set(p.host,{name:p.artist,kind:'Artist'})
+}
+const styles=c.ids.map(id=>fullIndex.find(g=>g.id===id)!)
+const highlights=styles.slice(0,8)
+const archive='https://musicbrainz.org/area/'+c.area
+---
+<Site active="scenes" title={c.name+' · Local scenes'} description={'Browse music, artists and local archives connected with '+c.name+'.'}>
+  <Hero title={c.name} label="Local scenes" scene="soundsystem" tint="#68dcc2">
+    {local.tracks.length?<p><a class="source" href="#recordings">{local.tracks.length} {local.tracks.length===1?'recording':'recordings'} ↓</a> · {local.genres.size} {local.genres.size===1?'style':'styles'} · <a class="source" href="#artists">Artists and projects ↓</a></p>:
+      <p>Local recordings are still being researched. Explore the independent catalog and regional music sources below.</p>}
+    <a class="source" href={archive} target="_blank" rel="noopener noreferrer">{c.name} on MusicBrainz ↗</a>
+  </Hero>
+  <SceneChoice code={c.code}/>
+  <WorldArchive code={c.code} name={c.name} route={c.route}/>
+  <div class="world-only">
+  {styles.length>0&&<section><h2>Related styles worldwide</h2><p>Examples of styles associated with {c.name}. The musicians may be based elsewhere.</p></section>}
+  {highlights.map(g=>{
+    const shelf=musicFor(g.id).scene.some(r=>r.direct)?'scene':musicFor(g.id).roots.some(r=>r.direct)?'roots':'commercial'
+    return <article>
+      <div><small>{shelves[shelf].label}</small><h2><a href={genrePath(g.id)+'?listen='+shelves[shelf].slug+'#listen'}>{g.name} →</a></h2></div>
+      <Tracks genre={g.id} shelf={shelf} limit={3}/>
+    </article>
+  })}
+  {styles.length>8&&<section><h2>More styles</h2><div class="links">{styles.slice(8).map(g=><a href={genrePath(g.id)}>{g.name} →</a>)}</div></section>}
+  </div>
+  {catalogs.size>0&&<section><h2>Bandcamp catalogs</h2>
+    <div class="links">{[...catalogs].map(([host,p])=><a href={'https://'+host+'.bandcamp.com/music'} target="_blank" rel="noopener noreferrer">{p.name} ↗<small>{p.kind}</small></a>)}</div>
+    <small>Artist discographies and local labels. Individual releases on shared accounts appear with their recording credits.</small>
+  </section>}
+  <section><a href={path('listen/underground/?country=world')}>Worldwide underground recordings →</a></section>
+</Site>
+<style>
+  .source{display:inline-block;margin-top:18px;color:var(--mint)}
+  article,section{border-top:1px solid var(--rule);padding:25px 0}
+  article{display:grid;grid-template-columns:clamp(190px,21vw,290px) 1fr;gap:22px}
+  .links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:16px;margin:20px 0}
+  h2{overflow-wrap:anywhere}
+  @media(max-width:750px){article{grid-template-columns:1fr}}
+</style>

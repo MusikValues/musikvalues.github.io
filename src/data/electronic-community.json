@@ -1,0 +1,750 @@
+[
+  {
+    "id": "ec-wet-layer",
+    "title": "Layering synth patches with short reverb",
+    "source": "KVR Audio",
+    "url": "https://www.kvraudio.com/forum/viewtopic.php?t=436517",
+    "note": "Try the double-patch technique and listen for changes in width as the reverb size and diffusion shift.",
+    "genres": [
+      "electronic"
+    ],
+    "topics": [
+      "discussions",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "ec-electronic-community",
+    "title": "r/electronicmusic",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/electronicmusic/",
+    "note": "Check DJ set tracklists and new releases across electronic scenes.",
+    "genres": [
+      "electronic"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "ec-a4-sub",
+    "title": "Techno sub-bass on the Analog Four",
+    "source": "Elektronauts",
+    "url": "https://www.elektronauts.com/t/techno-sub-bass-on-elektron-a4-anyone/48800",
+    "note": "Compare a tuned kick with a resonant filter that tracks the notes of the bass line.",
+    "genres": [
+      "techno"
+    ],
+    "topics": [
+      "discussions",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "ec-techno-community",
+    "title": "r/Techno",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Techno/",
+    "note": "Use the Track ID Tuesday threads to identify records from club sets.",
+    "genres": [
+      "techno"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "ec-dub-sends",
+    "title": "Live delay routing for dub techno",
+    "source": "Elektronauts",
+    "url": "https://www.elektronauts.com/t/dub-techno-production-tips/200440",
+    "note": "Follow the signal paths producers use to ride delay feedback over MIDI while recording a take.",
+    "genres": [
+      "dub-techno"
+    ],
+    "topics": [
+      "discussions",
+      "production",
+      "recording"
+    ]
+  },
+  {
+    "id": "ec-dub-techno-community",
+    "title": "From drone to dub techno",
+    "source": "Reddit · r/TechnoProduction",
+    "url": "https://www.reddit.com/r/TechnoProduction/comments/16b1gjr/tips_how_to_make_dubminimal_techno/",
+    "note": "Follow the discussion of how small changes in texture can carry a slow arrangement.",
+    "genres": [
+      "dub-techno"
+    ],
+    "topics": [
+      "discussions",
+      "composition"
+    ]
+  },
+  {
+    "id": "ec-house-cities",
+    "title": "House from Detroit, Chicago, New York and Atlanta",
+    "source": "Elektronauts",
+    "url": "https://www.elektronauts.com/t/detroit-chicago-new-york-atlanta-house-music/250726",
+    "note": "Trace changes in bass lines, pads and arrangement across tracks by Larry Heard, Ron Trent and Omar S.",
+    "genres": [
+      "house"
+    ],
+    "topics": [
+      "discussions",
+      "composition"
+    ]
+  },
+  {
+    "id": "ec-house-community",
+    "title": "r/House",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/house/",
+    "note": "Browse DJ sets and individual records by artists such as Larry Heard and Derrick Carter.",
+    "genres": [
+      "house"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "ec-house-chords",
+    "title": "Moving sampled chords in garage and house",
+    "source": "KVR Audio",
+    "url": "https://www.kvraudio.com/forum/viewtopic.php?t=370379",
+    "note": "Hear how a single sampled seventh or ninth chord can carry a melody when played at different pitches.",
+    "genres": [
+      "deep-house"
+    ],
+    "topics": [
+      "discussions",
+      "composition"
+    ]
+  },
+  {
+    "id": "ec-deep-house-community",
+    "title": "Programming deep house hi-hats",
+    "source": "Gearspace",
+    "url": "https://gearspace.com/threads/deep-house-hi-hat-arrangements.905332/",
+    "note": "Slow down a reference loop to trace open and closed hats, then compare their velocities.",
+    "genres": [
+      "deep-house"
+    ],
+    "topics": [
+      "discussions",
+      "production"
+    ]
+  },
+  {
+    "id": "ec-live-ambient",
+    "title": "Preparing an ambient live set",
+    "source": "Elektronauts",
+    "url": "https://www.elektronauts.com/t/ambient-live-set-tips-and-suggestions/244693",
+    "note": "See which parts performers automate to leave room for live guitar over sustained samples.",
+    "genres": [
+      "ambient"
+    ],
+    "topics": [
+      "discussions",
+      "performance"
+    ]
+  },
+  {
+    "id": "ec-ambient-community",
+    "title": "Ambient Online Forums",
+    "source": "Ambient Online",
+    "url": "https://www.ambientonline.org/",
+    "note": "Explore ambient guitar techniques and read interviews with artists from the scene.",
+    "genres": [
+      "ambient"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "ec-classic-trance",
+    "title": "Producing old-school trance",
+    "source": "Reddit · r/tranceproduction",
+    "url": "https://www.reddit.com/r/tranceproduction/comments/qb5gnk/old_school_trance_production_tips/",
+    "note": "Compare supersaw instruments and the limits producers set on layering and compression.",
+    "genres": [
+      "trance"
+    ],
+    "topics": [
+      "discussions",
+      "production",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "ec-trance-community",
+    "title": "Music Production forum",
+    "source": "Trancefix",
+    "url": "https://www.trancefix.nl/forums/music-production.7/",
+    "note": "Read trance production questions and follow feedback on tracks shared by members.",
+    "genres": [
+      "trance"
+    ],
+    "topics": [
+      "forums",
+      "production"
+    ]
+  },
+  {
+    "id": "ec-dnb-drums",
+    "title": "Designing drums for modern drum and bass",
+    "source": "Dogs on Acid",
+    "url": "https://www.dogsonacid.com/threads/dnb-drum-design.815768/",
+    "note": "Read how producers balance softer kicks with pitched snares and layers of noise.",
+    "genres": [
+      "drum-and-bass"
+    ],
+    "topics": [
+      "discussions",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "ec-drum-and-bass-community",
+    "title": "Drum and bass works in progress",
+    "source": "Dogs on Acid",
+    "url": "https://www.dogsonacid.com/production/wips",
+    "note": "Listen to unfinished tracks and compare the production feedback each one receives.",
+    "genres": [
+      "drum-and-bass"
+    ],
+    "topics": [
+      "forums",
+      "production"
+    ]
+  },
+  {
+    "id": "ec-classic-jungle",
+    "title": "How producers made jungle in 1992–95",
+    "source": "Dogs on Acid",
+    "url": "https://www.dogsonacid.com/threads/92-95-oldschool-jungle-production-help.809029/",
+    "note": "Follow the discussion of timing drift and EQ when layering the Think and Amen breaks.",
+    "genres": [
+      "jungle"
+    ],
+    "topics": [
+      "discussions",
+      "production",
+      "mixing"
+    ]
+  },
+  {
+    "id": "ec-jungle-community",
+    "title": "r/JungleProduction",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/jungleproduction/",
+    "note": "Hear break edits in context and follow mix critiques on tracks in progress.",
+    "genres": [
+      "jungle"
+    ],
+    "topics": [
+      "groups",
+      "production"
+    ]
+  },
+  {
+    "id": "ec-two-step",
+    "title": "Programming two-step drums",
+    "source": "Elektronauts",
+    "url": "https://www.elektronauts.com/t/uk-garage-2step-drum-patterns-fx/50529",
+    "note": "Compare shuffle, rimshots and kick placement around a steady snare pattern.",
+    "genres": [
+      "uk-garage"
+    ],
+    "topics": [
+      "discussions",
+      "production"
+    ]
+  },
+  {
+    "id": "ec-uk-garage-community",
+    "title": "r/ukgarage",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/ukgarage/",
+    "note": "Look for UK garage releases alongside DJ mixes and tracks made by members.",
+    "genres": [
+      "uk-garage"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "ec-dub-space",
+    "title": "Finding space in deep dubstep",
+    "source": "Dogs on Acid",
+    "url": "https://www.dogsonacid.com/threads/producing-deep-dub-dubstep-music-structure-composition.809082/",
+    "note": "See how sparse arrangements, quiet percussion reverbs and delayed leads leave space for the bass.",
+    "genres": [
+      "dubstep"
+    ],
+    "topics": [
+      "discussions",
+      "composition",
+      "mixing"
+    ]
+  },
+  {
+    "id": "ec-dubstep-community",
+    "title": "r/RealDubstep",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/RealDubstep/",
+    "note": "Browse monthly release roundups and track identification requests for deep dubstep.",
+    "genres": [
+      "dubstep"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "ec-digitakt-glitch",
+    "title": "Glitch programming on the Digitakt",
+    "source": "Elektronauts",
+    "url": "https://www.elektronauts.com/t/idm-glitch-tips/53557",
+    "note": "Explore combinations of retriggers, shifting sample starts and LFO modulation.",
+    "genres": [
+      "idm"
+    ],
+    "topics": [
+      "discussions",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "ec-idm-community",
+    "title": "IDM Forums",
+    "source": "IDM Forums",
+    "url": "https://idmforums.com/",
+    "note": "Visit The Studio for production techniques or follow new releases from members.",
+    "genres": [
+      "idm"
+    ],
+    "topics": [
+      "forums",
+      "production"
+    ]
+  },
+  {
+    "id": "ec-break-slices",
+    "title": "Slicing and stretching drum breaks",
+    "source": "Elektronauts",
+    "url": "https://www.elektronauts.com/t/chopping-drum-breaks/175570",
+    "note": "Compare transient slicing with grid cuts, then consider when to repitch or stretch a break.",
+    "genres": [
+      "breakbeat"
+    ],
+    "topics": [
+      "discussions",
+      "production"
+    ]
+  },
+  {
+    "id": "ec-breakbeat-community",
+    "title": "r/breakbeat",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/breakbeat/",
+    "note": "Compare breakbeat records, DJ mixes and live hardware jams.",
+    "genres": [
+      "breakbeat"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "ec-drexciya",
+    "title": "Recreating Drexciya’s synth sounds",
+    "source": "Elektronauts",
+    "url": "https://www.elektronauts.com/t/drexciyan-electro-sound-design/142621",
+    "note": "Follow attempts to recreate electro leads, bass and pads on the Monomachine.",
+    "genres": [
+      "electro"
+    ],
+    "topics": [
+      "discussions",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "ec-electro-community",
+    "title": "r/electro",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/electro/",
+    "note": "Find electro records and sets from artists such as Helena Hauff and DJ Stingray.",
+    "genres": [
+      "electro"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "ec-grime-beats",
+    "title": "Starting a grime beat",
+    "source": "Reddit · r/grime",
+    "url": "https://www.reddit.com/r/grime/comments/1jtbtyg/how_to_make_grime_beats/",
+    "note": "Read suggestions for syncopated claps and percussion patterns around 140 BPM.",
+    "genres": [
+      "grime"
+    ],
+    "topics": [
+      "discussions",
+      "production"
+    ]
+  },
+  {
+    "id": "ec-grime-community",
+    "title": "r/grimeproduction",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/grimeproduction/",
+    "note": "Find sample kit discussions and feedback on grime beats.",
+    "genres": [
+      "grime"
+    ],
+    "topics": [
+      "groups",
+      "production"
+    ]
+  },
+  {
+    "id": "ec-303-riffs",
+    "title": "What makes a strong TB-303 bass line?",
+    "source": "Dogs on Acid",
+    "url": "https://www.dogsonacid.com/threads/what-do-you-think-makes-a-good-or-bad-tb-303-or-acid-bassline.810749/",
+    "note": "Compare how producers use slides and small variations in a repeating riff to build tension.",
+    "genres": [
+      "acid-house"
+    ],
+    "topics": [
+      "discussions",
+      "composition",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "ec-acid-house-community",
+    "title": "r/AcidHouse",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/acidhouse/",
+    "note": "Dig through acid house records and playlists shared by listeners.",
+    "genres": [
+      "acid-house"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "ec-tech-house-bass",
+    "title": "Cleaning up a muddy tech house mix",
+    "source": "Reddit · r/techhouseproduction",
+    "url": "https://www.reddit.com/r/techhouseproduction/comments/jem19l/muddy_tech_house_mixes/",
+    "note": "Compare sidechain compression with writing kick and bass parts that leave each other space.",
+    "genres": [
+      "tech-house"
+    ],
+    "topics": [
+      "discussions",
+      "mixing"
+    ]
+  },
+  {
+    "id": "ec-tech-house-community",
+    "title": "r/techhouseproduction",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/techhouseproduction/",
+    "note": "See what fellow producers suggest changing in tech house arrangements and mixes.",
+    "genres": [
+      "tech-house"
+    ],
+    "topics": [
+      "groups",
+      "production"
+    ]
+  },
+  {
+    "id": "ec-afro-rhythm",
+    "title": "Swing and cross-rhythms in Afro house",
+    "source": "KVR Audio",
+    "url": "https://www.kvraudio.com/forum/viewtopic.php?t=431741",
+    "note": "Compare swung shakers and hats over straight percussion with a three-against-two pulse.",
+    "genres": [
+      "afro-house"
+    ],
+    "topics": [
+      "discussions",
+      "production"
+    ]
+  },
+  {
+    "id": "ec-afro-house-community",
+    "title": "Transitions between Afro house tracks",
+    "source": "Reddit · r/Beatmatch",
+    "url": "https://www.reddit.com/r/Beatmatch/comments/15vgvg9/struggling_with_transitions_on_afro_house/",
+    "note": "Compare where DJs swap bass lines and how they avoid overlapping vocal phrases.",
+    "genres": [
+      "afro-house"
+    ],
+    "topics": [
+      "discussions",
+      "performance"
+    ]
+  },
+  {
+    "id": "ec-minimal-bass",
+    "title": "Low-end choices for minimal techno",
+    "source": "Reddit · r/TechnoProduction",
+    "url": "https://www.reddit.com/r/TechnoProduction/comments/1izq2jo/any_tips_for_minimal_techno/",
+    "note": "Compare a short 808 kick, a pitched tom and a sine wave as foundations for the bass part.",
+    "genres": [
+      "minimal-techno"
+    ],
+    "topics": [
+      "discussions",
+      "production",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "ec-minimal-techno-community",
+    "title": "r/minimal",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/minimal/",
+    "note": "Explore minimal techno and related styles through DJ mixes and individual tracks.",
+    "genres": [
+      "minimal-techno"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "ec-rominimal-percs",
+    "title": "Rominimal percussion from random patterns",
+    "source": "Reddit · r/TechnoProduction",
+    "url": "https://www.reddit.com/r/TechnoProduction/comments/lwk5vl/rominimal_percs/",
+    "note": "See how producers record randomized percussion and pick out short phrases worth looping.",
+    "genres": [
+      "romanian-minimal"
+    ],
+    "topics": [
+      "discussions",
+      "production"
+    ]
+  },
+  {
+    "id": "ec-romanian-minimal-community",
+    "title": "r/rominimal",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/rominimal/",
+    "note": "Follow Romanian minimal mixes and help identify tracks from club recordings.",
+    "genres": [
+      "romanian-minimal"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "ec-schranz",
+    "title": "Rolling percussion for Schranz",
+    "source": "Reddit · r/TechnoProduction",
+    "url": "https://www.reddit.com/r/TechnoProduction/comments/nakm3p/how_to_achieve_rolling_schranz_percussions_ex/",
+    "note": "Follow the interplay between compressed loops, ducked rides and tom rolls.",
+    "genres": [
+      "hard-techno"
+    ],
+    "topics": [
+      "discussions",
+      "production",
+      "mixing"
+    ]
+  },
+  {
+    "id": "ec-hard-techno-community",
+    "title": "r/HardTechno",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/HardTechno/",
+    "note": "Look through weekly track identification threads and new Schranz releases.",
+    "genres": [
+      "hard-techno"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "ec-hardgroove-loops",
+    "title": "Building a hardgroove rhythm section",
+    "source": "Reddit · r/TechnoProduction",
+    "url": "https://www.reddit.com/r/TechnoProduction/comments/pj5gxd/how_do_i_emulate_that_loopy_percussive_tribal/",
+    "note": "Read how producers pair short filtered percussion loops with a sixteenth-note bass pulse.",
+    "genres": [
+      "hardgroove"
+    ],
+    "topics": [
+      "discussions",
+      "production"
+    ]
+  },
+  {
+    "id": "ec-hardgroove-community",
+    "title": "r/hardgroove",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/hardgroove/",
+    "note": "Hear rolling percussion in hardgroove DJ sets, releases and tracks by members.",
+    "genres": [
+      "hardgroove"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "ec-psy-kick",
+    "title": "Psytrance kick and bass on Elektron gear",
+    "source": "Elektronauts",
+    "url": "https://www.elektronauts.com/t/psytrance-bassline-kick/214592",
+    "note": "Compare kick synthesis, sampling and resampling on the Analog Rytm and Analog Four.",
+    "genres": [
+      "psytrance"
+    ],
+    "topics": [
+      "discussions",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "ec-psytrance-community",
+    "title": "r/psytranceproduction",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/psytranceproduction/",
+    "note": "Compare instruments for psytrance and follow feedback on producers’ latest mixes.",
+    "genres": [
+      "psytrance"
+    ],
+    "topics": [
+      "groups",
+      "production"
+    ]
+  },
+  {
+    "id": "ec-goa-mix",
+    "title": "Mixing and mastering old-school Goa trance",
+    "source": "Reddit · r/psytranceproduction",
+    "url": "https://www.reddit.com/r/psytranceproduction/comments/1g77gd3/old_school_goa_trance_mix_and_master/",
+    "note": "Compare approaches to bus compression, distortion and limiting on a Goa trance mix.",
+    "genres": [
+      "goa-trance"
+    ],
+    "topics": [
+      "discussions",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "ec-goa-trance-community",
+    "title": "Where does Goa trance become psytrance?",
+    "source": "Reddit · r/psytrance",
+    "url": "https://www.reddit.com/r/psytrance/comments/wxy3vo/is_there_a_difference_between_psytrance_and_goa/",
+    "note": "Listeners compare melodic writing and production across different generations of Goa trance and psytrance.",
+    "genres": [
+      "goa-trance"
+    ],
+    "topics": [
+      "discussions",
+      "composition"
+    ]
+  },
+  {
+    "id": "ec-hardstyle-kick",
+    "title": "Shaping a pitched hardstyle kick",
+    "source": "Gearspace",
+    "url": "https://gearspace.com/threads/do-any-of-you-guys-produce-hardstyle-kicks.799640/",
+    "note": "Trace successive stages of EQ and distortion and see how producers tune a kick to a melody.",
+    "genres": [
+      "hardstyle"
+    ],
+    "topics": [
+      "discussions",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "ec-hardstyle-community",
+    "title": "r/hardstyle",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/hardstyle/",
+    "note": "Catch up on hardstyle releases, remixes and listeners’ rankings.",
+    "genres": [
+      "hardstyle"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "ec-tribecore",
+    "title": "Hardtek and tribecore on the Analog Rytm",
+    "source": "Elektronauts",
+    "url": "https://www.elektronauts.com/t/hardtekno-with-a4-and-ar/217041",
+    "note": "Learn why producers layer a short sample over a synthesized kick to sharpen the attack.",
+    "genres": [
+      "hardtek"
+    ],
+    "topics": [
+      "discussions",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "ec-hardtek-community",
+    "title": "r/hardtek",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/hardtek/",
+    "note": "Explore tracks and feedback from a small community of hardtek listeners and producers.",
+    "genres": [
+      "hardtek"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "ec-footwork-drums",
+    "title": "Giving footwork drums more movement",
+    "source": "Reddit · r/footwork",
+    "url": "https://www.reddit.com/r/footwork/comments/1j8azj2/how_to_make_footwork_drums_sound_more_footworky/",
+    "note": "Compare pitched claps, triplet patterns and a midrange kick layered over 808 bass.",
+    "genres": [
+      "footwork"
+    ],
+    "topics": [
+      "discussions",
+      "production"
+    ]
+  },
+  {
+    "id": "ec-footwork-community",
+    "title": "r/footwork",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/footwork/",
+    "note": "Listen to juke and footwork releases alongside sampler performances at 160 BPM.",
+    "genres": [
+      "footwork"
+    ],
+    "topics": [
+      "groups"
+    ]
+  }
+]

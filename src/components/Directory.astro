@@ -1,0 +1,179 @@
+---
+import { cabinets, sections, topicNames, scopeFor, sectionLinks, labelOf, type Section } from '../lib/catalog'
+import { focusFor, readingList, projectPairs, projectFor, resourceKind, suggestedStyles, topicSearches } from '../lib/guides'
+import Icon from './Icon.astro'
+import {featuredRecording} from '../lib/music'
+import Thumbnail from './Thumbnail.astro'
+interface Props {genre?:string; section?:Section}
+const {genre,section}=Astro.props
+const entries = genre ? readingList(genre) : sectionLinks(section!).map(item=>({item,match:''}))
+const list = entries.map(({item})=>item)
+const focus = genre ? focusFor(genre) : null
+const cabinet = focus ? projectFor(focus) : null
+const performance = genre ? list.find(l=>l.id==='stage-'+genre) : null
+const recording = genre ? featuredRecording(genre) : null
+const groups = Object.entries(sections).filter(([id])=>!section||section===id)
+const labels = genre ? [] : [...new Set(list.flatMap(suggestedStyles))].sort((a,b)=>labelOf(a).localeCompare(labelOf(b)))
+---
+<section class="directory" data-section={section??'selected'}>
+  {genre&&<div class="tabs directory-tabs">
+    <button data-section-tab="selected">Overview</button>
+    {groups.map(([id,area])=><button data-section-tab={id}>{area.name}</button>)}
+  </div>}
+  {groups.map(([id,area])=><div class="topics" data-topics={id} hidden={!!genre}>
+    <button data-topic="all">All {area.name==='DIY'?'DIY':area.name.toLowerCase()}</button>
+    {Object.entries(area.topics).map(([key,title])=><button data-topic={key}>{title}</button>)}
+  </div>)}
+  {focus&&genre&&<aside class="listening world-only">
+    <div><small>Listening focus</small><strong>{focus.focus}</strong></div>
+    <p>{focus.note}</p>
+    {performance&&<a data-listen hidden href={performance.url} title={performance.title} target="_blank" rel="noopener noreferrer">Style performance <Icon name="out"/></a>}
+    <button data-jump="performance">Performances <Icon name="right"/></button>
+  </aside>}
+  {genre&&focus&&projectPairs(genre).map(({topic,example,guide,direct})=>
+    <aside class="pair" data-explore={topic} hidden>
+      <a href={example.url} target="_blank" rel="noopener noreferrer">
+        <Thumbnail item={example}/>
+        <small>{labelOf(genre)} · {direct?sections.diy.topics[topic]:'Musical reference'}</small>
+        <strong>{example.title} <Icon name="out"/></strong>
+        <small>{example.source}</small>
+      </a>
+      <a href={guide.url} target="_blank" rel="noopener noreferrer">
+        <Thumbnail item={guide}/>
+        <small>{guide.type?'Suggested cabinet · '+cabinets[guide.type]:'Suggested project · '+sections.diy.topics[topic]}</small>
+        <strong>{guide.title} <Icon name="out"/></strong>
+        <small>{guide.source}</small>
+      </a>
+    </aside>
+  )}
+  <div id="types" hidden class="types" data-role={cabinet?.type}>
+    {Object.entries(cabinets).map(([key,name])=><button data-type={key}>{name}</button>)}
+    {list.some(l=>l.topics.includes('soundsystem')&&!l.type)&&<button data-type="history">Systems &amp; history</button>}
+    <details><summary>About these picks</summary><p>Ten editorial picks per cabinet role, chosen for accessible plans, useful documentation and variety. Check the original version and terms at the source.</p></details>
+  </div>
+  <div class="listbar">
+    <h2 id="caption" aria-live="polite">Resources</h2>
+    <button id="wider" hidden aria-pressed="false"></button>
+    {!genre&&labels.length>0&&<select id="genre-filter" aria-label="Filter by genre"><option value="">All genres</option>
+       {labels.map(id=><option value={id}>{labelOf(id)}</option>)}
+    </select>}
+  </div>
+  <div class="records">
+    {entries.map(({item:link,match},index)=>{
+      const scope=match==='pick'?'Suggested for '+labelOf(genre!):genre?scopeFor(link,genre):link.genres.length ? link.genres.map(labelOf).join(' · ') : 'Shared reference'
+      const kind=resourceKind(link)
+      const chosen=match==='pick'&&focus?Object.entries(focus.picks).filter(([,id])=>id===link.id).map(([key])=>key).join(' '):undefined
+      return <div class="record" hidden={!!genre&&match!=='direct'} data-match={match||(link.genres.length?'direct':'pick')} data-chosen={chosen} data-topics-list={link.topics.join(' ')} data-genres={genre?link.genres.join(' '):suggestedStyles(link).join(' ')} data-cabinet={link.type}>
+        <a href={link.url} rel="noopener noreferrer" target="_blank">
+          <span class="num">{String(index+1).padStart(2,'0')}</span>
+          <Thumbnail item={link}/>
+          <div class="item"><strong>{link.title}</strong><small>{link.source}{kind&&!link.source.includes('Credits')?' · '+kind:''}</small></div>
+          <div class="note">{link.note}
+            <small><span class:list={{specific:match==='direct',applied:match==='pick'}}>{scope}</span> <em>/</em> {link.topics.map(topic=>topicNames[topic]).join(' · ')}</small>
+          </div>
+          <Icon name="out"/>
+        </a>
+        <button data-bookmark={link.id} data-title={link.title} aria-label={'Save '+link.title}><Icon name="save"/></button>
+      </div>
+    })}
+  </div>
+  {genre&&<div class="more-search" hidden>
+    {recording?.direct&&<a data-explore="performance" hidden href={recording.direct.url} target="_blank" rel="noopener noreferrer">{recording.artist} — {recording.title} <Icon name="out"/></a>}
+    {topicSearches(genre).filter(s=>s.topic!=='performance').map(s=><a data-explore={s.topic} hidden href={s.url} target="_blank" rel="noopener noreferrer">Search {s.source} for more on {labelOf(genre)} <Icon name="out"/></a>)}
+  </div>}
+  <p class="notice" hidden id="no-matches">No entries match this filter. <button>Show all genres</button></p>
+</section>
+<script>
+  const directory=document.querySelector<HTMLElement>('.directory')!
+  import {code,region,place} from '../lib/scope'
+  let valid:Set<string>|undefined
+  const initial=directory.dataset.section!
+  const genre=document.querySelector<HTMLSelectElement>('#genre-filter')
+  const rows=Array.from(directory.querySelectorAll<HTMLElement>('.record'))
+  const groups=Array.from(directory.querySelectorAll<HTMLElement>('[data-topics]'))
+  const tabs=directory.querySelectorAll<HTMLButtonElement>('[data-section-tab]')
+  const types=directory.querySelectorAll<HTMLButtonElement>('[data-type]')
+  const params=new URL(location.href).searchParams
+  const wider=document.querySelector<HTMLButtonElement>('#wider')
+  const jump=directory.querySelector<HTMLButtonElement>('[data-jump]')
+  const performanceLink=directory.querySelector<HTMLElement>('[data-listen]')
+  const searches=directory.querySelector<HTMLElement>('.more-search')
+  const cabinetPick=directory.querySelector<HTMLElement>('[data-role]')
+  let expanded=params.get('more')==='1'
+  let section=params.get('area')??initial, topic=params.get('topic')??'all', type=params.get('role')??cabinetPick?.dataset.role??'sub'
+  if(![...tabs].some(tab=>tab.dataset.sectionTab===section))section=initial
+  if(![...types].some(tab=>tab.dataset.type===type))type='sub'
+  if(code&&genre){
+    valid=new Set()
+    const info=document.createElement('p')
+    info.textContent='Resources for styles represented in '+place+'. Authors and publishers may be based elsewhere.'
+    directory.prepend(info)
+    void region.then(local=>{
+      if(!local)return
+      valid=new Set([...local.ids,...local.families])
+      for(const option of [...genre.options])if(option.value&&!valid.has(option.value))option.remove()
+      if(!genre.value)genre.value=''
+      render()
+    })
+  }
+  if(genre)genre.value=params.get('genre')??''
+  function render(){
+    const group=groups.find(g=>g.dataset.topics===section)
+    for(const g of groups)g.hidden=g!==group
+    const buttons=group?[...group.querySelectorAll<HTMLButtonElement>('[data-topic]')]:[]
+    const available=buttons.map(button=>button.dataset.topic!)
+    if(!available.includes(topic))topic='all'
+    buttons.forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.topic===topic)))
+    tabs.forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.sectionTab===section)))
+    types.forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.type===type)))
+    const boxes=topic==='soundsystem'
+    document.getElementById('types')!.hidden=!boxes
+    if(jump)jump.hidden=topic!=='all'
+    if(performanceLink)performanceLink.hidden=topic==='all'||section==='diy'
+    for (const extra of directory.querySelectorAll<HTMLElement>('[data-explore]'))extra.hidden=extra.dataset.explore!==topic
+    const showPlans=boxes&&type!=='history'
+    if(genre)genre.hidden=showPlans
+    const visible=rows.filter(row=>{
+      const ids=row.dataset.genres?.split(' ').filter(Boolean)??[]
+      if(valid&&!ids.some(id=>valid!.has(id)))return false
+      const keep=section==='selected'?ids.length>0:row.dataset.topicsList!.split(' ').some(t=>topic==='all'?available.includes(t):t===topic)
+      if(boxes&&(row.dataset.cabinet||'history')!==type)return false
+      return keep && (showPlans||!genre?.value||ids.includes(genre.value))
+    })
+    const direct=visible.filter(row=>row.dataset.match==='direct')
+    const technical=visible.filter(row=>row.dataset.match==='pick'&&(topic==='all'||row.dataset.chosen?.split(' ').includes(topic)))
+    const selected=direct.length ? direct : technical
+    const canExpand=(!genre||!!genre.value)&&!showPlans&&selected.length>0&&selected.length<visible.length
+    if(searches)searches.hidden=!canExpand||!expanded||section==='diy'||topic==='all'
+    const showing=new Set(canExpand&&!expanded?selected:visible)
+    if(wider){
+      wider.hidden=!canExpand
+      wider.setAttribute('aria-pressed',String(expanded))
+      wider.textContent=expanded?'Hide broader references −':'Broader references +'+(visible.length-selected.length)
+    }
+    let count=0
+    for(const row of rows){
+      row.hidden=!showing.has(row)
+      if(!row.hidden)row.querySelector('.num')!.textContent=String(++count).padStart(2,'0')
+    }
+    const label=!valid&&boxes&&type!=='history'?'Top 10 / '+[...types].find(b=>b.dataset.type===type)?.textContent:count+(count===1?' resource':' resources')
+    document.getElementById('caption')!.textContent=label
+    document.getElementById('no-matches')!.hidden=count!==0
+    const url=new URL(location.href)
+    for(const [key,value] of Object.entries({area:section===initial?'':section,topic:topic==='all'?'':topic,genre:genre?.value,role:boxes?type:'',more:canExpand&&expanded?'1':''})){
+      if(value)url.searchParams.set(key,value)
+      else url.searchParams.delete(key)
+    }
+    history.replaceState(null,'',url)
+  }
+  if(wider)wider.onclick=()=>{expanded=!expanded;render()}
+  if(jump)jump.onclick=()=>{expanded=false;section='studio';topic='performance';render()}
+  tabs.forEach(tab=>tab.onclick=()=>{expanded=false;section=tab.dataset.sectionTab!;topic='all';render()})
+  for(const g of groups)g.querySelectorAll<HTMLButtonElement>('[data-topic]').forEach(btn=>btn.onclick=()=>{expanded=false;topic=btn.dataset.topic!;render()})
+  types.forEach(btn=>btn.onclick=()=>{expanded=false;type=btn.dataset.type!;render()})
+  if (genre) {
+    genre.onchange=()=>{expanded=false;render()}
+    document.querySelector<HTMLButtonElement>('#no-matches button')!.onclick=()=>{genre.value='';render()}
+  }
+  render()
+</script>

@@ -1,0 +1,745 @@
+[
+  {
+    "id": "stage-detroit-techno",
+    "title": "Jeff Mills, Derrick May and the Melbourne Symphony Orchestra",
+    "source": "YouTube",
+    "note": "Listen for the way a repeating machine rhythm divides the orchestra into moving layers.",
+    "url": "https://www.youtube.com/watch?v=mPcn-cbFO7Q",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "detroit-techno"
+    ]
+  },
+  {
+    "id": "stage-chicago-house",
+    "title": "Frankie Knuckles at Ministry of Sound",
+    "source": "YouTube",
+    "note": "A 1991 DJ set offers a long stretch of house mixing to follow from one record to the next.",
+    "url": "https://www.youtube.com/watch?v=L-JwoeXqd4c",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "chicago-house"
+    ]
+  },
+  {
+    "id": "stage-progressive-house",
+    "title": "Sasha and John Digweed at Warung",
+    "source": "YouTube",
+    "note": "Compare the bass changes with the much slower evolution of the upper layers in this set from Brazil.",
+    "url": "https://www.youtube.com/watch?v=5zwuHc9iaVU",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "progressive-house"
+    ]
+  },
+  {
+    "id": "stage-french-house",
+    "title": "Daft Punk on Kiss FM",
+    "source": "YouTube",
+    "note": "A 1997 radio set places dance records side by side. Listen for connections between the sample choices.",
+    "url": "https://www.youtube.com/watch?v=GKfub9QnXvk",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "french-house"
+    ]
+  },
+  {
+    "id": "stage-acid-techno",
+    "title": "Chris Liberator in Bucaramanga",
+    "source": "YouTube",
+    "note": "Track the acid sequence through a club set in Colombia and listen for small changes in its accents.",
+    "url": "https://www.youtube.com/watch?v=0ewuodqCWGE",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "acid-techno"
+    ]
+  },
+  {
+    "id": "stage-melodic-techno",
+    "title": "Anyma in Zürich",
+    "source": "YouTube",
+    "note": "Listen for the way a short lead figure signals the return of the kick.",
+    "url": "https://www.youtube.com/watch?v=fCChpI_FSSk",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "melodic-techno"
+    ]
+  },
+  {
+    "id": "stage-liquid-dnb",
+    "title": "Calibre and MC DRS at Liquicity",
+    "source": "YouTube",
+    "note": "Hear how a live voice fits around the snares and long chords in a liquid set.",
+    "url": "https://www.youtube.com/watch?v=jU3CpCDIzq4",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "liquid-dnb"
+    ]
+  },
+  {
+    "id": "stage-neurofunk",
+    "title": "Noisia Invites at Amsterdam Dance Event",
+    "source": "UKF · YouTube",
+    "note": "Follow the transitions between bass phrases during the group’s headline set.",
+    "url": "https://www.youtube.com/watch?v=zrfkDoabDR0",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "neurofunk"
+    ]
+  },
+  {
+    "id": "stage-gabber",
+    "title": "Paul Elstak at Thunderdome",
+    "source": "YouTube",
+    "note": "A performance with MC Boogshe shows how the vocal cues line up with breaks in the kick pattern.",
+    "url": "https://www.youtube.com/watch?v=ZcBbBmcw9sI",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "gabber"
+    ]
+  },
+  {
+    "id": "stage-breakcore",
+    "title": "Venetian Snares on stage",
+    "source": "YouTube",
+    "note": "Follow the snare accents through rapid changes in the length and density of each phrase.",
+    "url": "https://www.youtube.com/watch?v=b7YQk-ieBZU",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "breakcore"
+    ]
+  },
+  {
+    "id": "stage-synthwave",
+    "title": "Kavinsky performs Nightcall",
+    "source": "YouTube",
+    "note": "Listen to the contrast between the persistent low sequence and the reach of the vocal melody.",
+    "url": "https://www.youtube.com/watch?v=BUSDPR8770k",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "synthwave"
+    ]
+  },
+  {
+    "id": "stage-vaporwave",
+    "title": "George Clanton at 100% ElectroniCON",
+    "source": "YouTube",
+    "note": "A concert performance brings a live voice to the shifting textures of a vaporwave set.",
+    "url": "https://www.youtube.com/watch?v=0jReJRfaZCs",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "vaporwave"
+    ]
+  },
+  {
+    "id": "stage-trip-hop",
+    "title": "Portishead perform Wandering Star",
+    "source": "YouTube",
+    "note": "Follow the percussion under Beth Gibbons’ vocal in this television performance.",
+    "url": "https://www.youtube.com/watch?v=6R37Xiq5JMY",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "trip-hop"
+    ]
+  },
+  {
+    "id": "stage-downtempo",
+    "title": "Bonobo in the KCRW studio",
+    "source": "KCRW · YouTube",
+    "note": "Watch how instrumental players and electronics share the same pulse in a small studio.",
+    "url": "https://www.youtube.com/watch?v=jvlB8qgE_aw",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "downtempo"
+    ]
+  },
+  {
+    "id": "stage-experimental",
+    "title": "Third Coast Percussion play John Cage",
+    "source": "YouTube",
+    "note": "Credo in Us sets live percussion against sound coming from a playback device.",
+    "url": "https://www.youtube.com/watch?v=nL5Kym7hVFI",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "experimental"
+    ]
+  },
+  {
+    "id": "stage-noise",
+    "title": "Hirikari in Seoul",
+    "source": "YouTube",
+    "note": "Listen for abrupt changes of density and the quieter details between them.",
+    "url": "https://www.youtube.com/watch?v=8pa5MNcKuIk",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "noise"
+    ]
+  },
+  {
+    "id": "stage-drone",
+    "title": "A live drone inspired by Éliane Radigue",
+    "source": "YouTube",
+    "note": "A sustained electronic performance invites close listening to beating and small shifts of tone.",
+    "url": "https://www.youtube.com/watch?v=j6l_hUVP6iU",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "drone"
+    ]
+  },
+  {
+    "id": "stage-musique-concrete",
+    "title": "Tape and Microsound Music Machine",
+    "source": "YouTube",
+    "note": "Watch how recorded material is recombined in a performance of musique concrète.",
+    "url": "https://www.youtube.com/watch?v=rOiAvki_dP0",
+    "topics": [
+      "performance",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "musique-concrete"
+    ]
+  },
+  {
+    "id": "stage-industrial",
+    "title": "Throbbing Gristle in Chicago",
+    "source": "YouTube",
+    "note": "A 2009 performance offers a view of the interplay between voice, electronics and repeated gestures.",
+    "url": "https://www.youtube.com/watch?v=MtcOpfCy8CU",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "industrial"
+    ]
+  },
+  {
+    "id": "stage-gangsta-rap",
+    "title": "N.W.A and Snoop Dogg perform Chin Check",
+    "source": "YouTube",
+    "note": "Follow the changes of voice and rhythmic emphasis as the verses move between rappers.",
+    "url": "https://www.youtube.com/watch?v=QemL6hpe7Ss",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "gangsta-rap"
+    ]
+  },
+  {
+    "id": "stage-cloud-rap",
+    "title": "Yung Lean and Bladee in London",
+    "source": "Boiler Room · YouTube",
+    "note": "Listen to the way the two voices occupy different parts of the backing track.",
+    "url": "https://www.youtube.com/watch?v=60ifct5h78Q",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "cloud-rap"
+    ]
+  },
+  {
+    "id": "stage-cool-jazz",
+    "title": "Chet Baker plays My Funny Valentine",
+    "source": "YouTube",
+    "note": "A live reading of the standard makes the length of each pause part of the melody.",
+    "url": "https://www.youtube.com/watch?v=pxzrR98XafM",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "cool-jazz"
+    ]
+  },
+  {
+    "id": "stage-hard-bop",
+    "title": "Art Blakey’s Jazz Messengers at the Olympia",
+    "source": "YouTube",
+    "note": "Follow Blakey’s drum responses to the front line as the group moves from the theme into solos.",
+    "url": "https://www.youtube.com/watch?v=nU19JNcPC74",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "hard-bop"
+    ]
+  },
+  {
+    "id": "stage-gypsy-jazz",
+    "title": "Django’s Tiger with Stephan and Rosenberg",
+    "source": "YouTube",
+    "note": "Compare the length and attack of Joscho Stephan’s and Stochelo Rosenberg’s guitar phrases.",
+    "url": "https://www.youtube.com/watch?v=umeEvMpr7s4",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "gypsy-jazz"
+    ]
+  },
+  {
+    "id": "stage-rock-and-roll",
+    "title": "Chuck Berry at the Toronto Peace Festival",
+    "source": "YouTube",
+    "note": "Hear the relationship between the vocal phrasing, double stops and the drummer’s backbeat.",
+    "url": "https://www.youtube.com/watch?v=-w_ZQhFgtYE",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "rock-and-roll"
+    ]
+  },
+  {
+    "id": "stage-blues-rock",
+    "title": "Cream at the Royal Albert Hall",
+    "source": "YouTube",
+    "note": "Follow the guitar, drums and bass separately during the trio’s 2005 reunion.",
+    "url": "https://www.youtube.com/watch?v=E-RQM7JllFo",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "blues-rock"
+    ]
+  },
+  {
+    "id": "stage-hard-rock",
+    "title": "AC/DC at Stade de France",
+    "source": "YouTube",
+    "note": "Listen to the gaps around each rhythm guitar chord in a stadium setting.",
+    "url": "https://www.youtube.com/watch?v=ijU-ltNIXnk",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "hard-rock"
+    ]
+  },
+  {
+    "id": "stage-alternative-rock",
+    "title": "R.E.M. play Drive",
+    "source": "YouTube",
+    "note": "In this 1993 performance, listen for the point at which the guitars change the weight of the entire song.",
+    "url": "https://www.youtube.com/watch?v=-5yCD58EhMI",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "alternative-rock"
+    ]
+  },
+  {
+    "id": "stage-post-rock",
+    "title": "Mogwai on stage in 2019",
+    "source": "YouTube",
+    "note": "Follow one sustained guitar layer through a complete set and listen for its place in each crescendo.",
+    "url": "https://www.youtube.com/watch?v=O8IKnEoynHw",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "post-rock"
+    ]
+  },
+  {
+    "id": "stage-math-rock",
+    "title": "toe in concert",
+    "source": "YouTube",
+    "note": "A live set from the Japanese band makes it possible to trace overlapping guitar rhythms against the drums.",
+    "url": "https://www.youtube.com/watch?v=Ouf4aQCD_Gk",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "math-rock"
+    ]
+  },
+  {
+    "id": "stage-indie-pop",
+    "title": "Belle and Sebastian play Funny Little Frog",
+    "source": "YouTube",
+    "note": "Follow the movement between the lead vocal and the band’s answering figures.",
+    "url": "https://www.youtube.com/watch?v=YsCrH-exW7s",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "indie-pop"
+    ]
+  },
+  {
+    "id": "stage-j-pop",
+    "title": "YOASOBI at Matsuri in Los Angeles",
+    "source": "YouTube",
+    "note": "A festival performance shows the breath control behind fast vocal passages.",
+    "url": "https://www.youtube.com/watch?v=sr1Fv97cZXo",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "j-pop"
+    ]
+  },
+  {
+    "id": "stage-city-pop",
+    "title": "Yui Hori covers Plastic Love",
+    "source": "YouTube",
+    "note": "Compare the new vocal phrasing with Mariya Takeuchi’s original city pop melody.",
+    "url": "https://www.youtube.com/watch?v=V2S0zlhKrCs",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "city-pop"
+    ]
+  },
+  {
+    "id": "stage-heavy-metal",
+    "title": "Black Sabbath in Birmingham",
+    "source": "YouTube",
+    "note": "A performance in the band’s home city places the guitar and bass riffs in sharp relief.",
+    "url": "https://www.youtube.com/watch?v=erksTD9cwXE",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "heavy-metal"
+    ]
+  },
+  {
+    "id": "stage-progressive-metal",
+    "title": "Dream Theater play A Rite of Passage",
+    "source": "YouTube",
+    "note": "Track the points where guitar and keyboard lines split away from a shared rhythm.",
+    "url": "https://www.youtube.com/watch?v=DjITBSCjBXQ",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "progressive-metal"
+    ]
+  },
+  {
+    "id": "stage-power-metal",
+    "title": "Helloween at Wacken Open Air",
+    "source": "YouTube",
+    "note": "Listen to the way fast drums support the longer melodic lines above them.",
+    "url": "https://www.youtube.com/watch?v=h8dtwzSq9PE",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "power-metal"
+    ]
+  },
+  {
+    "id": "stage-nu-metal",
+    "title": "Linkin Park perform Bleed It Out",
+    "source": "YouTube",
+    "note": "The Milton Keynes performance brings out the shift between rapid verses and a repeated chorus.",
+    "url": "https://www.youtube.com/watch?v=wsqKH_VIrng",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "nu-metal"
+    ]
+  },
+  {
+    "id": "stage-metalcore",
+    "title": "Killswitch Engage perform My Curse",
+    "source": "YouTube",
+    "note": "Listen for the change in vocal attack between the verse and the melodic refrain.",
+    "url": "https://www.youtube.com/watch?v=dMTSxRMhtps",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "metalcore"
+    ]
+  },
+  {
+    "id": "stage-disco",
+    "title": "Nile Rodgers and CHIC at Tiny Desk",
+    "source": "NPR Music · YouTube",
+    "note": "A close view of the rhythm section reveals the short guitar strokes between the drum hits.",
+    "url": "https://www.youtube.com/watch?v=pRERgcQe-fQ",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "disco"
+    ]
+  },
+  {
+    "id": "stage-flamenco",
+    "title": "Paco de Lucía in Barcelona",
+    "source": "YouTube",
+    "note": "Watch the guitarist alternate short rhythmic strokes with sustained melodic lines.",
+    "url": "https://www.youtube.com/watch?v=kMG9RwDe8E0",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "flamenco"
+    ]
+  },
+  {
+    "id": "stage-klezmer",
+    "title": "The Klezmatics at KEXP",
+    "source": "KEXP · YouTube",
+    "note": "Follow the dance pulse as the melody changes hands across the ensemble.",
+    "url": "https://www.youtube.com/watch?v=zkssbiVv4_k",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "klezmer"
+    ]
+  },
+  {
+    "id": "stage-samba",
+    "title": "Cartola’s Mangueira samba medley",
+    "source": "YouTube",
+    "note": "Trace one rhythmic gesture across several songs in this recorded medley.",
+    "url": "https://www.youtube.com/watch?v=vxmRxj0WzE4",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "samba"
+    ]
+  },
+  {
+    "id": "stage-bachata",
+    "title": "Juan Luis Guerra performs Bachata Rosa",
+    "source": "YouTube",
+    "note": "Listen for the short instrumental replies to each line of the melody.",
+    "url": "https://www.youtube.com/watch?v=STDG00mc9zk",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "bachata"
+    ]
+  },
+  {
+    "id": "stage-merengue",
+    "title": "Johnny Ventura at Viña del Mar",
+    "source": "YouTube",
+    "note": "A concert from 1984 offers a clear view of how the singer leads the band and the dancers.",
+    "url": "https://www.youtube.com/watch?v=HnLLJuq19x0",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "merengue"
+    ]
+  },
+  {
+    "id": "stage-afrobeats",
+    "title": "Burna Boy’s One Night in Space",
+    "source": "YouTube",
+    "note": "Listen for the changes in the live drum patterns beneath a familiar vocal refrain.",
+    "url": "https://www.youtube.com/watch?v=LB8rrS7sb64",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "afrobeats"
+    ]
+  },
+  {
+    "id": "stage-gospel",
+    "title": "Aretha Franklin’s Amazing Grace",
+    "source": "YouTube",
+    "note": "A live church recording captures the conversation between Franklin, the choir and the congregation.",
+    "url": "https://www.youtube.com/watch?v=tkke4ctTYf8",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "gospel"
+    ]
+  },
+  {
+    "id": "stage-traditional-gospel",
+    "title": "Mahalia Jackson in concert in 1964",
+    "source": "YouTube",
+    "note": "The first part of this concert offers a close listen to the pacing and dynamic range of Jackson’s singing.",
+    "url": "https://www.youtube.com/watch?v=tXBFJQhIdqw",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "traditional-gospel"
+    ]
+  },
+  {
+    "id": "stage-contemporary-gospel",
+    "title": "Kirk Franklin performs You Still Love Us",
+    "source": "YouTube",
+    "note": "Follow the inner voices of the ensemble as the same words return in different harmonies.",
+    "url": "https://www.youtube.com/watch?v=wtZOS0kbHVs",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "contemporary-gospel"
+    ]
+  },
+  {
+    "id": "stage-soundtrack",
+    "title": "The Good, the Bad and the Ugly in concert",
+    "source": "Danish National Symphony Orchestra · YouTube",
+    "note": "Hear how an orchestral performance recreates the unusual timbres in Morricone’s score.",
+    "url": "https://www.youtube.com/watch?v=enuOArEfqGo",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "soundtrack"
+    ]
+  },
+  {
+    "id": "stage-film-score",
+    "title": "John Williams and the Saito Kinen Orchestra",
+    "source": "YouTube",
+    "note": "Listen for the space given to the solo violin in the theme from Schindler’s List.",
+    "url": "https://www.youtube.com/watch?v=rQIz8Calg9o",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "film-score"
+    ]
+  },
+  {
+    "id": "stage-video-game-music",
+    "title": "Final Fantasy VII in concert",
+    "source": "Danish National Symphony Orchestra · YouTube",
+    "note": "An orchestral performance shows how a familiar game theme can unfold outside the game.",
+    "url": "https://www.youtube.com/watch?v=yAV1Lfkzrn8",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "video-game-music"
+    ]
+  },
+  {
+    "id": "stage-dub-poetry",
+    "title": "Linton Kwesi Johnson with a live band",
+    "source": "YouTube",
+    "note": "Follow the poet’s delivery against the bass line and listen for the instrumental replies between lines of verse.",
+    "url": "https://www.youtube.com/watch?v=Nnqfcf0mj78",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "dub-poetry"
+    ]
+  },
+  {
+    "id": "stage-ballet",
+    "title": "The Royal Ballet dances Swan Lake",
+    "source": "Royal Ballet and Opera",
+    "note": "In the Dance of the Cygnets, compare the musicians’ phrasing with four dancers moving together in small steps.",
+    "url": "https://www.youtube.com/watch?v=0GsajWIF3ws",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "ballet"
+    ]
+  },
+  {
+    "id": "stage-electric-blues",
+    "title": "Muddy Waters and Johnny Winter play Mannish Boy",
+    "source": "YouTube",
+    "note": "A live performance built around a repeated answer from the band. Listen for changes in the length of Waters’ calls.",
+    "url": "https://www.youtube.com/watch?v=k4t2AVTtPSQ",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "electric-blues"
+    ]
+  },
+  {
+    "id": "stage-post-hardcore",
+    "title": "Fugazi plays Waiting Room",
+    "source": "Tribal Area",
+    "note": "Watch the band break off the opening bass figure, hold the silence and return to the groove.",
+    "url": "https://www.youtube.com/watch?v=ps1HP4Iye28",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "post-hardcore"
+    ]
+  },
+  {
+    "id": "stage-outlaw-country",
+    "title": "Robert Earl Keen sings Waylon Jennings",
+    "source": "Legacy Recordings",
+    "note": "Keen performs Are You Sure Hank Done It This Way at a tribute to Jennings. Listen for the vocal timing over the steady pulse.",
+    "url": "https://www.youtube.com/watch?v=9MVSvgao_Ss",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "outlaw-country"
+    ]
+  },
+  {
+    "id": "stage-bhangra",
+    "title": "Apna Sangeet at the Bhangra Legends concert",
+    "source": "YouTube",
+    "note": "Follow how the band maintains the dance rhythm between a lead vocal phrase and the response.",
+    "url": "https://www.youtube.com/watch?v=FCLfjUI-Rx0",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "bhangra"
+    ]
+  }
+]

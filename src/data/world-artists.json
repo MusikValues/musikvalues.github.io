@@ -1,0 +1,403 @@
+[
+  {
+    "code": "UA",
+    "host": "vesna310",
+    "artist": "Весна 310",
+    "genre": "sovietwave",
+    "source": "https://vesna310.bandcamp.com/album/2020-2",
+    "note": "The project is based in Kyiv, Ukraine. Its artist catalog includes Воспоминания."
+  },
+  {
+    "code": "CH",
+    "host": "mirmirmir",
+    "artist": "MIR",
+    "source": "https://frontend.dachstock.ch/artist/mir",
+    "note": "The Basel project grew out of the Swiss experimental scene around percussionist Daniel Buess."
+  },
+  {
+    "code": "PH",
+    "host": "dominionmusic",
+    "artist": "Dominion",
+    "source": "https://dominionmusic.bandcamp.com/",
+    "note": "Dominion trace their gothic rock project back to Manila in 1994. The band now lists Los Angeles on its profile."
+  },
+  {
+    "code": "US",
+    "host": "bratmobile",
+    "artist": "Bratmobile"
+  },
+  {
+    "code": "US",
+    "host": "yawningman",
+    "artist": "Yawning Man"
+  },
+  {
+    "code": "GB",
+    "host": "mossdoom",
+    "artist": "Moss"
+  },
+  {
+    "code": "GB",
+    "host": "hiddenorchestra",
+    "artist": "Hidden Orchestra"
+  },
+  {
+    "code": "DE",
+    "host": "pestpocken",
+    "artist": "Pestpocken"
+  },
+  {
+    "code": "DE",
+    "host": "airliquide",
+    "artist": "Air Liquide"
+  },
+  {
+    "code": "FR",
+    "host": "daitro",
+    "artist": "Daïtro"
+  },
+  {
+    "code": "FR",
+    "host": "hightoneofficial",
+    "artist": "High Tone"
+  },
+  {
+    "code": "BE",
+    "host": "flatcat",
+    "artist": "Flatcat"
+  },
+  {
+    "code": "BE",
+    "host": "absolutebodycontrol",
+    "artist": "Absolute Body Control"
+  },
+  {
+    "code": "SE",
+    "host": "efmusicsweden",
+    "artist": "Ef"
+  },
+  {
+    "code": "SE",
+    "host": "ablazemysorrow",
+    "artist": "Ablaze My Sorrow"
+  },
+  {
+    "code": "CA",
+    "host": "flypanam",
+    "artist": "Fly Pan Am"
+  },
+  {
+    "code": "CA",
+    "host": "bellorchestre",
+    "artist": "Bell Orchestre"
+  },
+  {
+    "code": "FI",
+    "host": "hidriaspacefolk",
+    "artist": "Hidria Spacefolk"
+  },
+  {
+    "code": "FI",
+    "host": "terveet-kadet",
+    "artist": "Terveet Kädet"
+  },
+  {
+    "code": "RU",
+    "host": "scsi-9official",
+    "artist": "SCSI-9"
+  },
+  {
+    "code": "RU",
+    "host": "eimic",
+    "artist": "Everything Is Made in China"
+  },
+  {
+    "code": "ES",
+    "host": "haemorrhage",
+    "artist": "Haemorrhage"
+  },
+  {
+    "code": "ES",
+    "host": "esplendorgeometrico",
+    "artist": "Esplendor Geométrico"
+  },
+  {
+    "code": "AU",
+    "host": "thenecksau",
+    "artist": "The Necks"
+  },
+  {
+    "code": "AU",
+    "host": "disembowelment",
+    "artist": "Disembowelment"
+  },
+  {
+    "code": "IT",
+    "host": "uochitoki",
+    "artist": "Uochi Toki"
+  },
+  {
+    "code": "IT",
+    "host": "sparkleingrey",
+    "artist": "Sparkle in Grey"
+  },
+  {
+    "code": "JP",
+    "host": "koenjihyakkei",
+    "artist": "Kōenji Hyakkei"
+  },
+  {
+    "code": "JP",
+    "host": "nisennenmondai",
+    "artist": "Nisennenmondai"
+  },
+  {
+    "code": "RE",
+    "host": "ziskakan",
+    "artist": "Ziskakan"
+  },
+  {
+    "code": "BD",
+    "genre": "thrash-metal",
+    "artist": "THRASH",
+    "source": "https://thrash2.bandcamp.com/album/a-lesson-in-thrash",
+    "host": "thrash2",
+    "note": "THRASH identify Dhaka as their home and credit local label Incursion Music on their first EP."
+  },
+  {
+    "code": "BN",
+    "genre": "punk",
+    "artist": "Goat Eyes",
+    "source": "https://goateyesbn.bandcamp.com/album/bummed",
+    "host": "goateyesbn",
+    "note": "Goat Eyes list Brunei as their base and combine garage and lo-fi punk."
+  },
+  {
+    "code": "KZ",
+    "genre": "electronic",
+    "artist": "Men Seni Suyemin",
+    "source": "https://mensenisuyemin.bandcamp.com/album/hope",
+    "host": "mensenisuyemin",
+    "note": "Men Seni Suyemin lists Almaty as the project base. HOPE combines electronic production and guitar."
+  },
+  {
+    "code": "KG",
+    "genre": "death-metal",
+    "artist": "SHAHID",
+    "source": "https://shahid1.bandcamp.com/album/-",
+    "host": "shahid1",
+    "note": "The Bishkek group describes its sound as a mix of hardcore and death metal."
+  },
+  {
+    "code": "LA",
+    "genre": "brutal-death-metal",
+    "artist": "Guttural Bleeding",
+    "source": "https://gutturalbleeding.bandcamp.com/album/guttural-bleeding",
+    "host": "gutturalbleeding",
+    "note": "The band identifies with the brutal death metal scene in Vientiane."
+  },
+  {
+    "code": "MO",
+    "genre": "post-rock",
+    "artist": "Forget the G",
+    "source": "https://forgettheg.bandcamp.com/album/i-see-you-watching-me-while-im-watching-you",
+    "host": "forgettheg",
+    "note": "The Macao group lists post-rock among its styles."
+  },
+  {
+    "code": "MV",
+    "genre": "black-metal",
+    "artist": "Fini",
+    "source": "https://finiofficial.bandcamp.com/album/cold-in-our-hearts",
+    "host": "finiofficial",
+    "note": "Fini describe their project as black metal from the Maldives."
+  },
+  {
+    "code": "MM",
+    "genre": "hardcore-punk",
+    "artist": "Cacerolazo",
+    "source": "https://cacerolazo.bandcamp.com/album/the-sound-of-anger-and-dissent",
+    "host": "cacerolazo",
+    "note": "Local and international punk musicians based in Yangon wrote and recorded this project together."
+  },
+  {
+    "code": "NP",
+    "genre": "grindcore",
+    "artist": "Chepang",
+    "source": "https://chepang.bandcamp.com/album/jhyappa",
+    "host": "chepang",
+    "note": "Chepang connect the Kathmandu and Queens grindcore scenes and write lyrics in Nepali."
+  },
+  {
+    "code": "LK",
+    "genre": "metal",
+    "artist": "Salvage",
+    "source": "https://salvage.bandcamp.com/community",
+    "host": "salvage",
+    "note": "Salvage lists Colombo as its base on the group’s metal profile."
+  },
+  {
+    "code": "TL",
+    "genre": "deathcore",
+    "artist": "K L A K",
+    "source": "https://klak.bandcamp.com/",
+    "host": "klak",
+    "note": "K L A K describe themselves as a deathcore band based in Díli."
+  },
+  {
+    "code": "BO",
+    "genre": "post-hardcore",
+    "artist": "Tres Veces Muerto",
+    "source": "https://tresvecesmuerto.bandcamp.com/album/tres-veces-muerto",
+    "host": "tresvecesmuerto",
+    "note": "The La Paz project blends post-hardcore, industrial textures and noise."
+  },
+  {
+    "code": "GY",
+    "genre": "hip-hop",
+    "artist": "Rafey",
+    "source": "https://rafeythecreative.bandcamp.com/album/the-unmastered-demos",
+    "host": "rafeythecreative",
+    "note": "The Georgetown artist tags The Unmastered Demos with hip-hop and alternative rap styles."
+  },
+  {
+    "code": "PA",
+    "genre": "melodic-death-metal",
+    "artist": "Myria",
+    "source": "https://myria.bandcamp.com/album/mankind-obsolete",
+    "host": "myria",
+    "note": "The Panamanian band explores melodic death metal on its first full-length record."
+  },
+  {
+    "code": "SR",
+    "genre": "punk",
+    "artist": "Skafu",
+    "source": "https://skafu.bandcamp.com/album/skafu",
+    "host": "skafu",
+    "note": "The Paramaribo group describes its sound as punk rock from Suriname."
+  },
+  {
+    "code": "GI",
+    "genre": "metalcore",
+    "artist": "wecandividebyzero",
+    "source": "https://wecandividebyzero.bandcamp.com/album/wecandividebyzero",
+    "host": "wecandividebyzero",
+    "note": "The four-piece from Gibraltar includes metalcore and djent among its release tags."
+  },
+  {
+    "code": "GG",
+    "genre": "pop-punk",
+    "artist": "The Doomsday Project",
+    "source": "https://thedoomsdayproject1.bandcamp.com/album/moving-on",
+    "host": "thedoomsdayproject1",
+    "note": "The Guernsey band combines pop punk and alternative rock on Moving On."
+  },
+  {
+    "code": "IM",
+    "genre": "progressive-metal",
+    "artist": "Aeons",
+    "source": "https://aeonsiom.bandcamp.com/album/the-ghosts-of-what-we-knew",
+    "host": "aeonsiom",
+    "note": "Aeons wrote and produced their third progressive metal record on the Isle of Man."
+  },
+  {
+    "code": "HN",
+    "genre": "melodic-hardcore",
+    "artist": "Hollow Kingdom",
+    "source": "https://hollowkingdom.bandcamp.com/album/declive-ep",
+    "host": "hollowkingdom",
+    "note": "Hollow Kingdom formed in Tegucigalpa in 2015 and play melodic hardcore."
+  },
+  {
+    "code": "KP",
+    "artist": "Heathcliff Ryan",
+    "host": "citiesandmemory",
+    "source": "https://citiesandmemory.bandcamp.com/track/on-the-subway-pyongyang",
+    "release": "https://citiesandmemory.bandcamp.com/track/on-the-subway-pyongyang",
+    "genre": "field-recording",
+    "note": "Heathcliff Ryan recorded music played aboard a Pyongyang subway train. This archival recording documents a location and does not identify a local underground performer."
+  },
+  {
+    "code": "ES",
+    "host": "guillotinapunkhc",
+    "artist": "Guillotina",
+    "genre": "hardcore-punk",
+    "source": "https://guillotinapunkhc.bandcamp.com/album/guillotina",
+    "note": "This hardcore punk group lists Torrelavega in Cantabria as its home."
+  },
+  {
+    "code": "MX",
+    "host": "tercermundo",
+    "artist": "Tercer Mundo",
+    "genre": "hardcore-punk",
+    "source": "https://tercermundo.bandcamp.com/album/ser-nosotros-mismos",
+    "note": "The group recorded Ser nosotros mismos in Monterrey and Mexico City and credits the Mexican hardcore scene."
+  },
+  {
+    "code": "AZ",
+    "host": "ahmedowsky",
+    "artist": "Ahmedowsky Trio",
+    "genre": "jazz",
+    "source": "https://ahmedowsky.bandcamp.com/album/caspian-broadcasting",
+    "release": "https://ahmedowsky.bandcamp.com/album/caspian-broadcasting",
+    "note": "The Baku trio credits its members on Caspian Broadcasting, a project from Azerbaijan’s experimental jazz scene."
+  },
+  {
+    "code": "CU",
+    "host": "fromtheabysscuba",
+    "artist": "From the Abyss Cuba",
+    "genre": "death-metal",
+    "source": "https://fromtheabysscuba.bandcamp.com/",
+    "note": "This Havana death metal band has been active since 2015."
+  },
+  {
+    "code": "KE",
+    "host": "powerslideband",
+    "artist": "Powerslide",
+    "genre": "punk",
+    "source": "https://powerslideband.bandcamp.com/",
+    "note": "The Nairobi trio writes punk songs about social issues."
+  },
+  {
+    "code": "UG",
+    "host": "kavaliking",
+    "artist": "Kavali King",
+    "genre": "hip-hop",
+    "source": "https://kavaliking.bandcamp.com/album/-",
+    "note": "The Kampala rapper and producer works across trap and drill."
+  },
+  {
+    "code": "AZ",
+    "host": "fatalnation",
+    "artist": "Fatal Nation",
+    "genre": "progressive-metal",
+    "source": "https://fatalnation.bandcamp.com/album/metaphors",
+    "note": "The group formed in Baku in 1997 and blends several metal styles."
+  },
+  {
+    "code": "MT",
+    "host": "abysmaltorment",
+    "artist": "Abysmal Torment",
+    "genre": "technical-death-metal",
+    "source": "https://abysmaltorment.bandcamp.com/album/the-misanthrope",
+    "note": "The Maltese group plays technical death metal on The Misanthrope."
+  },
+  {
+    "code": "SK",
+    "host": "tryznaproduction",
+    "artist": "Concubia Nocte",
+    "genre": "black-metal",
+    "source": "https://tryznaproduction.bandcamp.com/album/mohyly-ep-2021",
+    "note": "This selection follows the Slovak band’s own credits on Mohyly.",
+    "release": "https://tryznaproduction.bandcamp.com/album/mohyly-ep-2021"
+  },
+  {
+    "code": "PL",
+    "host": "godzovwarproductions",
+    "artist": "Besatt",
+    "genre": "black-metal",
+    "source": "https://godzovwarproductions.bandcamp.com/album/diabolic-altar",
+    "note": "The Polish black metal band appears on this release from Godz Ov War Productions.",
+    "release": "https://godzovwarproductions.bandcamp.com/album/diabolic-altar"
+  }
+]

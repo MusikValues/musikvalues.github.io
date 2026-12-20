@@ -1,0 +1,470 @@
+[
+  {
+    "id": "ec-a4-sub",
+    "genres": [
+      "techno"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "ec-dub-sends",
+    "genres": [
+      "dub-techno"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "ec-house-cities",
+    "genres": [
+      "house"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "ec-house-chords",
+    "genres": [
+      "deep-house"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "ec-classic-jungle",
+    "genres": [
+      "jungle"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "ec-two-step",
+    "genres": [
+      "uk-garage"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "ec-break-slices",
+    "genres": [
+      "breakbeat"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "ec-drexciya",
+    "genres": [
+      "electro"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "ec-grime-beats",
+    "genres": [
+      "grime"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "ec-303-riffs",
+    "genres": [
+      "acid-house"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "ec-tech-house-bass",
+    "genres": [
+      "tech-house"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "ec-afro-rhythm",
+    "genres": [
+      "afro-house"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "eng-minimal-faders",
+    "genres": [
+      "minimal-techno"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "ec-schranz",
+    "genres": [
+      "hard-techno"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "ec-hardgroove-loops",
+    "genres": [
+      "hardgroove"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "ec-goa-trance-community",
+    "genres": [
+      "goa-trance"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "ec-hardstyle-kick",
+    "genres": [
+      "hardstyle"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "ec-tribecore",
+    "genres": [
+      "hardtek"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "ec-footwork-drums",
+    "genres": [
+      "footwork"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-drill",
+    "genres": [
+      "drill"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-jazz-rap",
+    "genres": [
+      "jazz-rap"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-g-funk",
+    "genres": [
+      "g-funk"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-new-orleans-jazz",
+    "genres": [
+      "new-orleans-jazz"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-swing",
+    "genres": [
+      "swing"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-modal-jazz",
+    "genres": [
+      "modal-jazz"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-lovers-rock",
+    "genres": [
+      "lovers-rock"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-gregorian-chant",
+    "genres": [
+      "gregorian-chant"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-renaissance-polyphony",
+    "genres": [
+      "renaissance-polyphony"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-classical-minimalism",
+    "genres": [
+      "classical-minimalism"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-art-pop",
+    "genres": [
+      "art-pop"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-funk",
+    "genres": [
+      "funk"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-memphis-soul",
+    "genres": [
+      "memphis-soul"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-contemporary-rnb",
+    "genres": [
+      "contemporary-rnb"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-delta-blues",
+    "genres": [
+      "delta-blues"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-piedmont-blues",
+    "genres": [
+      "piedmont-blues"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-hill-country-blues",
+    "genres": [
+      "hill-country-blues"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-texas-blues",
+    "genres": [
+      "texas-blues"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-romanian-folk",
+    "genres": [
+      "romanian-folk"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-bulgarian-folk",
+    "genres": [
+      "bulgarian-folk"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-fado",
+    "genres": [
+      "fado"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-salsa",
+    "genres": [
+      "salsa"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-tango",
+    "genres": [
+      "tango"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-western-swing",
+    "genres": [
+      "western-swing"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-honky-tonk",
+    "genres": [
+      "honky-tonk"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-nashville-sound",
+    "genres": [
+      "nashville-sound"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-bakersfield-sound",
+    "genres": [
+      "bakersfield-sound"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "amapiano-log-drum",
+    "genres": [
+      "amapiano"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-highlife",
+    "genres": [
+      "highlife"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-gnawa",
+    "genres": [
+      "gnawa"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-qawwali",
+    "genres": [
+      "qawwali"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "scene-baul",
+    "genres": [
+      "baul"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "reggae-listeners",
+    "genres": [
+      "reggae"
+    ],
+    "topics": [
+      "groups"
+    ]
+  }
+]

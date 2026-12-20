@@ -1,0 +1,525 @@
+[
+  {
+    "id": "routing-electro-0",
+    "title": "Kraftwerk 3D in Soundscape",
+    "source": "d&b audiotechnik",
+    "url": "https://www.dbaudio.com/global/en/applications/touring-and-festivals/kraftwerk-3d-tour/",
+    "note": "Follow the spatial sound system deployed on Kraftwerk’s European tour.",
+    "genres": [
+      "electro",
+      "electronic"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "routing-dub-techno-1",
+    "title": "A dub techno hardware patch",
+    "source": "Elektronauts",
+    "url": "https://www.elektronauts.com/t/live-dub-techno-session-turing-routing-all-hardware-no-pc/28433",
+    "note": "Trace the channels and two effects sends on a Tascam 488 MKII in a live session.",
+    "genres": [
+      "dub-techno"
+    ],
+    "topics": [
+      "cables",
+      "diy",
+      "discussions"
+    ]
+  },
+  {
+    "id": "routing-trance-4",
+    "title": "Armin van Buuren’s four CDJs",
+    "source": "Equipboard",
+    "url": "https://equipboard.com/pros/armin-van-buuren?page=4",
+    "note": "Find the setup that divides four decks between audio playback and SMPTE sync for visuals.",
+    "genres": [
+      "trance"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "routing-drum-and-bass-5",
+    "title": "Jungle and drum & bass studio wiring",
+    "source": "Dogs On Acid",
+    "url": "https://www.dogsonacid.com/threads/kit-lists-of-dnb-hardware-studios-past-and-present.794515/page-17",
+    "note": "Read how one producer sequenced an S950 from an RX17 and fed a small mono mixer.",
+    "genres": [
+      "drum-and-bass",
+      "jungle"
+    ],
+    "topics": [
+      "cables",
+      "discussions"
+    ]
+  },
+  {
+    "id": "routing-idm-8",
+    "title": "Autechre’s 1999 Vienna rig",
+    "source": "Autechre archive",
+    "url": "https://autechre.neocities.org/about/article11",
+    "note": "An engineer’s account describes MIDI links between two laptops and their audio outputs.",
+    "genres": [
+      "idm"
+    ],
+    "topics": [
+      "cables"
+    ]
+  },
+  {
+    "id": "routing-electro-11",
+    "title": "Ralf Hütter on Kraftwerk’s stage checks",
+    "source": "Steelberry Clones",
+    "url": "https://stereoklang.se/blog/kraftwerk-interview-with-ralf-hutter",
+    "note": "Hütter discusses checking the cabling and computers before a show.",
+    "genres": [
+      "electro"
+    ],
+    "topics": [
+      "cables"
+    ]
+  },
+  {
+    "id": "routing-grime-12",
+    "title": "Stormzy’s Glastonbury stage patch",
+    "source": "Access All Areas",
+    "url": "https://accessaa.co.uk/the-audio-tech-behind-stormzys-headline-glastonbury-performance/",
+    "note": "Read how Raphael Williams used two stageboxes and recalled console patches for guest vocals.",
+    "genres": [
+      "grime"
+    ],
+    "topics": [
+      "cables",
+      "mixing"
+    ]
+  },
+  {
+    "id": "routing-boom-bap-13",
+    "title": "Debating DJ Premier’s drum signal path",
+    "source": "Future Producers",
+    "url": "https://www.futureproducers.com/forums/threads/dj-premier-drums.283422/",
+    "note": "Producers discuss a reported MPC-to-mixer loop for adding grit to sampled drums.",
+    "genres": [
+      "boom-bap"
+    ],
+    "topics": [
+      "cables",
+      "discussions"
+    ]
+  },
+  {
+    "id": "routing-jazz-rap-17",
+    "title": "Bob Power on studio routing",
+    "source": "Red Bull Music Academy",
+    "url": "https://www.redbullmusicacademy.com/lectures/bob-power-it-always-takes-longer/",
+    "note": "The engineer behind A Tribe Called Quest illustrates how to feed a compressor and return its output.",
+    "genres": [
+      "jazz-rap",
+      "hip-hop"
+    ],
+    "topics": [
+      "cables",
+      "diy",
+      "mixing"
+    ]
+  },
+  {
+    "id": "routing-g-funk-18",
+    "title": "Dr. Dre’s vocal chain",
+    "source": "Gearspace",
+    "url": "https://gearspace.com/threads/dr-dre-signal-chain.755607/",
+    "note": "Follow a discussion of microphones and 1073 preamps in Dre’s vocal recording sessions.",
+    "genres": [
+      "g-funk"
+    ],
+    "topics": [
+      "cables",
+      "discussions",
+      "recording"
+    ]
+  },
+  {
+    "id": "routing-acid-house-19",
+    "title": "The sound system at Shoom",
+    "source": "Red Bull",
+    "url": "https://www.redbull.com/gb-en/discover-the-iconic-acid-house-venues",
+    "note": "Trace Carl Cox’s role in bringing sound to Danny Rampling’s first acid house party.",
+    "genres": [
+      "acid-house"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "routing-acid-house-20",
+    "title": "A Guy Called Gerald’s mixer connections",
+    "source": "Oyaide",
+    "url": "https://www.neo-w.com/english/artist_reviews/dj_producer/a-guy-called-gerald_en/",
+    "note": "In this manufacturer interview Gerald describes the phono and power cables used with his mixer.",
+    "genres": [
+      "acid-house"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "routing-minimal-techno-22",
+    "title": "Richie Hawtin inside 4DSOUND",
+    "source": "Spatial Sound Institute",
+    "url": "https://spatialsoundinstitute.com/P_4DSOUND-A-New-Technology",
+    "note": "Read how listeners positioned themselves among speaker columns at Hawtin’s spatial performance.",
+    "genres": [
+      "minimal-techno"
+    ],
+    "topics": [
+      "soundsystem",
+      "studies"
+    ]
+  },
+  {
+    "id": "routing-minimal-techno-23",
+    "title": "Ricardo Villalobos’s studio connections",
+    "source": "Gearspace",
+    "url": "https://gearspace.com/threads/ricardo-villalobos-studio.424746/",
+    "note": "Studio enthusiasts debate unbalanced signal paths and routing options in Villalobos’s setup.",
+    "genres": [
+      "minimal-techno"
+    ],
+    "topics": [
+      "cables",
+      "discussions"
+    ]
+  },
+  {
+    "id": "routing-psytrance-24",
+    "title": "Infected Mushroom’s Avalon signal path",
+    "source": "ProSoundWeb",
+    "url": "https://www.prosoundweb.com/exclusive-interview-production-techniques-of-infected-mushroom-sound-alchemy/2/",
+    "note": "Erez Eisen explains why the duo runs instruments through a preamp before recording.",
+    "genres": [
+      "psytrance"
+    ],
+    "topics": [
+      "cables",
+      "diy",
+      "recording"
+    ]
+  },
+  {
+    "id": "routing-goa-trance-25",
+    "title": "Astral Projection’s hybrid studio",
+    "source": "TranceAm",
+    "url": "https://tranceam.org/interview-astral-projection/",
+    "note": "Avi describes how the duo combined analogue instruments, computers and MIDI in the studio.",
+    "genres": [
+      "goa-trance"
+    ],
+    "topics": [
+      "diy"
+    ]
+  },
+  {
+    "id": "routing-hardstyle-26",
+    "title": "Headhunterz’s studio gear",
+    "source": "Gadgets Page",
+    "url": "https://gadgetspage.com/p/headhunterz",
+    "note": "Identify the Apogee interface and keyboards listed in this snapshot of a hardstyle studio.",
+    "genres": [
+      "hardstyle"
+    ],
+    "topics": [
+      "diy"
+    ]
+  },
+  {
+    "id": "routing-footwork-29",
+    "title": "DJ Rashad in Room 2",
+    "source": "Crack Magazine",
+    "url": "https://crackmagazine.net/article/long-reads/perspective-addison-groove-remembers-dj-rashad/",
+    "note": "Addison Groove recalls hearing footwork’s bass range on the system at Corsica Studios.",
+    "genres": [
+      "footwork"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "routing-jazz-rap-30",
+    "title": "A Tribe Called Quest at PS1",
+    "source": "M O W",
+    "url": "https://laurent-petit-ctd1.squarespace.com/blog/atcq2016thankyou4yourservice",
+    "note": "Read a listener’s account of the album playback system inside the courtyard dome.",
+    "genres": [
+      "jazz-rap"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "routing-drill-31",
+    "title": "Central Cee’s 2022 European tour",
+    "source": "22live",
+    "url": "https://www.22live.com/news/central-cee-tour-22",
+    "note": "See how the touring audio package expanded into a full PA and monitor system for Alexandra Palace.",
+    "genres": [
+      "drill"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "routing-grime-36",
+    "title": "TRNSMT’s PA for Stormzy and fellow headliners",
+    "source": "ETNow",
+    "url": "https://www.etnow.com/news/2019/10/adlib-put-newton-centre-stage-at-trnsmt-festival",
+    "note": "Explore the L-Acoustics arrays and console switching system on the festival stage.",
+    "genres": [
+      "grime"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "routing-house-38",
+    "title": "KiNK’s live house setup",
+    "source": "Midnight Shift",
+    "url": "https://www.mnshift.net/blog-artist-interview/artist-interview-kink",
+    "note": "Follow the X-Station’s roles as keyboard, MIDI controller and audio interface in KiNK’s rig.",
+    "genres": [
+      "house"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "routing-ambient-41",
+    "title": "Brian Eno’s third ambient speaker",
+    "source": "AudioCircle",
+    "url": "https://www.audiocircle.com/index.php?topic=158110.0",
+    "note": "Listeners discuss the surround layout in the liner notes to Ambient 4: On Land.",
+    "genres": [
+      "ambient"
+    ],
+    "topics": [
+      "soundsystem",
+      "discussions"
+    ]
+  },
+  {
+    "id": "routing-breakbeat-42",
+    "title": "The Chemical Brothers’ live MIDI rig",
+    "source": "Sonicstate",
+    "url": "https://sonicstate.com/news/2022/08/28/the-chemical-brothers-midi-setup/",
+    "note": "Follow the role of the Mackie desk as a patchbay for the duo’s stage equipment.",
+    "genres": [
+      "breakbeat"
+    ],
+    "topics": [
+      "cables"
+    ]
+  },
+  {
+    "id": "routing-footwork-45",
+    "title": "DJ Clent’s early footwork rig",
+    "source": "The Quietus",
+    "url": "https://thequietus.com/interviews/dj-clent-interview-footwork/",
+    "note": "See how Clent recorded samples to a DJ mixer alongside a Roland R-70 without MIDI sync.",
+    "genres": [
+      "footwork"
+    ],
+    "topics": [
+      "cables"
+    ]
+  },
+  {
+    "id": "routing-idm-9",
+    "title": "Aphex Twin at Printworks",
+    "source": "r/aphextwin",
+    "url": "https://www.reddit.com/r/aphextwin/comments/d4a6wm",
+    "note": "Audience members discuss the venue’s J-Series and V-Series PA in the 2019 concert thread.",
+    "genres": [
+      "idm"
+    ],
+    "topics": [
+      "soundsystem",
+      "discussions"
+    ]
+  },
+  {
+    "id": "routing-hardtek-44",
+    "title": "Sequencing a hardtek live set",
+    "source": "r/Tekno",
+    "url": "https://www.reddit.com/r/Tekno/comments/1j8313s",
+    "note": "Players discuss using MIDI from a Digitakt to sequence Ableton before sampling the results.",
+    "genres": [
+      "hardtek"
+    ],
+    "topics": [
+      "cables",
+      "discussions"
+    ]
+  },
+  {
+    "id": "routing-trap-46",
+    "title": "Future’s vocal chain on Draco",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/inside-track-future-draco",
+    "note": "Seth Firkins discusses his recording setup, from the microphone and preamp to the vocal processing.",
+    "genres": [
+      "trap"
+    ],
+    "topics": [
+      "cables",
+      "diy",
+      "recording"
+    ]
+  },
+  {
+    "id": "routing-tech-house-48",
+    "title": "Dana Ruh’s live tech house setup",
+    "source": "Native Instruments",
+    "url": "https://www.youtube.com/watch?v=MRQNeQ52mZM",
+    "note": "Watch Ruh use MIDI sync while building a tech house beat on Maschine+.",
+    "genres": [
+      "tech-house"
+    ],
+    "topics": [
+      "cables",
+      "performance"
+    ]
+  },
+  {
+    "id": "routing-dubstep-49",
+    "title": "MIDI connections for dubstep",
+    "source": "branscombe · YouTube",
+    "url": "https://www.youtube.com/watch?v=tzlRNY47bAM",
+    "note": "See the microKORG, Tascam US-144 interface and FL Studio working together in a dubstep demo.",
+    "genres": [
+      "dubstep"
+    ],
+    "topics": [
+      "cables"
+    ]
+  },
+  {
+    "id": "routing-instrumental-hip-hop-50",
+    "title": "DJ Shadow’s sampling signal path",
+    "source": "Gearnews",
+    "url": "https://www.gearnews.com/become-an-organ-donor-how-to-sound-like-dj-shadow/",
+    "note": "Trace a record from the turntable to Pro Tools and on to the MPC for sample playback.",
+    "genres": [
+      "instrumental-hip-hop"
+    ],
+    "topics": [
+      "cables",
+      "production"
+    ]
+  },
+  {
+    "id": "routing-hyperpop-54",
+    "title": "100 gecs on their live signal path",
+    "source": "MusicTech",
+    "url": "https://musictech.com/features/interviews/100-gecs-new-album-10000-gecs/",
+    "note": "The duo explains how laptop processing and an X32 mixer feed two microphones and backing tracks to the house.",
+    "genres": [
+      "hyperpop"
+    ],
+    "topics": [
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "routing-hyperpop-64",
+    "title": "Charli XCX’s Brat tour audio system",
+    "source": "Mix",
+    "url": "https://www.mixonline.com/live-sound/tours/mixing-charli-xcx-live",
+    "note": "Compare front-of-house and monitor desks and the options for sending a MADI split to broadcast.",
+    "genres": [
+      "hyperpop"
+    ],
+    "topics": [
+      "cables",
+      "soundsystem",
+      "mixing"
+    ]
+  },
+  {
+    "id": "routing-drill-61",
+    "title": "Central Cee’s Reading Festival vocal chain",
+    "source": "Rupert Neve Designs",
+    "url": "https://rupertneve.com/news/newton-channel-central-cee",
+    "note": "Engineer Jonny Williams describes introducing the Newton Channel to the live vocal path in 2023.",
+    "genres": [
+      "drill"
+    ],
+    "topics": [
+      "cables"
+    ]
+  },
+  {
+    "id": "routing-goa-trance-71",
+    "title": "Inside an early Finnish Goa trance studio",
+    "source": "CORE",
+    "url": "https://fileserver-az.core.ac.uk/download/pdf/14924953.pdf#page=152",
+    "note": "Page 152 traces a Cakewalk MIDI setup and the instruments feeding a line mixer (PDF).",
+    "genres": [
+      "goa-trance"
+    ],
+    "topics": [
+      "cables"
+    ]
+  },
+  {
+    "id": "routing-nashville-sound-68",
+    "title": "Amplifying a Patsy Cline tribute",
+    "source": "Lisa Irion · GigSalad",
+    "url": "https://www.gigsalad.com/lisaaspatsy",
+    "note": "Irion’s stage requirements include a wireless vocal microphone, backing tracks and a separate monitor mix.",
+    "genres": [
+      "nashville-sound"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "routing-gnawa-67",
+    "title": "Producing a Gnawa ceremony for 115 artists",
+    "source": "SNRTnews",
+    "url": "https://snrtnews.com/fr/article/c%C3%A9r%C3%A9monie-gnaoua-quels-moyens-techniques-d%C3%A9ploy%C3%A9s",
+    "note": "A French-language report covers the staging and sound reinforcement behind a large Gnawa performance.",
+    "genres": [
+      "gnawa"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "routing-lo-fi-hip-hop-53",
+    "title": "Session 007 stage sound",
+    "source": "Suburban Sound Syndicate",
+    "url": "https://suburbansoundsyndicate.com/sss-007",
+    "note": "This event report identifies a PK Sound rig and covers Darkstar’s set blending lo-fi hip-hop and bass music.",
+    "genres": [
+      "lo-fi-hip-hop"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  }
+]

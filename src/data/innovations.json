@@ -1,0 +1,286 @@
+[
+  {
+    "id": "innovation-phuture",
+    "title": "The TB-303 in Phuture’s acid house",
+    "source": "Roland",
+    "url": "https://articles.roland.com/this-is-acid-exploring-dj-pierres-phuture-collection/",
+    "note": "Explore how DJ Pierre’s bass patterns and drum-machine swing recreate the sound of “Acid Tracks”.",
+    "genres": [
+      "electronic",
+      "acid-house"
+    ],
+    "topics": [
+      "innovation",
+      "synths",
+      "production"
+    ]
+  },
+  {
+    "id": "innovation-techno-hardware",
+    "title": "How drum machines shaped techno",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/news/40-years-of-techno-synths-drum-machines",
+    "note": "Trace the TR-909’s influence on the sounds and sequencing habits of techno producers.",
+    "genres": [
+      "electronic",
+      "techno"
+    ],
+    "topics": [
+      "innovation",
+      "production"
+    ]
+  },
+  {
+    "id": "innovation-sp1200",
+    "title": "Public Enemy and the limits of the SP-1200",
+    "source": "Reverb",
+    "url": "https://reverb.com/news/the-production-of-public-enemy-gear-sampling-and-embracing-distortion",
+    "note": "Learn how the Bomb Squad gained sampling time by changing playback speed and embraced the distortion.",
+    "genres": [
+      "hip-hop"
+    ],
+    "topics": [
+      "innovation",
+      "production"
+    ]
+  },
+  {
+    "id": "innovation-rap-hardware",
+    "title": "From the 808 to the MPC",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/news/808s-mpcs-auto-tune-hip-hop",
+    "note": "Follow ten production tools that changed how producers build hip-hop beats and process voices.",
+    "genres": [
+      "hip-hop"
+    ],
+    "topics": [
+      "innovation",
+      "production"
+    ]
+  },
+  {
+    "id": "innovation-es150",
+    "title": "The electric guitar steps out of the rhythm section",
+    "source": "Smithsonian Magazine",
+    "url": "https://www.smithsonianmag.com/smithsonian-institution/electric-guitars-long-and-louder-strange-trip-180954193/",
+    "note": "See how the Gibson ES-150 let Charlie Christian play horn-like solos in Benny Goodman’s band.",
+    "genres": [
+      "jazz",
+      "swing"
+    ],
+    "topics": [
+      "innovation",
+      "performance"
+    ]
+  },
+  {
+    "id": "innovation-mellotron",
+    "title": "The Mellotron’s mechanical sampler",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/news/tech/blast-from-the-past-mellotron-612542",
+    "note": "See how a keyboard played strips of magnetic tape to bring orchestral sounds into progressive rock.",
+    "genres": [
+      "rock",
+      "prog-rock"
+    ],
+    "topics": [
+      "innovation",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "innovation-scientist",
+    "title": "Scientist and the dub mixing desk",
+    "source": "Red Bull Music Academy",
+    "url": "https://daily.redbullmusicacademy.com/2018/08/encounters-scientist-and-shafiq-husayn/",
+    "note": "Follow Scientist from King Tubby’s workshop to the sixteen-channel console at Studio One.",
+    "genres": [
+      "reggae-dub",
+      "dub"
+    ],
+    "topics": [
+      "innovation",
+      "mixing"
+    ]
+  },
+  {
+    "id": "innovation-sleng-teng",
+    "title": "The keyboard preset behind “Sleng Teng”",
+    "source": "Nippon.com",
+    "url": "https://www.nippon.com/en/articles/-/16123",
+    "note": "Casio engineer Okuda Hiroko tells the story of the MT-40 rhythm that transformed dancehall.",
+    "genres": [
+      "reggae-dub",
+      "dancehall"
+    ],
+    "topics": [
+      "innovation",
+      "production"
+    ]
+  },
+  {
+    "id": "innovation-tape-phase",
+    "title": "Steve Reich’s tape loops move out of phase",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/music/2016/oct/03/steve-reich-80-birthday-best-works-pieces/",
+    "note": "Hear how slightly different playback speeds created patterns that Reich later wrote for two pianos.",
+    "genres": [
+      "classical",
+      "classical-minimalism"
+    ],
+    "topics": [
+      "innovation",
+      "composition"
+    ]
+  },
+  {
+    "id": "innovation-autotune",
+    "title": "Auto-Tune becomes a vocal effect",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/music/musicblog/2008/jun/16/howtheautotuneconqueredthe",
+    "note": "Trace how artists turned pitch correction into an audible part of the arrangement, from Cher to Lil Wayne.",
+    "genres": [
+      "pop"
+    ],
+    "topics": [
+      "innovation",
+      "production"
+    ]
+  },
+  {
+    "id": "innovation-drumkit-from-hell",
+    "title": "The sampled drums behind early djent",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/news/guitars/what-is-djent-432405",
+    "note": "Periphery, Monuments and TesseracT discuss the drum libraries that let them develop tracks at home.",
+    "genres": [
+      "metal",
+      "djent"
+    ],
+    "topics": [
+      "innovation",
+      "production"
+    ]
+  },
+  {
+    "id": "innovation-tonto",
+    "title": "Stevie Wonder and the TONTO synthesizer",
+    "source": "Reverb",
+    "url": "https://reverb.com/news/stevie-wonder-and-tonto-the-synth-orchestra-and-production-duo-behind-his-pivotal-albums",
+    "note": "Explore how Malcolm Cecil and Robert Margouleff helped Wonder build layered electronic arrangements.",
+    "genres": [
+      "rnb-soul",
+      "funk"
+    ],
+    "topics": [
+      "innovation",
+      "synths",
+      "production"
+    ]
+  },
+  {
+    "id": "innovation-juke",
+    "title": "Little Walter’s amplified harmonica",
+    "source": "The Blues Foundation",
+    "url": "https://www.blues.org/award-search/juke-was-the-groundbreaking-inst",
+    "note": "Listen for the amplified attack that moved the harmonica to the front of the band on “Juke”.",
+    "genres": [
+      "blues",
+      "chicago-blues"
+    ],
+    "topics": [
+      "innovation",
+      "performance"
+    ]
+  },
+  {
+    "id": "innovation-nagra",
+    "title": "Taking stereo tape into the field",
+    "source": "Library of Congress",
+    "url": "https://blogs.loc.gov/folklife/2017/02/caught-my-eye-nagra-field-recorder/",
+    "note": "See how folklorists used portable Nagra recorders to document songs and instrumental traditions on location.",
+    "genres": [
+      "folk"
+    ],
+    "topics": [
+      "innovation",
+      "recording"
+    ]
+  },
+  {
+    "id": "innovation-dembow",
+    "title": "Dembow and the art of rebuilding a loop",
+    "source": "Red Bull Music Academy",
+    "url": "https://daily.redbullmusicacademy.com/2013/07/dembow-a-loop-history/",
+    "note": "Trace the samples Puerto Rican producers layered to turn Jamaican rhythms into reggaeton beats.",
+    "genres": [
+      "latin",
+      "reggaeton"
+    ],
+    "topics": [
+      "innovation",
+      "production"
+    ]
+  },
+  {
+    "id": "innovation-ams",
+    "title": "Joy Division and early digital delay",
+    "source": "Science and Industry Museum",
+    "url": "https://blog.scienceandindustrymuseum.org.uk/factory-records-cutting-edge-technology/",
+    "note": "See how Martin Hannett combined an AMS delay with a time modulator to shape the band’s sound.",
+    "genres": [
+      "punk",
+      "post-punk"
+    ],
+    "topics": [
+      "innovation",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "innovation-pedal-steel",
+    "title": "Bud Isaacs brings pedal steel to “Slowly”",
+    "source": "Country Music Hall of Fame and Museum",
+    "url": "https://countrymusichalloffame.org/about/collections/oral-history/bud-isaacs",
+    "note": "This oral history profiles the player behind the pedal steel sound on Webb Pierce’s 1954 hit.",
+    "genres": [
+      "country",
+      "honky-tonk"
+    ],
+    "topics": [
+      "innovation",
+      "performance"
+    ]
+  },
+  {
+    "id": "innovation-burger-highlife",
+    "title": "Drum machines and burger highlife",
+    "source": "Bandcamp Daily",
+    "url": "https://daily.bandcamp.com/features/burger-highlife-feature",
+    "note": "Explore how Ghanaian musicians in Europe combined synthesizers and programmed rhythms with highlife.",
+    "genres": [
+      "african",
+      "highlife"
+    ],
+    "topics": [
+      "innovation",
+      "production"
+    ]
+  },
+  {
+    "id": "innovation-electronic-tanpura",
+    "title": "The battery-powered tanpura",
+    "source": "India Today",
+    "url": "https://www.indiatoday.in/magazine/society-and-the-arts/story/19800615-raj-narayan-invents-electronic-tanpuras-821174-2014-01-24",
+    "note": "Read a 1980 report on Raj Narayan’s electronic alternative to a live drone accompaniment.",
+    "genres": [
+      "south-asian",
+      "hindustani",
+      "carnatic"
+    ],
+    "topics": [
+      "innovation",
+      "performance"
+    ]
+  }
+]

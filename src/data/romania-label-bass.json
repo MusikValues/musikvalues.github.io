@@ -1,0 +1,514 @@
+[
+  {
+    "artist": "Dak",
+    "genre": "drum-and-bass",
+    "scene": "bass",
+    "source": "https://www.ghidularadean.ro/stire/29199/%E2%80%9Eback_to_dnb%E2%80%9D_drum_and_bass_sambata_in_club_flex.html",
+    "hosts": [
+      "freenetik-party"
+    ],
+    "city": "Arad",
+    "note": "An Arad scene report identifies Dak among the city’s drum and bass DJs."
+  },
+  {
+    "artist": "Dubmunk",
+    "genre": "drum-and-bass",
+    "scene": "bass",
+    "source": "https://www.mixcloud.com/electriccastle/electric-castle-dj-contest-2015-dubmunk/",
+    "hosts": [
+      "freenetik-party"
+    ],
+    "city": "Brașov",
+    "note": "Electric Castle’s artist profile places Dubmunk in the Brașov drum and bass scene."
+  },
+  {
+    "artist": "Tobe:n",
+    "genre": "drum-and-bass",
+    "scene": "bass",
+    "source": "https://www.drumandbass.ro/interviu-despre-nomad-audio-toben/",
+    "hosts": [
+      "freenetik-party"
+    ],
+    "note": "Tobe:n describes forming Nomad Audio with other members of Freenetik Kru in Timișoara."
+  },
+  {
+    "artist": "Balint:z",
+    "genre": "drum-and-bass",
+    "scene": "bass",
+    "source": "https://www.drumandbass.ro/interviu-despre-nomad-audio-toben/",
+    "hosts": [
+      "freenetik-party"
+    ],
+    "note": "Tobe:n credits Balint:z as a founding member of the Timișoara jungle collective Nomad Audio."
+  },
+  {
+    "artist": "Xeno",
+    "genre": "drum-and-bass",
+    "scene": "bass",
+    "source": "https://www.drumandbass.ro/interviu-despre-nomad-audio-toben/",
+    "hosts": [
+      "freenetik-party"
+    ],
+    "note": "Xeno helped establish Nomad Audio with fellow members of Freenetik Kru in Timișoara."
+  },
+  {
+    "artist": "Rollyax",
+    "genre": "drum-and-bass",
+    "scene": "bass",
+    "source": "https://offlicenserecords.bandcamp.com/album/tunnel-vision",
+    "hosts": [
+      "freenetik-party"
+    ],
+    "note": "Off License Records identifies Rollyax as a Romanian producer in its notes for Tunnel Vision."
+  },
+  {
+    "artist": "Quantrussyan",
+    "genre": "drum-and-bass",
+    "scene": "bass",
+    "source": "https://www.pressalert.ro/2023/03/scena-muzicala-electronica-din-timisoara-mighty-boogie-lansat-un-nou-material-discografic-si-pregateste-un-nou-proiect-alaturi-de-dj-k-lu/",
+    "hosts": [
+      "freenetik-party"
+    ],
+    "city": "Timișoara",
+    "note": "Mighty Boogie discusses working with Quantrussyan in Timișoara’s drum and bass scene."
+  },
+  {
+    "artist": "Beepo",
+    "genre": "drum-and-bass",
+    "scene": "bass",
+    "source": "https://www.beatport.com/artist/beepo/132164",
+    "hosts": [
+      "freenetik-party"
+    ],
+    "city": "Timișoara",
+    "note": "Beepo identifies Timișoara as his home in his producer biography."
+  },
+  {
+    "artist": "Ruffie",
+    "genre": "drum-and-bass",
+    "scene": "bass",
+    "source": "https://www.beatport.com/artist/ruffie/347696",
+    "hosts": [
+      "freenetik-party"
+    ],
+    "note": "Ruffie’s biography identifies Füstös Csaba as a Romanian jungle and drum and bass producer."
+  },
+  {
+    "artist": "Mi-tzu",
+    "genre": "drum-and-bass",
+    "scene": "bass",
+    "source": "https://www.mixcloud.com/mi-tzu/",
+    "hosts": [
+      "freenetik-party"
+    ],
+    "note": "Mi-tzu’s profile identifies a Romanian DJ active in Freenetik Kru and Structure."
+  },
+  {
+    "artist": "Mental Chemistry",
+    "genre": "drum-and-bass",
+    "scene": "bass",
+    "source": "https://www.dnbhq.com/artist/3733439",
+    "hosts": [
+      "freenetik-party"
+    ],
+    "note": "Mental Chemistry is a drum and bass producer and DJ from Timiș County."
+  },
+  {
+    "artist": "G Robotel",
+    "genre": "drum-and-bass",
+    "scene": "bass",
+    "source": "https://linktr.ee/georgerobotelmusic",
+    "hosts": [
+      "freenetik-party"
+    ],
+    "city": "Timișoara",
+    "note": "G Robotel identifies as a DJ and producer from Timișoara."
+  },
+  {
+    "artist": "Jigga",
+    "genre": "drum-and-bass",
+    "scene": "bass",
+    "source": "https://www.drumandbass.ro/dumbo/",
+    "hosts": [
+      "freenetik-party"
+    ],
+    "city": "Petroșani",
+    "note": "Jigga co-organised local drum and bass events in Petroșani with DumBo and Padre."
+  },
+  {
+    "artist": "Dumbo",
+    "genre": "drum-and-bass",
+    "scene": "bass",
+    "source": "https://www.drumandbass.ro/dumbo/",
+    "hosts": [
+      "freenetik-party"
+    ],
+    "city": "Petroșani",
+    "note": "Bogdan Muraru-Alexa began DJing as DumBo in his hometown of Petroșani."
+  },
+  {
+    "artist": "Doctorul Sinteză",
+    "genre": "drum-and-bass",
+    "scene": "bass",
+    "source": "https://opening.timisoara2023.eu/en/spectacol/doctorul-sinteza-k-lu-en/",
+    "hosts": [
+      "freenetik-party"
+    ],
+    "city": "Timișoara",
+    "note": "Timișoara producer Uțu Pascu started this electronic project before teaming up with visual artist Cristian Văduva."
+  },
+  {
+    "artist": "Xhale",
+    "genre": "drum-and-bass",
+    "scene": "bass",
+    "source": "https://www.drumandbass.ro/evenimente/frequency-explorers-invites-xhl/",
+    "hosts": [
+      "freenetik-party"
+    ],
+    "note": "Xhale is an earlier spelling used by Freenetik producer XHL, also known as Exhale."
+  },
+  {
+    "artist": "Mighty Boogie",
+    "genre": "drum-and-bass",
+    "scene": "bass",
+    "source": "https://www.drumandbass.ro/mighty-boogie/",
+    "hosts": [
+      "freenetik-party"
+    ],
+    "city": "Timișoara",
+    "note": "Bogdan Haidu is active in Timișoara’s drum and bass, reggae and dub scenes."
+  },
+  {
+    "artist": "Mighty Boogie",
+    "genre": "reggae-dub",
+    "scene": "dub",
+    "source": "https://www.drumandbass.ro/mighty-boogie/",
+    "hosts": [
+      "soundalizeit"
+    ],
+    "city": "Timișoara",
+    "note": "The Timișoara producer joins General Trix on Boom Lickshot."
+  },
+  {
+    "artist": "One Lion",
+    "genre": "reggae",
+    "scene": "dub",
+    "source": "https://www.urban.ro/one-lion-peste-noapte-videoclip-versuri/",
+    "hosts": [
+      "soundalizeit"
+    ],
+    "city": "Timișoara",
+    "note": "One Lion, also known as 1Leu, is a reggae artist from Timișoara."
+  },
+  {
+    "artist": "LionRiddims",
+    "genre": "roots-reggae",
+    "scene": "dub",
+    "source": "https://www.pressalert.ro/2018/03/muzica-fabricata-timisoara-ajuns-jamaica/",
+    "hosts": [
+      "soundalizeit"
+    ],
+    "note": "Timișoara producer Vlad Sfichi creates reggae backing tracks under the name LionRiddims.",
+    "city": "Timișoara"
+  },
+  {
+    "artist": "Ancient Core",
+    "genre": "reggae-dub",
+    "scene": "dub",
+    "source": "https://ancientcore.bandcamp.com/",
+    "hosts": [
+      "dreamtimerec"
+    ],
+    "city": "Cluj-Napoca",
+    "note": "The Cluj-Napoca duo contributes a psychedelic dub remix to the Transylvania Calling soundtrack."
+  },
+  {
+    "artist": "Moldovan",
+    "genre": "microhouse",
+    "scene": "minimal",
+    "source": "https://moldovansound.bandcamp.com/track/vienen-a-verme",
+    "hosts": [
+      "dreamtimerec"
+    ],
+    "city": "Târgu Mureș",
+    "note": "The producer’s own page for Vienen a Verme places Moldovan in Târgu Mureș."
+  },
+  {
+    "artist": "Olf C. Heln",
+    "genre": "techno",
+    "scene": "techno",
+    "source": "https://www.traxsource.com/artist/532357/olf-c-heln",
+    "hosts": [
+      "dreamtimerec"
+    ],
+    "note": "Olf C. Heln’s biography describes producing electronic music in Romania."
+  },
+  {
+    "artist": "Vlad Bretan",
+    "genre": "breakbeat",
+    "scene": "bass",
+    "source": "https://ruffinaments.bandcamp.com/album/vlad-bretan-vlademir-cats-ep",
+    "hosts": [
+      "ruffinaments"
+    ],
+    "city": "Cluj-Napoca",
+    "note": "Ruffinaments identifies Vlad Bretan and Vlademir as producers based in Cluj."
+  },
+  {
+    "artist": "Vlademir",
+    "genre": "breakbeat",
+    "scene": "bass",
+    "source": "https://ruffinaments.bandcamp.com/album/vlad-bretan-vlademir-cats-ep",
+    "hosts": [
+      "ruffinaments"
+    ],
+    "city": "Cluj-Napoca",
+    "note": "The Cats EP pairs the Cluj producer with Vlad Bretan."
+  },
+  {
+    "artist": "Nopame",
+    "genre": "breakbeat",
+    "scene": "bass",
+    "source": "https://www.bandsintown.com/a/11391192-nopame",
+    "hosts": [
+      "ruffinaments"
+    ],
+    "city": "Bucharest",
+    "note": "Nopame is a live electronic project from Bucharest."
+  },
+  {
+    "artist": "SHIMI",
+    "genre": "breakbeat",
+    "scene": "bass",
+    "source": "https://www.clujlife.com/eveniment/blanilla-miu-shimi-atelier/",
+    "hosts": [
+      "ruffinaments"
+    ],
+    "city": "Sfântu Gheorghe",
+    "note": "Shimi started DJing in Sfântu Gheorghe and helped found the Made from Scratch crew."
+  },
+  {
+    "artist": "Norbest",
+    "genre": "breakbeat",
+    "scene": "bass",
+    "source": "https://www.clujlife.com/eveniment/ruffinaments-presents-quera/",
+    "hosts": [
+      "ruffinaments"
+    ],
+    "note": "Norbest helped establish the Romanian breaks collective Ruffinaments alongside Manki and Blanilla."
+  },
+  {
+    "artist": "High Kulture",
+    "genre": "dubstep",
+    "scene": "bass",
+    "source": "https://dirtybeatsmusic.bandcamp.com/album/dbm001-bass-era-ep",
+    "hosts": [
+      "dirtybeatsmusic"
+    ],
+    "note": "Dirty Beats Music credits the Romanian crew with the original Bass Era riddim."
+  },
+  {
+    "artist": "Digital Selekta",
+    "genre": "dubstep",
+    "scene": "bass",
+    "source": "https://dirtybeatsmusic.bandcamp.com/track/bass-era-digital-selekta-remix",
+    "hosts": [
+      "dirtybeatsmusic"
+    ],
+    "note": "The Cluj-Napoca label Dirty Beats Music names Digital Selekta as its head and a Bass Era remixer."
+  },
+  {
+    "artist": "Jon Jitsu",
+    "genre": "drum-and-bass",
+    "scene": "bass",
+    "source": "https://www.mixcloud.com/jitsu/",
+    "hosts": [
+      "freenetik-party"
+    ],
+    "note": "Jon Jitsu documents his work with Structure and Guilty Pressure, crews in Romania’s bass scene."
+  },
+  {
+    "artist": "Men-D",
+    "genre": "deep-house",
+    "scene": "minimal",
+    "source": "https://dreamtimerec.bandcamp.com/track/men-d-feat-zamolxis-take-1-128-bpm-deephouse",
+    "hosts": [
+      "dreamtimerec"
+    ],
+    "note": "Transylvanian producer Micha Mendel, also known as Men-D, hosted ElectroShow on Radio Cluj."
+  },
+  {
+    "artist": "Micha Mendel",
+    "genre": "breakbeat",
+    "scene": "bass",
+    "source": "https://dreamtimerec.bandcamp.com/track/men-d-feat-zamolxis-take-1-128-bpm-deephouse",
+    "hosts": [
+      "ruffinaments"
+    ],
+    "note": "Micha Mendel is a Transylvanian electronic producer and Radio Cluj presenter."
+  },
+  {
+    "artist": "PROC:DURE",
+    "genre": "drum-and-bass",
+    "scene": "bass",
+    "source": "https://ra.co/events/2156995",
+    "hosts": [
+      "freenetik-party"
+    ],
+    "note": "Freenetik Party identifies PROC:DURE as part of Freenetik Kru and Nomad Audio in Timișoara."
+  },
+  {
+    "artist": "DubiK",
+    "genre": "dubstep",
+    "scene": "bass",
+    "source": "https://pneumatix.bandcamp.com/track/afara-e-necuratu-intuneric-with-kukilla-dubik",
+    "hosts": [
+      "dirtybeatsmusic"
+    ],
+    "note": "Pneumatix credits Dubik on a Romanian sound system collaboration with KuKilla."
+  },
+  {
+    "artist": "Newgotti",
+    "genre": "breakbeat",
+    "scene": "bass",
+    "source": "https://ra.co/dj/newgotti",
+    "hosts": [
+      "ruffinaments"
+    ],
+    "note": "Resident Advisor profiles Newgotti as a Romanian breaks and house DJ."
+  },
+  {
+    "artist": "Zero'",
+    "genre": "drum-and-bass",
+    "scene": "bass",
+    "source": "https://www.drumandbass.ro/drumandbass-ro-birthday-bash-freenetik-party/",
+    "hosts": [
+      "freenetik-party"
+    ],
+    "note": "DrumAndBass.ro documents Zero’s jungle work with Timișoara’s Freenetik scene."
+  },
+  {
+    "artist": "K2",
+    "genre": "drum-and-bass",
+    "scene": "bass",
+    "source": "https://www.drumandbass.ro/k2-exclusive-mix-for-drumandbass-ro/",
+    "hosts": [
+      "freenetik-party"
+    ],
+    "city": "Sibiu",
+    "note": "K2 started out in Sibiu and joined Freenetik in 2016."
+  },
+  {
+    "artist": "Kenbro",
+    "genre": "drum-and-bass",
+    "scene": "bass",
+    "source": "https://kenbrotraxx.bandcamp.com/track/daymare",
+    "hosts": [
+      "freenetik-party"
+    ],
+    "note": "The Romanian Kenbro Traxx catalog documents another collaboration with Jigga, Daymare."
+  },
+  {
+    "artist": "Terabyte",
+    "genre": "drum-and-bass",
+    "scene": "bass",
+    "source": "https://es.ra.co/events/1779722",
+    "hosts": [
+      "freenetik-party"
+    ],
+    "note": "The Timișoara collective identifies Terabyte as a Freenetik member."
+  },
+  {
+    "artist": "Deelow",
+    "genre": "drum-and-bass",
+    "scene": "bass",
+    "source": "https://www.evepla.com/RO/Timisoara/275812402583248/Freenetik-Party",
+    "hosts": [
+      "freenetik-party"
+    ],
+    "note": "Freenetik’s profile places Deelow among Romania’s newer generation of drum and bass artists."
+  },
+  {
+    "artist": "El Negro",
+    "genre": "reggae",
+    "scene": "dub",
+    "source": "https://www.revista-femeia.ro/concert/",
+    "hosts": [
+      "soundalizeit"
+    ],
+    "city": "Ploiești",
+    "note": "Bogdan Negroiu formed this Romanian reggae band in Ploiești in 1999."
+  },
+  {
+    "artist": "Laura Orian",
+    "genre": "breakbeat",
+    "scene": "bass",
+    "source": "https://cristianalexieviciband.ro/despre-noi/",
+    "hosts": [
+      "ruffinaments"
+    ],
+    "note": "Cluj-trained vocalist Laura Orian began her recording career with Sensor."
+  },
+  {
+    "artist": "Remnant Of Bumbapa",
+    "genre": "breakbeat",
+    "scene": "bass",
+    "source": "https://ruffinaments.bandcamp.com/album/yaw",
+    "hosts": [
+      "ruffinaments"
+    ],
+    "note": "The Cluj-Napoca label introduced this bass player as a member of its breaks collective on Yaw."
+  },
+  {
+    "artist": "Mighty Boogie",
+    "genre": "breakbeat",
+    "scene": "bass",
+    "source": "https://www.drumandbass.ro/mighty-boogie/",
+    "hosts": [
+      "ruffinaments"
+    ],
+    "city": "Timișoara",
+    "note": "The Timișoara producer also records breaks for Ruffinaments."
+  },
+  {
+    "artist": "Mr. Levy",
+    "genre": "reggae",
+    "scene": "dub",
+    "source": "https://www.urban.ro/gras-mr-levy-one-lion-megga-dillah-live-in-setup/",
+    "hosts": [
+      "soundalizeit"
+    ],
+    "note": "Sekei Levi performs reggae as Mr. Levy and comes from Transylvania."
+  },
+  {
+    "artist": "Balinteu",
+    "genre": "dubstep",
+    "scene": "bass",
+    "source": "https://www.mixcloud.com/StimulatingFrequencies/",
+    "hosts": [
+      "dirtybeatsmusic"
+    ],
+    "note": "Stimulating Frequencies, a collective of DJs and producers in Satu Mare, lists Balinteu as a member."
+  },
+  {
+    "artist": "Sequential",
+    "genre": "drum-and-bass",
+    "scene": "bass",
+    "source": "https://ukf.com/read/in-conversation-with-subliminal/",
+    "hosts": [
+      "freenetik-party"
+    ],
+    "note": "Sub:liminal named Sequential as one of the Romanian drum and bass producers who influenced him."
+  },
+  {
+    "artist": "Ajna Vitamin",
+    "genre": "hi-tech",
+    "scene": "psy",
+    "source": "https://www.transylvaniacalling.com/festival.html",
+    "hosts": [
+      "dreamtimerec"
+    ],
+    "city": "Bucharest",
+    "note": "Transylvania Calling identifies Bucharest producer Octavian Vasile as Ajna Vitamin. He also records as Gedacu."
+  }
+]

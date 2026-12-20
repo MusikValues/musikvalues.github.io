@@ -1,0 +1,17 @@
+---
+import {familyKey,families,tintOf} from '../lib/catalog'
+const {id}=Astro.props
+const n=families.findIndex(f=>f.id===familyKey(id))
+const offset=families[n].children.findIndex(child=>child.id===id)+1
+const stroke=tintOf(id)
+const series=Array.from({length:24},(_,i)=>i)
+---
+<svg class="sleeve" viewBox="0 0 100 100" aria-hidden="true" style={'background:'+stroke}>
+  <g transform={'rotate('+(n*31+offset*37-14)+' 50 50)'} stroke="#131313" fill="none">
+    {n%4===0&&series.map(i=><path d={'M -20 '+(12+i*3.4)+' C 18 '+(92+i*2)+' 30 '+(-80+i*6)+' 49 '+(24+i*3)+' S 75 '+(125-i*4)+' 120 '+(15+i*4)} stroke-width="2.1"/>)}
+    {n%4===1&&series.map(i=><ellipse transform={'rotate('+(i*7.5)+' 50 50)'} cx="50" cy="50" rx={20+n/2} ry="60" stroke-width="1.7"/>)}
+    {n%4===2&&series.map(i=><circle cx={27+i*.95} cy={48+Math.sin(i*.22)*9} r={i*2.7+3} stroke-width="2.1"/>)}
+    {n%4===3&&series.map(i=><rect x={-10+i*5} y={35*Math.sin(i*.29)} width="3.5" height={56+i*3} fill="#111110"/>)}
+  </g>
+  <circle cx="50" cy="50" r="13" fill="#f3edda"/><circle cx="50" cy="50" r="3" fill="#111110"/>
+</svg>

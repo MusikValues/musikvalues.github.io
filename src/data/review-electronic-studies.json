@@ -1,0 +1,226 @@
+[
+  {
+    "id": "review-study-ambient-dub",
+    "title": "Ambient dub in Towers of Dub",
+    "source": "Liverpool John Moores University",
+    "note": "A thesis uses The Orb’s Towers of Dub to explain how slow reggae rhythms interact with natural sounds and synthesised textures.",
+    "url": "https://researchonline.ljmu.ac.uk/id/eprint/5031/1/DX206282.pdf#page=384",
+    "genres": [
+      "ambient-dub"
+    ],
+    "topics": [
+      "studies",
+      "composition"
+    ]
+  },
+  {
+    "id": "review-study-ambient-house",
+    "title": "Sampling memory in Little Fluffy Clouds",
+    "source": "Music Beyond Airports",
+    "note": "Justin Morey examines how The Orb layered sounds from different moments in time to evoke memory and nostalgia in an ambient house track.",
+    "url": "https://eprints.whiterose.ac.uk/id/eprint/153237/1/music_beyond_airports_appraising_ambient_music.pdf#page=198",
+    "genres": [
+      "ambient-house"
+    ],
+    "topics": [
+      "studies",
+      "composition",
+      "innovation"
+    ]
+  },
+  {
+    "id": "review-study-ambient-techno",
+    "title": "Flow states in ambient techno",
+    "source": "Dancecult Research Network",
+    "note": "In this conference abstract, Rupert Till describes studying his own studio practice to understand how ambient techno composers shape a sense of time and space.",
+    "url": "https://dancecult-research.net/2021-abstracts/#:~:text=An%20Autoethnographic%20Study%20of%20Ambient%20Techno",
+    "genres": [
+      "ambient-techno"
+    ],
+    "topics": [
+      "studies",
+      "composition"
+    ]
+  },
+  {
+    "id": "review-study-atmospheric-drum-and-bass",
+    "title": "Why call it atmospheric drum and bass?",
+    "source": "Tim Reichert · ResearchGate",
+    "note": "A study of genre names follows the music of LTJ Bukem and asks how listeners and producers used terms such as artcore and atmospheric drum and bass.",
+    "url": "https://www.researchgate.net/publication/362024013_A_Genre_Name%27s_Right_to_Exist_Artcore_as_an_Undefinable_Genre",
+    "genres": [
+      "atmospheric-drum-and-bass"
+    ],
+    "topics": [
+      "studies"
+    ]
+  },
+  {
+    "id": "review-study-bass-house",
+    "title": "How HouseX identifies bass house",
+    "source": "arXiv",
+    "note": "Xinyu Li’s preprint compares four house styles across 160 tracks. It explains how the saturated low end of bass house differs from the bright leads of future house.",
+    "url": "https://arxiv.org/abs/2207.11690",
+    "genres": [
+      "bass-house"
+    ],
+    "topics": [
+      "studies",
+      "innovation"
+    ]
+  },
+  {
+    "id": "review-study-big-room-house",
+    "title": "The drop and the kick in big room house",
+    "source": "Universitat Autònoma de Barcelona",
+    "note": "Figure 10 of this Spanish-language study maps the influences of trance, progressive house and hardstyle on big room arrangements and their reverberant kicks.",
+    "url": "https://ddd.uab.cat/pub/tfg/2014/126183/Marc_Femenia_de_Toledo.pdf#page=56",
+    "genres": [
+      "big-room-house"
+    ],
+    "topics": [
+      "studies",
+      "composition"
+    ]
+  },
+  {
+    "id": "review-study-breakbeat-hardcore",
+    "title": "Detecting and rearranging hardcore breakbeats",
+    "source": "Digital Audio Effects Conference",
+    "note": "Researchers compare three methods for identifying sampled drum breaks in UK hardcore, jungle and drum and bass, then explore how to rearrange them.",
+    "url": "https://www.dafx.de/paper-archive/2015/DAFx-15_submission_47.pdf#page=1",
+    "genres": [
+      "breakbeat-hardcore"
+    ],
+    "topics": [
+      "studies",
+      "innovation",
+      "composition"
+    ]
+  },
+  {
+    "id": "review-study-electro-house",
+    "title": "How an electro house track takes shape",
+    "source": "Hochschule Mittweida",
+    "note": "Daniel Schroth’s German-language thesis follows an electro house production step by step and explains the arrangement choices behind its structure.",
+    "url": "https://monami.hs-mittweida.de/frontdoor/index/index/docId/960",
+    "genres": [
+      "electro-house"
+    ],
+    "topics": [
+      "studies",
+      "composition"
+    ]
+  },
+  {
+    "id": "review-study-future-garage",
+    "title": "Vinyl crackle and memory in Burial’s Untrue",
+    "source": "Dancecult",
+    "note": "Gareth Whitehead considers the sampled surface noise on Untrue and the way Burial evokes a club culture remembered from a distance.",
+    "url": "https://dj.dancecult.net/index.php/dancecult/article/download/1220/1035/4691#page=4",
+    "genres": [
+      "future-garage"
+    ],
+    "topics": [
+      "studies",
+      "composition"
+    ]
+  },
+  {
+    "id": "review-study-happy-hardcore",
+    "title": "What happy hardcore fans remember",
+    "source": "Erasmus University Rotterdam",
+    "note": "Arno van der Hoeven’s interviews explore how Dutch listeners distinguish early happy hardcore CDs from the songs they remember hearing in the charts.",
+    "url": "https://repub.eur.nl/pub/77185/Arno-van-der-Hoeven-Popular-Music-Memories.pdf#page=61",
+    "genres": [
+      "happy-hardcore"
+    ],
+    "topics": [
+      "studies"
+    ]
+  },
+  {
+    "id": "review-study-hard-trance",
+    "title": "Measuring hard trance in The Hype",
+    "source": "Systematic Musicology",
+    "note": "Albrecht Schneider and Arne von Ruschkowski examine the frequency spectrum and changing sound levels of Special Force’s The Hype alongside other club recordings.",
+    "url": "https://avys.omu.edu.tr/storage/app/public/faciksoz/140847/%28Hamburger%20Jahrbuch%20Fur%20Musikwissenschaft%29%20Albrecht%20Schneider%2C%20Arne%20von%20Ruschkowski%20-%20Systematic%20Musicology_%20Empirical%20and%20Theoretical%20Studies-Peter%20Lang%20GmbH%2C%20Internationaler%20Verlag%20der%20Wissenschafte.pdf#page=29",
+    "genres": [
+      "hard-trance"
+    ],
+    "topics": [
+      "studies"
+    ]
+  },
+  {
+    "id": "review-study-microhouse",
+    "title": "How Akufen builds rhythms from tiny samples",
+    "source": "University of Edinburgh",
+    "note": "A thesis chapter compares Akufen’s microhouse with Todd Edwards’s UK garage, following the way short fragments of recorded sound become rhythms and melodies.",
+    "url": "https://era.ed.ac.uk/server/api/core/bitstreams/b9bacd2d-1be3-4ead-abea-713ecabcf85e/content#page=171",
+    "genres": [
+      "microhouse"
+    ],
+    "topics": [
+      "studies",
+      "composition",
+      "innovation"
+    ]
+  },
+  {
+    "id": "review-study-progressive-trance",
+    "title": "How progressive trance reaches listeners",
+    "source": "Hong Kong Baptist University",
+    "note": "A thesis uses surveys and interviews with artists, promoters and label staff to examine how online labels promote progressive trance and progressive house.",
+    "url": "https://scholars.hkbu.edu.hk/files/119695832/G24THFL-077387T.pdf#page=21",
+    "genres": [
+      "progressive-trance"
+    ],
+    "topics": [
+      "studies",
+      "innovation"
+    ]
+  },
+  {
+    "id": "review-study-speed-garage",
+    "title": "From speed garage to two-step",
+    "source": "University of Oxford",
+    "note": "A study of London’s bass music traces how changing the placement of kick drums altered the sensation of speed as garage producers drew on jungle rhythms.",
+    "url": "https://ora.ox.ac.uk/objects/uuid%3Aebbd17f6-ba39-43ae-992f-3f16737e9a9e/files/dr207tq128#page=38",
+    "genres": [
+      "2-step",
+      "speed-garage"
+    ],
+    "topics": [
+      "studies",
+      "composition"
+    ]
+  },
+  {
+    "id": "review-study-tropical-house",
+    "title": "Defining tropical house through three tracks",
+    "source": "Paderborn University · ResearchGate",
+    "note": "Manuel Troike’s German-language thesis compares three tracks to identify the musical features they share and test how well the tropical house label fits.",
+    "url": "https://www.researchgate.net/publication/325908313_Tropical_House_Eine_Genredefinition_auf_Basis_analytischer_Betrachtungen",
+    "genres": [
+      "tropical-house"
+    ],
+    "topics": [
+      "studies",
+      "composition"
+    ]
+  },
+  {
+    "id": "review-study-witch-house",
+    "title": "Witch house and the art of hiding in plain sight",
+    "source": "Journal of Musicological Research",
+    "note": "A study compares witch house with the earlier network around Psychic TV and asks how musicians used communication tactics to attract listeners while remaining elusive.",
+    "url": "https://www.tandfonline.com/doi/full/10.1080/01411896.2018.1413870",
+    "genres": [
+      "witch-house"
+    ],
+    "topics": [
+      "studies"
+    ]
+  }
+]

@@ -1,0 +1,40 @@
+---
+import {storyCountries} from '../lib/news-regions'
+import {path} from '../lib/path'
+import {labelOf,sections,type Section} from '../lib/catalog'
+import {stories, displayDate} from '../lib/news'
+import Icon from './Icon.astro'
+import Thumbnail from './Thumbnail.astro'
+interface Props {feed?:typeof stories; family?:string; section?:Section}
+const {feed=stories,family,section}=Astro.props
+const filter=family?'?family='+family:section?'?desk=area-'+section:''
+const extra=feed.slice(6).filter(s=>storyCountries(s).length)
+const label=family?labelOf(family):section?sections[section].name:''
+---
+{feed.length>0&&<aside class="ribbon" aria-label="Latest headlines">
+  <a class="eyelink" href={path('latest/')+filter}><i class="live"/> Latest {label&&<span>/ {label}</span>}</a>
+  <div class="singles" aria-live="polite">
+    {[...feed.slice(0,6),...extra].map((article,i)=><a data-countries={storyCountries(article).join(' ')} href={article.url} target="_blank" rel="noopener noreferrer" hidden={i!==0}>
+      <Thumbnail item={article}/>
+      <span>{article.title}</span><Icon name="out"/><small>{article.source} · {displayDate(article.date)}</small>
+    </a>)}
+  </div>
+  {feed.length>1&&<div class="actions"><button aria-label="Previous headline"><Icon name="prev"/></button><button aria-label="Next headline"><Icon name="next"/></button></div>}
+</aside>}
+<script>
+  import {code,inScope} from '../lib/scope'
+  document.querySelectorAll<HTMLElement>('.ribbon').forEach(bar=>{
+    const all=Array.from(bar.querySelectorAll<HTMLAnchorElement>('.singles a'))
+    const headlines=code?all.filter(inScope):all.slice(0,6)
+    bar.hidden=!headlines.length
+    all.forEach(a=>a.hidden=a!==headlines[0])
+    const actions=bar.querySelector<HTMLElement>('.actions')
+    if(actions)actions.hidden=headlines.length<2
+    let active=0
+    bar.querySelectorAll('button').forEach((button,index)=>button.onclick=()=>{
+      headlines[active].hidden=true
+      active=(active+(index?1:-1)+headlines.length)%headlines.length
+      headlines[active].hidden=false
+    })
+  })
+</script>

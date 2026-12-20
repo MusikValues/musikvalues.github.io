@@ -1,0 +1,62 @@
+---
+import Site from '../layouts/Site.astro'
+import Hero from '../components/Hero.astro'
+import Icon from '../components/Icon.astro'
+import {path} from '../lib/path'
+import {contactEmail,contactLink} from '../lib/support'
+
+const topics = [
+  ['Suggest a source','Share a direct link to a recording, study or guide. Tell us which style or local scene it belongs to.'],
+  ['Report a correction','Send the page link, what needs fixing and a source we can check. Artist credits and original release dates are especially welcome.'],
+  ['Rights and attribution','Tell us which page and item you’re writing about and whether you’d like a credit changed or a link removed.'],
+  ['Work together','If you run an archive, label, radio show or sound system, tell us about your work and what you’d like to do together.']
+]
+---
+<Site active="contact" title="Contact" description="Send Musik Values a recording, suggest a study, correct an artist credit or get in touch about a collaboration.">
+  <Hero label="Write to Musik Values" title="Contact" scene="soundsystem" tint="#68dcc2">
+    <p>Some of the best leads come from people who were there. If a name is missing from a record or you know a scene we should hear, drop us a line.</p>
+    <div class="address">
+      <a href={contactLink()}>{contactEmail}</a>
+      <button id="copy-address" hidden>Copy email</button>
+    </div>
+    <small role="status" id="copy-status"></small>
+  </Hero>
+  <section class="letters" aria-label="Email by topic">
+    {topics.map(([title,text])=><a href={contactLink(title)}>
+      <h2>{title}<Icon name="out"/></h2>
+      <p>{text}</p>
+    </a>)}
+  </section>
+  <p class="postscript">Each topic opens your email app. Please share public links and keep private files and payment details out of your message. <a href={path('donations/')}>Support Musik Values →</a></p>
+</Site>
+<script>
+  import {contactEmail} from '../lib/support'
+  const copy = document.querySelector<HTMLButtonElement>('#copy-address')!
+  const status = document.getElementById('copy-status')!
+  if(navigator.clipboard?.writeText){
+    copy.hidden = false
+    copy.onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(contactEmail)
+        status.textContent = 'Email address copied.'
+      } catch {
+        status.textContent = 'Select the email address to copy it manually.'
+      }
+    }
+  }
+</script>
+<style>
+  .address{display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap;margin-top:17px}
+  .address a{font-size:clamp(20px,2.1vw,30px);color:var(--mint);overflow-wrap:anywhere}
+  button{font-size:16px;text-decoration:underline;text-underline-offset:4px;padding:8px 0}
+  #copy-status{display:block;color:var(--fade);min-height:1.55em}
+  .letters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:5%}
+  .letters a{border-top:1px solid var(--rule);padding:24px 0}
+  h2{display:flex;align-items:center;justify-content:space-between;gap:14px}
+  h2 :global(svg){color:var(--red)}
+  .letters p,.postscript{color:var(--fade);line-height:1.45}
+  .letters p{margin-top:10px;max-width:54ch}
+  .postscript{border-top:1px solid var(--rule);padding-top:18px}
+  .postscript a{color:var(--mint)}
+  @media(max-width:690px){.letters{grid-template-columns:1fr}.letters a{padding:18px 0}}
+</style>

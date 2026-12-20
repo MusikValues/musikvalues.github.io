@@ -1,0 +1,166 @@
+[
+  {
+    "id": "rider-deep-house",
+    "genres": [
+      "deep-house"
+    ],
+    "title": "DJ Sprinkles’ mixer connections",
+    "source": "Terre Thaemlitz",
+    "note": "The DJ rider details the synchronisation lead and an alternative routing when a club has a permanently installed mixer.",
+    "url": "https://comatonse.com/thaemlitz/performances_desc.html",
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "rider-hardgroove",
+    "genres": [
+      "hardgroove"
+    ],
+    "title": "Son of 8-Bits’ three-deck setup",
+    "source": "Son of 8-Bits",
+    "note": "The rider identifies the decks, monitors and mini-jack feed for recording a set.",
+    "url": "https://sonof8bits.com/technical-rider",
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-hard-techno",
+    "genres": [
+      "hard-techno"
+    ],
+    "title": "Briela Veneno’s linked decks",
+    "source": "TT Agency · PDF",
+    "note": "The Spanish rider lists three networked players and the independently controlled stereo monitors used in the booth.",
+    "url": "https://ttagency.mx/wp-content/uploads/2025/11/09.BRIELA-VENENO-PK25.pdf#page=2",
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-afro-house",
+    "genres": [
+      "afro-house"
+    ],
+    "title": "Afrodise booth and singer monitoring",
+    "source": "Afrodise Music",
+    "note": "The production requirements cover four linked players, the main PA and a separate in-ear mix for a guest vocalist.",
+    "url": "https://portafolio.afrodisemusic.com/technical-rider/",
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-boom-bap",
+    "genres": [
+      "boom-bap",
+      "instrumental-hip-hop",
+      "g-funk"
+    ],
+    "title": "Nyboe’s vinyl setup",
+    "source": "Jesper Nyboe",
+    "note": "A DJ who plays boom bap, G-funk and instrumental hip-hop describes his mixer, cartridges and booth monitoring preferences.",
+    "url": "https://www.jespernyboe.dk/en/epk",
+    "topics": [
+      "diy",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-romanian-minimal",
+    "genres": [
+      "romanian-minimal"
+    ],
+    "title": "Calmo’s Rominimal booth specification",
+    "source": "Calmo",
+    "note": "The technical rider specifies the playback decks, mixer, dedicated monitor and RCA and XLR connections.",
+    "url": "https://calmo.live/",
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-tech-house",
+    "genres": [
+      "tech-house",
+      "afro-house",
+      "deep-house"
+    ],
+    "title": "Luis Mares’ house setup",
+    "source": "Luis Mares",
+    "note": "The press kit describes three house styles in the repertoire and specifies the decks, monitor height and system check.",
+    "url": "https://djluismares.com/press-kit",
+    "topics": [
+      "diy",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-breakbeat",
+    "genres": [
+      "breakbeat"
+    ],
+    "title": "Matt Black’s two-player rig",
+    "source": "DJ Matt Black",
+    "note": "Scroll to the technical rider for the mixer and pair of active monitors specified by the breakbeat DJ.",
+    "url": "https://www.djmattblack.co.uk/epk/",
+    "topics": [
+      "diy",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-techno",
+    "genres": [
+      "techno",
+      "hard-techno"
+    ],
+    "title": "Cristian Glitch’s hybrid live set",
+    "source": "Cristian Glitch · PDF",
+    "note": "A stage specification combines Maschine and Traktor controllers, a club mixer and a pair of booth monitors.",
+    "url": "https://www.cristianglitch.com/_files/ugd/312535_a6d90c5441944e30a4a362763b1717ef.pdf#page=2",
+    "topics": [
+      "diy",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-trap",
+    "genres": [
+      "trap",
+      "hip-hop"
+    ],
+    "title": "The touring PA behind Future",
+    "source": "RCF",
+    "note": "The Charlotte system inventory separates the main arrays, front fills and cardioid subwoofers for the rapper’s show.",
+    "url": "https://www.rcf.it/en/-/hip-hop-recording-artist-future-out-with-rcf-in-the-usa/en/",
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-turntablism",
+    "genres": [
+      "turntablism"
+    ],
+    "title": "A turntablist’s monitor feed",
+    "source": "DJ April Larken · PDF",
+    "note": "The technical rider identifies the quarter-inch monitor output on the DJ mixer and the position of the booth speaker.",
+    "url": "https://8a6abdad-fed8-496d-9629-c528c165ed00.filesusr.com/ugd/7a3f1b_7877a9fb8eef476796eb8f7cb0beaef8.pdf",
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  }
+]

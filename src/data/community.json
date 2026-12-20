@@ -1,0 +1,248 @@
+[
+  {
+    "id": "group-jazz",
+    "title": "r/Jazz",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Jazz/",
+    "note": "Explore recordings through conversations about players, personnel and sessions.",
+    "topics": [
+      "groups"
+    ],
+    "genres": [
+      "jazz"
+    ]
+  },
+  {
+    "id": "group-classical",
+    "title": "r/classicalmusic",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/classicalmusic/",
+    "note": "The recurring identification thread can help you place a melody, composer or movement.",
+    "topics": [
+      "groups"
+    ],
+    "genres": [
+      "classical"
+    ]
+  },
+  {
+    "id": "group-metal",
+    "title": "r/Metal",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/Metal/",
+    "note": "Look for the Discography Club threads to follow one band through a sequence of albums.",
+    "topics": [
+      "groups"
+    ],
+    "genres": [
+      "metal"
+    ]
+  },
+  {
+    "id": "group-folk",
+    "title": "r/folk",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/folk/",
+    "note": "Follow artist recommendations, rediscovered recordings and conversations about folk traditions.",
+    "topics": [
+      "groups"
+    ],
+    "genres": [
+      "folk"
+    ]
+  },
+  {
+    "id": "group-latin",
+    "title": "r/latinmusic",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/latinmusic/",
+    "note": "Browse Latin releases and recommendations, including Spanish-language posts.",
+    "topics": [
+      "groups"
+    ],
+    "genres": [
+      "latin"
+    ]
+  },
+  {
+    "id": "blues-listeners",
+    "title": "r/blues",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/blues/",
+    "note": "Find recordings by style or era and compare the phrasing of different blues players.",
+    "genres": [
+      "blues"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "independent-country",
+    "title": "r/CountryMusic",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/CountryMusic/",
+    "note": "Discuss independent country releases, songwriting and music videos with other listeners.",
+    "genres": [
+      "country"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "rock-listeners",
+    "title": "r/rock",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/rock/",
+    "note": "Browse songs from different decades and discuss the bands and performances behind them.",
+    "genres": [
+      "rock"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "good-music-guide",
+    "title": "Classical Music Forum",
+    "source": "Good Music Guide",
+    "url": "https://www.good-music-guide.com/community/index.php",
+    "note": "Compare interpretations of a work, explore composer threads or ask members to identify a piece.",
+    "genres": [
+      "classical"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "piano-street",
+    "title": "Piano Forum",
+    "source": "Piano Street",
+    "url": "https://www.pianostreet.com/smf/",
+    "note": "Pianists and teachers discuss repertoire, memorization, practice routines and concert preparation.",
+    "genres": [
+      "classical"
+    ],
+    "topics": [
+      "forums",
+      "performance"
+    ]
+  },
+  {
+    "id": "elektronauts-forum",
+    "title": "Elektronauts",
+    "source": "Elektron",
+    "url": "https://www.elektronauts.com/",
+    "note": "Compare sequencer workflows, read hardware tips and hear how players organize live sets.",
+    "genres": [
+      "electronic"
+    ],
+    "topics": [
+      "forums",
+      "production"
+    ]
+  },
+  {
+    "id": "edm-production-group",
+    "title": "r/edmproduction",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/edmproduction/",
+    "note": "Producers share arrangement techniques, discuss synth patches and give feedback on tracks.",
+    "genres": [
+      "electronic"
+    ],
+    "topics": [
+      "groups",
+      "production",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "latin-bass-resources",
+    "title": "Learning Latin bass lines",
+    "source": "TalkBass",
+    "url": "https://www.talkbass.com/threads/playing-latin.921463/",
+    "note": "Bassists recommend recordings, percussion practice and books for learning Latin grooves.",
+    "genres": [
+      "latin"
+    ],
+    "topics": [
+      "discussions",
+      "performance"
+    ]
+  },
+  {
+    "id": "salsa-counting",
+    "title": "Hearing the clave in salsa",
+    "source": "Reddit · r/Salsa",
+    "url": "https://www.reddit.com/r/Salsa/comments/f6ki4y",
+    "note": "Musicians and dancers compare how they count clave, congas and cowbells in the same groove.",
+    "genres": [
+      "latin",
+      "salsa"
+    ],
+    "topics": [
+      "discussions",
+      "performance"
+    ]
+  },
+  {
+    "id": "african-music-group",
+    "title": "r/AfricanMusic",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/AfricanMusic/",
+    "note": "Discover artists from across the continent through tracks and videos shared by listeners.",
+    "genres": [
+      "african"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "amapiano-log-drum",
+    "title": "Shaping the amapiano log drum",
+    "source": "Reddit · r/AmaPiano",
+    "url": "https://www.reddit.com/r/AmaPiano/comments/1vuawl8/how_do_amapiano_artists_make_the_logdrum_sound/",
+    "note": "Producers compare sample choice, note length and sub-bass layers for a punchier log drum.",
+    "genres": [
+      "african",
+      "amapiano"
+    ],
+    "topics": [
+      "discussions",
+      "production",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "indian-classical-group",
+    "title": "r/icm",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/icm/",
+    "note": "Explore Indian classical recordings, ask about ragas and compare approaches to learning an instrument.",
+    "genres": [
+      "south-asian"
+    ],
+    "topics": [
+      "groups",
+      "performance"
+    ]
+  },
+  {
+    "id": "rasikas-forums",
+    "title": "Carnatic music forums",
+    "source": "Rasikas.org",
+    "url": "https://www.rasikas.org/forums/",
+    "note": "Find concert reviews and ask other listeners to identify a raga, tala or composer.",
+    "genres": [
+      "south-asian",
+      "carnatic"
+    ],
+    "topics": [
+      "forums"
+    ]
+  }
+]

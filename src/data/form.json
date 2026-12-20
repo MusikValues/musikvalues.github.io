@@ -1,0 +1,127 @@
+[
+  {
+    "id": "form-jazz-0",
+    "title": "Composing as an improviser",
+    "source": "Jazzadvice",
+    "url": "https://www.jazzadvice.com/lessons/6-reasons-you-should-start-composing-today/",
+    "note": "Explore how writing a tune changes the way a player thinks about harmony while improvising.",
+    "topics": [
+      "composition",
+      "performance"
+    ],
+    "genres": [
+      "jazz"
+    ]
+  },
+  {
+    "id": "form-classical-1",
+    "title": "Phrases, periods and forms",
+    "source": "Harmony and Musicianship with Solfège",
+    "url": "https://pressbooks.pub/harmonyandmusicianshipwithsolfege/chapter/phrases-periods-and-forms/",
+    "note": "Trace a motive through the phrases that make up a longer musical period.",
+    "topics": [
+      "composition"
+    ],
+    "genres": [
+      "classical"
+    ]
+  },
+  {
+    "id": "form-south-asian-2",
+    "title": "Raga, tala and instrumental families",
+    "source": "The Metropolitan Museum of Art",
+    "url": "https://www.metmuseum.org/essays/musical-instruments-of-the-indian-subcontinent",
+    "note": "Compare the organisation of pitch and time in Hindustani and Carnatic traditions alongside examples from the collection.",
+    "topics": [
+      "composition",
+      "archives"
+    ],
+    "genres": [
+      "south-asian"
+    ]
+  },
+  {
+    "id": "form-reggae-dub-3",
+    "title": "How the riddim works",
+    "source": "Peter Manuel and Wayne Marshall · Popular Music",
+    "url": "https://academicworks.cuny.edu/jj_pubs/311/",
+    "note": "Follow the separation of backing track and vocal in Jamaican dancehall and the sound system tradition behind it.",
+    "topics": [
+      "composition",
+      "studies"
+    ],
+    "genres": [
+      "reggae-dub"
+    ]
+  },
+  {
+    "id": "form-latin-4",
+    "title": "Writing with clave",
+    "source": "Berklee PULSE · PDF",
+    "url": "https://pulse.berklee.edu/content/public/pub_unit_assets/lessons/lesson5_banded/The%20Clave_lesson.pdf",
+    "note": "Read the rhythm in notation and trace how it organises a larger musical phrase.",
+    "topics": [
+      "composition",
+      "performance"
+    ],
+    "genres": [
+      "latin"
+    ]
+  },
+  {
+    "id": "form-rnb-soul-5",
+    "title": "Where does a soul dominant resolve?",
+    "source": "Music Theory Online · 2026",
+    "url": "https://www.mtosmt.org/issues/mto.26.32.2/mto.26.32.2.fink.html",
+    "note": "Follow a harmonic device associated with soul music through a larger sample of popular recordings.",
+    "topics": [
+      "composition",
+      "studies"
+    ],
+    "genres": [
+      "rnb-soul"
+    ]
+  },
+  {
+    "id": "form-rnb-soul-6",
+    "title": "Describing a singer’s tone",
+    "source": "Kate Heidemann · Music Theory Online",
+    "url": "https://mtosmt.org/issues/mto.16.22.1/mto.16.22.1.heidemann.html",
+    "note": "Listen to the sound of Aretha Franklin’s voice through an analysis of vocal timbre.",
+    "topics": [
+      "studies",
+      "performance"
+    ],
+    "genres": [
+      "rnb-soul"
+    ]
+  },
+  {
+    "id": "form-bossa-nova-7",
+    "title": "Bossa nova and Afrobeat on the world stage",
+    "source": "Contexto Internacional",
+    "url": "https://www.scielo.br/j/cint/a/3TTy5RCKtKQDJLghWzb833b/",
+    "note": "Read a comparison of the two styles and how listeners interpret them as they circulate internationally.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "bossa-nova",
+      "afrobeat"
+    ]
+  },
+  {
+    "id": "form-midwest-emo-8",
+    "title": "Midwest emo as a teaching tool",
+    "source": "Emo Studies Organization",
+    "url": "https://www.emostudiesorganization.com/presenter-abstracts-bios",
+    "note": "Look for the conference abstract about seven original pieces that draw on math rock and Midwest emo. This page collects abstracts.",
+    "topics": [
+      "composition",
+      "studies"
+    ],
+    "genres": [
+      "midwest-emo"
+    ]
+  }
+]

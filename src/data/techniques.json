@@ -1,0 +1,151 @@
+[
+  {
+    "id": "project-midi",
+    "title": "Recording external synths in Live",
+    "source": "Ableton",
+    "url": "https://www.ableton.com/en/manual/routing-and-i-o/#connecting-external-synthesizers",
+    "note": "Section 18.3.3 follows the MIDI and audio routing between a hardware synthesizer and Live.",
+    "topics": [
+      "recording",
+      "production"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-choir",
+    "title": "A choir recording session",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/session-notes-recording-choir",
+    "note": "Compare the positions of the singers and microphones and follow the decisions behind a choral recording.",
+    "topics": [
+      "recording",
+      "production"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-ensemble",
+    "title": "Direct stereo recording",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/direct-stereo-recording",
+    "note": "Explore how microphone choice and placement can capture the balance of a live ensemble.",
+    "topics": [
+      "recording",
+      "production"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-guitar",
+    "title": "Capturing an electric guitar",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/recording-electric-guitar",
+    "note": "Compare ways of recording an amplifier and the sound at different microphone positions.",
+    "topics": [
+      "recording",
+      "production"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-percussion",
+    "title": "Inside a percussion session",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/session-notes-recording-percussion",
+    "note": "Follow the practical decisions involved in capturing a group of live percussion sounds.",
+    "topics": [
+      "recording",
+      "production"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-bv",
+    "title": "Building backing vocals",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/crafting-perfect-pop-backing-vocals",
+    "note": "A production guide to arranging and tracking several voices around a lead singer.",
+    "topics": [
+      "recording",
+      "production"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-bass",
+    "title": "Balancing bass and kick",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/mixing-bass",
+    "note": "Compare low-frequency balance, timing and arrangement when the kick and bass occupy the same space.",
+    "topics": [
+      "mixing"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-wall",
+    "title": "Making room for layered guitars",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/sound-advice/q-how-do-make-guitars-sound-more-epic",
+    "note": "Consider the relationship between the bass guitar and the apparent weight of distorted rhythm parts.",
+    "topics": [
+      "mixing"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-vox",
+    "title": "Mixing a lead vocal",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/mixing-pop-vocals",
+    "note": "A guide to balancing syllables, controlling consonants and making the voice sit in the arrangement.",
+    "topics": [
+      "mixing"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-low",
+    "title": "Mastering the low end",
+    "source": "iZotope",
+    "url": "https://izotope.com/community/blog/mastering-low-end",
+    "note": "Assess the balance and dynamics of bass frequencies across an entire mix.",
+    "topics": [
+      "mastering"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-loud",
+    "title": "Choosing a mastering level",
+    "source": "iZotope",
+    "url": "https://izotope.com/community/blog/how-loud-should-my-master-be",
+    "note": "Compare approaches to loudness and the space between the quietest and loudest sections of a piece.",
+    "topics": [
+      "mastering"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-over",
+    "title": "What mastering engineers listen for",
+    "source": "iZotope",
+    "url": "https://izotope.com/community/blog/audio-mastering-issues",
+    "note": "Hear how mastering engineers approach issues such as the balance of vocals and instruments in a finished mix.",
+    "topics": [
+      "mastering"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-side",
+    "title": "Stereo detail in mastering",
+    "source": "iZotope",
+    "url": "https://izotope.com/community/blog/how-to-master-a-song-from-start-to-finish",
+    "note": "Follow a full mastering pass and compare the treatment of the centre and sides of the stereo image.",
+    "topics": [
+      "mastering"
+    ],
+    "genres": []
+  }
+]

@@ -1,0 +1,78 @@
+---
+import Site from '../../layouts/Site.astro'
+import SceneChoice from '../../components/SceneChoice.astro'
+import Hero from '../../components/Hero.astro'
+import {countries} from '../../lib/countries'
+import {sceneFor} from '../../lib/world'
+import {recordings} from '../../lib/romania'
+import {fullIndex} from '../../lib/genre-index'
+import {path} from '../../lib/path'
+const present=new Set<string>()
+const list=countries.map(c=>{
+  const rows=c.code==='RO'?recordings.map(t=>[t.genre]):sceneFor(c.code).tracks.map(t=>t.genres)
+  const counts:Record<string,number>={}
+  for(const tags of rows)for(const id of tags){
+    present.add(id)
+    counts[id]=(counts[id]??0)+1
+  }
+  return {...c,count:rows.length,counts}
+})
+---
+<Site active="listen" title="Local scenes">
+  <Hero title="Local scenes" label="Listen" scene="soundsystem" tint="#68dcc2">
+    <p>Explore music by country and territory. Open a country to explore its recordings, genres and news. Choose World in the header to see the full catalog.</p>
+  </Hero>
+  <SceneChoice/>
+  <div class="filter">
+    <input type="search" aria-label="Find a country" placeholder="Find a country"/>
+    <select aria-label="Find countries by genre" id="local-genre">
+      <option value="">All genres and subgenres</option>
+      {fullIndex.filter(g=>present.has(g.id)).map(g=><option value={g.id}>{g.name}</option>)}
+    </select>
+    <label><input id="has-tracks" type="checkbox"/> With local recordings</label>
+    <small role="status">{list.filter(c=>c.count).length} of {list.length} have local recordings</small>
+  </div>
+  <ul>{list.map(c=><li data-count={c.count} data-counts={JSON.stringify(c.counts)}><a href={path(c.route)}>{c.name} <sup>{c.count||''}</sup> →</a></li>)}</ul>
+</Site>
+<style>
+  ul{border-top:1px solid var(--rule);padding:24px 0;list-style:none;margin:0;columns:230px;column-gap:32px}
+  a{display:block;padding:6px 0}
+  .filter{display:flex;align-items:center;gap:14px 26px;flex-wrap:wrap;margin-bottom:20px}
+  input[type=search],select{border:1px solid var(--rule);padding:10px;font:inherit;background:var(--ink);color:var(--paper);max-width:100%}
+  sup{color:var(--mint);font-size:14px}
+</style>
+<script>
+  const search=document.querySelector<HTMLInputElement>('.filter input[type=search]')!
+  const has=document.querySelector<HTMLInputElement>('#has-tracks')!
+  const genre=document.querySelector<HTMLSelectElement>('#local-genre')!
+  const url=new URL(location.href)
+  const current=url.searchParams.get('genre')
+  if(current&&Array.from(genre.options).some(o=>o.value===current))genre.value=current
+  const entries=Array.from(document.querySelectorAll<HTMLElement>('[data-count]'),entry=>{
+    const link=entry.querySelector('a')!
+    return {entry,link,route:link.pathname,counts:JSON.parse(entry.dataset.counts!) as Record<string,number>}
+  })
+  function filter(){
+    const text=search.value.toLowerCase().trim()
+    let count=0
+    const id=genre.value
+    for(const {entry,link,route,counts} of entries){
+      const tracks=id?counts[id]:Number(entry.dataset.count)
+      entry.hidden=!entry.textContent?.toLowerCase().includes(text)||!!(id||has.checked)&&!tracks
+      link.href=id?route+'?genre='+encodeURIComponent(id)+'#recordings':route
+      entry.querySelector('sup')!.textContent=tracks?String(tracks):''
+      if(!entry.hidden)count++
+    }
+    document.querySelector<HTMLElement>('.filter small')!.textContent=count===0?'No matches. Try clearing a filter.':
+      count===1?'1 country or territory':count+' countries and territories'
+  }
+  search.oninput=filter
+  has.onchange=filter
+  genre.onchange=()=>{
+    if(genre.value)url.searchParams.set('genre',genre.value)
+    else url.searchParams.delete('genre')
+    history.replaceState(null,'',url)
+    filter()
+  }
+  if(genre.value)filter()
+</script>

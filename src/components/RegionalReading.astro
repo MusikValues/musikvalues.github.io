@@ -1,0 +1,45 @@
+---
+import {references,scienceTopics,type ScienceTopic} from '../lib/science'
+import {newsCountries} from '../lib/news-regions'
+import {fullIndex} from '../lib/genre-index'
+import {genrePath,path} from '../lib/path'
+import Thumbnail from './Thumbnail.astro'
+const names=new Map(fullIndex.map(g=>[g.id,g.name]))
+const reading=references.filter(r=>r.topic!=='innovation'&&newsCountries(r.title+' '+r.note).length)
+---
+<section hidden id="regional-reading">
+  <div class="listbar"><h2>From the archive · <span data-place/></h2>
+    <a href={path('research/styles/')}>Research by style →</a>
+  </div>
+  <p>Studies and findings that mention this country or its scenes. These sources may predate the current news feed.</p>
+  <div class="local-clips">
+    {reading.map(r=><article hidden data-countries={newsCountries(r.title+' '+r.note).join(' ')} data-style={r.genre}>
+      <a href={r.url} target="_blank" rel="noopener noreferrer">
+        <Thumbnail item={r}/>
+        <span><small>{scienceTopics[r.topic as ScienceTopic]} · {r.source}</small>{r.title} ↗</span>
+      </a>
+      <a class="style" href={genrePath(r.genre)+'#style-research'}>{names.get(r.genre)} →</a>
+    </article>)}
+  </div>
+</section>
+<script>
+  import {code,region,inScope} from '../lib/scope'
+  if(code)void region.then(local=>{
+    if(!local)return
+    const seen=new Set<string>()
+    const shelf=document.getElementById('regional-reading')!
+    for(const row of shelf.querySelectorAll('article')){
+      const url=row.querySelector('a')!.href
+      if(!inScope(row)||!local.ids.includes(row.dataset.style!)||seen.has(url))continue
+      seen.add(url)
+      row.hidden=false
+      if(seen.size===6)break
+    }
+    shelf.hidden=!seen.size
+  })
+</script>
+<style>
+  #regional-reading{border-top:1px solid var(--rule);margin-top:32px;padding:8px 0 24px}
+  .style{margin:8px 0 0 60px;font-size:15px}
+  .style,.listbar a{color:var(--mint)}
+</style>

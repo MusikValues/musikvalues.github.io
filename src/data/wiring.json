@@ -1,0 +1,156 @@
+[
+  {
+    "id": "wiring-art-pop",
+    "genres": [
+      "art-pop"
+    ],
+    "title": "Björk’s Utopia touring rig",
+    "source": "Synthax Audio UK",
+    "note": "An account of Björk’s Utopia tour follows the multichannel audio path through MADI connections and Ferrofish converters.",
+    "url": "https://www.synthax.co.uk/latest/2018/05/04/rme-ferrofish-bjork-utopia-live/",
+    "topics": [
+      "cables"
+    ]
+  },
+  {
+    "id": "wiring-contemporary-rnb",
+    "genres": [
+      "contemporary-rnb"
+    ],
+    "title": "Usher’s 96-channel concert system",
+    "source": "TPi",
+    "note": "A touring feature follows the audio path through the Dante network and DiGiCo desk.",
+    "url": "https://www.tpimagazine.com/usher/",
+    "topics": [
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "wiring-k-pop",
+    "genres": [
+      "k-pop"
+    ],
+    "title": "The loudspeaker system for Jin’s solo tour",
+    "source": "Lighting & Sound America",
+    "note": "A production profile of the BTS singer’s solo dates covers the Cohesion PA package.",
+    "url": "https://www.lightingandsoundamerica.com/news/story.asp?ID=-UAEKOX",
+    "topics": [
+      "diy",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "wiring-riot-grrrl",
+    "genres": [
+      "riot-grrrl"
+    ],
+    "title": "Jen Watman on mixing live bands",
+    "source": "Live Design",
+    "note": "An interview with Bikini Kill’s front-of-house engineer covers monitor mixing and the working life of a touring technician.",
+    "url": "https://www.livedesignonline.com/business-people-news/q-a-live-sound-engineer-jen-watman",
+    "topics": [
+      "diy",
+      "soundsystem",
+      "mixing"
+    ]
+  },
+  {
+    "id": "wiring-black-metal",
+    "genres": [
+      "black-metal"
+    ],
+    "title": "Ihsahn’s direct signal path",
+    "source": "Gitarre & Bass",
+    "note": "In German, the Emperor musician compares a feed straight to the mixing desk with a microphone in front of a speaker.",
+    "url": "https://www.gitarrebass.de/stories/ihsahn-vom-black-metaller-zum-musicians-musician/komplettansicht/",
+    "topics": [
+      "cables"
+    ]
+  },
+  {
+    "id": "wiring-doom-metal",
+    "genres": [
+      "doom-metal"
+    ],
+    "title": "Switching between a stereo and mono doom rig",
+    "source": "Reddit · r/guitarpedals",
+    "note": "A player shares the pedal order and routing used with guitar and synth, switching between an amplifier and a recording setup.",
+    "url": "https://www.reddit.com/r/guitarpedals/comments/dl3xrz",
+    "topics": [
+      "cables",
+      "synths",
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "wiring-delta-blues",
+    "genres": [
+      "delta-blues"
+    ],
+    "title": "Cigar box guitar wiring diagrams",
+    "source": "Cigarbox Guitars",
+    "note": "The Delta Blues guitar maker illustrates pickup switching, volume controls and the output jack in several configurations.",
+    "url": "https://cigarbox-guitars.ch/index.php/en/build-a-guitar/wiring/wiring-cigarbox-guitar",
+    "topics": [
+      "cables",
+      "diy"
+    ]
+  },
+  {
+    "id": "wiring-garage-rock",
+    "genres": [
+      "garage-rock"
+    ],
+    "title": "Jack White’s coiled instrument cable",
+    "source": "Fender and Third Man Hardware · Sweetwater",
+    "note": "A commercial cable specification documents the shielding and plugs of the White Stripes guitarist’s signature design.",
+    "url": "https://www.sweetwater.com/store/detail/FxTMHCblC30--fender-by-third-man-hardware-coil-instrument-cable-yellow-30-feet",
+    "topics": [
+      "cables"
+    ]
+  },
+  {
+    "id": "wiring-modal-jazz",
+    "genres": [
+      "modal-jazz"
+    ],
+    "title": "Inputs and tape tracks on Kind of Blue",
+    "source": "New Cinema",
+    "note": "An illustrated introduction to grouping microphone signals for three-track recording. The example routing is illustrative.",
+    "url": "https://new-cinema.com/en/history/hist-0262/",
+    "topics": [
+      "cables",
+      "recording"
+    ]
+  },
+  {
+    "id": "wiring-jazz-fusion",
+    "genres": [
+      "jazz-fusion"
+    ],
+    "title": "John McLaughlin on guitar synths",
+    "source": "MusicRadar",
+    "note": "The fusion guitarist discusses the challenges of connecting an electric guitar to electronic processing in performance.",
+    "url": "https://www.musicradar.com/news/guitars/john-mclaughlin-on-his-ethos-prs-and-paco-de-lucia-637076",
+    "topics": [
+      "synths",
+      "diy"
+    ]
+  },
+  {
+    "id": "wiring-hyperpop",
+    "genres": [
+      "hyperpop"
+    ],
+    "title": "How 100 gecs take their music on stage",
+    "source": "MusicTech",
+    "note": "The duo discuss live vocal processing and their priorities when choosing equipment for a show.",
+    "url": "https://musictech.com/news/gear/100-gecs-stripped-back-setup-midi/",
+    "topics": [
+      "diy",
+      "sound-design"
+    ]
+  }
+]

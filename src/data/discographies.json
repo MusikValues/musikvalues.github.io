@@ -1,0 +1,1614 @@
+[
+  {
+    "id": "mb-electronic",
+    "title": "Electronic discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/electronic",
+    "note": "Start with Daft Punk in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "electronic"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-techno",
+    "title": "Techno discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/techno",
+    "note": "Start with Underworld in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "techno"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-dub-techno",
+    "title": "Dub techno discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/dub%20techno",
+    "note": "Start with Monolake in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "dub-techno"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-house",
+    "title": "House discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/house",
+    "note": "Look for “Homework” in the release groups. Open the record to compare editions and track listings.",
+    "genres": [
+      "house"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-deep-house",
+    "title": "Deep house discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/deep%20house",
+    "note": "Look for “Vocalcity” in the release groups. Open the record to compare editions and track listings.",
+    "genres": [
+      "deep-house"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-ambient",
+    "title": "Ambient discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/ambient",
+    "note": "Start with Brian Eno in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "ambient"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-trance",
+    "title": "Trance discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/trance",
+    "note": "Start with Above & Beyond in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "trance"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-drum-and-bass",
+    "title": "Drum and bass discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/drum%20and%20bass",
+    "note": "Start with Calibre in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "drum-and-bass"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-jungle",
+    "title": "Jungle discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/jungle",
+    "note": "Look for “Timeless” in the release groups. Open the record to compare editions and track listings.",
+    "genres": [
+      "jungle"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-uk-garage",
+    "title": "UK garage discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/uk%20garage",
+    "note": "Start with The Streets in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "uk-garage"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-dubstep",
+    "title": "Dubstep discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/dubstep",
+    "note": "Start with Burial in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "dubstep"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-idm",
+    "title": "IDM discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/idm",
+    "note": "Start with Autechre in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "idm"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-breakbeat",
+    "title": "Breakbeat genre record",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/genre/3b8f3f65-6caa-47c8-b076-fa59dfb69c43",
+    "note": "Explore the breakbeat genre record, its connected styles and the links maintained by MusicBrainz editors.",
+    "genres": [
+      "breakbeat"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-electro",
+    "title": "Electro genre record",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/genre/60f00d05-df4d-496e-8f5a-c45c03a56ad4",
+    "note": "Explore the electro genre record, its connected styles and the links maintained by MusicBrainz editors.",
+    "genres": [
+      "electro"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-grime",
+    "title": "Grime discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/grime",
+    "note": "Start with Dizzee Rascal in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "grime"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-acid-house",
+    "title": "Acid house discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/acid%20house",
+    "note": "Start with 808 State in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "acid-house"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-tech-house",
+    "title": "Tech house discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/tech%20house",
+    "note": "Start with Jamie Jones in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "tech-house"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-afro-house",
+    "title": "Afro house discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/afro%20house",
+    "note": "Browse artists and releases grouped by this community tag. Check the release credits for the performers and labels.",
+    "genres": [
+      "afro-house"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-minimal-techno",
+    "title": "Minimal techno discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/minimal%20techno",
+    "note": "Start with Ellen Allien in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "minimal-techno"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-romanian-minimal",
+    "title": "Rominimal discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/rominimal",
+    "note": "Start with Kivu in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "romanian-minimal"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-hard-techno",
+    "title": "Hard techno discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/hard%20techno",
+    "note": "Start with Sara Landry in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "hard-techno"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-hardgroove",
+    "title": "Hardgroove techno discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/hardgroove%20techno",
+    "note": "Start with Chlär in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "hardgroove"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-psytrance",
+    "title": "Psytrance discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/psytrance",
+    "note": "Start with Astrix in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "psytrance"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-goa-trance",
+    "title": "Goa trance discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/goa%20trance",
+    "note": "Start with Hallucinogen in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "goa-trance"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-hardstyle",
+    "title": "Hardstyle discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/hardstyle",
+    "note": "Start with Noisecontrollers in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "hardstyle"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-hardtek",
+    "title": "Modern hardtek discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/modern%20hardtek",
+    "note": "Start with Billx in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "hardtek"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-footwork",
+    "title": "Footwork discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/footwork",
+    "note": "Start with DJ Rashad in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "footwork"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-hip-hop",
+    "title": "Hip hop discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/hip%20hop",
+    "note": "Start with Eminem in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "hip-hop"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-boom-bap",
+    "title": "Boom bap discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/boom%20bap",
+    "note": "Look for “Illmatic” in the release groups. Open the record to compare editions and track listings.",
+    "genres": [
+      "boom-bap"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-trap",
+    "title": "Trap discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/trap",
+    "note": "Start with Gucci Mane in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "trap"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-drill",
+    "title": "Drill discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/drill",
+    "note": "Start with Ziak in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "drill"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-instrumental-hip-hop",
+    "title": "Instrumental hip hop discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/instrumental%20hip%20hop",
+    "note": "Look for “Donuts” in the release groups. Open the record to compare editions and track listings.",
+    "genres": [
+      "instrumental-hip-hop"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-lo-fi-hip-hop",
+    "title": "Lo-fi hip hop discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/lo-fi%20hip%20hop",
+    "note": "Start with Hoogway in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "lo-fi-hip-hop"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-jazz-rap",
+    "title": "Jazz rap discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/jazz%20rap",
+    "note": "Start with A Tribe Called Quest in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "jazz-rap"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-g-funk",
+    "title": "G-funk discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/g-funk",
+    "note": "Start with Warren G in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "g-funk"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-turntablism",
+    "title": "Turntablism discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/turntablism",
+    "note": "Start with Kid Koala in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "turntablism"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-jazz",
+    "title": "Jazz discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/jazz",
+    "note": "Look for “Kind of Blue” in the release groups. Open the record to compare editions and track listings.",
+    "genres": [
+      "jazz"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-new-orleans-jazz",
+    "title": "New orleans jazz discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/new%20orleans%20jazz",
+    "note": "Start with Dusty Rag Jazz Band in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "new-orleans-jazz"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-swing",
+    "title": "Swing discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/swing",
+    "note": "Start with Benny Goodman in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "swing"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-bebop",
+    "title": "Bebop discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/bebop",
+    "note": "Start with Charlie Parker in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "bebop"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-modal-jazz",
+    "title": "Modal jazz discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/modal%20jazz",
+    "note": "Look for “My Favorite Things” in the release groups. Open the record to compare editions and track listings.",
+    "genres": [
+      "modal-jazz"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-free-jazz",
+    "title": "Free jazz discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/free%20jazz",
+    "note": "Start with Ornette Coleman in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "free-jazz"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-jazz-fusion",
+    "title": "Jazz fusion discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/jazz%20fusion",
+    "note": "Start with Weather Report in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "jazz-fusion"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-rock",
+    "title": "Rock discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/rock",
+    "note": "Look for “Abbey Road” in the release groups. Open the record to compare editions and track listings.",
+    "genres": [
+      "rock"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-psych-rock",
+    "title": "Psychedelic rock discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/psychedelic%20rock",
+    "note": "Look for “The Piper at the Gates of Dawn” in the release groups. Open the record to compare editions and track listings.",
+    "genres": [
+      "psych-rock"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-prog-rock",
+    "title": "Progressive rock discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/progressive%20rock",
+    "note": "Start with Yes in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "prog-rock"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-grunge",
+    "title": "Grunge discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/grunge",
+    "note": "Look for “In Utero” in the release groups. Open the record to compare editions and track listings.",
+    "genres": [
+      "grunge"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-indie-rock",
+    "title": "Indie rock discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/indie%20rock",
+    "note": "Start with The Strokes in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "indie-rock"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-shoegaze",
+    "title": "Shoegaze discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/shoegaze",
+    "note": "Look for “Souvlaki” in the release groups. Open the record to compare editions and track listings.",
+    "genres": [
+      "shoegaze"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-garage-rock",
+    "title": "Garage rock discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/garage%20rock",
+    "note": "Start with The Hives in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "garage-rock"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-reggae-dub",
+    "title": "Dub reggae discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/dub%20reggae",
+    "note": "Start with Dub Proof in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "reggae-dub"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-ska",
+    "title": "Ska discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/ska",
+    "note": "Start with The Specials in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "ska"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-rocksteady",
+    "title": "Rocksteady discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/rocksteady",
+    "note": "Start with Ken Boothe in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "rocksteady"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-reggae",
+    "title": "Reggae discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/reggae",
+    "note": "Look for “Exodus” in the release groups. Open the record to compare editions and track listings.",
+    "genres": [
+      "reggae"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-roots-reggae",
+    "title": "Roots reggae discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/roots%20reggae",
+    "note": "Look for “Bob Marley & The Wailers” in the release groups. Open the record to compare editions and track listings.",
+    "genres": [
+      "roots-reggae"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-dub",
+    "title": "Dub discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/dub",
+    "note": "Start with Lee “Scratch” Perry in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "dub"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-dancehall",
+    "title": "Dancehall discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/dancehall",
+    "note": "Start with Sean Paul in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "dancehall"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-lovers-rock",
+    "title": "Lovers rock discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/lovers%20rock",
+    "note": "Start with Gregory Isaacs in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "lovers-rock"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-classical",
+    "title": "Classical discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/classical",
+    "note": "Start with Johann Sebastian Bach in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "classical"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-gregorian-chant",
+    "title": "Gregorian chant genre record",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/genre/711668e0-53bd-4268-8db0-92cfdd255eda",
+    "note": "Explore the gregorian chant genre record, its connected styles and the links maintained by MusicBrainz editors.",
+    "genres": [
+      "gregorian-chant"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-renaissance-polyphony",
+    "title": "Renaissance discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/renaissance",
+    "note": "Start with Carlo Gesualdo in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "renaissance-polyphony"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-baroque",
+    "title": "Baroque discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/baroque",
+    "note": "Start with Antonio Vivaldi in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "baroque"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-opera",
+    "title": "Opera discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/opera",
+    "note": "Start with Giuseppe Verdi in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "opera"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-orchestral",
+    "title": "Orchestral genre record",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/genre/f3fe6570-1e79-4ed5-8eb9-9ed64d631871",
+    "note": "Explore the orchestral genre record, its connected styles and the links maintained by MusicBrainz editors.",
+    "genres": [
+      "orchestral"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-classical-minimalism",
+    "title": "Minimalism discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/minimalism",
+    "note": "Start with Philip Glass in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "classical-minimalism"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-pop",
+    "title": "Pop discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/pop",
+    "note": "Look for “Thriller” in the release groups. Open the record to compare editions and track listings.",
+    "genres": [
+      "pop"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-synth-pop",
+    "title": "Synth-pop discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/synth-pop",
+    "note": "Start with Depeche Mode in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "synth-pop"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-dream-pop",
+    "title": "Dream pop discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/dream%20pop",
+    "note": "Start with Beach House in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "dream-pop"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-k-pop",
+    "title": "K-pop discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/k-pop",
+    "note": "Start with TWICE in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "k-pop"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-hyperpop",
+    "title": "Hyperpop discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/hyperpop",
+    "note": "Start with 100 gecs in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "hyperpop"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-art-pop",
+    "title": "Art pop discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/art%20pop",
+    "note": "Start with Björk in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "art-pop"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-metal",
+    "title": "Metal discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/metal",
+    "note": "Start with Black Sabbath in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "metal"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-thrash-metal",
+    "title": "Thrash metal discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/thrash%20metal",
+    "note": "Start with Slayer in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "thrash-metal"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-death-metal",
+    "title": "Death metal discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/death%20metal",
+    "note": "Start with Death in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "death-metal"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-black-metal",
+    "title": "Black metal discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/black%20metal",
+    "note": "Start with Darkthrone in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "black-metal"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-doom-metal",
+    "title": "Doom metal discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/doom%20metal",
+    "note": "Start with Candlemass in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "doom-metal"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-djent",
+    "title": "Djent discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/djent",
+    "note": "Start with Meshuggah in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "djent"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-rnb-soul",
+    "title": "R&B discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/r%26b",
+    "note": "Start with Beyoncé in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "rnb-soul"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-funk",
+    "title": "Funk discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/funk",
+    "note": "Start with James Brown in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "funk"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-motown",
+    "title": "Motown discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/motown",
+    "note": "Start with Marvin Gaye in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "motown"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-memphis-soul",
+    "title": "Memphis soul discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/memphis%20soul",
+    "note": "Start with Al Green in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "memphis-soul"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-neo-soul",
+    "title": "Neo soul discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/neo%20soul",
+    "note": "Start with Amy Winehouse in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "neo-soul"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-contemporary-rnb",
+    "title": "Contemporary R&B discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/contemporary%20r%26b",
+    "note": "Start with Aaliyah in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "contemporary-rnb"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-blues",
+    "title": "Blues discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/blues",
+    "note": "Start with Muddy Waters in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "blues"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-delta-blues",
+    "title": "Delta blues discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/delta%20blues",
+    "note": "Start with Robert Johnson in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "delta-blues"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-piedmont-blues",
+    "title": "Piedmont blues discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/piedmont%20blues",
+    "note": "Start with Pink Anderson in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "piedmont-blues"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-chicago-blues",
+    "title": "Chicago blues genre record",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/genre/f1e26a78-3e85-4365-a34d-dc4b5389b29d",
+    "note": "Explore the chicago blues genre record, its connected styles and the links maintained by MusicBrainz editors.",
+    "genres": [
+      "chicago-blues"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-hill-country-blues",
+    "title": "Hill country blues discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/hill%20country%20blues",
+    "note": "Start with Cedric Burnside in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "hill-country-blues"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-texas-blues",
+    "title": "Texas blues discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/texas%20blues",
+    "note": "Start with Lightnin’ Hopkins in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "texas-blues"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-folk",
+    "title": "Folk discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/folk",
+    "note": "Start with Nick Drake in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "folk"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-romanian-folk",
+    "title": "Romanian folk tags",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/romanian%20folk",
+    "note": "Start with Simi Deac in this community index. This small tag is a starting point for following individual artist credits.",
+    "genres": [
+      "romanian-folk"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-bulgarian-folk",
+    "title": "Bulgarian folk discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/bulgarian%20folk",
+    "note": "Look for “Le Mystère des voix bulgares, Volume 1” in the release groups. Open the record to compare editions and track listings.",
+    "genres": [
+      "bulgarian-folk"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-irish-traditional",
+    "title": "Irish traditional discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/irish%20traditional",
+    "note": "Start with Molly Donnery in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "irish-traditional"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-old-time",
+    "title": "Old-time discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/old-time",
+    "note": "Start with Dock Boggs in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "old-time"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-sea-shanties",
+    "title": "Sea shanty discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/sea%20shanty",
+    "note": "Start with The Fisherman’s Friends in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "sea-shanties"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-fado",
+    "title": "Fado discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/fado",
+    "note": "Start with Amália Rodrigues in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "fado"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-latin",
+    "title": "Latin discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/latin",
+    "note": "Start with J Balvin in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "latin"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-reggaeton",
+    "title": "Reggaeton genre record",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/genre/bb14fb18-af6b-4547-9130-47fc4b208f48",
+    "note": "Explore the reggaeton genre record, its connected styles and the links maintained by MusicBrainz editors.",
+    "genres": [
+      "reggaeton"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-salsa",
+    "title": "Salsa discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/salsa",
+    "note": "Start with Willie Colón in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "salsa"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-cumbia",
+    "title": "Cumbia discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/cumbia",
+    "note": "Start with Celso Piña in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "cumbia"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-bossa-nova",
+    "title": "Bossa nova discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/bossa%20nova",
+    "note": "Look for “Wave” in the release groups. Open the record to compare editions and track listings.",
+    "genres": [
+      "bossa-nova"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-tango",
+    "title": "Tango discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/tango",
+    "note": "Start with Astor Piazzolla in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "tango"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-punk",
+    "title": "Punk discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/punk",
+    "note": "Start with The Clash in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "punk"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-hardcore-punk",
+    "title": "Hardcore punk discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/hardcore%20punk",
+    "note": "Start with Black Flag in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "hardcore-punk"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-post-punk",
+    "title": "Post-punk discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/post-punk",
+    "note": "Start with Joy Division in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "post-punk"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-pop-punk",
+    "title": "Pop punk discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/pop%20punk",
+    "note": "Look for “Dookie” in the release groups. Open the record to compare editions and track listings.",
+    "genres": [
+      "pop-punk"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-riot-grrrl",
+    "title": "Riot grrrl discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/riot%20grrrl",
+    "note": "Start with Bikini Kill in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "riot-grrrl"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-midwest-emo",
+    "title": "Midwest emo discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/midwest%20emo",
+    "note": "Start with American Football in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "midwest-emo"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-country",
+    "title": "Country discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/country",
+    "note": "Start with Johnny Cash in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "country"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-bluegrass",
+    "title": "Bluegrass discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/bluegrass",
+    "note": "Start with Chatham County Line in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "bluegrass"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-western-swing",
+    "title": "Western swing discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/western%20swing",
+    "note": "Start with Asleep at the Wheel in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "western-swing"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-honky-tonk",
+    "title": "Honky tonk discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/honky%20tonk",
+    "note": "Start with Hank Williams in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "honky-tonk"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-nashville-sound",
+    "title": "Nashville sound genre record",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/genre/2684d72e-76ea-406d-ad64-fa292209b5ac",
+    "note": "Explore the nashville sound genre record, its connected styles and the links maintained by MusicBrainz editors.",
+    "genres": [
+      "nashville-sound"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-bakersfield-sound",
+    "title": "Bakersfield sound discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/bakersfield%20sound",
+    "note": "Start with Buck Owens in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "bakersfield-sound"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-african",
+    "title": "African discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/african",
+    "note": "Start with Tinariwen in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "african"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-amapiano",
+    "title": "Amapiano discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/amapiano",
+    "note": "Look for “Mnike” in the release groups. Open the record to compare editions and track listings.",
+    "genres": [
+      "amapiano"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-afrobeat",
+    "title": "Afrobeat discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/afrobeat",
+    "note": "Look for “Expensive Shit” in the release groups. Open the record to compare editions and track listings.",
+    "genres": [
+      "afrobeat"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-highlife",
+    "title": "Highlife discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/highlife",
+    "note": "Start with Ebo Taylor in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "highlife"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-gnawa",
+    "title": "Gnawa genre record",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/genre/e44125f6-b60a-4b23-bb57-cb7aad35990d",
+    "note": "Explore the gnawa genre record, its connected styles and the links maintained by MusicBrainz editors.",
+    "genres": [
+      "gnawa"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-south-asian",
+    "title": "Indian classical genre record",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/genre/4a2f8fe1-477a-4dfd-9a40-41c59ca3c0d8",
+    "note": "Explore the indian classical genre record, its connected styles and the links maintained by MusicBrainz editors.",
+    "genres": [
+      "south-asian"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-hindustani",
+    "title": "Hindustani classical discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/hindustani%20classical",
+    "note": "Start with Zakir Hussain in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "hindustani"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-carnatic",
+    "title": "Carnatic classical discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/carnatic%20classical",
+    "note": "Start with Guruvayur Dorai in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "carnatic"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-qawwali",
+    "title": "Qawwali discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/qawwali",
+    "note": "Start with Nusrat Fateh Ali Khan in this community index. Open an artist entry to compare releases, collaborations and credits.",
+    "genres": [
+      "qawwali"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "mb-baul",
+    "title": "Baul tags",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/baul",
+    "note": "Start with Najmul Hussen in this community index. This small tag is a starting point for following individual artist credits.",
+    "genres": [
+      "baul"
+    ],
+    "topics": [
+      "archives"
+    ]
+  }
+]

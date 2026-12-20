@@ -1,0 +1,473 @@
+[
+  {
+    "id": "instrument-review-2-tone-sd-0",
+    "title": "The clarinet-like organ sound in Ghost Town",
+    "source": "Steve Christie · YouTube",
+    "note": "Christie explores the Specials’ organ sound on a Yamaha C-55 Electone. Jump to 6:21 for the lower keyboard and vibrato.",
+    "url": "https://www.youtube.com/watch?v=StYXO9Y-g7c",
+    "genres": [
+      "2-tone"
+    ],
+    "topics": [
+      "sound-design",
+      "synths"
+    ]
+  },
+  {
+    "id": "instrument-review-2-tone-sb-0",
+    "title": "Skanksta’s split keyboard for ska",
+    "source": "Rekkerd",
+    "note": "Our pick for studying 2 Tone organ parts. This archived Windows VST profile describes the contrasting tones available to the player’s left and right hands.",
+    "url": "https://rekkerd.org/bob-leggitt-releases-classic-h-and-skanksta-organ-plugins/",
+    "genres": [
+      "2-tone"
+    ],
+    "topics": [
+      "synths",
+      "vst"
+    ]
+  },
+  {
+    "id": "instrument-review-2-step-sa-0",
+    "title": "2-step bass and organ in Elastik",
+    "source": "Ueberschall",
+    "note": "The 2 Step Garage bank includes synth bass and organ recordings. The Elastik player offers filtering, pitch changes and resampling.",
+    "url": "https://www.ueberschall.com/en/product/249/2-Step-Garage",
+    "genres": [
+      "2-step"
+    ],
+    "topics": [
+      "sound-design",
+      "synths",
+      "vst"
+    ]
+  },
+  {
+    "id": "instrument-review-2-step-sb-2",
+    "title": "Moving electric piano chords in 2-step",
+    "source": "Reason Studios",
+    "note": "Listen to the space between the drums and chords, then compare how the electric piano changes with the included Combinator patches.",
+    "url": "https://www.reasonstudios.com/news/post/produce-uk-garage-2step-combinator-giveaways",
+    "genres": [
+      "2-step"
+    ],
+    "topics": [
+      "sound-design",
+      "synths"
+    ]
+  },
+  {
+    "id": "instrument-review-3-step-sb-1",
+    "title": "Sigag Lauren’s Afro Electronic Essentials",
+    "source": "Sabar Sounds",
+    "note": "The producer’s collection spans 3-step, Afro house and gqom, with Serum 2 presets alongside percussion and chord loops.",
+    "url": "https://sabarsounds.com/products/sigag-lauren-afro-electronic-essentials-vol-1",
+    "genres": [
+      "3-step"
+    ],
+    "topics": [
+      "sound-design",
+      "synths",
+      "vst"
+    ]
+  },
+  {
+    "id": "instrument-review-3-step-sa-0",
+    "title": "Synth lines over a three-kick rhythm",
+    "source": "Loopmasters",
+    "note": "The 3 Step Afro House demo provides a listening reference for how synth phrases and bass loops interlock with broken percussion.",
+    "url": "https://www.loopmasters.com/genres/181-Afro-House/products/18400-3-Step-Afro-House",
+    "genres": [
+      "3-step"
+    ],
+    "topics": [
+      "sound-design",
+      "synths"
+    ]
+  },
+  {
+    "id": "instrument-review-aak-sa-0",
+    "title": "Pyeonjong bells and pyeongyeong stone chimes",
+    "source": "Seoul Center for Arts & Technology",
+    "note": "Our pick for comparing two tuned percussion sounds in aak. The GUGAK Library offers Kontakt and Live Sampler versions for non-commercial use with attribution.",
+    "url": "https://www.catseoul.com/gugak-library/",
+    "genres": [
+      "aak"
+    ],
+    "topics": [
+      "sound-design",
+      "synths",
+      "vst"
+    ]
+  },
+  {
+    "id": "instrument-review-abhang-sa-0",
+    "title": "A sampled harmonium for abhang accompaniment",
+    "source": "8Dio",
+    "note": "Our pick for sketching the sustained reed tones behind a Marathi abhang singer. This paid instrument requires the full version of Kontakt.",
+    "url": "https://8dio.com/products/harmonium",
+    "genres": [
+      "abhang"
+    ],
+    "topics": [
+      "sound-design",
+      "synths",
+      "vst"
+    ]
+  },
+  {
+    "id": "instrument-review-abhang-sb-1",
+    "title": "Voice and harmonium in a Marathi abhang",
+    "source": "Antarnaad Pratishthan · YouTube",
+    "note": "Listen to how the sustained notes support Sanjeev Abhyankar’s phrasing in this setting of a poem by Sant Tukaram.",
+    "url": "https://www.youtube.com/watch?v=wcxhWqkxC5A",
+    "genres": [
+      "abhang"
+    ],
+    "topics": [
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-review-aboio-sc-0",
+    "title": "The unaccompanied calls of Manoelzinho Aboiador",
+    "source": "Acervo Origens",
+    "note": "The Portuguese archive contrasts unaccompanied aboios with the triangle, accordion and zabumba backing a baião on the same record.",
+    "url": "https://www.acervoorigens.com/2011/03/manoelzinho-aboiador-aboio-de-um.html",
+    "genres": [
+      "aboio"
+    ],
+    "topics": [
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-review-aboio-sa-0",
+    "title": "A sampled triângulo for an arranged response",
+    "source": "Muletone Audio",
+    "note": "Our pick for experimenting with a baião response to an unaccompanied aboio. This sampled triangle requires the full version of Kontakt.",
+    "url": "https://www.muletoneaudio.com/brazilian-series-triangulo/",
+    "genres": [
+      "aboio"
+    ],
+    "topics": [
+      "synths",
+      "vst"
+    ]
+  },
+  {
+    "id": "instrument-review-aboio-sb-0",
+    "title": "Zé Ramalho’s Aboio Eletrônico",
+    "source": "Discobertas · YouTube",
+    "note": "Compare this recorded treatment of the cattle call with the unaccompanied tradition. Listen for changes in the length and colour of each sustained note.",
+    "url": "https://www.youtube.com/watch?v=n643KBOehek",
+    "genres": [
+      "aboio"
+    ],
+    "topics": [
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-review-abstract-hip-hop-sa-1",
+    "title": "Analogue synths and processed guitar in abstract hip-hop",
+    "source": "Prime Loops",
+    "note": "The Astral Treats demo layers atmospheric pads and analogue synth lines with processed guitar and piano.",
+    "url": "https://primeloops.com/products/astral-treats",
+    "genres": [
+      "abstract-hip-hop"
+    ],
+    "topics": [
+      "sound-design",
+      "synths"
+    ]
+  },
+  {
+    "id": "instrument-review-abstract-hip-hop-sd-1",
+    "title": "Pitching samples down in RX1200",
+    "source": "Inphonik",
+    "note": "Our pick for giving an abstract hip-hop collage a grainier edge. The sampler models the SP-1200’s tuning behaviour and low-pass filter.",
+    "url": "https://www.inphonik.com/products/rx1200-12bit-sampler-instrument/",
+    "genres": [
+      "abstract-hip-hop"
+    ],
+    "topics": [
+      "sound-design",
+      "synths",
+      "vst"
+    ]
+  },
+  {
+    "id": "instrument-review-acholitronix-sb-0",
+    "title": "Otim Alpha on his instruments",
+    "source": "Otim Alpha",
+    "note": "The Acholitronix pioneer names the adungu as a favourite instrument and describes weaving traditional Acholi sounds into electronic music.",
+    "url": "https://otimalpha.com/about/",
+    "genres": [
+      "acholitronix"
+    ],
+    "topics": [
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-review-acholitronix-sc-0",
+    "title": "An East African harp in Kontakt",
+    "source": "Audiartist",
+    "note": "Our pick for exploring the plucked adungu sound in Acholitronix. The review identifies the Adungu Harp patch in Mila Afrika’s Curios Lite library.",
+    "url": "https://www.audiartist.com/curios-lite-tamaduni-series-free-east-african-kontakt-instruments/",
+    "genres": [
+      "acholitronix"
+    ],
+    "topics": [
+      "sound-design",
+      "synths",
+      "vst"
+    ]
+  },
+  {
+    "id": "instrument-review-acid-breaks-sa-0",
+    "title": "Acid Breaks for VPS Avenger",
+    "source": "Vengeance Sound · YouTube",
+    "note": "Hear the expansion’s 303-style bass lines against jungle and big beat breaks in the developer’s demonstration.",
+    "url": "https://www.youtube.com/watch?v=3sVKaIkUIjw",
+    "genres": [
+      "acid-breaks"
+    ],
+    "topics": [
+      "sound-design",
+      "synths",
+      "vst"
+    ]
+  },
+  {
+    "id": "instrument-review-acid-jazz-sf-2",
+    "title": "Matt Johnson on Jamiroquai’s synth sounds",
+    "source": "Sound On Sound",
+    "note": "The keyboard player discusses recent synthesizers at 18:20 and turns to sound design at 31:48.",
+    "url": "https://www.soundonsound.com/people/matt-johnson-jamiroquai-podcast",
+    "genres": [
+      "acid-jazz"
+    ],
+    "topics": [
+      "sound-design",
+      "synths"
+    ]
+  },
+  {
+    "id": "instrument-review-acid-jazz-sg-0",
+    "title": "Finding acid jazz in Groove Agent SE",
+    "source": "Steinberg",
+    "note": "The manual’s content browser example shows Acid Jazz in the Sub Style column. The surrounding pages explain how to edit MIDI patterns and drum sounds.",
+    "url": "https://download.steinberg.net/downloads_software/nuendo_7/Nuendo_7_Groove_Agent_SE_english.pdf#page=8",
+    "genres": [
+      "acid-jazz"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "instrument-review-acid-rock-sh-0",
+    "title": "The octave effect behind Hendrix’s guitar tone",
+    "source": "Sound On Sound",
+    "note": "A review of Roger Mayer’s Purple Haze Octavia explains how the octave effect interacts with fuzz and the guitarist’s playing.",
+    "url": "https://www.soundonsound.com/reviews/roger-mayer-purple-haze-octavia",
+    "genres": [
+      "acid-rock"
+    ],
+    "topics": [
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-review-acid-rock-sg-0",
+    "title": "A transistor organ for acid rock",
+    "source": "Arturia",
+    "note": "Our pick for exploring the bright keyboard textures of early Pink Floyd. Farfisa V models the Compact DeLuxe combo organ.",
+    "url": "https://www.arturia.com/products/software-instruments/farfisa-v/overview",
+    "genres": [
+      "acid-rock"
+    ],
+    "topics": [
+      "synths",
+      "vst"
+    ]
+  },
+  {
+    "id": "instrument-review-acid-trance-sa-1",
+    "title": "Nebula Nine’s acid trance patterns",
+    "source": "Roland",
+    "note": "The collection pairs patches with sequencer patterns for Roland’s software recreation of the TB-303.",
+    "url": "https://www.roland.com/US/products/rc_tb-303_acid_trance/",
+    "genres": [
+      "acid-trance"
+    ],
+    "topics": [
+      "sound-design",
+      "synths",
+      "vst"
+    ]
+  },
+  {
+    "id": "instrument-review-acid-trance-sb-0",
+    "title": "From acid bass to a trance lead",
+    "source": "Arturia · YouTube",
+    "note": "Matt Paull takes Acid V into a higher register and demonstrates how to shape a melodic trance part.",
+    "url": "https://www.youtube.com/watch?v=Jl7y5RyAXtQ",
+    "genres": [
+      "acid-trance"
+    ],
+    "topics": [
+      "sound-design",
+      "synths",
+      "vst"
+    ]
+  },
+  {
+    "id": "instrument-review-acidcore-sb-0",
+    "title": "Synthesizing an acidcore kick in BazzISM",
+    "source": "FReKence²³ · YouTube",
+    "note": "The Ableton session moves from the kick oscillator to volume shaping and distortion to build a bass part.",
+    "url": "https://www.youtube.com/watch?v=H5GSTi9U8ck",
+    "genres": [
+      "acidcore"
+    ],
+    "topics": [
+      "sound-design",
+      "synths",
+      "vst"
+    ]
+  },
+  {
+    "id": "instrument-review-acidcore-sa-2",
+    "title": "Dirty Acid for Serum 2",
+    "source": "Phazor Audio",
+    "note": "The developer offers this free preset for acidcore and tekno. The patch requires Serum 2.",
+    "url": "https://phazoraudio.com/products/free-dirty-acid-serum-2-preset",
+    "genres": [
+      "acidcore"
+    ],
+    "topics": [
+      "synths",
+      "vst"
+    ]
+  },
+  {
+    "id": "instrument-review-acoustic-rock-sd-2",
+    "title": "Dynamic guitar strums for acoustic rock",
+    "source": "Native Instruments",
+    "note": "Our pick for sketching acoustic rock arrangements. Strummed Acoustic 2 pairs two sampled guitars with patterns and adjustable accents.",
+    "url": "https://www.native-instruments.com/products/session-guitarist-strummed-acoustic-2",
+    "genres": [
+      "acoustic-rock"
+    ],
+    "topics": [
+      "sound-design",
+      "synths",
+      "vst"
+    ]
+  },
+  {
+    "id": "instrument-review-afoxe-sc-0",
+    "title": "The agogô part in an afoxé arrangement",
+    "source": "Muletone Audio",
+    "note": "Our pick for programming the ijexá bell pattern. The Brazilian Series collection includes individual agogô strikes and requires the full version of Kontakt.",
+    "url": "https://www.muletoneaudio.com/brazilian-series-caxixi-agogo/",
+    "genres": [
+      "afoxe"
+    ],
+    "topics": [
+      "sound-design",
+      "synths",
+      "vst"
+    ]
+  },
+  {
+    "id": "instrument-review-afoxe-sh-0",
+    "title": "The agogô pattern in ijexá and afoxé",
+    "source": "YouTube",
+    "note": "Compare the bell strikes and their spacing in this Portuguese-language demonstration of Afro-Brazilian percussion.",
+    "url": "https://www.youtube.com/watch?v=u1kIO3fjQpw",
+    "genres": [
+      "afoxe"
+    ],
+    "topics": [
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-review-afro-trap-sa-0",
+    "title": "Afro Trap presets for Heat Up 3",
+    "source": "Initial Audio",
+    "note": "The developer cites MHD among the influences on this collection of 150 presets for the Heat Up 3 instrument.",
+    "url": "https://initialaudio.com/product/afro-trap-heatup3-expansion/",
+    "genres": [
+      "afro-trap"
+    ],
+    "topics": [
+      "sound-design",
+      "synths",
+      "vst"
+    ]
+  },
+  {
+    "id": "instrument-review-afro-cuban-jazz-sa-1",
+    "title": "Afro-Cuban ensembles for Kontakt Player",
+    "source": "Native Instruments",
+    "note": "Our pick for sketching rhythm sections in Afro-Cuban jazz. Compare the sampled percussion and patterns in the son and rumba ensembles.",
+    "url": "https://www.native-instruments.com/products/spotlight-collection-cuba",
+    "genres": [
+      "afro-cuban-jazz"
+    ],
+    "topics": [
+      "sound-design",
+      "synths",
+      "vst"
+    ]
+  },
+  {
+    "id": "instrument-review-afro-cuban-jazz-sh-2",
+    "title": "David Virelles’ keyboards on Rumbakuá",
+    "source": "ECM Records · YouTube",
+    "note": "The session credits place the JUNO-6 alongside Hammond organ, prepared piano and electric pianos in an Afro-Cuban jazz setting.",
+    "url": "https://www.youtube.com/watch?v=SnYDyKj2W-o",
+    "genres": [
+      "afro-cuban-jazz"
+    ],
+    "topics": [
+      "sound-design",
+      "synths"
+    ]
+  },
+  {
+    "id": "instrument-review-alte-se-0",
+    "title": "Global Shake synth presets for an alté session",
+    "source": "Native Instruments",
+    "note": "Our pick for experimenting with electronic textures around a Nigerian alté vocal. The expansion includes presets for Massive, Monark and Reaktor Prism.",
+    "url": "https://www.native-instruments.com/products/global-shake",
+    "genres": [
+      "alte"
+    ],
+    "topics": [
+      "sound-design",
+      "synths",
+      "vst"
+    ]
+  },
+  {
+    "id": "instrument-review-alternative-hip-hop-sg-0",
+    "title": "Strange Daze for alternative hip-hop",
+    "source": "Uppercussion",
+    "note": "The alternative hip-hop kit demos combine metallic hits, struck surfaces and sampled synth notes. Formats include Kontakt and Battery.",
+    "url": "https://uppercussion.com/products/strange-daze",
+    "genres": [
+      "alternative-hip-hop"
+    ],
+    "topics": [
+      "sound-design",
+      "synths",
+      "vst"
+    ]
+  }
+]

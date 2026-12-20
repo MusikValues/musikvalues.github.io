@@ -1,0 +1,216 @@
+[
+  {
+    "id": "studio-electronic",
+    "title": "Designing an electronic kick",
+    "source": "Ableton",
+    "url": "https://www.ableton.com/en/blog/drop-it-kick-electronic-music/",
+    "note": "Explore the layers of a kick sound and compare the included drum samples.",
+    "topics": [
+      "production",
+      "sound-design"
+    ],
+    "genres": [
+      "electronic"
+    ]
+  },
+  {
+    "id": "studio-hip-hop",
+    "title": "Mastering a hip-hop track",
+    "source": "Mastering The Mix",
+    "url": "https://www.masteringthemix.com/blogs/learn/tips-for-mastering-hip-hop",
+    "note": "Choose references, shape the low end and listen for what the limiter does to the bass.",
+    "topics": [
+      "mastering"
+    ],
+    "genres": [
+      "hip-hop"
+    ]
+  },
+  {
+    "id": "studio-jazz",
+    "title": "Improvising over chord changes",
+    "source": "Jazz Guitar Online",
+    "url": "https://www.jazzguitar.be/blog/guitar-arpeggios",
+    "note": "Practice outlining each chord with arpeggios as you solo over a jazz standard.",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "jazz"
+    ]
+  },
+  {
+    "id": "studio-rock",
+    "title": "Recording rock bands with Kurt Bloch",
+    "source": "Tape Op",
+    "url": "https://tapeop.com/interviews/52/kurt-bloch",
+    "note": "Bloch recalls his first studio sessions with the Fastbacks and the challenges of recording Flop.",
+    "topics": [
+      "recording",
+      "production"
+    ],
+    "genres": [
+      "rock"
+    ]
+  },
+  {
+    "id": "studio-reggae-dub",
+    "title": "The studio as an instrument in Jamaican dub",
+    "source": "Ableton",
+    "url": "https://www.ableton.com/en/blog/studio-as-an-instrument-part-3/",
+    "note": "Explore how King Tubby and other engineers turned reggae recordings into new performances.",
+    "topics": [
+      "mixing",
+      "production"
+    ],
+    "genres": [
+      "reggae-dub"
+    ]
+  },
+  {
+    "id": "studio-classical",
+    "title": "Recording a classical orchestra",
+    "source": "DPA Microphones",
+    "url": "https://www.dpamicrophones.com/mic-university/audio-production/multimiking-a-classical-orchestra/",
+    "note": "See how spot microphones complement a main stereo pair across an orchestra.",
+    "topics": [
+      "recording",
+      "mixing"
+    ],
+    "genres": [
+      "classical"
+    ]
+  },
+  {
+    "id": "studio-pop",
+    "title": "Producing pop vocals with Jenna Andrews",
+    "source": "Splice",
+    "url": "https://splice.com/blog/jenna-andrews-producer-tips/",
+    "note": "A vocal producer shares five tips on choosing microphones and working with singers.",
+    "topics": [
+      "recording",
+      "production"
+    ],
+    "genres": [
+      "pop"
+    ]
+  },
+  {
+    "id": "studio-metal",
+    "title": "Double kick patterns for metal drummers",
+    "source": "Drumeo",
+    "url": "https://www.drumeo.com/beat/3-metal-double-kick-beats-for-beginners/",
+    "note": "Ash Pearson demonstrates single strokes, triplets and a gallop pattern at the kit.",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "metal"
+    ]
+  },
+  {
+    "id": "studio-rnb-soul",
+    "title": "Mixing The Weeknd’s “Earned It”",
+    "source": "iZotope",
+    "url": "https://izotope.com/community/blog/david-reitzas-mixing-the-weeknds-earned-it",
+    "note": "David Reitzas describes shaping the drums, reamping the snare and riding the lead vocal.",
+    "topics": [
+      "mixing"
+    ],
+    "genres": [
+      "rnb-soul"
+    ]
+  },
+  {
+    "id": "studio-blues",
+    "title": "Building a blues guitar solo",
+    "source": "Premier Guitar",
+    "url": "https://www.premierguitar.com/lessons/blues/building-blocks-of-the-blues",
+    "note": "Explore the phrasing of B.B. King, Muddy Waters and Michael Bloomfield through short exercises.",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "blues"
+    ]
+  },
+  {
+    "id": "studio-folk",
+    "title": "Syncopation in folk fingerpicking",
+    "source": "Premier Guitar",
+    "url": "https://www.premierguitar.com/lessons/mutant-folk-fingerpicking",
+    "note": "Start with a Travis picking pattern and shift accents to change the groove.",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "folk"
+    ]
+  },
+  {
+    "id": "studio-latin",
+    "title": "Five Latin grooves for drum kit",
+    "source": "Drumeo",
+    "url": "https://www.drumeo.com/beat/5-latin-grooves-every-drummer-should-know/",
+    "note": "Juan Mendoza breaks down cha-cha, mambo and three more dance rhythms for drummers.",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "latin"
+    ]
+  },
+  {
+    "id": "studio-punk",
+    "title": "A fast studio session with Jack Shirley",
+    "source": "Tape Op",
+    "url": "https://tapeop.com/interviews/115/jack-shirley-remove-the-middleman",
+    "note": "A Bay Area engineer talks through recording a set of punk songs in a single day.",
+    "topics": [
+      "recording",
+      "production"
+    ],
+    "genres": [
+      "punk"
+    ]
+  },
+  {
+    "id": "studio-country",
+    "title": "Country guitar from scales to chicken pickin’",
+    "source": "Premier Guitar",
+    "url": "https://www.premierguitar.com/lessons/country/country-guitar-scales",
+    "note": "Connect scale shapes with the picking techniques behind classic country guitar lines.",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "country"
+    ]
+  },
+  {
+    "id": "studio-african",
+    "title": "African rhythms on drum kit",
+    "source": "Drumeo",
+    "url": "https://www.drumeo.com/beat/african-rhythms-on-the-drums/",
+    "note": "Tosin Aribisala adapts grooves from Afrobeat, makossa and soukous for the drum kit.",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "african"
+    ]
+  },
+  {
+    "id": "studio-south-asian",
+    "title": "Counting rhythmic cycles in Indian classical music",
+    "source": "Raag Hindustani",
+    "url": "https://raag-hindustani.com/Rhythm.html",
+    "note": "Learn how a taal repeats and how musicians mark the first beat of each cycle.",
+    "topics": [
+      "performance"
+    ],
+    "genres": [
+      "south-asian"
+    ]
+  }
+]

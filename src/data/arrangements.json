@@ -1,0 +1,155 @@
+[
+  {
+    "id": "listen-new-orleans-jazz",
+    "genres": [
+      "new-orleans-jazz"
+    ],
+    "title": "How the front line shares a tune",
+    "source": "Preservation Hall Foundation",
+    "note": "Compare the roles of the horns as they build independent lines around a shared melody.",
+    "url": "https://lessons.preshallfoundation.org/lesson/intro-to-new-orleans-polyphony/",
+    "topics": [
+      "composition",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "listen-bulgarian-folk",
+    "genres": [
+      "bulgarian-folk"
+    ],
+    "title": "Two-part writing in Bulgarian folk song",
+    "source": "Cambridge University Press",
+    "note": "Compare the ways singers divide the melodic material between two voices across different regions.",
+    "url": "https://www.cambridge.org/core/journals/journal-of-the-international-folk-music-council/article/abs/partsinging-in-bulgarian-folk-music/F6D6C2C1C1C9CDFBFEC60B337B7484B3",
+    "topics": [
+      "composition",
+      "studies"
+    ]
+  },
+  {
+    "id": "listen-sea-shanties",
+    "genres": [
+      "sea-shanties"
+    ],
+    "title": "Writing a call and a response",
+    "source": "Oak National Academy",
+    "note": "A lesson for young singers makes the form of a sea shanty easy to hear by separating the leader and crew.",
+    "url": "https://www.thenational.academy/teachers/programmes/music-primary-ks1/units/singing-together-how-singing-helps-us-work-together/lessons/call-and-response-singing-in-songs-of-the-sea",
+    "topics": [
+      "composition"
+    ]
+  },
+  {
+    "id": "listen-honky-tonk",
+    "genres": [
+      "honky-tonk"
+    ],
+    "title": "How Hank Williams wrote about heartbreak",
+    "source": "Grand Ole Opry",
+    "note": "A songwriter portrait with examples of the language and stories behind Williams’ country songs.",
+    "url": "https://www.opry.com/stories/the-hillbilly-shakespeare-hank-williams-heartbreak-hits",
+    "topics": [
+      "composition"
+    ]
+  },
+  {
+    "id": "listen-bakersfield-sound",
+    "genres": [
+      "bakersfield-sound"
+    ],
+    "title": "Why Together Again sounds so sad",
+    "source": "Music Theory Online",
+    "note": "An analysis of Buck Owens and the Buckaroos connects the words, musical form and instrumental responses.",
+    "url": "https://mtosmt.org/issues/mto.19.25.2/mto.19.25.2.burns.pdf#page=4",
+    "topics": [
+      "composition",
+      "studies"
+    ]
+  },
+  {
+    "id": "listen-modal-jazz",
+    "genres": [
+      "modal-jazz"
+    ],
+    "title": "The piano voicing in So What",
+    "source": "Ali Jamieson",
+    "note": "Listen to the sound of fourths stacked above the bass in the piano response on Miles Davis’ modal recording.",
+    "url": "https://alijamieson.co.uk/2015/11/06/breaking-the-fourth-wall-a-brief-guide-to-quartal-harmony/",
+    "topics": [
+      "composition",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "listen-piedmont-blues",
+    "genres": [
+      "piedmont-blues"
+    ],
+    "title": "Two voices on a Piedmont guitar",
+    "source": "Blues Guitar Institute",
+    "note": "A demonstration of the separate bass and treble attacks a single picking hand can produce.",
+    "url": "https://www.bluesguitarinstitute.com/cracking-the-piedmont-blues-picking-code",
+    "topics": [
+      "performance",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "listen-hill-country-blues",
+    "genres": [
+      "hill-country-blues"
+    ],
+    "title": "R.L. Burnside and the sound of Come On In",
+    "source": "Music Rising · Tulane University",
+    "note": "A profile of the hill country musician examines the loops, remixes and electronic treatments that divided blues listeners.",
+    "url": "https://musicrising.tulane.edu/discover/people/r-l-burnside/",
+    "topics": [
+      "sound-design",
+      "innovation"
+    ]
+  },
+  {
+    "id": "listen-old-time",
+    "genres": [
+      "old-time"
+    ],
+    "title": "Finding an old-time banjo tone",
+    "source": "Deering Banjo Company",
+    "note": "Compare how the construction and setup of a banjo affect the sound of clawhammer playing.",
+    "url": "https://www.deeringbanjos.com/blogs/deering-banjos-blog/re-creating-old-time-banjo-sound",
+    "topics": [
+      "diy",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "listen-kyle-creed",
+    "genres": [
+      "old-time"
+    ],
+    "title": "Kyle Creed’s Round Peak banjos",
+    "source": "Southwest Virginia Clawhammer Banjo Masters",
+    "note": "Creed was both a player and a builder. This portrait traces how those two practices changed the sound of old-time banjo.",
+    "url": "https://clawhammermasters.net/kyle-creed/",
+    "topics": [
+      "diy",
+      "innovation"
+    ]
+  },
+  {
+    "id": "listen-romanian-folk",
+    "genres": [
+      "romanian-folk"
+    ],
+    "title": "From a field melody to Romanian Folk Dances",
+    "source": "Bartók Archives",
+    "note": "The digital edition links a Romanian dance tune to its recorded and handwritten sources and Bartók’s subsequent revisions.",
+    "url": "https://bartok-nepzene.zti.hu/en/browse/record/BB068-L132-05/",
+    "topics": [
+      "composition",
+      "archives",
+      "innovation"
+    ]
+  }
+]

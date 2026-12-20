@@ -1,0 +1,81 @@
+[
+  {
+    "id": "review-form-aak",
+    "title": "Reading the court score",
+    "source": "KBS World",
+    "note": "The Korean broadcaster traces changes in court music and explains how musicians represent pitches and beats in notation. The programme includes Munmyo Jeryeak.",
+    "url": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=414317&id=&lang=e&menu_cate=",
+    "topics": [
+      "composition",
+      "innovation"
+    ],
+    "genres": [
+      "aak"
+    ]
+  },
+  {
+    "id": "review-form-acid-breaks",
+    "title": "Acid breaks on a 303",
+    "source": "YouTube",
+    "note": "A short jam makes it easy to compare the length of a bass pattern with the changing drum accents.",
+    "url": "https://www.youtube.com/watch?v=gPVklZw4mzY",
+    "topics": [
+      "composition"
+    ],
+    "genres": [
+      "acid-breaks"
+    ]
+  },
+  {
+    "id": "review-form-happy-hardcore",
+    "title": "Building a happy hardcore tune in FL Studio",
+    "source": "YouTube",
+    "note": "Listen to how the producer moves between a melodic phrase and the much faster rhythmic backing.",
+    "url": "https://www.youtube.com/watch?v=8WEJHssVNqM",
+    "topics": [
+      "composition"
+    ],
+    "genres": [
+      "happy-hardcore"
+    ]
+  },
+  {
+    "id": "review-form-hard-trance",
+    "title": "A melodic hard trance arrangement in Ableton",
+    "source": "YouTube",
+    "note": "The composition chapter follows a crossover with hard techno, from the first rhythmic idea into a breakdown.",
+    "url": "https://www.youtube.com/watch?v=1ExUz8JzFaA",
+    "topics": [
+      "composition"
+    ],
+    "genres": [
+      "hard-trance"
+    ]
+  },
+  {
+    "id": "review-form-progressive-trance",
+    "title": "Progressive trance in the Anjunabeats tradition",
+    "source": "YouTube",
+    "note": "A session from the first chord progression through the longer melodic sections and transitions.",
+    "url": "https://www.youtube.com/watch?v=pFZ4X6TS-ZU",
+    "topics": [
+      "composition"
+    ],
+    "genres": [
+      "progressive-trance"
+    ]
+  },
+  {
+    "id": "review-form-witch-house",
+    "title": "Writing witch house drum patterns",
+    "source": "YouTube",
+    "note": "The second installment follows the placement of the drums and how their spacing changes the weight of the track.",
+    "url": "https://www.youtube.com/watch?v=bMqt0KOrkwI",
+    "topics": [
+      "composition"
+    ],
+    "genres": [
+      "witch-house"
+    ]
+  }
+]

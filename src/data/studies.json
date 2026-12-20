@@ -1,0 +1,178 @@
+[
+  {
+    "id": "easley-hardcore",
+    "title": "How hardcore riffs shape a song",
+    "source": "David B. Easley · Music Theory Online, 2015",
+    "url": "https://mtosmt.org/issues/mto.15.21.1/mto.15.21.1.easley.html",
+    "note": "Compare patterns of repetition in recordings by Bad Brains, Black Flag, Dead Kennedys and Minor Threat.",
+    "topics": [
+      "studies",
+      "composition"
+    ],
+    "genres": [
+      "punk",
+      "hardcore-punk"
+    ]
+  },
+  {
+    "id": "senn-groove",
+    "title": "Can listeners hear a change in the groove?",
+    "source": "Senn et al. · Frontiers in Psychology, 2016",
+    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01487/full",
+    "note": "Listeners rated swing and funk performances after researchers adjusted the timing of individual notes.",
+    "topics": [
+      "studies",
+      "performance"
+    ],
+    "genres": [
+      "rnb-soul",
+      "funk",
+      "jazz",
+      "swing"
+    ]
+  },
+  {
+    "id": "vendryes-dub",
+    "title": "Versions, dubs and riddims",
+    "source": "Thomas Vendryes · Dancecult, 2015",
+    "url": "https://dj.dancecult.net/index.php/dancecult/article/download/678/692/2690",
+    "note": "This PDF traces how Jamaican engineers turned mixing into performance and how dub spread abroad.",
+    "topics": [
+      "studies",
+      "mixing",
+      "production"
+    ],
+    "genres": [
+      "reggae-dub",
+      "dub"
+    ]
+  },
+  {
+    "id": "nakano-tango",
+    "title": "Listening to tango with a dancer’s ear",
+    "source": "Nakano et al. · Frontiers in Psychology, 2021",
+    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.611355/full",
+    "note": "Researchers compared brain activity in experienced tango dancers and non-dancers as they listened to music.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "latin",
+      "tango"
+    ]
+  },
+  {
+    "id": "polak-jembe",
+    "title": "How Malian drummers stay together",
+    "source": "Polak et al. · Frontiers in Neuroscience, 2016",
+    "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2016.00285/full",
+    "note": "A study of jembe ensembles compares timing precision when players divide the beat evenly and unevenly.",
+    "topics": [
+      "studies",
+      "performance"
+    ],
+    "genres": [
+      "african"
+    ]
+  },
+  {
+    "id": "mathur-ragas",
+    "title": "How listeners respond to Hindustani ragas",
+    "source": "Mathur et al. · Frontiers in Psychology, 2015",
+    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.00513/full",
+    "note": "Researchers compared listeners’ emotional responses to different sections of North Indian ragas.",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "south-asian",
+      "hindustani"
+    ]
+  },
+  {
+    "id": "timmers-quartet",
+    "title": "Who leads a string quartet?",
+    "source": "Timmers et al. · Frontiers in Psychology, 2014",
+    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2014.00645/full",
+    "note": "A case study compares the cues players get from the sound of each note and the movement of each bow.",
+    "topics": [
+      "studies",
+      "performance"
+    ],
+    "genres": [
+      "classical"
+    ]
+  },
+  {
+    "id": "janssen-melodies",
+    "title": "Which parts of a folk tune survive?",
+    "source": "Janssen et al. · Frontiers in Psychology, 2017",
+    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.00621/full",
+    "note": "Researchers tracked recurring phrases across versions of folk songs to test what makes a melody memorable.",
+    "topics": [
+      "studies",
+      "composition"
+    ],
+    "genres": [
+      "folk"
+    ]
+  },
+  {
+    "id": "mitchell-monroe",
+    "title": "How Bill Monroe cued the band",
+    "source": "Nathaniel Mitchell · Music Theory Online, 2024",
+    "url": "https://mtosmt.org/issues/mto.24.30.3/mto.24.30.3.mitchell.php",
+    "note": "Compare how the Blue Grass Boys followed changes in timing across 165 performances of Muleskinner Blues.",
+    "topics": [
+      "studies",
+      "performance"
+    ],
+    "genres": [
+      "country",
+      "bluegrass"
+    ]
+  },
+  {
+    "id": "carter-blues",
+    "title": "Choruses and bridges in the blues",
+    "source": "David S. Carter · Music Theory Online, 2025",
+    "url": "https://mtosmt.org/issues/mto.25.31.1/mto.25.31.1.carter.php",
+    "note": "An analysis of 113 songs identifies five ways blues musicians expanded the form between 1923 and 1966.",
+    "topics": [
+      "studies",
+      "composition"
+    ],
+    "genres": [
+      "blues"
+    ]
+  },
+  {
+    "id": "adams-rap-flow",
+    "title": "How rappers place rhymes against a beat",
+    "source": "Kyle Adams · Music Theory Online, 2009",
+    "url": "https://mtosmt.org/issues/mto.09.15.5/mto.09.15.5.adams.php",
+    "note": "Examples from MF DOOM and other artists show how rhyme placement and articulation shape a verse.",
+    "topics": [
+      "studies",
+      "composition",
+      "performance"
+    ],
+    "genres": [
+      "hip-hop"
+    ]
+  },
+  {
+    "id": "hudson-metal-form",
+    "title": "How metal bands build songs from riffs",
+    "source": "Stephen S. Hudson · Music Theory Online, 2021",
+    "url": "https://mtosmt.org/issues/mto.21.27.1/mto.21.27.1.hudson.html",
+    "note": "Follow how riffs mark repeated sections and contrasting breaks across different metal styles.",
+    "topics": [
+      "studies",
+      "composition"
+    ],
+    "genres": [
+      "metal"
+    ]
+  }
+]

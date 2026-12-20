@@ -1,0 +1,281 @@
+[
+  {
+    "id": "plugin-modsynth",
+    "title": "modSynth for DecentSampler",
+    "source": "perniemann · GitHub",
+    "url": "https://github.com/perniemann/modSynth",
+    "note": "Explore the source and two example patches for a modular synth that runs in the free DecentSampler plugin.",
+    "genres": [
+      "electronic"
+    ],
+    "topics": [
+      "vst",
+      "synths"
+    ]
+  },
+  {
+    "id": "plugin-blues-guitars",
+    "title": "Blues Guitars for EZmix",
+    "source": "Toontrack",
+    "url": "https://www.toontrack.com/product/blues-guitars-ezmix-pack/",
+    "note": "Preview the electric guitar tones in this paid expansion for the EZmix plugin.",
+    "genres": [
+      "blues",
+      "electric-blues"
+    ],
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "plugin-idm-xo",
+    "title": "IDM expansion for XO",
+    "source": "XLN Audio",
+    "url": "https://www.xlnaudio.com/products/xo/expansion/idm",
+    "note": "Hear acoustic drums and chopped digital fragments interact in this paid XO expansion.",
+    "genres": [
+      "idm"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "plugin-rominimal-serum",
+    "title": "Underground Pulse presets for Serum",
+    "source": "Soundsmiths · Splice",
+    "url": "https://splice.com/sounds/packs/soundsmiths/underground-pulse-melodic-techno-and-rominimal-grooves/presets",
+    "note": "Preview Tas’s Rominimal patches for Serum. Downloads use Splice credits.",
+    "genres": [
+      "romanian-minimal"
+    ],
+    "topics": [
+      "vst",
+      "synths"
+    ]
+  },
+  {
+    "id": "plugin-footwork-samplers",
+    "title": "Juke Footwork 101 by TS Repman",
+    "source": "Loopmasters",
+    "url": "https://www.loopmasters.com/genres/94-Trap/products/5972-Juke-Footwork-101-By-TS-Repman",
+    "note": "Explore 70 sampler patches in a paid footwork pack with formats for Kontakt, HALion and other samplers.",
+    "genres": [
+      "footwork"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "plugin-vinyl-boy",
+    "title": "Vinyl Boy scratch effect",
+    "source": "Musicrow",
+    "url": "https://mcrow.net/product/vinylboy-scratch-vst/",
+    "note": "See how a MIDI wheel controls scratches in this paid legacy VST for Windows XP through Windows 8.",
+    "genres": [
+      "turntablism"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "plugin-harmony-box",
+    "title": "Harmony Box modal chord synth",
+    "source": "Plugins4Free",
+    "url": "https://plugins4free.com/plugin/1069",
+    "note": "See how key and mode shape one-key chords in this free legacy synth for 32-bit Windows and OS X.",
+    "genres": [
+      "modal-jazz"
+    ],
+    "topics": [
+      "vst",
+      "synths"
+    ]
+  },
+  {
+    "id": "plugin-fusion-amps",
+    "title": "Jazz & Fusion Guitars for EZmix",
+    "source": "Toontrack",
+    "url": "https://www.toontrack.com/product/jazz-fusion-guitars-ezmix-pack/",
+    "note": "Compare jazz and fusion guitar sounds in the audio demos for this paid EZmix expansion.",
+    "genres": [
+      "jazz-fusion"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "plugin-cobain-helix",
+    "title": "Kurt Cobain guitar presets for Helix",
+    "source": "Rig Recipe",
+    "url": "https://rigrecipe.app/players/kurt-cobain/",
+    "note": "Compare two eras of Nirvana guitar tones with free presets for the paid Helix Native plugin.",
+    "genres": [
+      "grunge"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "plugin-touched-lite",
+    "title": "Touched Lite",
+    "source": "Warmth",
+    "url": "https://warmthdev.gumroad.com/l/touched-lite",
+    "note": "Try a free VST3 that pairs fuzz with a choice of reverse or soft-focus reverb.",
+    "genres": [
+      "shoegaze"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "plugin-hsieh-helix",
+    "title": "Dean Hsieh’s garage rock guitar setup",
+    "source": "Rig Recipe",
+    "url": "https://rigrecipe.app/players/dean-hsieh/",
+    "note": "Recreate the Wontons guitarist’s direct-to-amp sound with a preset for the paid Helix Native plugin.",
+    "genres": [
+      "garage-rock"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "plugin-synthetic-voices",
+    "title": "Synthetic Voices for Pigments",
+    "source": "Arturia",
+    "url": "https://www.arturia.com/store/synthetic_voices",
+    "note": "Preview the vocal textures and synthetic choirs in this paid bank of 64 Pigments patches.",
+    "genres": [
+      "synth-pop"
+    ],
+    "topics": [
+      "vst",
+      "synths"
+    ]
+  },
+  {
+    "id": "plugin-metallurgy-doom",
+    "title": "Metallurgy Doom",
+    "source": "Line 6",
+    "url": "https://line6.com/metallurgy-guitar-amp-plugin/",
+    "note": "Explore the amp and effects models in the Doom edition of this commercial VST3 suite.",
+    "genres": [
+      "doom-metal"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "plugin-johnson-helix",
+    "title": "Robert Johnson acoustic guitar preset",
+    "source": "Rig Recipe",
+    "url": "https://rigrecipe.app/acoustic/robert-johnson/",
+    "note": "Explore a reconstruction of Johnson’s small-bodied guitar tone for the paid Helix Native plugin.",
+    "genres": [
+      "delta-blues"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "plugin-waters-helix",
+    "title": "Muddy Waters electric slide preset",
+    "source": "Rig Recipe",
+    "url": "https://rigrecipe.app/players/muddy-waters/",
+    "note": "Explore the bright pickup and small-amp settings behind a preset for the paid Helix Native plugin.",
+    "genres": [
+      "chicago-blues"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "plugin-vaughan-helix",
+    "title": "Stevie Ray Vaughan guitar preset",
+    "source": "Rig Recipe",
+    "url": "https://rigrecipe.app/players/stevie-ray-vaughan/",
+    "note": "Compare the amp choices behind a Texas blues preset for the paid Helix Native plugin.",
+    "genres": [
+      "texas-blues"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "plugin-clawhammer",
+    "title": "Evolution Clawhammer Banjo",
+    "source": "Orange Tree Samples",
+    "url": "https://www.orangetreesamples.com/products/evolution-clawhammer-banjo",
+    "note": "Hear the raw and processed banjo in a paid library that runs in the free Kontakt Player.",
+    "genres": [
+      "old-time"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "plugin-shanty-organ",
+    "title": "Victorian Pump Organ",
+    "source": "344 Audio · A Sound Effect",
+    "url": "https://www.asoundeffect.com/sound-library/victorian-pump-organ/",
+    "note": "Find the Sea Shanty Organ patch in this library for the paid version of Kontakt 5.8.1 or later.",
+    "genres": [
+      "sea-shanties"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "plugin-sandman-helix",
+    "title": "Chet Atkins’s Mister Sandman for Helix",
+    "source": "revmc · Line 6 CustomTone",
+    "url": "https://line6.com/customtone/tone/6853406/",
+    "note": "This Helix Native preset for Atkins’s guitar part requires Line 6 registration or a software purchase.",
+    "genres": [
+      "nashville-sound"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "plugin-bakersfield-helix",
+    "title": "Lone Star Tele for Helix",
+    "source": "KennyAllenTx · Line 6 CustomTone",
+    "url": "https://line6.com/customtone/tone/4273374/",
+    "note": "See the Streets of Bakersfield slapback setup. Downloads require product registration or a software purchase.",
+    "genres": [
+      "bakersfield-sound"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "plugin-ijale-kontakt",
+    "title": "Kontakt parts in No Weapon",
+    "source": "Ijale · Happy Mag",
+    "url": "https://happymag.tv/ijale-no-weapon-track-breakdown/",
+    "note": "See how Ijale layers Kontakt mbira and guitar around a Rhodes part inspired by Fela Kuti.",
+    "genres": [
+      "afrobeat"
+    ],
+    "topics": [
+      "vst"
+    ]
+  }
+]

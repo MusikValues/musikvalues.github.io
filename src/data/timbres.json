@@ -1,0 +1,259 @@
+[
+  {
+    "id": "timbre-new-orleans-jazz",
+    "genres": [
+      "new-orleans-jazz"
+    ],
+    "title": "Dixieland voices on a Korg Pa5X",
+    "source": "Korg Arranger Club",
+    "note": "A patch list for a Dixieland arrangement shows the layers behind the keyboard’s clarinet and ensemble textures.",
+    "url": "https://korgarranger.club/style/dixieland",
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "timbre-bebop",
+    "genres": [
+      "bebop"
+    ],
+    "title": "Chick Corea’s bebop lines on a keytar",
+    "source": "Jazz Journal",
+    "note": "A discussion of articulation and the challenge of phrasing a bebop line on a Yamaha KX5 controller.",
+    "url": "https://jazzjournal.co.uk/2021/02/23/chick-corea-the-musical-essence/",
+    "topics": [
+      "synths",
+      "performance"
+    ]
+  },
+  {
+    "id": "timbre-grunge",
+    "genres": [
+      "grunge"
+    ],
+    "title": "Where would a synth fit in a grunge arrangement?",
+    "source": "Reddit · r/synthesizers",
+    "note": "Players suggest ways for synthesizers to work alongside distorted guitars in a grunge band.",
+    "url": "https://www.reddit.com/r/synthesizers/comments/1c3sm61",
+    "topics": [
+      "synths",
+      "discussions",
+      "forums"
+    ]
+  },
+  {
+    "id": "timbre-rocksteady",
+    "genres": [
+      "rocksteady"
+    ],
+    "title": "Early Moog sounds on Jamaican records",
+    "source": "The Fader",
+    "note": "A listening column follows the arrival of synth sounds in rocksteady and reggae recordings.",
+    "url": "https://www.thefader.com/2010/05/28/heal-yourself-and-move-moog-reggae-and-cosmic-dancehall",
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "timbre-lovers-rock",
+    "genres": [
+      "lovers-rock"
+    ],
+    "title": "Dennis Bovell on tape loops and synthesizers",
+    "source": "Dream Machines",
+    "note": "The lovers rock producer looks back on working with tape and introducing synthesizers into reggae arrangements.",
+    "url": "https://dreammachinesinterviews.blogspot.com/2024/05/dennis-bovell.html",
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "timbre-gregorian-chant",
+    "genres": [
+      "gregorian-chant"
+    ],
+    "title": "Chant and monk choir presets",
+    "source": "Syntheway",
+    "note": "The Magnus Choir sound list includes a Gregorian chant setting alongside synthetic vocal pads.",
+    "url": "https://syntheway.com/magnus_choir_presets_list.htm",
+    "topics": [
+      "synths",
+      "vst"
+    ]
+  },
+  {
+    "id": "timbre-renaissance-polyphony",
+    "genres": [
+      "renaissance-polyphony"
+    ],
+    "title": "Spem in alium for forty synthesizers",
+    "source": "Jonathan Gazeley",
+    "note": "A project log follows a forty-part Tallis motet from a digital score to a synthesised performance.",
+    "url": "https://jonathangazeley.com/2016/11/13/spem-in-alium-a-motet-for-40-synthesizers/",
+    "topics": [
+      "synths",
+      "innovation"
+    ]
+  },
+  {
+    "id": "timbre-death-metal",
+    "genres": [
+      "death-metal"
+    ],
+    "title": "How Nocturnus AD use keyboards",
+    "source": "Dead Rhetoric",
+    "note": "An interview on the place of keyboard orchestration within the band’s death metal writing.",
+    "url": "https://deadrhetoric.com/features/nocturnus-ad-where-the-past-meets-the-future/",
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "timbre-texas-blues",
+    "genres": [
+      "texas-blues"
+    ],
+    "title": "ZZ Top’s guitars meet sequencers",
+    "source": "Classic Rock Review",
+    "note": "A track-by-track review of Eliminator examines how synthesizers changed the band’s Texas blues sound.",
+    "url": "https://www.classicrockreview.com/2013/06/1983-zz-top-eliminator/",
+    "topics": [
+      "synths",
+      "production"
+    ]
+  },
+  {
+    "id": "timbre-sea-shanties",
+    "genres": [
+      "sea-shanties"
+    ],
+    "title": "Pressgang Mutiny on electronic shanties",
+    "source": "Marc Schuster",
+    "note": "The ensemble discuss fitting synthesizers and drum machines around the call and response of a shanty.",
+    "url": "https://marcschuster.com/2026/04/13/something-innately-powerful-a-conversation-with-pressgang-mutiny/",
+    "topics": [
+      "synths",
+      "innovation"
+    ]
+  },
+  {
+    "id": "timbre-bossa-nova",
+    "genres": [
+      "bossa-nova"
+    ],
+    "title": "Synth de Bossa",
+    "source": "Steven Morris · YouTube",
+    "note": "An original bossa nova piece written for synthesizer offers a comparison with an acoustic arrangement.",
+    "url": "https://www.youtube.com/watch?v=u7A_UzCSz5Y",
+    "topics": [
+      "synths",
+      "performance"
+    ]
+  },
+  {
+    "id": "timbre-midwest-emo",
+    "genres": [
+      "midwest-emo"
+    ],
+    "title": "The keyboard credits on American Football’s fourth album",
+    "source": "MusicBrainz",
+    "note": "Use the track credits to find the additional synthesizer and vibraphone parts on the Midwest emo band’s record.",
+    "url": "https://musicbrainz.org/release/fa380661-5a3b-44c7-ae56-5546ca2c9ae1",
+    "topics": [
+      "synths",
+      "archives"
+    ]
+  },
+  {
+    "id": "timbre-baul",
+    "genres": [
+      "baul"
+    ],
+    "title": "Synthesizers and Baul songs on Matir Gaan",
+    "source": "Bandcamp",
+    "note": "A collaboration between Md. After Hussain and PAQ places electronic textures around traditional Bengali songs.",
+    "url": "https://mdafterhussainpaq.bandcamp.com/album/matir-gaan",
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "timbre-riot-grrrl",
+    "genres": [
+      "riot-grrrl"
+    ],
+    "title": "Kathleen Hanna’s move from Bikini Kill to Le Tigre",
+    "source": "Wired",
+    "note": "A profile traces the riot grrrl singer’s shift into electronic production with synthesizers, laptops and drum machines.",
+    "url": "https://www.wired.com/2004/11/beastie/",
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "timbre-bakersfield-sound",
+    "genres": [
+      "bakersfield-sound"
+    ],
+    "title": "Streets of Bakersfield with a synth bass",
+    "source": "Pete Kurie",
+    "note": "A new interpretation of a Bakersfield standard replaces the familiar walking bass with a synthesizer part.",
+    "url": "https://www.peterkurie.com/bakersfield",
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "timbre-delta-blues",
+    "genres": [
+      "delta-blues"
+    ],
+    "title": "Electronic Blues Foundation’s Digital Bluesman",
+    "source": "Bandcamp",
+    "note": "The release notes and credits document the combination of Delta blues fragments, analogue synthesizers and sample loops.",
+    "url": "https://electronicbluesfoundation.bandcamp.com/album/digital-bluesman",
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "timbre-western-swing",
+    "genres": [
+      "western-swing"
+    ],
+    "title": "Wolf Willow’s Soul of Slippery Butte",
+    "source": "Bandcamp",
+    "note": "The western swing group lists both synthesizer and electric piano in the instrumentation for this record.",
+    "url": "https://wolfwillow.bandcamp.com/album/soul-of-slippery-butte",
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "timbre-nashville-sound",
+    "genres": [
+      "nashville-sound"
+    ],
+    "title": "Bob Sumner’s countrypolitan strings and synths",
+    "source": "Bandcamp",
+    "note": "The album notes explain how the songwriter combines a Nashville string sound with atmospheric synthesis and steel guitar.",
+    "url": "https://bobsumner.bandcamp.com/album/some-place-to-rest-easy-2",
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "timbre-highlife",
+    "genres": [
+      "highlife"
+    ],
+    "title": "Highlife from the studio desk to two-track tape",
+    "source": "Inner Pieces",
+    "note": "A reconstruction of the Ghana Film Studio recording path examines how the band’s microphone signals reached the tape machine.",
+    "url": "https://innerpieces.art/blogs/the-bench/how-highlife-was-recorded",
+    "topics": [
+      "cables",
+      "recording"
+    ]
+  }
+]

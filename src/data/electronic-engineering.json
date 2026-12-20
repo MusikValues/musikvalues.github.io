@@ -1,0 +1,708 @@
+[
+  {
+    "id": "eng-dub-returns",
+    "title": "Dub techno returns and headroom",
+    "source": "Reddit · r/TechnoProduction",
+    "url": "https://www.reddit.com/r/TechnoProduction/comments/1kbhh3j/any_tips_for_mixing_dub_techno/",
+    "note": "Producers discuss taming reverb and delay returns before controlling peaks on the master bus.",
+    "genres": [
+      "dub-techno"
+    ],
+    "topics": [
+      "mixing",
+      "mastering",
+      "discussions"
+    ]
+  },
+  {
+    "id": "eng-dub-locations",
+    "title": "Field recordings in dub techno",
+    "source": "Studio Brootle",
+    "url": "https://www.studiobrootle.com/dub-techno-production/",
+    "note": "Explore how location recordings, surface noise and tape echoes add depth to a sparse track.",
+    "genres": [
+      "dub-techno"
+    ],
+    "topics": [
+      "recording",
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-adam-tape",
+    "title": "A Man Called Adam on tape editing",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/artists/theres-a-sort-of-mad-ambition-to-that-record-we-were-like-vampires-working-through-the-night-a-man-called-adam-reflect-on-spawning-balearic-house-with-their-1990-club-classic",
+    "note": "The duo recall assembling early Balearic house recordings from strips of tape.",
+    "genres": [
+      "house"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-deep-stems",
+    "title": "Mixing deep house from stems",
+    "source": "Attack Magazine",
+    "url": "https://www.attackmagazine.com/technique/tutorials/mixing-deep-house/",
+    "note": "Listen to the kick before and after bass enhancement and check how it sits against the keys.",
+    "genres": [
+      "deep-house"
+    ],
+    "topics": [
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-ambient-dynamics",
+    "title": "Mastering ambient music without drums",
+    "source": "iZotope",
+    "url": "https://izotope.com/community/blog/mastering-ambient-music-without-drums",
+    "note": "Compare audio examples to hear how restrained compression preserves changes in intensity.",
+    "genres": [
+      "ambient"
+    ],
+    "topics": [
+      "mastering"
+    ]
+  },
+  {
+    "id": "eng-trance-drop",
+    "title": "Loudness in a trance drop",
+    "source": "Reddit · r/tranceproduction",
+    "url": "https://www.reddit.com/r/tranceproduction/comments/1qqnyh9/commercial_loudness_in_trance_st_6_lufs_drop_is_5/",
+    "note": "Compare group clipping with final limiting and read feedback on the low mids in a trance mix.",
+    "genres": [
+      "trance"
+    ],
+    "topics": [
+      "mixing",
+      "mastering",
+      "discussions"
+    ]
+  },
+  {
+    "id": "eng-pendulum-pa",
+    "title": "Pendulum’s virtual soundcheck",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/news/tech/in-pictures-pendulums-studio-and-live-setups-323465",
+    "note": "See how the band records a soundcheck and mixes the playback from the audience’s position.",
+    "genres": [
+      "drum-and-bass"
+    ],
+    "topics": [
+      "recording",
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-jungle-engineers",
+    "title": "Choosing a jungle mastering engineer",
+    "source": "Reddit · r/jungle",
+    "url": "https://www.reddit.com/r/jungle/comments/1kt1waj/jungle_mastering/",
+    "note": "Producers recommend engineers with jungle credits and discuss when a mix is ready to send.",
+    "genres": [
+      "jungle"
+    ],
+    "topics": [
+      "mastering",
+      "discussions"
+    ]
+  },
+  {
+    "id": "eng-live-breaks",
+    "title": "Recording live jungle breaks with Progressive Overload",
+    "source": "Polyend",
+    "url": "https://polyend.com/whats-up/progressive-overload-amen/",
+    "note": "Hear how a drummer and producer captured vintage kits and made clean and vinyl-style edits.",
+    "genres": [
+      "jungle",
+      "drum-and-bass",
+      "breakbeat"
+    ],
+    "topics": [
+      "recording",
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-cole-sincere",
+    "title": "MJ Cole on recording Sincere",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/music-tech/i-didnt-know-garage-very-well-so-i-made-a-slightly-skewed-version-of-this-sound-which-is-what-ended-up-being-my-usp-mj-cole-on-the-making-of-ukg-classic-sincere",
+    "note": "Trace the studio setup and engineering experience behind MJ Cole’s UK garage single.",
+    "genres": [
+      "uk-garage"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-ukg-drums",
+    "title": "Tighter drums in a UK garage mix",
+    "source": "Reddit · r/ukgarage",
+    "url": "https://www.reddit.com/r/ukgarage/comments/12jho6f/tips_and_tricks_for_mixing_and_mastering_ukg/",
+    "note": "Compare drum lengths and reverb pre-delay before trying to fix a crowded mix during mastering.",
+    "genres": [
+      "uk-garage"
+    ],
+    "topics": [
+      "mixing",
+      "mastering",
+      "discussions"
+    ]
+  },
+  {
+    "id": "eng-dubstep-buses",
+    "title": "A dubstep mix from buses to master",
+    "source": "Futureproof Music School",
+    "url": "https://futureproofmusicschool.com/blog/mixing-mastering-dubstep-easy",
+    "note": "Follow a top-down mixing session from the master bus to the individual sounds in a drop.",
+    "genres": [
+      "dubstep"
+    ],
+    "topics": [
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "eng-idm-layers",
+    "title": "Mixing layers of processed drums",
+    "source": "IDM Forums",
+    "url": "https://idmforums.com/t/mixing-drums-and-groove-shadows-any-experience/4144",
+    "note": "Compare filtering, stereo placement and transient shaping on quieter layers beneath a main beat.",
+    "genres": [
+      "idm"
+    ],
+    "topics": [
+      "mixing",
+      "discussions"
+    ]
+  },
+  {
+    "id": "eng-autechre-routing",
+    "title": "Inside Autechre’s early recording setup",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/news/autechre-classic-interview",
+    "note": "Follow the routing from a drum machine through a submixer to a four-track recorder.",
+    "genres": [
+      "idm"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-howlett-desk",
+    "title": "Recording the Prodigy with Liam Howlett",
+    "source": "Sound On Sound · The Prodigy archive",
+    "url": "https://theprodigy.info/articles/england/sound_on_sound_2004.html",
+    "note": "Howlett recalls moving laptop sessions onto a Mackie desk at the Mews for recording.",
+    "genres": [
+      "breakbeat"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-electro-bounces",
+    "title": "Recording British electro in 1984",
+    "source": "Electronic Soundmaker · mu:zines",
+    "url": "https://www.muzines.co.uk/articles/hip-hop-dont-stop/3732",
+    "note": "Read how producers used plate reverb on a vocoder and bounced drum and keyboard tracks together.",
+    "genres": [
+      "electro"
+    ],
+    "topics": [
+      "recording",
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-stormzy-vocals",
+    "title": "Stormzy’s vocal sessions on Osea Island",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/people/stormzy-making-what-mean",
+    "note": "Engineers describe spontaneous vocal takes and how a singer’s voice leaked into a guitar track.",
+    "genres": [
+      "grime"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-grime-doubles",
+    "title": "Doubling and placing grime vocals",
+    "source": "Reddit · r/grimeproduction",
+    "url": "https://www.reddit.com/r/grimeproduction/comments/170y6wm/",
+    "note": "Follow a discussion of pop filters, recording extra takes and placing vocal doubles in a mix.",
+    "genres": [
+      "grime"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "discussions"
+    ]
+  },
+  {
+    "id": "eng-phuture-takes",
+    "title": "Phuture on capturing Acid Tracks",
+    "source": "Ransom Note",
+    "url": "https://www.theransomnote.com/music/interviews/an-acid-history-dj-pierre-spanky-talk/",
+    "note": "DJ Pierre and Spanky recall recording live TB-303 knob movements and testing the result with a DJ.",
+    "genres": [
+      "acid-house"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-acid-chain",
+    "title": "Mixing an acid bass line",
+    "source": "Reddit · r/TechnoProduction",
+    "url": "https://www.reddit.com/r/TechnoProduction/comments/pq5ctp/what_does_your_303_chain_look_like/",
+    "note": "Compare placing EQ and compression before or after distortion on a 303 bass part.",
+    "genres": [
+      "acid-house"
+    ],
+    "topics": [
+      "mixing",
+      "sound-design",
+      "discussions"
+    ]
+  },
+  {
+    "id": "eng-tech-headroom",
+    "title": "Preparing a tech house mix for mastering",
+    "source": "Reddit · r/techhouseproduction",
+    "url": "https://www.reddit.com/r/techhouseproduction/comments/1vg9f4o/do_you_really_need_6_db_of_headroom_before/",
+    "note": "Producers discuss monitoring through a limiter and how much headroom to leave in an export.",
+    "genres": [
+      "tech-house"
+    ],
+    "topics": [
+      "mixing",
+      "mastering",
+      "discussions"
+    ]
+  },
+  {
+    "id": "eng-maline-aura",
+    "title": "Recording Afro house vocals with Maline Aura",
+    "source": "Splice",
+    "url": "https://splice.com/sounds/packs/dropgun-samples/vocal-afro-house-2/story",
+    "note": "The singer describes microphone choice, room treatment and handing dry takes to an engineer.",
+    "genres": [
+      "afro-house"
+    ],
+    "topics": [
+      "recording",
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-minimal-faders",
+    "title": "Riding the faders in minimal techno",
+    "source": "KVR Audio",
+    "url": "https://www.kvraudio.com/forum/viewtopic.php?t=207661",
+    "note": "Producers discuss which parts to automate around a steady kick and where panning helps.",
+    "genres": [
+      "minimal-techno"
+    ],
+    "topics": [
+      "mixing",
+      "discussions"
+    ]
+  },
+  {
+    "id": "eng-minimal-loudness",
+    "title": "Clean kicks and loud minimal techno masters",
+    "source": "Reddit · r/TechnoProduction",
+    "url": "https://www.reddit.com/r/TechnoProduction/comments/1k73p6m/",
+    "note": "Compare balancing dry sounds first with adding saturation and ambience as the mix takes shape.",
+    "genres": [
+      "minimal-techno"
+    ],
+    "topics": [
+      "mixing",
+      "mastering",
+      "discussions"
+    ]
+  },
+  {
+    "id": "eng-rominimal-room",
+    "title": "Room sound and timing in Romanian minimal",
+    "source": "ROminimal.club",
+    "url": "https://rominimal.club/post/rominimal-production-guide/",
+    "note": "Follow a production from live room ambience to mono bass and controlled hi-hats for vinyl.",
+    "genres": [
+      "romanian-minimal"
+    ],
+    "topics": [
+      "mastering",
+      "recording",
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-caia-routing",
+    "title": "Vlad Caia’s multitrack improvisations",
+    "source": "XLR8R",
+    "url": "https://xlr8r.com/features/studio-essentials-vlad-caia/",
+    "note": "Follow a session from live loop capture and patchbay routing to editing a half-hour performance.",
+    "genres": [
+      "romanian-minimal"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "eng-hard-dynamics",
+    "title": "Dynamics in modern hard techno",
+    "source": "Reddit · r/TechnoProduction",
+    "url": "https://www.reddit.com/r/TechnoProduction/comments/1htsrle/conflicted_about_modern_hardtechno_loudness/",
+    "note": "Producers weigh the impact of heavy limiting against the extra dynamics of a quieter master.",
+    "genres": [
+      "hard-techno"
+    ],
+    "topics": [
+      "mastering",
+      "discussions"
+    ]
+  },
+  {
+    "id": "eng-hardgroove-balance",
+    "title": "Why a hardgroove mix sounds dark",
+    "source": "Reddit · r/TechnoProduction",
+    "url": "https://www.reddit.com/r/TechnoProduction/comments/1v6ojgj/mixes_always_come_out_too_dark/",
+    "note": "Follow the debate over kick levels, reference curves and which tonal changes belong in mastering.",
+    "genres": [
+      "hardgroove"
+    ],
+    "topics": [
+      "mixing",
+      "mastering",
+      "discussions"
+    ]
+  },
+  {
+    "id": "eng-hardgroove-levels",
+    "title": "Making hardgroove louder without losing punch",
+    "source": "Reddit · r/TechnoProduction",
+    "url": "https://www.reddit.com/r/TechnoProduction/comments/1qzdh9f/newish_producer_mastering_question/",
+    "note": "Producers troubleshoot a muddy bass part and compare what happens as they drive a limiter.",
+    "genres": [
+      "hardgroove"
+    ],
+    "topics": [
+      "mastering",
+      "mixing",
+      "discussions"
+    ]
+  },
+  {
+    "id": "eng-psy-monitoring",
+    "title": "Checking psytrance bass across playback systems",
+    "source": "Reddit · r/psytranceproduction",
+    "url": "https://www.reddit.com/r/psytranceproduction/comments/1rne5mq/feedback_on_mix_master_of_psy_stuff/",
+    "note": "Follow feedback on how a low cut and limiting affect the kick and bass on different speakers.",
+    "genres": [
+      "psytrance"
+    ],
+    "topics": [
+      "mixing",
+      "mastering",
+      "discussions"
+    ]
+  },
+  {
+    "id": "eng-hardstyle-width",
+    "title": "What mastering changes in hardstyle",
+    "source": "Reddit · r/hardstyle",
+    "url": "https://www.reddit.com/r/hardstyle/comments/1hytewp/what_is_mastering/",
+    "note": "Listeners debate stereo width, dynamics and how hardstyle tracks translate from streams to clubs.",
+    "genres": [
+      "hardstyle"
+    ],
+    "topics": [
+      "mastering",
+      "discussions"
+    ]
+  },
+  {
+    "id": "eng-hardtek-live",
+    "title": "Mastering a hardtek live set",
+    "source": "Reddit · r/Tekno",
+    "url": "https://www.reddit.com/r/Tekno/comments/1vl1nj2/mastering_a_liveset/",
+    "note": "Compare the limits of a single live WAV recording with the flexibility of separate stems.",
+    "genres": [
+      "hardtek"
+    ],
+    "topics": [
+      "recording",
+      "mastering",
+      "mixing",
+      "discussions"
+    ]
+  },
+  {
+    "id": "eng-teklife-mix",
+    "title": "DJ Spinn and Taso on the Teklife sound",
+    "source": "Reason Studios",
+    "url": "https://www.reasonstudios.com/news/post/dj-spinn-taso-teklife-footwork-reason",
+    "note": "Read about DJ Spinn’s live instrumental recordings and Taso’s mix and mastering decisions.",
+    "genres": [
+      "footwork"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "eng-deep-jam",
+    "title": "Deep house in two tracks",
+    "source": "Reddit · r/modular",
+    "url": "https://www.reddit.com/r/modular/comments/rd0p2a",
+    "note": "The performer explains how a Soundcraft mixer captured a live modular jam in stereo.",
+    "genres": [
+      "deep-house"
+    ],
+    "topics": [
+      "recording",
+      "discussions"
+    ]
+  },
+  {
+    "id": "eng-omori",
+    "title": "Hinako Omori’s field recordings",
+    "source": "Ableton",
+    "url": "https://www.ableton.com/en/blog/hinako-omori-finding-stillness/",
+    "note": "Omori describes how she captured a sense of space in recordings of natural environments.",
+    "genres": [
+      "ambient"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-amy",
+    "title": "Katherine Amy on recording trance vocals",
+    "source": "Trance Tripper",
+    "url": "https://trancetripperblog.wordpress.com/2018/08/04/interview-katherine-amy/",
+    "note": "The singer explains how recording ideas over a producer’s instrumental led to a collaboration.",
+    "genres": [
+      "trance"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-phaeleh",
+    "title": "Phaeleh’s vocal signal chain",
+    "source": "Dubstepforum",
+    "url": "https://www.dubstepforum.com/forum/viewtopic.php?start=20&t=216849",
+    "note": "Follow the path from condenser microphone to compressor and read how Phaeleh masters demos.",
+    "genres": [
+      "dubstep"
+    ],
+    "topics": [
+      "recording",
+      "discussions",
+      "mastering"
+    ]
+  },
+  {
+    "id": "eng-tech-vocal",
+    "title": "Recording your own tech house hook",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=FjCurKEI0II",
+    "note": "Follow a vocal from its first take through the processing chain in a tech house production.",
+    "genres": [
+      "tech-house"
+    ],
+    "topics": [
+      "recording",
+      "production"
+    ]
+  },
+  {
+    "id": "eng-analog-take",
+    "title": "Minimal techno in one take",
+    "source": "Elektronauts",
+    "url": "https://www.elektronauts.com/t/live-analog-minimal-techno-what-do-you-think-about-it/38499",
+    "note": "Listen to an unedited Analog Four and Analog Rytm session and read other musicians’ feedback.",
+    "genres": [
+      "minimal-techno"
+    ],
+    "topics": [
+      "recording",
+      "discussions",
+      "performance"
+    ]
+  },
+  {
+    "id": "eng-warehouse",
+    "title": "A hard techno warehouse recording",
+    "source": "Wolverave · YouTube",
+    "url": "https://www.youtube.com/watch?v=xFqv3QEkmhU",
+    "note": "Hear how a DJ sustains momentum over an hour recorded live in an industrial warehouse.",
+    "genres": [
+      "hard-techno"
+    ],
+    "topics": [
+      "recording",
+      "performance"
+    ]
+  },
+  {
+    "id": "eng-hard-jam",
+    "title": "Hardgroove on Digitakt and modular",
+    "source": "Reddit · r/hardgroove",
+    "url": "https://www.reddit.com/r/hardgroove/comments/1qwcaqz/hardgroove_jam_on_digitakt_modular/",
+    "note": "Watch a live hardware jam and read how the performer captured the session on an iPad.",
+    "genres": [
+      "hardgroove"
+    ],
+    "topics": [
+      "recording",
+      "discussions",
+      "performance"
+    ]
+  },
+  {
+    "id": "eng-psy-live",
+    "title": "Kri Samadhi’s live Eurorack session",
+    "source": "Kri Samadhi · YouTube",
+    "url": "https://www.youtube.com/watch?v=wFT7cbIMLD4",
+    "note": "Hear a modular synth performance recorded live over psytrance backing tracks.",
+    "genres": [
+      "psytrance"
+    ],
+    "topics": [
+      "recording",
+      "performance"
+    ]
+  },
+  {
+    "id": "eng-szen",
+    "title": "Szen on hardstyle vocal sessions",
+    "source": "Hardstyle Mag",
+    "url": "https://hardstylemag.com/interview-with-vocalist-szen/",
+    "note": "The singer describes recording with Noisecontrollers and what happens to unused takes.",
+    "genres": [
+      "hardstyle"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "eng-deep-peaks",
+    "title": "True peaks in a deep house master",
+    "source": "Reddit · r/audioengineering",
+    "url": "https://www.reddit.com/r/audioengineering/comments/g8db0d",
+    "note": "Follow a producer’s attempt to reconcile measured loudness with a true-peak ceiling.",
+    "genres": [
+      "deep-house"
+    ],
+    "topics": [
+      "mastering",
+      "discussions"
+    ]
+  },
+  {
+    "id": "eng-white-noise",
+    "title": "Mastering with White Noise",
+    "source": "IDM Forums",
+    "url": "https://idmforums.com/t/mastering-with-white-noise/2223",
+    "note": "An engineer walks through an entire project and explains why each processing stage does a little.",
+    "genres": [
+      "idm"
+    ],
+    "topics": [
+      "mastering",
+      "discussions"
+    ]
+  },
+  {
+    "id": "eng-break-master",
+    "title": "Mastering a breakbeat track in Live",
+    "source": "Reddit · r/ableton",
+    "url": "https://www.reddit.com/r/ableton/comments/tr4o09/breakbeat_tutorial_with_free_ableton_project_file/",
+    "note": "Jump to 43:23 in the linked tutorial for the mastering stage and compare it with the project file.",
+    "genres": [
+      "breakbeat"
+    ],
+    "topics": [
+      "mastering",
+      "discussions"
+    ]
+  },
+  {
+    "id": "eng-clone",
+    "title": "Remastering Drexciya for vinyl",
+    "source": "Red Bull Music Academy",
+    "url": "https://www.redbullmusicacademy.com/lectures/serge/",
+    "note": "Serge discusses the Detroit cuts and the sound Alden Tyrell brought to Clone’s reissues.",
+    "genres": [
+      "electro"
+    ],
+    "topics": [
+      "mastering"
+    ]
+  },
+  {
+    "id": "eng-skepta",
+    "title": "Mixing and mastering Skepta’s Vicious",
+    "source": "Amphion",
+    "url": "https://amphion.fi/user-stories/mixing-and-mastering-skeptas-vicious-and-getting-the-lower-octave-right/",
+    "note": "Skepta’s team describes judging the lowest octave and finishing the release on a tight deadline.",
+    "genres": [
+      "grime"
+    ],
+    "topics": [
+      "mastering",
+      "mixing"
+    ]
+  },
+  {
+    "id": "eng-duque",
+    "title": "Finishing an acid house track with Abe Duque",
+    "source": "343 Labs · YouTube",
+    "url": "https://www.youtube.com/watch?v=_xQVwp1TbXo",
+    "note": "Watch Duque take an acid house production through its final edits and mastering.",
+    "genres": [
+      "acid-house"
+    ],
+    "topics": [
+      "mastering"
+    ]
+  },
+  {
+    "id": "eng-afro-remix",
+    "title": "Afro house remix in FL Studio",
+    "source": "Seventh’ Beats · YouTube",
+    "url": "https://www.youtube.com/watch?v=DkQrGBkMKvM",
+    "note": "Skip to 16:05 to follow the mix and mastering steps for an Afro house remix.",
+    "genres": [
+      "afro-house"
+    ],
+    "topics": [
+      "mastering",
+      "mixing"
+    ]
+  }
+]

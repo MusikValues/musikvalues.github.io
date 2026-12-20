@@ -1,0 +1,661 @@
+[
+  {
+    "id": "guide-dub-techno-chords",
+    "title": "Dub techno chords",
+    "url": "https://www.ableton.com/en/blog/designing-dub-chords-in-ableton-live-with-el-chooppizza-hotline/",
+    "source": "Ableton · El Choop",
+    "note": "El Choop shows how he layers samples, filters and reverb in Ableton Live.",
+    "genres": [
+      "dub-techno"
+    ],
+    "topics": [
+      "production"
+    ]
+  },
+  {
+    "id": "guide-dub-delay-with-stock-effects",
+    "title": "Dub delay with stock effects",
+    "url": "https://www.attackmagazine.com/technique/tutorials/creating-dub-delays-with-standard-plugins/",
+    "source": "Attack Magazine",
+    "note": "Explore echo, saturation and feedback with the effects built into Ableton Live.",
+    "genres": [
+      "dub-techno"
+    ],
+    "topics": [
+      "production",
+      "mixing"
+    ]
+  },
+  {
+    "id": "guide-unusual-dub-techno",
+    "title": "Unusual Dub Techno",
+    "url": "https://www.elektronauts.com/t/unusual-dub-techno/160060?page=25",
+    "source": "Elektronauts · Post 508",
+    "note": "A producer explains how to choose chords and place them in the stereo field.",
+    "genres": [
+      "dub-techno"
+    ],
+    "topics": [
+      "production",
+      "mixing",
+      "discussions"
+    ]
+  },
+  {
+    "id": "guide-dub-techno-live-set",
+    "title": "Dub techno live set",
+    "url": "https://www.elektronauts.com/t/live-set-dub-techno-tech-house/35651",
+    "source": "Elektronauts",
+    "note": "The performer explains how to route audio and control effects during a live set.",
+    "genres": [
+      "dub-techno"
+    ],
+    "topics": [
+      "performance",
+      "discussions"
+    ]
+  },
+  {
+    "id": "guide-mastering-techno",
+    "title": "Mastering techno",
+    "url": "https://www.reddit.com/r/TechnoProduction/comments/hryqy8/answers_mastering_engineer_alain_paul_tommy_four/",
+    "source": "Alain Paul · r/TechnoProduction",
+    "note": "Alain Paul answers questions about mono compatibility and balancing kicks with hi-hats.",
+    "genres": [
+      "dub-techno"
+    ],
+    "topics": [
+      "mastering",
+      "discussions"
+    ]
+  },
+  {
+    "id": "guide-space-in-dub-techno",
+    "title": "Space in dub techno",
+    "url": "https://polen.itu.edu.tr/entities/publication/2205c9a9-6bbd-48d9-a382-afc55fa26803",
+    "source": "Bahadırhan Koçer · İTÜ, 2023",
+    "note": "A master’s thesis on how listeners experience space in dub techno.",
+    "genres": [
+      "dub-techno"
+    ],
+    "topics": [
+      "studies"
+    ]
+  },
+  {
+    "id": "guide-choplin-netdj032",
+    "title": "Choplin · netdj032",
+    "url": "https://netlabelarchive.org/2013/02/26/netdj032/",
+    "source": "Netlabel Archive",
+    "note": "A 2013 dub techno mix with a recording link and all 15 tracks listed.",
+    "genres": [
+      "dub-techno"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "guide-r-dubtechno",
+    "title": "r/Dubtechno",
+    "url": "https://www.reddit.com/r/Dubtechno/",
+    "source": "Reddit",
+    "note": "Discover new releases and discuss dub techno production with other producers and fans.",
+    "genres": [
+      "dub-techno"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "guide-what-makes-jazz-swing",
+    "title": "What makes jazz swing?",
+    "url": "https://www.ds.mpg.de/swing",
+    "source": "Max Planck Institute",
+    "note": "Compare three versions of “Jordu” and listen for subtle shifts in timing.",
+    "genres": [
+      "jazz"
+    ],
+    "topics": [
+      "performance",
+      "studies"
+    ]
+  },
+  {
+    "id": "guide-downbeat-delays-in-jazz",
+    "title": "Downbeat delays in jazz",
+    "url": "https://doi.org/10.1038/s42005-022-00995-z",
+    "source": "Nelias et al. · Communications Physics, 2022",
+    "note": "A study of how timing between the soloist and the rhythm section shapes the feel of swing.",
+    "genres": [
+      "jazz"
+    ],
+    "topics": [
+      "studies"
+    ]
+  },
+  {
+    "id": "guide-weimar-jazz-database",
+    "title": "Weimar Jazz Database",
+    "url": "https://jazzomat.hfm-weimar.de/dbformat/dboverview.html",
+    "source": "Jazzomat Research Project",
+    "note": "Jazz solo transcriptions indexed by instrument, performer and recording.",
+    "genres": [
+      "jazz"
+    ],
+    "topics": [
+      "performance",
+      "archives"
+    ]
+  },
+  {
+    "id": "guide-mixing-a-jazz-session",
+    "title": "Mixing a jazz session",
+    "url": "https://izotope.com/community/blog/9-tips-for-mixing-jazz",
+    "source": "Nick Messitte · iZotope",
+    "note": "Nine tips for mixing jazz, from balancing the drums to preserving the sound of the room.",
+    "genres": [
+      "jazz"
+    ],
+    "topics": [
+      "mixing"
+    ]
+  },
+  {
+    "id": "guide-the-jazz-guitar-forum",
+    "title": "The Jazz Guitar Forum",
+    "url": "https://www.jazzguitar.be/forum/jazz-guitar-forum/",
+    "source": "Jazz Guitar Online",
+    "note": "Guitarists discuss improvisation, rhythm and comping.",
+    "genres": [
+      "jazz"
+    ],
+    "topics": [
+      "performance",
+      "forums"
+    ]
+  },
+  {
+    "id": "guide-doina-in-romania",
+    "title": "Doina in Romania",
+    "url": "https://ich.unesco.org/en/video/872",
+    "source": "UNESCO · Intangible Cultural Heritage",
+    "note": "An archival film on the Romanian doina, made in 2008 for the UNESCO collection.",
+    "genres": [
+      "romanian-folk"
+    ],
+    "topics": [
+      "archives",
+      "performance"
+    ]
+  },
+  {
+    "id": "guide-rumanian-songs-and-dances",
+    "title": "Rumanian Songs and Dances",
+    "url": "https://folkways.si.edu/rumanian-songs-and-dances/world/music/album/smithsonian",
+    "source": "Smithsonian Folkways",
+    "note": "Regional doinas and dances with liner notes. Full album streaming requires a subscription.",
+    "genres": [
+      "romanian-folk"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "guide-moldavian-hora",
+    "title": "Moldavian Hora",
+    "url": "https://www.magicviolin.uk/post/practice-and-play-along-to-hora-moldoveneasca-balkan-melody-mastery-course",
+    "source": "Gundula Stojanova Gruen",
+    "note": "Play along on violin at two tempos, starting slowly and building up speed.",
+    "genres": [
+      "romanian-folk"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "guide-multitrack-sessions",
+    "title": "Multitrack sessions",
+    "url": "https://www.telefunken-elektroakustik.com/pages/multitracks",
+    "source": "TELEFUNKEN",
+    "note": "Practice mixing with individual tracks from studio and live sessions, including big bands.",
+    "genres": [
+      "jazz"
+    ],
+    "topics": [
+      "mixing",
+      "archives"
+    ]
+  },
+  {
+    "id": "guide-mastering-basics",
+    "title": "Mastering basics",
+    "url": "https://izotope.com/community/blog/what-is-mastering",
+    "source": "iZotope",
+    "note": "An audio software maker’s guide to dynamics, loudness and limiting.",
+    "genres": [],
+    "topics": [
+      "mastering"
+    ]
+  },
+  {
+    "id": "guide-score-guided-audio-editing",
+    "title": "Score-guided audio editing",
+    "url": "https://ismir2025program.ismir.net/lbd_438.html",
+    "source": "ISMIR · 2025",
+    "note": "A research project on using a musical score to edit individual instruments in a mix.",
+    "genres": [],
+    "topics": [
+      "innovation",
+      "production"
+    ]
+  },
+  {
+    "id": "guide-mki-x-es-edu",
+    "title": "mki x es.EDU",
+    "url": "https://www.ericasynths.lv/mki-x-esedu-diy-system/",
+    "source": "Moritz Klein · Erica Synths",
+    "note": "Synth module manuals for oscillators, filters, sequencers and more. Kits sold separately.",
+    "genres": [],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "guide-your-first-c-audio-plugin",
+    "title": "Your first C++ audio plugin",
+    "url": "https://juce.com/tutorials/tutorial_create_projucer_basic_plugin/",
+    "source": "JUCE",
+    "note": "The official JUCE guide to creating an audio/MIDI plugin and testing it in a host.",
+    "genres": [],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "guide-juce-forum",
+    "title": "JUCE Forum",
+    "url": "https://forum.juce.com/",
+    "source": "JUCE",
+    "note": "Discuss building audio apps and VST plugins in C++.",
+    "genres": [],
+    "topics": [
+      "vst",
+      "forums"
+    ]
+  },
+  {
+    "id": "guide-xx-14-series-xlr-connectors",
+    "title": "XX-14 series XLR connectors",
+    "url": "https://www.neutrik.com/media/8051/download/xlr-xx-14-series.pdf?v=1",
+    "source": "Neutrik",
+    "note": "An illustrated assembly guide from Neutrik for the NC3FXX-14 and NC3MXX-14 (PDF).",
+    "genres": [],
+    "topics": [
+      "cables"
+    ]
+  },
+  {
+    "id": "box-18-super-scooper",
+    "title": "18″ Super Scooper",
+    "url": "https://www.speakerplans.com/index.php?id=18superscooper",
+    "source": "Rog Mogale · Speakerplans.com",
+    "note": "The scoop plans show the curved section of the horn flare in detail.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "sub"
+  },
+  {
+    "id": "box-hog-scoop",
+    "title": "Hog Scoop",
+    "url": "https://freespeakerplans.com/plans?id=31:hog-scoop&view=article",
+    "source": "Stipe Ercegovic · Free Speaker Plans",
+    "note": "Includes separate cabinet and parts drawings and a list of compatible drivers.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "sub"
+  },
+  {
+    "id": "box-cubo-sub",
+    "title": "Cubo Sub",
+    "url": "https://freespeakerplans.com/?catid=14&id=6%3Acubo-sub&view=article",
+    "source": "Free Speaker Plans",
+    "note": "Includes three construction drawings, cutting layouts and a discussion with the designer.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "sub"
+  },
+  {
+    "id": "box-g-sub",
+    "title": "G Sub",
+    "url": "https://www.speakerplans.com/index.php?id=gsub",
+    "source": "Rog Mogale · Speakerplans.com",
+    "note": "The drawing shows a bass-reflex cabinet with two drivers.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "sub"
+  },
+  {
+    "id": "box-paraflex-type-o-1-18",
+    "title": "PARAFLEX Type O 1×18″",
+    "url": "https://www.hoqs.com.au/projects/paraflex-1x18-type-o-subwoofer",
+    "source": "HOQS Australia",
+    "note": "The PDF plan is free. The DXF file for CNC cutting is sold separately.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "sub"
+  },
+  {
+    "id": "box-paraflex-cram-type-o-2-18",
+    "title": "PARAFLEX CRAM! Type O 2×18″",
+    "url": "https://www.hoqs.com.au/projects/paraflex-cram-2x18-type-o-subwoofer",
+    "source": "HOQS Australia",
+    "note": "The dual-driver CRAM version includes a free PDF plan and a 3D model for desktop viewing.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "sub"
+  },
+  {
+    "id": "box-x1",
+    "title": "X1",
+    "url": "https://www.speakerplans.com/index.php?id=x1",
+    "source": "Rog Mogale · Speakerplans.com",
+    "note": "Four drawings show the subwoofer designed around the P.Audio SD 18 driver.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "sub"
+  },
+  {
+    "id": "box-184-sub",
+    "title": "184 Sub",
+    "url": "https://www.speakerplans.com/index.php?id=184sub",
+    "source": "Rog Mogale · Speakerplans.com",
+    "note": "The plans for this compact bandpass cabinet list several driver options.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "sub"
+  },
+  {
+    "id": "box-18h",
+    "title": "18H",
+    "url": "https://www.eighteensound.it/media/W1siZiIsIjIwMTgvMTAvMjMvMTFfNDVfMzJfOTg1XzE4SF92MS5wZGYiXV0",
+    "source": "Eighteen Sound",
+    "note": "This PDF covers a horn-loaded subwoofer and several compatible drivers.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "sub"
+  },
+  {
+    "id": "box-121bp",
+    "title": "121BP",
+    "url": "https://www.eighteensound.it/media/W1siZiIsIjIwMjQvMDkvMjMvMTBfMTRfNDNfMTcxXzEyMUJQX3YyLnBkZiJdXQ",
+    "source": "Eighteen Sound",
+    "note": "The PDF shows a single-driver bandpass cabinet with two vented chambers.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "sub"
+  },
+  {
+    "id": "box-hd15",
+    "title": "HD15",
+    "url": "https://www.speakerplans.com/index.php?id=hd15horn",
+    "source": "Rog Mogale · Speakerplans.com",
+    "note": "Original drawing of the curved horn kick bin designed for dance music.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "kick"
+  },
+  {
+    "id": "box-cubo-kick-15",
+    "title": "Cubo Kick 15",
+    "url": "https://www.freespeakerplans.com/plans?catid=14&id=54%3Acubo-kick&view=article",
+    "source": "Cubo · Free Speaker Plans",
+    "note": "Plans for the Cubo Kick 15 alongside the 12-inch and 18-inch versions.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "kick"
+  },
+  {
+    "id": "box-es18bph",
+    "title": "ES18BPH",
+    "url": "https://freespeakerplans.com/plans?catid=14&id=27%3Aes18bph&view=article",
+    "source": "Stipe Ercegovic · Free Speaker Plans",
+    "note": "Bandpass horn plan with two driver options and a technical discussion.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "kick"
+  },
+  {
+    "id": "box-paraflex-c-2d-115-mullins-mod",
+    "title": "PARAFLEX C-2D-115 Mullins Mod",
+    "url": "https://github.com/High-Order-Quarterwave-Society/C-2D-115-MM-Kick-bin",
+    "source": "High Order Quarterwave Society",
+    "note": "Four drawings, an exploded view and a cutting layout for the cube-shaped version.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "kick"
+  },
+  {
+    "id": "box-usb",
+    "title": "USB",
+    "url": "https://www.freespeakerplans.com/plans?catid=14&id=28%3Ausb&view=article",
+    "source": "David Trotter · Free Speaker Plans",
+    "note": "Plans for the dual-driver cabinet, with alternative drivers and a discussion of the design.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "kick"
+  },
+  {
+    "id": "box-mkh-230-rev-b",
+    "title": "MKH-230 Rev. B",
+    "url": "http://hornplans.free.fr/mkh230.html",
+    "source": "Hornplans",
+    "note": "The original project page links to the revision B plan for personal use. French text and a PDF drawing on an HTTP-only site.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "kick"
+  },
+  {
+    "id": "box-hd215",
+    "title": "HD215",
+    "url": "http://hornplans.free.fr/hd215.html",
+    "source": "Hornplans",
+    "note": "A twin-driver variation on the HD15. The French project page links to the HD215 PDF drawing on an HTTP-only site.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "kick"
+  },
+  {
+    "id": "box-dual-15-kicks",
+    "title": "Dual 15 Kicks",
+    "url": "https://lbhsound.com/wp/dual-15-kicks/",
+    "source": "LBH Sound",
+    "note": "The build notes link to an Autodesk Fusion model of a pair of twin-driver kick cabinets.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "kick"
+  },
+  {
+    "id": "box-paraflex-c-2d-115-trapezoid",
+    "title": "PARAFLEX C-2D-115 Trapezoid",
+    "url": "https://github.com/High-Order-Quarterwave-Society/C-2D-115-trapezoid-kick-bin",
+    "source": "High Order Quarterwave Society",
+    "note": "The trapezoidal version of the C-2D-115 has its own plan in PDF and JPG formats.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "kick"
+  },
+  {
+    "id": "box-sakb28",
+    "title": "SAKB28",
+    "url": "https://soundagency.fr/docs/projet-mini-sound-system-dub/",
+    "source": "Sound Agency",
+    "note": "Find the SAKB28 plan among the drawings for a small dub sound system. French notes with a PDF for the twin-driver horn.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "kick"
+  },
+  {
+    "id": "box-x-tro",
+    "title": "X-Tro",
+    "url": "https://freespeakerplans.com/plans?catid=15&id=38%3Atest&view=article",
+    "source": "Free Speaker Plans",
+    "note": "Walt and Frederik designed this three-way top to pair with Punisher subwoofers.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "top"
+  },
+  {
+    "id": "box-mt-130",
+    "title": "MT-130",
+    "url": "https://freespeakerplans.com/plans?catid=15&id=35%3Amt-130&view=article",
+    "source": "Free Speaker Plans",
+    "note": "The plans link to a 3D model and include a discussion about component selection.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "top"
+  },
+  {
+    "id": "box-smt212",
+    "title": "SMT212",
+    "url": "https://freespeakerplans.com/plans?catid=15&id=37%3Asimple-mid-top-smt212&view=article",
+    "source": "Free Speaker Plans",
+    "note": "Stipe Ercegovic designed this horn-loaded top with three midrange driver options.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "top"
+  },
+  {
+    "id": "box-ps112-nd3",
+    "title": "PS112 ND3",
+    "url": "https://www.eighteensound.it/media/W1siZiIsIjIwMjYvMTAvMjIvMTZfMzFfNTdfMjEzX1BTMTEyX05EMy5wZGYiXV0",
+    "source": "Eighteen Sound",
+    "note": "The PDF includes cabinet plans, directivity measurements and a passive crossover schematic.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "top"
+  },
+  {
+    "id": "box-sos215p",
+    "title": "SOS215P",
+    "url": "https://freespeakerplans.com/plans?catid=15&id=36%3Asos215p&view=article",
+    "source": "Free Speaker Plans",
+    "note": "This bass-reflex top comes in two versions, one with RCF drivers and one with Beyma drivers.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "top"
+  },
+  {
+    "id": "box-ps110-nd2",
+    "title": "PS110 ND2",
+    "url": "https://www.eighteensound.it/media/W1siZiIsIjIwMjIvMDYvMjIvMTZfNDlfMjRfMjI0X1BTMTEwX05EMi5wZGYiXV0",
+    "source": "Eighteen Sound",
+    "note": "The PDF includes cabinet drawings and measurements for two horn models.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "top"
+  },
+  {
+    "id": "box-fr215",
+    "title": "FR215",
+    "url": "https://www.supersonic.se/dokument/BeymaEnclosureDesigns2009.pdf#page=17",
+    "source": "Beyma",
+    "note": "PDF pages 17–19 cover the basic plan and crossover. CAD details are in a separate file.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "top"
+  },
+  {
+    "id": "box-kit12-2-way-v2",
+    "title": "KIT12 2-Way V2",
+    "url": "https://www.eighteensound.it/media/W1siZiIsIjIwMjYvMDQvMjkvMTVfMzdfNTlfNjk5X0tJVDEyXzJXQVlfVjIucGRmIl1d",
+    "source": "Eighteen Sound",
+    "note": "The PDF covers two versions of the same top, one with a passive crossover and one bi-amped.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "top"
+  },
+  {
+    "id": "box-15-2-ways-kit",
+    "title": "15″ 2 Ways Kit",
+    "url": "https://www.eighteensound.it/media/W1siZiIsIjIwMjUvMDEvMDgvMTBfNTdfNTBfNjE2XzE4c291bmRfMTVfMndheXMucGRmIl1d",
+    "source": "Eighteen Sound",
+    "note": "The PDF shows cabinet cross sections at the horn and woofer.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "top"
+  },
+  {
+    "id": "box-kit8-2-way-v1",
+    "title": "KIT8 2-Way V1",
+    "url": "https://www.eighteensound.it/media/W1siZiIsIjIwMjUvMDEvMDgvMTFfMDBfMzNfMTgyX0tJVDhfMldBWV92MS5wZGYiXV0",
+    "source": "Eighteen Sound",
+    "note": "The PDF includes compact top plans, a passive crossover schematic and dispersion plots.",
+    "genres": [],
+    "topics": [
+      "soundsystem"
+    ],
+    "type": "top"
+  }
+]

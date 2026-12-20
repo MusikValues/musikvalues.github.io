@@ -1,0 +1,2810 @@
+[
+  {
+    "code": "US",
+    "artist": "The Screw-Ups",
+    "source": "https://screwupsband.bandcamp.com/track/reach-out",
+    "note": "The Bandcamp profile for The Screw-Ups lists Newtown, Connecticut on the release page for “Reach Out”.",
+    "host": "screwupsband",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Outlaw Kaktus",
+    "source": "https://outlawkaktus.bandcamp.com/track/apache",
+    "note": "The Bandcamp profile for Outlaw Kaktus lists Knoxville, Tennessee on the release page for “Apache”.",
+    "host": "outlawkaktus",
+    "selected": true
+  },
+  {
+    "code": "CH",
+    "artist": "Coraline Parmentier",
+    "source": "https://coralineparmentier.bandcamp.com/track/medioni-cha-bi",
+    "note": "The Bandcamp profile for Coraline Parmentier lists Nyon, Switzerland on the release page for “Medioni Chaâbi”.",
+    "host": "coralineparmentier",
+    "selected": true
+  },
+  {
+    "code": "NZ",
+    "artist": "Speck of Dust",
+    "source": "https://speckofdust.bandcamp.com/track/listen",
+    "note": "The Bandcamp profile for Speck of Dust lists New Zealand on the release page for “Listen”.",
+    "host": "speckofdust",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "pork belly",
+    "source": "https://crispyporkbelly.bandcamp.com/track/stupid",
+    "note": "The Bandcamp profile for pork belly lists London, UK on the release page for “Stupid”.",
+    "host": "crispyporkbelly",
+    "selected": true
+  },
+  {
+    "code": "DE",
+    "artist": "Al Andaluz Project",
+    "source": "https://alandaluzproject.bandcamp.com/track/segunda-twichia-nuba-garibat-el-hussein-insiraf-btahyi-garibat-el-hussein-2",
+    "note": "The Bandcamp profile for Al Andaluz Project lists Germany on the release page for “Segunda Twichia Nuba Garibat El Hussein - Insiraf Btahyi Garibat El Hussein”.",
+    "host": "alandaluzproject",
+    "selected": true
+  },
+  {
+    "code": "ES",
+    "artist": "Last Rain",
+    "source": "https://lastrain.bandcamp.com/track/compared-to-you",
+    "note": "The Bandcamp profile for Last Rain lists Barcelona, Spain on the release page for “Compared To You”.",
+    "host": "lastrain",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "T&T",
+    "source": "https://tntcajun.bandcamp.com/track/sally-in-the-garden-waiting-for-nancy",
+    "note": "The Bandcamp profile for T&T lists Lexington, Kentucky on the release page for “Sally in the Garden / Waiting for Nancy”.",
+    "host": "tntcajun",
+    "selected": true
+  },
+  {
+    "code": "TR",
+    "artist": "Hülya Evrensel",
+    "source": "https://hulyaevrensel.bandcamp.com/track/zararday-m-ziyanday-m",
+    "note": "The Bandcamp profile for Hülya Evrensel lists Türkiye on the release page for “Zarardayım Ziyandayım”.",
+    "host": "hulyaevrensel",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Mezar Turizm",
+    "source": "https://mezarturizm.bandcamp.com/track/hayat-ikayet-ediyorum",
+    "note": "The Bandcamp profile for Mezar Turizm lists London, UK on the release page for “Hayatı Şikayet Ediyorum”.",
+    "host": "mezarturizm",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Störmbreaker",
+    "source": "https://stormbreakermpls.bandcamp.com/track/to-the-grave",
+    "note": "The Bandcamp profile for Störmbreaker lists Minneapolis, Minnesota on the release page for “To the Grave”.",
+    "host": "stormbreakermpls",
+    "selected": true
+  },
+  {
+    "code": "PR",
+    "artist": "William Ortiz",
+    "source": "https://williamortiz.bandcamp.com/track/la-d-cima-musa-2",
+    "note": "The Bandcamp profile for William Ortiz lists Puerto Rico on the release page for “La Décima Musa”.",
+    "host": "williamortiz",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Ahdda Shur",
+    "source": "https://ahddashur1.bandcamp.com/track/ochila-la-el-cantorial-improvisation-in-hebrew-i-shall-wait-for-the-lord",
+    "note": "The Bandcamp profile for Ahdda Shur lists Cincinnati, Ohio on the release page for “Ochila La El  Cantorial Improvisation in Hebrew (I shall wait for the Lord)”.",
+    "host": "ahddashur1",
+    "selected": true
+  },
+  {
+    "code": "RU",
+    "artist": "Niktosha",
+    "source": "https://niktosha.bandcamp.com/track/ukulele",
+    "note": "The Bandcamp profile for Niktosha lists Moscow, Russia on the release page for “Гамак (ukulele)”.",
+    "host": "niktosha",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Vincenzo Lamagna",
+    "source": "https://vincenzolamagna.bandcamp.com/track/prelude-mr-presidents-speech",
+    "note": "The Bandcamp profile for Vincenzo Lamagna lists London, UK on the release page for “Prelude (Mr. President's Speech)”.",
+    "host": "vincenzolamagna",
+    "selected": true
+  },
+  {
+    "code": "DE",
+    "artist": "SATARII",
+    "source": "https://satarii.bandcamp.com/track/bandari-2",
+    "note": "The Bandcamp profile for SATARII lists Mannheim, Germany on the release page for “Bandari”.",
+    "host": "satarii",
+    "selected": true
+  },
+  {
+    "code": "CA",
+    "artist": "Jaffa Road",
+    "source": "https://jaffaroad.bandcamp.com/track/ya-ala-ya-ala",
+    "note": "The Bandcamp profile for Jaffa Road lists Toronto, Ontario on the release page for “Ya’ala Ya’ala  יַעֲלָה יַעֲלָה”.",
+    "host": "jaffaroad",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Better Weather",
+    "source": "https://betterweatherband.bandcamp.com/track/too-close-for-comfort",
+    "note": "The Bandcamp profile for Better Weather lists Denver, Colorado on the release page for “Too Close for Comfort”.",
+    "host": "betterweatherband",
+    "selected": true
+  },
+  {
+    "code": "BB",
+    "artist": "AMANLIKEP",
+    "source": "https://amanlikep.bandcamp.com/track/tek-you-down",
+    "note": "The Bandcamp profile for AMANLIKEP lists Barbados on the release page for “Tek You Down”.",
+    "host": "amanlikep",
+    "selected": true
+  },
+  {
+    "code": "FR",
+    "artist": "Noizinski",
+    "source": "https://noizinski.bandcamp.com/track/prey",
+    "note": "The Bandcamp profile for Noizinski lists France on the release page for “Prey”.",
+    "host": "noizinski",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Studio Scratches",
+    "source": "https://studioscratches.bandcamp.com/track/digital-skipless-scratch-record-volume-1",
+    "note": "The Bandcamp profile for Studio Scratches lists UK on the release page for “Digital Skipless Scratch Record Volume 1”.",
+    "host": "studioscratches",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "The Kaisers",
+    "source": "https://thekaisers.bandcamp.com/track/tipsy",
+    "note": "The Bandcamp profile for The Kaisers lists Glasgow, UK on the release page for “Tipsy”.",
+    "host": "thekaisers",
+    "selected": true
+  },
+  {
+    "code": "PT",
+    "artist": "Crosscurrents",
+    "source": "https://crosscurrents.bandcamp.com/track/317-east-32nd-street",
+    "note": "The Bandcamp profile for Crosscurrents lists Lisbon, Portugal on the release page for “317 east 32nd Street”.",
+    "host": "crosscurrents",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Jeremy Jones",
+    "source": "https://jeremyjones.bandcamp.com/track/jesus-krishna-babaji",
+    "note": "The Bandcamp profile for Jeremy Jones lists Seattle, Washington on the release page for “Jesus Krishna Babaji”.",
+    "host": "jeremyjones",
+    "selected": true
+  },
+  {
+    "code": "MA",
+    "artist": "ZombosO",
+    "source": "https://zomboso.bandcamp.com/track/big-room-resurrection-original-mix",
+    "note": "The Bandcamp profile for ZombosO lists Casablanca, Morocco on the release page for “Big Room Resurrection (Original Mix)”.",
+    "host": "zomboso",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "San Cha",
+    "source": "https://sanchamusic.bandcamp.com/track/y-volver-cover",
+    "note": "The Bandcamp profile for San Cha lists Los Angeles, California on the release page for “Y Volveré (Cover)”.",
+    "host": "sanchamusic",
+    "selected": true
+  },
+  {
+    "code": "AU",
+    "artist": "Shandy",
+    "source": "https://shandyrocks.bandcamp.com/track/what-do-you-know",
+    "note": "The Bandcamp profile for Shandy lists Australia on the release page for “WHAT DO YOU KNOW”.",
+    "host": "shandyrocks",
+    "selected": true
+  },
+  {
+    "code": "BR",
+    "artist": "O Quartinho",
+    "source": "https://oquartinho.bandcamp.com/track/sem-pressa",
+    "note": "The Bandcamp profile for O Quartinho lists PE, Brazil on the release page for “Sem Pressa”.",
+    "host": "oquartinho",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Spencer McGillicutty",
+    "source": "https://spencermcgillicutty.bandcamp.com/track/baby-dont-go-2",
+    "note": "The Bandcamp profile for Spencer McGillicutty lists Minneapolis, Minnesota on the release page for “Baby, Don't Go”.",
+    "host": "spencermcgillicutty",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Pendeen Silver Band",
+    "source": "https://pendeenband.bandcamp.com/track/morning-in-cornwall",
+    "note": "The Bandcamp profile for Pendeen Silver Band lists Pendeen, UK on the release page for “Morning in Cornwall”.",
+    "host": "pendeenband",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Colourburst",
+    "source": "https://colourburst.bandcamp.com/track/usually",
+    "note": "The Bandcamp profile for Colourburst lists Brighton, UK on the release page for “Usually”.",
+    "host": "colourburst",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Red Sparrow",
+    "source": "https://redsparrow1.bandcamp.com/track/weekend-cowboy",
+    "note": "The Bandcamp profile for Red Sparrow lists Nashville, Tennessee on the release page for “Weekend Cowboy”.",
+    "host": "redsparrow1",
+    "selected": true
+  },
+  {
+    "code": "ES",
+    "artist": "KIKEG",
+    "source": "https://kikeg1.bandcamp.com/track/hey-alright",
+    "note": "The Bandcamp profile for KIKEG lists Barcelona, Spain on the release page for “Hey, Alright!”.",
+    "host": "kikeg1",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Michot's Melody Makers",
+    "source": "https://michotsmelodymakers.bandcamp.com/track/two-step-de-ste-marie",
+    "note": "The Bandcamp profile for Michot's Melody Makers lists Lafayette, Louisiana on the release page for “Two-Step de Ste Marie”.",
+    "host": "michotsmelodymakers",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Charlie Greenberg",
+    "source": "https://charliegreenberg.bandcamp.com/track/charismatic-cakewalk",
+    "note": "The Bandcamp profile for Charlie Greenberg lists Berkeley Township, New Jersey on the release page for “Charismatic Cakewalk”.",
+    "host": "charliegreenberg",
+    "selected": true
+  },
+  {
+    "code": "ID",
+    "artist": "Surya Senja",
+    "source": "https://suryasenja.bandcamp.com/track/lintang-panjer-rahino",
+    "note": "The Bandcamp profile for Surya Senja lists Indonesia on the release page for “Lintang Panjer Rahino”.",
+    "host": "suryasenja",
+    "selected": true
+  },
+  {
+    "code": "UY",
+    "artist": "Nomusa",
+    "source": "https://nomusaliacma.bandcamp.com/track/candombl",
+    "note": "The Bandcamp profile for Nomusa lists Montevideo, Uruguay on the release page for “Candomblé”.",
+    "host": "nomusaliacma",
+    "selected": true
+  },
+  {
+    "code": "HK",
+    "artist": "Kwan",
+    "source": "https://kwanw.bandcamp.com/track/bad-guy",
+    "note": "The Bandcamp profile for Kwan lists Hong Kong on the release page for “壞人 Bad Guy”.",
+    "host": "kwanw",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Tenores de Aterúe",
+    "source": "https://tenoresdeaterue.bandcamp.com/track/muttos-2",
+    "note": "The Bandcamp profile for Tenores de Aterúe lists Williamstown, Massachusetts on the release page for “Muttos”.",
+    "host": "tenoresdeaterue",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Messiah College Wind Ensemble",
+    "source": "https://messiahcollegewinds.bandcamp.com/track/canzon-septimi-toni-no-1",
+    "note": "The Bandcamp profile for Messiah College Wind Ensemble lists Mechanicsburg, Pennsylvania on the release page for “Canzon Septimi Toni No. 1”.",
+    "host": "messiahcollegewinds",
+    "selected": true
+  },
+  {
+    "code": "IL",
+    "artist": "Nataly Oryon",
+    "source": "https://natalyoryon.bandcamp.com/track/te-voglio-bene-assaje-neapolitan",
+    "note": "The Bandcamp profile for Nataly Oryon lists Israel on the release page for “Te Voglio Bene Assaje (Neapolitan)”.",
+    "host": "natalyoryon",
+    "selected": true
+  },
+  {
+    "code": "CA",
+    "artist": "Brad Reid",
+    "source": "https://bradreid.bandcamp.com/track/seagull-jigs",
+    "note": "The Bandcamp profile for Brad Reid lists Dartmouth, Nova Scotia on the release page for “Seagull Jigs”.",
+    "host": "bradreid",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Katy Taylor",
+    "source": "https://katytaylor.bandcamp.com/track/sacred-three",
+    "note": "The Bandcamp profile for Katy Taylor lists Port Townsend, Washington on the release page for “Sacred Three”.",
+    "host": "katytaylor",
+    "selected": true
+  },
+  {
+    "code": "AR",
+    "artist": "Hernán Crespo",
+    "source": "https://hernancrespo.bandcamp.com/track/los-gorriones",
+    "note": "The Bandcamp profile for Hernán Crespo lists Ciudad Autónoma De Buenos Aires, Argentina on the release page for “Los gorriones”.",
+    "host": "hernancrespo",
+    "selected": true
+  },
+  {
+    "code": "PT",
+    "artist": "Experimentar Na M’Incomoda",
+    "source": "https://oexperimentar.bandcamp.com/track/estudando-a-chamarrita",
+    "note": "The Bandcamp profile for Experimentar Na M’Incomoda lists Açores, Portugal on the release page for “(Estudando a) Chamarrita”.",
+    "host": "oexperimentar",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Bululú",
+    "source": "https://bululu.bandcamp.com/track/chamo-chang",
+    "note": "The Bandcamp profile for Bululú lists San Francisco, California on the release page for “Chamo Changüí”.",
+    "host": "bululu",
+    "selected": true
+  },
+  {
+    "code": "FR",
+    "artist": "Rouliette Ruse",
+    "source": "https://roulietteruse.bandcamp.com/track/c-cile",
+    "note": "The Bandcamp profile for Rouliette Ruse lists France on the release page for “Cécile”.",
+    "host": "roulietteruse",
+    "selected": true
+  },
+  {
+    "code": "FR",
+    "artist": "Fred Péloquin",
+    "source": "https://fredpeloquin.bandcamp.com/track/istanbul",
+    "note": "The Bandcamp profile for Fred Péloquin lists Mont Louis, France on the release page for “Istanbul”.",
+    "host": "fredpeloquin",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Mud Morganfield",
+    "source": "https://mud-morganfield.bandcamp.com/track/bring-me-my-whiskey",
+    "note": "The Bandcamp profile for Mud Morganfield lists Chicago, Illinois on the release page for “Bring Me My Whiskey”.",
+    "host": "mud-morganfield",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "The Devonns",
+    "source": "https://thedevonns.bandcamp.com/track/tell-me-2",
+    "note": "The Bandcamp profile for The Devonns lists Chicago, Illinois on the release page for “Tell Me”.",
+    "host": "thedevonns",
+    "selected": true
+  },
+  {
+    "code": "ES",
+    "artist": "Variedades Azafrán",
+    "source": "https://variedadesazafran.bandcamp.com/track/el-pelotazo-chotis",
+    "note": "The Bandcamp profile for Variedades Azafrán lists Madrid, Spain on the release page for “El Pelotazo (chotis)”.",
+    "host": "variedadesazafran",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "No Innocent Victim",
+    "source": "https://noinnocentvictim.bandcamp.com/track/c-e-b",
+    "note": "The Bandcamp profile for No Innocent Victim lists San Diego, California on the release page for “C.E.B.”.",
+    "host": "noinnocentvictim",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Ley Line",
+    "source": "https://leylinesound.bandcamp.com/track/ciranda",
+    "note": "The Bandcamp profile for Ley Line lists Austin, Texas on the release page for “Ciranda”.",
+    "host": "leylinesound",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Denuo",
+    "source": "https://denuo.bandcamp.com/track/memories-returning",
+    "note": "The Bandcamp profile for Denuo lists Conwy, UK on the release page for “Memories Returning”.",
+    "host": "denuo",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Miss Jubilee and the Yas Yas Boys",
+    "source": "https://missjubilee.bandcamp.com/track/come-on-in",
+    "note": "The Bandcamp profile for Miss Jubilee and the Yas Yas Boys lists St. Louis, Missouri on the release page for “Come On In”.",
+    "host": "missjubilee",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Dakota Dave Hull",
+    "source": "https://dakotadavehull.bandcamp.com/track/little-liza-jane",
+    "note": "The Bandcamp profile for Dakota Dave Hull lists Minneapolis, Minnesota on the release page for “Little Liza Jane”.",
+    "host": "dakotadavehull",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "LynnMarie",
+    "source": "https://lynnmarie.bandcamp.com/track/he-will-never-be",
+    "note": "The Bandcamp profile for LynnMarie lists Nashville, Tennessee on the release page for “He Will Never Be”.",
+    "host": "lynnmarie",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "The Haywood Sisters",
+    "source": "https://thehaywoodsisters.bandcamp.com/track/rum-and-coca-cola",
+    "note": "The Bandcamp profile for The Haywood Sisters lists London, UK on the release page for “Rum and Coca Cola”.",
+    "host": "thehaywoodsisters",
+    "selected": true
+  },
+  {
+    "code": "TW",
+    "artist": "Chestnut Brown",
+    "source": "https://chestnutbrown.bandcamp.com/track/some-light-reading",
+    "note": "The Bandcamp profile for Chestnut Brown lists Taipei, Taiwan on the release page for “some light reading”.",
+    "host": "chestnutbrown",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Model Konpa",
+    "source": "https://modelkonpa.bandcamp.com/track/san-ou",
+    "note": "The Bandcamp profile for Model Konpa lists New York, New York on the release page for “San Ou”.",
+    "host": "modelkonpa",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Andrew Campling",
+    "source": "https://andrewcampling.bandcamp.com/track/violin-concerto",
+    "note": "The Bandcamp profile for Andrew Campling lists London, UK on the release page for “Violin Concerto”.",
+    "host": "andrewcampling",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Thomas Oboe Lee",
+    "source": "https://thomasoboelee.bandcamp.com/track/concerto-for-orchestra-in-five-movements",
+    "note": "The Bandcamp profile for Thomas Oboe Lee lists Cambridge, Massachusetts on the release page for “Concerto for Orchestra in five movements”.",
+    "host": "thomasoboelee",
+    "selected": true
+  },
+  {
+    "code": "CA",
+    "artist": "April Martell",
+    "source": "https://aprilmartell.bandcamp.com/track/river-run",
+    "note": "The Bandcamp profile for April Martell lists Nova Scotia on the release page for “River Run”.",
+    "host": "aprilmartell",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Steve Maile",
+    "source": "https://stevemaile.bandcamp.com/track/the-spirit-of-the-lord",
+    "note": "The Bandcamp profile for Steve Maile lists London, UK on the release page for “The Spirit Of The Lord”.",
+    "host": "stevemaile",
+    "selected": true
+  },
+  {
+    "code": "ES",
+    "artist": "Ars Poliphonica",
+    "source": "https://arspoliphonica.bandcamp.com/track/quam-pulchra-es-john-dunstable-c-1390-1453",
+    "note": "The Bandcamp profile for Ars Poliphonica lists Santander, Spain on the release page for “Quam pulchra es - John Dunstable (c. 1390 - 1453)”.",
+    "host": "arspoliphonica",
+    "selected": true
+  },
+  {
+    "code": "FR",
+    "artist": "Thibault Renard",
+    "source": "https://thibaultrenard.bandcamp.com/track/shifting-tones",
+    "note": "The Bandcamp profile for Thibault Renard lists Paris, France on the release page for “Shifting Tones”.",
+    "host": "thibaultrenard",
+    "selected": true
+  },
+  {
+    "code": "IE",
+    "artist": "SHAMROCK SHOWBAND",
+    "source": "https://shamrockshowband.bandcamp.com/track/northern-train",
+    "note": "The Bandcamp profile for SHAMROCK SHOWBAND lists MN, Ireland on the release page for “Northern Train”.",
+    "host": "shamrockshowband",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Jerron Paxton",
+    "source": "https://jerronpaxton.bandcamp.com/track/things-done-changed",
+    "note": "The Bandcamp profile for Jerron Paxton lists New York, New York on the release page for “Things Done Changed”.",
+    "host": "jerronpaxton",
+    "selected": true
+  },
+  {
+    "code": "AU",
+    "artist": "Slim Dime & the Prairie Kings",
+    "source": "https://slimdimeandtheprairiekings.bandcamp.com/track/dirty-blues",
+    "note": "The Bandcamp profile for Slim Dime & the Prairie Kings lists Melbourne, Australia on the release page for “Dirty Blues”.",
+    "host": "slimdimeandtheprairiekings",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Amanda McCarthy",
+    "source": "https://amandamccarthy.bandcamp.com/track/dont-stop-me-2",
+    "note": "The Bandcamp profile for Amanda McCarthy lists Nashville, Tennessee on the release page for “don't stop me”.",
+    "host": "amandamccarthy",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Mink’s Miracle Medicine",
+    "source": "https://minksmiraclemedicine.bandcamp.com/track/beautiful-losers-3",
+    "note": "The Bandcamp profile for Mink’s Miracle Medicine lists Harpers Ferry, West Virginia on the release page for “Beautiful Losers”.",
+    "host": "minksmiraclemedicine",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Forrest VanTuyl",
+    "source": "https://americanforrest.bandcamp.com/track/cowboy-poetry",
+    "note": "The Bandcamp profile for Forrest VanTuyl lists Goldendale, Washington on the release page for “Cowboy Poetry”.",
+    "host": "americanforrest",
+    "selected": true
+  },
+  {
+    "code": "ES",
+    "artist": "Antonio Diez",
+    "source": "https://antoniodiez.bandcamp.com/track/taboo",
+    "note": "The Bandcamp profile for Antonio Diez lists Madrid, Spain on the release page for “Taboo”.",
+    "host": "antoniodiez",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "3 Leg Torso",
+    "source": "https://3legtorso.bandcamp.com/track/cs-rd-s",
+    "note": "The Bandcamp profile for 3 Leg Torso lists Portland, Oregon on the release page for “Csárdás”.",
+    "host": "3legtorso",
+    "selected": true
+  },
+  {
+    "code": "PE",
+    "artist": "CLAVELITO",
+    "source": "https://clavelito1.bandcamp.com/track/borracho-y-mujeriego",
+    "note": "The Bandcamp profile for CLAVELITO lists Lima, Peru on the release page for “Borracho y Mujeriego”.",
+    "host": "clavelito1",
+    "selected": true
+  },
+  {
+    "code": "ES",
+    "artist": "La Neomoderna",
+    "source": "https://laneomoderna.bandcamp.com/track/clavelitos",
+    "note": "The Bandcamp profile for La Neomoderna lists Madrid, Spain on the release page for “Clavelitos”.",
+    "host": "laneomoderna",
+    "selected": true
+  },
+  {
+    "code": "UA",
+    "artist": "Dirty Religion",
+    "source": "https://dirtyreligion.bandcamp.com/track/terror",
+    "note": "The Bandcamp profile for Dirty Religion lists Zaporizhzhia, Ukraine on the release page for “Terror”.",
+    "host": "dirtyreligion",
+    "selected": true
+  },
+  {
+    "code": "NL",
+    "artist": "ida deerz",
+    "source": "https://idadeerz.bandcamp.com/track/chippey",
+    "note": "The Bandcamp profile for ida deerz lists Netherlands on the release page for “chippey”.",
+    "host": "idadeerz",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Camilo y los Cruzers",
+    "source": "https://camiloyloscruzers.bandcamp.com/track/descarga-rockeada",
+    "note": "The Bandcamp profile for Camilo y los Cruzers lists Alameda, California on the release page for “Descarga Rockeada”.",
+    "host": "camiloyloscruzers",
+    "selected": true
+  },
+  {
+    "code": "PL",
+    "artist": "Dziki Krzyś",
+    "source": "https://dzikikrzys.bandcamp.com/track/jeste-m-kr-lewn",
+    "note": "The Bandcamp profile for Dziki Krzyś lists Poniatowa, Poland on the release page for “Jesteś mą Królewną”.",
+    "host": "dzikikrzys",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "JJ Amoré",
+    "source": "https://jjamore.bandcamp.com/track/this-is-serious",
+    "note": "The Bandcamp profile for JJ Amoré lists California on the release page for “This is Serious”.",
+    "host": "jjamore",
+    "selected": true
+  },
+  {
+    "code": "SE",
+    "artist": "Blue Star Project",
+    "source": "https://bluestarproject.bandcamp.com/track/tomorrow",
+    "note": "The Bandcamp profile for Blue Star Project lists Sweden on the release page for “Tomorrow”.",
+    "host": "bluestarproject",
+    "selected": true
+  },
+  {
+    "code": "IE",
+    "artist": "McFloosey",
+    "source": "https://mcfloosey.bandcamp.com/track/preab-san-ol",
+    "note": "The Bandcamp profile for McFloosey lists Dublin, Ireland on the release page for “Preab san Ol”.",
+    "host": "mcfloosey",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Crudos 2.0",
+    "source": "https://crudosmusic.bandcamp.com/track/pom-pom",
+    "note": "The Bandcamp profile for Crudos 2.0 lists Chicago, Illinois on the release page for “Pom Pom”.",
+    "host": "crudosmusic",
+    "selected": true
+  },
+  {
+    "code": "NL",
+    "artist": "Ziezo",
+    "source": "https://ziezo.bandcamp.com/track/outward",
+    "note": "The Bandcamp profile for Ziezo lists Netherlands on the release page for “Outward”.",
+    "host": "ziezo",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Mean Black Spider",
+    "source": "https://meanblackspider.bandcamp.com/track/wine-women-and-whiskey",
+    "note": "The Bandcamp profile for Mean Black Spider lists Boston, Massachusetts on the release page for “Wine, Women, and Whiskey”.",
+    "host": "meanblackspider",
+    "selected": true
+  },
+  {
+    "code": "CL",
+    "artist": "La Chimba Discos",
+    "source": "https://lachimbadiscos.bandcamp.com/track/boris-castro-cumbia-3000",
+    "note": "The Bandcamp profile for La Chimba Discos lists Santiago, Chile on the release page for “Boris Castro - Cumbia 3000”.",
+    "host": "lachimbadiscos",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "DARKBLISS",
+    "source": "https://astronaut3.bandcamp.com/track/nebula-2011",
+    "note": "The Bandcamp profile for DARKBLISS lists Manchester, UK on the release page for “NEBULA (2011)”.",
+    "host": "astronaut3",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "The Coffin Daggers",
+    "source": "https://coffindaggers.bandcamp.com/track/kojo-no-tsuki",
+    "note": "The Bandcamp profile for The Coffin Daggers lists New York, New York on the release page for “Kojo No Tsuki”.",
+    "host": "coffindaggers",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "5ever",
+    "source": "https://5ever.bandcamp.com/track/anything-more",
+    "note": "The Bandcamp profile for 5ever lists Boston, Massachusetts on the release page for “Anything More”.",
+    "host": "5ever",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Eddy Fingers",
+    "source": "https://eddyfingers.bandcamp.com/track/return-to-ghost-house",
+    "note": "The Bandcamp profile for Eddy Fingers lists England, UK on the release page for “Return To Ghost House”.",
+    "host": "eddyfingers",
+    "selected": true
+  },
+  {
+    "code": "ES",
+    "artist": "DJ Lobo EDM",
+    "source": "https://djloboedm.bandcamp.com/track/summer-love-2",
+    "note": "The Bandcamp profile for DJ Lobo EDM lists Bilbao, Spain on the release page for “Summer Love”.",
+    "host": "djloboedm",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Tom Aspaul",
+    "source": "https://tomaspaul.bandcamp.com/track/cabaret",
+    "note": "The Bandcamp profile for Tom Aspaul lists Wolverhampton, UK on the release page for “Cabaret”.",
+    "host": "tomaspaul",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "The Tikiyaki Orchestra",
+    "source": "https://thetikiyakiorchestra.bandcamp.com/track/exotique",
+    "note": "The Bandcamp profile for The Tikiyaki Orchestra lists Los Angeles, California on the release page for “Exotique”.",
+    "host": "thetikiyakiorchestra",
+    "selected": true
+  },
+  {
+    "code": "PT",
+    "artist": "Fábio Borges",
+    "source": "https://fadoborges.bandcamp.com/track/samaritana",
+    "note": "The Bandcamp profile for Fábio Borges lists Coimbra, Portugal on the release page for “Samaritana”.",
+    "host": "fadoborges",
+    "selected": true
+  },
+  {
+    "code": "ES",
+    "artist": "Phil Wolff",
+    "source": "https://philwolff.bandcamp.com/track/wir-lieben-die-st-rme",
+    "note": "The Bandcamp profile for Phil Wolff lists PM, Spain on the release page for “Wir lieben die Stürme”.",
+    "host": "philwolff",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Tim Ereneta",
+    "source": "https://storytellertim.bandcamp.com/track/the-woman-who-married-a-snake",
+    "note": "The Bandcamp profile for Tim Ereneta lists Berkeley, California on the release page for “The Woman Who Married a Snake”.",
+    "host": "storytellertim",
+    "selected": true
+  },
+  {
+    "code": "ES",
+    "artist": "David Santos Marina",
+    "source": "https://davidsantosmarina.bandcamp.com/track/fandango-de-huelva",
+    "note": "The Bandcamp profile for David Santos Marina lists Seville, Spain on the release page for “Fandango de Huelva”.",
+    "host": "davidsantosmarina",
+    "selected": true
+  },
+  {
+    "code": "KR",
+    "artist": "Meeploss",
+    "source": "https://meeploss.bandcamp.com/track/psytrap",
+    "note": "The Bandcamp profile for Meeploss lists South Korea on the release page for “PSYTRAP”.",
+    "host": "meeploss",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Mat Walklate",
+    "source": "https://matwalklate.bandcamp.com/track/chevrolet",
+    "note": "The Bandcamp profile for Mat Walklate lists Manchester, UK on the release page for “Chevrolet”.",
+    "host": "matwalklate",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "The Travelers VGM",
+    "source": "https://travelersvgm.bandcamp.com/track/a-wish",
+    "note": "The Bandcamp profile for The Travelers VGM lists Seattle, Washington on the release page for “A Wish”.",
+    "host": "travelersvgm",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Julia Ecklar",
+    "source": "https://juliaecklar.bandcamp.com/track/elizabeths-song",
+    "note": "The Bandcamp profile for Julia Ecklar lists Pittsburgh, Pennsylvania on the release page for “Elizabeth's Song”.",
+    "host": "juliaecklar",
+    "selected": true
+  },
+  {
+    "code": "DE",
+    "artist": "Robin Wächtershäuser",
+    "source": "https://thestaticnoisecult.bandcamp.com/track/superpowers",
+    "note": "The Bandcamp profile for Robin Wächtershäuser lists Giessen, Germany on the release page for “Superpowers”.",
+    "host": "thestaticnoisecult",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "New Bojaira",
+    "source": "https://newbojaira.bandcamp.com/track/zorongo-blu-zorongo-por-seguiriya",
+    "note": "The Bandcamp profile for New Bojaira lists New York, New York on the release page for “Zorongo Blu (Zorongo por Seguiriya)”.",
+    "host": "newbojaira",
+    "selected": true
+  },
+  {
+    "code": "BR",
+    "artist": "Buarky",
+    "source": "https://buarky.bandcamp.com/track/sumiu-no-forr",
+    "note": "The Bandcamp profile for Buarky lists São Paulo, Brazil on the release page for “Sumiu no Forró”.",
+    "host": "buarky",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Jon Hassell",
+    "source": "https://jonhassell.bandcamp.com/track/slipstream",
+    "note": "The Bandcamp profile for Jon Hassell lists Los Angeles, California on the release page for “Slipstream”.",
+    "host": "jonhassell",
+    "selected": true
+  },
+  {
+    "code": "FR",
+    "artist": "The Gentlemen’s Agreements",
+    "source": "https://thegentlemensagreements.bandcamp.com/track/du-hast-mich",
+    "note": "The Bandcamp profile for The Gentlemen’s Agreements lists Montpellier, France on the release page for “Du Hast Mich”.",
+    "host": "thegentlemensagreements",
+    "selected": true
+  },
+  {
+    "code": "CA",
+    "artist": "Galamba",
+    "source": "https://galamba.bandcamp.com/track/o-galo",
+    "note": "The Bandcamp profile for Galamba lists Montreal, Québec on the release page for “O Galo”.",
+    "host": "galamba",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "TRAWL",
+    "source": "https://trawlband.bandcamp.com/track/vertigo",
+    "note": "The Bandcamp profile for TRAWL lists Portland, Maine on the release page for “Vertigo”.",
+    "host": "trawlband",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "You Do You",
+    "source": "https://youdoyou.bandcamp.com/track/ours",
+    "note": "The Bandcamp profile for You Do You lists Philadelphia, Pennsylvania on the release page for “Ours”.",
+    "host": "youdoyou",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "FLOATGOAT",
+    "source": "https://floatgoat.bandcamp.com/track/skwerrd",
+    "note": "The Bandcamp profile for FLOATGOAT lists Denver, Colorado on the release page for “Skwerrd”.",
+    "host": "floatgoat",
+    "selected": true
+  },
+  {
+    "code": "EE",
+    "artist": "Refly",
+    "source": "https://refly.bandcamp.com/track/somnia",
+    "note": "The Bandcamp profile for Refly lists Pärnu, Estonia on the release page for “Somnia”.",
+    "host": "refly",
+    "selected": true
+  },
+  {
+    "code": "JP",
+    "artist": "Peri sound",
+    "source": "https://perimusic.bandcamp.com/track/lost-signal",
+    "note": "The Bandcamp profile for Peri sound lists Japan on the release page for “Lost Signal”.",
+    "host": "perimusic",
+    "selected": true
+  },
+  {
+    "code": "MX",
+    "artist": "Augusto Bracho",
+    "source": "https://augustobracho.bandcamp.com/track/refranero-de-hoy-sin-verg-enza",
+    "note": "The Bandcamp profile for Augusto Bracho lists Mexico City, Mexico on the release page for “Refranero de hoy (sin vergüenza)”.",
+    "host": "augustobracho",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Gamelan Sulukala",
+    "source": "https://sulukala.bandcamp.com/track/udan-mas-pelog",
+    "note": "The Bandcamp profile for Gamelan Sulukala lists Plainfield, Vermont on the release page for “Udan Mas (pelog)”.",
+    "host": "sulukala",
+    "selected": true
+  },
+  {
+    "code": "ID",
+    "artist": "Sanggar Pulo Candani Wiswakarma",
+    "source": "https://sanggarpulocandaniwiswakarma.bandcamp.com/track/malat",
+    "note": "The Bandcamp profile for Sanggar Pulo Candani Wiswakarma lists Bali, Indonesia on the release page for “Malat”.",
+    "host": "sanggarpulocandaniwiswakarma",
+    "selected": true
+  },
+  {
+    "code": "FR",
+    "artist": "Les Cartes Postales Sonores",
+    "source": "https://lescartespostalessonores.bandcamp.com/track/joged-dance-1-angklung",
+    "note": "The Bandcamp profile for Les Cartes Postales Sonores lists Saint Georges De Reintembault, France on the release page for “Joged Dance #1 - Angklung”.",
+    "host": "lescartespostalessonores",
+    "selected": true
+  },
+  {
+    "code": "PL",
+    "artist": "Gamelan Kyai Kotowijoyo",
+    "source": "https://gamelanimuz.bandcamp.com/track/macan-ucul",
+    "note": "The Bandcamp profile for Gamelan Kyai Kotowijoyo lists Warsaw, Poland on the release page for “Macan Ucul”.",
+    "host": "gamelanimuz",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Doctors & Engineers",
+    "source": "https://doctorsandengineers.bandcamp.com/track/mahisagar-ni-aare-the-mahisagar-swing",
+    "note": "The Bandcamp profile for Doctors & Engineers lists Los Angeles, California on the release page for “Mahisagar Ni Aare (The Mahisagar Swing)”.",
+    "host": "doctorsandengineers",
+    "selected": true
+  },
+  {
+    "code": "KE",
+    "artist": "Man Willovah",
+    "source": "https://manwillovahtunes.bandcamp.com/track/pendaga",
+    "note": "The Bandcamp profile for Man Willovah lists Nairobi, Kenya on the release page for “Pendaga”.",
+    "host": "manwillovahtunes",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Neel Murgai",
+    "source": "https://neelmurgai.bandcamp.com/track/coi-umeed",
+    "note": "The Bandcamp profile for Neel Murgai lists New York on the release page for “Coi Umeed”.",
+    "host": "neelmurgai",
+    "selected": true
+  },
+  {
+    "code": "HU",
+    "artist": "SYNNERS",
+    "source": "https://synnersofficial.bandcamp.com/track/the-blast",
+    "note": "The Bandcamp profile for SYNNERS lists Hungary on the release page for “The Blast”.",
+    "host": "synnersofficial",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "The Exploding Hearts",
+    "source": "https://theexplodinghearts.bandcamp.com/track/rumours-in-town",
+    "note": "The Bandcamp profile for The Exploding Hearts lists Portland, Oregon on the release page for “Rumours in Town”.",
+    "host": "theexplodinghearts",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Gado-Gado Ensambal",
+    "source": "https://gadogadoensambal.bandcamp.com/track/gondang-si-pala-pala-live-at-st-marys-kidlington-oxfordshire",
+    "note": "The Bandcamp profile for Gado-Gado Ensambal lists London, UK on the release page for “Gondang si Pala-Pala (Live at St Mary's Kidlington, Oxfordshire)”.",
+    "host": "gadogadoensambal",
+    "selected": true
+  },
+  {
+    "code": "CA",
+    "artist": "Necrotizing Fasciitis",
+    "source": "https://necrotizingfasciitis3.bandcamp.com/track/untitled-24",
+    "note": "The Bandcamp profile for Necrotizing Fasciitis lists Winnipeg, Manitoba on the release page for “Untitled 24”.",
+    "host": "necrotizingfasciitis3",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Sally Clough",
+    "source": "https://sallyclough.bandcamp.com/track/when-i-sit-here",
+    "note": "The Bandcamp profile for Sally Clough lists Nottingham, UK on the release page for “When I Sit Here”.",
+    "host": "sallyclough",
+    "selected": true
+  },
+  {
+    "code": "FR",
+    "artist": "LazerzF!ne",
+    "source": "https://lazerzfine.bandcamp.com/track/lick-on-me-radio-edit",
+    "note": "The Bandcamp profile for LazerzF!ne lists Nancy, France on the release page for “Lick On Me (Radio Edit)”.",
+    "host": "lazerzfine",
+    "selected": true
+  },
+  {
+    "code": "AU",
+    "artist": "Oceania",
+    "source": "https://oceaniahappyhard.bandcamp.com/track/radio-mix-3",
+    "note": "The Bandcamp profile for Oceania lists NSW, Australia on the release page for “Radio Mix”.",
+    "host": "oceaniahappyhard",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Mic Hogg",
+    "source": "https://michogg.bandcamp.com/track/repeat",
+    "note": "The Bandcamp profile for Mic Hogg lists Flagstaff, Arizona on the release page for “Repeat”.",
+    "host": "michogg",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "The Hold Steady",
+    "source": "https://theholdsteady.bandcamp.com/track/knuckles-6",
+    "note": "The Bandcamp profile for The Hold Steady lists Brooklyn, New York on the release page for “Knuckles”.",
+    "host": "theholdsteady",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "GravelRoad",
+    "source": "https://gravelroad.bandcamp.com/track/get-it-together",
+    "note": "The Bandcamp profile for GravelRoad lists Seattle, Washington on the release page for “Get It Together”.",
+    "host": "gravelroad",
+    "selected": true
+  },
+  {
+    "code": "CA",
+    "artist": "The Honky Tonk Zeros",
+    "source": "https://thehonkytonkzeros.bandcamp.com/track/heavens-made-for-lovers-18",
+    "note": "The Bandcamp profile for The Honky Tonk Zeros lists Toronto, Ontario on the release page for “Heaven's Made For Lovers”.",
+    "host": "thehonkytonkzeros",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Steven Casano",
+    "source": "https://stevencasano.bandcamp.com/track/ch-shi",
+    "note": "The Bandcamp profile for Steven Casano lists Honolulu, Hawaii on the release page for “Chōshi”.",
+    "host": "stevencasano",
+    "selected": true
+  },
+  {
+    "code": "FI",
+    "artist": "Joulupukki ja apurit",
+    "source": "https://joulupukkijaapurit.bandcamp.com/track/surmapukki",
+    "note": "The Bandcamp profile for Joulupukki ja apurit lists Finland on the release page for “Surmapukki”.",
+    "host": "joulupukkijaapurit",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Afterspace",
+    "source": "https://afterspace.bandcamp.com/track/danger",
+    "note": "The Bandcamp profile for Afterspace lists Seattle, Washington on the release page for “DANGER”.",
+    "host": "afterspace",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Tiefling",
+    "source": "https://tiefling.bandcamp.com/track/things-are-not-as-they-seem",
+    "note": "The Bandcamp profile for Tiefling lists Boston, Massachusetts on the release page for “Things Are Not As They Seem”.",
+    "host": "tiefling",
+    "selected": true
+  },
+  {
+    "code": "DE",
+    "artist": "Tanmaya Bhatnagar",
+    "source": "https://tanmayab.bandcamp.com/track/raat-adhoori",
+    "note": "The Bandcamp profile for Tanmaya Bhatnagar lists Germany on the release page for “Raat Adhoori”.",
+    "host": "tanmayab",
+    "selected": true
+  },
+  {
+    "code": "DE",
+    "artist": "Magnatech",
+    "source": "https://magnatech.bandcamp.com/track/impala-59",
+    "note": "The Bandcamp profile for Magnatech lists Bocholt, Germany on the release page for “Impala '59”.",
+    "host": "magnatech",
+    "selected": true
+  },
+  {
+    "code": "BE",
+    "artist": "Aram",
+    "source": "https://aram1.bandcamp.com/track/sema",
+    "note": "The Bandcamp profile for Aram lists Brussels, Belgium on the release page for “Sema”.",
+    "host": "aram1",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Starloma",
+    "source": "https://starloma.bandcamp.com/track/angelo-azzurro",
+    "note": "The Bandcamp profile for Starloma lists London, UK on the release page for “Angelo Azzurro”.",
+    "host": "starloma",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Gamelan Kusuma Laras",
+    "source": "https://gamelankl.bandcamp.com/track/udan-sore",
+    "note": "The Bandcamp profile for Gamelan Kusuma Laras lists New York, New York on the release page for “Udan Sore”.",
+    "host": "gamelankl",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Rian Basilio",
+    "source": "https://rianbasilio.bandcamp.com/track/i-cant-breathe",
+    "note": "The Bandcamp profile for Rian Basilio lists Los Angeles, California on the release page for “I Can't Breathe”.",
+    "host": "rianbasilio",
+    "selected": true
+  },
+  {
+    "code": "CL",
+    "artist": "Don Melloni",
+    "source": "https://donmelloni.bandcamp.com/track/me-dueles-valparaiso",
+    "note": "The Bandcamp profile for Don Melloni lists Chile on the release page for “Me dueles Valparaiso”.",
+    "host": "donmelloni",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Janeff The Poet",
+    "source": "https://janeffthepoet.bandcamp.com/track/you-aughta-know",
+    "note": "The Bandcamp profile for Janeff The Poet lists Chicago, Illinois on the release page for “You Aughta Know”.",
+    "host": "janeffthepoet",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Morgan Paris Lanza",
+    "source": "https://morganparislanza.bandcamp.com/track/dont-come-back",
+    "note": "The Bandcamp profile for Morgan Paris Lanza lists Seattle, Washington on the release page for “Don't Come Back”.",
+    "host": "morganparislanza",
+    "selected": true
+  },
+  {
+    "code": "IT",
+    "artist": "Electric Sheep Collective",
+    "source": "https://electricsheepcollective.bandcamp.com/track/nope",
+    "note": "The Bandcamp profile for Electric Sheep Collective lists Rome, Italy on the release page for “Nope”.",
+    "host": "electricsheepcollective",
+    "selected": true
+  },
+  {
+    "code": "JP",
+    "artist": "Itsuki Miyamura",
+    "source": "https://imiyamura.bandcamp.com/track/hyme",
+    "note": "The Bandcamp profile for Itsuki Miyamura lists Saitama, Japan on the release page for “Hyme”.",
+    "host": "imiyamura",
+    "selected": true
+  },
+  {
+    "code": "AU",
+    "artist": "The Jump Cats",
+    "source": "https://thejumpcats.bandcamp.com/track/jambalaya",
+    "note": "The Bandcamp profile for The Jump Cats lists Melbourne, Australia on the release page for “Jambalaya”.",
+    "host": "thejumpcats",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Fusion Recordings eZeeJay",
+    "source": "https://fusionrecordingsezeejay.bandcamp.com/track/dark-energy",
+    "note": "The Bandcamp profile for Fusion Recordings eZeeJay lists England, UK on the release page for “Dark Energy”.",
+    "host": "fusionrecordingsezeejay",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Atlanta Junkanoo Group",
+    "source": "https://atlantajunkanoogroup.bandcamp.com/track/funky-nassau",
+    "note": "The Bandcamp profile for Atlanta Junkanoo Group lists Atlanta, Georgia on the release page for “Funky Nassau”.",
+    "host": "atlantajunkanoogroup",
+    "selected": true
+  },
+  {
+    "code": "JP",
+    "artist": "Gaishi Ishizaka",
+    "source": "https://gaishiishizaka.bandcamp.com/track/kagura",
+    "note": "The Bandcamp profile for Gaishi Ishizaka lists Gunma, Japan on the release page for “神楽 Kagura”.",
+    "host": "gaishiishizaka",
+    "selected": true
+  },
+  {
+    "code": "JP",
+    "artist": "Mortuvael",
+    "source": "https://mortuvael.bandcamp.com/track/candy-cute-magic-2",
+    "note": "The Bandcamp profile for Mortuvael lists Japan on the release page for “Candy Cute Magic”.",
+    "host": "mortuvael",
+    "selected": true
+  },
+  {
+    "code": "JP",
+    "artist": "colacola",
+    "source": "https://colacola1269.bandcamp.com/track/foreign-lavennew",
+    "note": "The Bandcamp profile for colacola lists Tokyo, Japan on the release page for “foreign lavennew”.",
+    "host": "colacola1269",
+    "selected": true
+  },
+  {
+    "code": "NL",
+    "artist": "Blutmage",
+    "source": "https://blutmage.bandcamp.com/track/tales-from-far-below",
+    "note": "The Bandcamp profile for Blutmage lists Netherlands on the release page for “Tales from Far Below”.",
+    "host": "blutmage",
+    "selected": true
+  },
+  {
+    "code": "NL",
+    "artist": "Angklung Santosa",
+    "source": "https://angklungsantosa.bandcamp.com/track/kicir-kicir-euis-keroncong-kemayoran",
+    "note": "The Bandcamp profile for Angklung Santosa lists Amsterdam, Netherlands on the release page for “Kicir-kicir/Euis/Keroncong Kemayoran”.",
+    "host": "angklungsantosa",
+    "selected": true
+  },
+  {
+    "code": "GH",
+    "artist": "Mac Tontoh and the Kete Warriors",
+    "source": "https://mactontoh.bandcamp.com/track/yambo-yabba",
+    "note": "The Bandcamp profile for Mac Tontoh and the Kete Warriors lists Ghana on the release page for “Yambo Yabba”.",
+    "host": "mactontoh",
+    "selected": true
+  },
+  {
+    "code": "AO",
+    "artist": "Dussanza",
+    "source": "https://dussanza.bandcamp.com/track/dussanza-nunca-desista-de-mim",
+    "note": "The Bandcamp profile for Dussanza lists Luanda, Angola on the release page for “Nunca Desista De Mim”.",
+    "host": "dussanza",
+    "selected": true
+  },
+  {
+    "code": "BE",
+    "artist": "Johannes Wannyn",
+    "source": "https://johanneswannyn.bandcamp.com/track/oud-strijder",
+    "note": "The Bandcamp profile for Johannes Wannyn lists Ghent, Belgium on the release page for “Oud-strijder”.",
+    "host": "johanneswannyn",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Klezmer Klub",
+    "source": "https://klezmerklub.bandcamp.com/track/freilachs",
+    "note": "The Bandcamp profile for Klezmer Klub lists London, UK on the release page for “Freilachs”.",
+    "host": "klezmerklub",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Robin Spielberg",
+    "source": "https://robinspielberg.bandcamp.com/track/my-memory",
+    "note": "The Bandcamp profile for Robin Spielberg lists York, Pennsylvania on the release page for “My Memory”.",
+    "host": "robinspielberg",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Gabby DeBelen",
+    "source": "https://gabbydebelen.bandcamp.com/track/o-maliwanag-na-buwan",
+    "note": "The Bandcamp profile for Gabby DeBelen lists Williamsburg, Virginia on the release page for “o maliwanag na buwan”.",
+    "host": "gabbydebelen",
+    "selected": true
+  },
+  {
+    "code": "NZ",
+    "artist": "Craig Denham",
+    "source": "https://craigdenham.bandcamp.com/track/cant-quell-the-kwela",
+    "note": "The Bandcamp profile for Craig Denham lists New Zealand on the release page for “Can’t Quell the Kwela”.",
+    "host": "craigdenham",
+    "selected": true
+  },
+  {
+    "code": "EC",
+    "artist": "Rafaela Romo",
+    "source": "https://rafaelaromo.bandcamp.com/track/c-mo-te-va",
+    "note": "The Bandcamp profile for Rafaela Romo lists Quito, Ecuador on the release page for “¿Cómo te va?”.",
+    "host": "rafaelaromo",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Tritor",
+    "source": "https://tritor.bandcamp.com/track/venite-a-laudare",
+    "note": "The Bandcamp profile for Tritor lists England, UK on the release page for “Venite a Laudare”.",
+    "host": "tritor",
+    "selected": true
+  },
+  {
+    "code": "IT",
+    "artist": "ALVIN PRODUCTION ®",
+    "source": "https://alvinproduction.bandcamp.com/track/saltello",
+    "note": "The Bandcamp profile for ALVIN PRODUCTION ® lists Italy on the release page for “Saltello”.",
+    "host": "alvinproduction",
+    "selected": true
+  },
+  {
+    "code": "DE",
+    "artist": "Ohrange",
+    "source": "https://ohrange.bandcamp.com/track/flaschengeist",
+    "note": "The Bandcamp profile for Ohrange lists Regensburg, Germany on the release page for “Flaschengeist”.",
+    "host": "ohrange",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Himeko Katagiri",
+    "source": "https://himekokatagiri.bandcamp.com/track/--3",
+    "note": "The Bandcamp profile for Himeko Katagiri lists San Francisco, California on the release page for “ロリコアパラダイス”.",
+    "host": "himekokatagiri",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Doug Duffey and BADD",
+    "source": "https://dougduffeyandbadd1.bandcamp.com/track/trapped-in-the-blues",
+    "note": "The Bandcamp profile for Doug Duffey and BADD lists Louisiana on the release page for “Trapped in the Blues”.",
+    "host": "dougduffeyandbadd1",
+    "selected": true
+  },
+  {
+    "code": "BR",
+    "artist": "Fábio Cavalcante",
+    "source": "https://fabiocavalcante.bandcamp.com/track/lundu-marajoara",
+    "note": "The Bandcamp profile for Fábio Cavalcante lists Aracaju, Brazil on the release page for “Lundu Marajoara”.",
+    "host": "fabiocavalcante",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Pharaohs",
+    "source": "https://pharaohs.bandcamp.com/track/uhh-uhh",
+    "note": "The Bandcamp profile for Pharaohs lists Los Angeles, California on the release page for “Uhh Uhh”.",
+    "host": "pharaohs",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Cappella Clausura",
+    "source": "https://cappellaclausura.bandcamp.com/track/tamo-mia-vita",
+    "note": "The Bandcamp profile for Cappella Clausura lists Boston, Massachusetts on the release page for “\"T'amo mia vita\"”.",
+    "host": "cappellaclausura",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "spudgun assassins",
+    "source": "https://spudgunassassins.bandcamp.com/track/watch-me-fall",
+    "note": "The Bandcamp profile for spudgun assassins lists England, UK on the release page for “Watch me fall”.",
+    "host": "spudgunassassins",
+    "selected": true
+  },
+  {
+    "code": "RE",
+    "artist": "Kaliko Muzik Band",
+    "source": "https://kaliko974.bandcamp.com/track/pa-l-r-ek-sa",
+    "note": "The Bandcamp profile for Kaliko Muzik Band lists Réunion on the release page for “Pa lèr ek sa”.",
+    "host": "kaliko974",
+    "selected": true
+  },
+  {
+    "code": "BR",
+    "artist": "Arduíno Contra O Bando",
+    "source": "https://arduinocontraobando.bandcamp.com/track/dono-da-bola",
+    "note": "The Bandcamp profile for Arduíno Contra O Bando lists Natal, Brazil on the release page for “Dono da Bola”.",
+    "host": "arduinocontraobando",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Canfield Community Concert Band",
+    "source": "https://canfieldccband.bandcamp.com/track/the-free-lance-march",
+    "note": "The Bandcamp profile for Canfield Community Concert Band lists Canfield, Ohio on the release page for “The Free Lance March”.",
+    "host": "canfieldccband",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Choirs of Mater Dei Parish",
+    "source": "https://choirsofmaterdeiparish.bandcamp.com/track/benedictus-missa-o-magnum-mysterium",
+    "note": "The Bandcamp profile for Choirs of Mater Dei Parish lists Irving, Texas on the release page for “Benedictus - Missa O Magnum Mysterium”.",
+    "host": "choirsofmaterdeiparish",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Colour",
+    "source": "https://colourband.bandcamp.com/track/conversations",
+    "note": "The Bandcamp profile for Colour lists London, UK on the release page for “Conversations”.",
+    "host": "colourband",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Acuna Boyz",
+    "source": "https://acunaboyz.bandcamp.com/track/the-stank",
+    "note": "The Bandcamp profile for Acuna Boyz lists Newcastle Upon Tyne, UK on the release page for “The Stank”.",
+    "host": "acunaboyz",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Tony Thomas Three",
+    "source": "https://tonythomasthree.bandcamp.com/track/falling-upward",
+    "note": "The Bandcamp profile for Tony Thomas Three lists Memphis, Tennessee on the release page for “Falling Upward”.",
+    "host": "tonythomasthree",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "BreakTime",
+    "source": "https://breaktimelivenj.bandcamp.com/track/be-mine",
+    "note": "The Bandcamp profile for BreakTime lists Bayonne, New Jersey on the release page for “Be Mine”.",
+    "host": "breaktimelivenj",
+    "selected": true
+  },
+  {
+    "code": "CA",
+    "artist": "Kathleen Nisbet",
+    "source": "https://kathleennisbet.bandcamp.com/track/harry-daniels-reel",
+    "note": "The Bandcamp profile for Kathleen Nisbet lists Vancouver, British Columbia on the release page for “Harry Daniels Reel”.",
+    "host": "kathleennisbet",
+    "selected": true
+  },
+  {
+    "code": "DE",
+    "artist": "E-Rocker",
+    "source": "https://e-rocker.bandcamp.com/track/miami-bass",
+    "note": "The Bandcamp profile for E-Rocker lists Bayreuth, Germany on the release page for “Miami Bass”.",
+    "host": "e-rocker",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Austin Payne",
+    "source": "https://austinpayne.bandcamp.com/track/venom",
+    "note": "The Bandcamp profile for Austin Payne lists Seattle, Washington on the release page for “Venom”.",
+    "host": "austinpayne",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Hard Corp",
+    "source": "https://hardcorp.bandcamp.com/track/just-the-other-day-i-heard-a-drill-sergeant-say",
+    "note": "The Bandcamp profile for Hard Corp lists San Diego, California on the release page for “Just The Other Day I Heard a Drill Sergeant Say”.",
+    "host": "hardcorp",
+    "selected": true
+  },
+  {
+    "code": "IT",
+    "artist": "Tango Spleen Orquesta",
+    "source": "https://tangospleen.bandcamp.com/track/milonga-sentimental",
+    "note": "The Bandcamp profile for Tango Spleen Orquesta lists Reggio Emilia, Italy on the release page for “Milonga Sentimental”.",
+    "host": "tangospleen",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Erik Hall",
+    "source": "https://erikhall.bandcamp.com/track/pulses",
+    "note": "The Bandcamp profile for Erik Hall lists Michigan on the release page for “Pulses”.",
+    "host": "erikhall",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "iLLism",
+    "source": "https://illism.bandcamp.com/track/body",
+    "note": "The Bandcamp profile for iLLism lists Minneapolis, Minnesota on the release page for “Body”.",
+    "host": "illism",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Bobby West",
+    "source": "https://bobbywestmusic.bandcamp.com/track/spirit-move-sunrise",
+    "note": "The Bandcamp profile for Bobby West lists Los Angeles, California on the release page for “Spirit Move Sunrise”.",
+    "host": "bobbywestmusic",
+    "selected": true
+  },
+  {
+    "code": "NL",
+    "artist": "Juliano Abramovay",
+    "source": "https://julianoabramovay.bandcamp.com/track/modinha-2",
+    "note": "The Bandcamp profile for Juliano Abramovay lists Den Haag, Netherlands on the release page for “Modinha”.",
+    "host": "julianoabramovay",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Noj Rants",
+    "source": "https://nojrants.bandcamp.com/track/ode-to-curiosity",
+    "note": "The Bandcamp profile for Noj Rants lists Los Angeles, California on the release page for “Ode to Curiosity”.",
+    "host": "nojrants",
+    "selected": true
+  },
+  {
+    "code": "KR",
+    "artist": "rootsredeem",
+    "source": "https://rootsredeem.bandcamp.com/track/--4",
+    "note": "The Bandcamp profile for rootsredeem lists South Korea on the release page for “칠성”.",
+    "host": "rootsredeem",
+    "selected": true
+  },
+  {
+    "code": "ES",
+    "artist": "Os Liantes",
+    "source": "https://osliantes.bandcamp.com/track/mui-eira-de-valdeferreiros",
+    "note": "The Bandcamp profile for Os Liantes lists A Coruña, Spain on the release page for “Muiñeira de Valdeferreiros”.",
+    "host": "osliantes",
+    "selected": true
+  },
+  {
+    "code": "FR",
+    "artist": "Les Papillons de Nuit",
+    "source": "https://papillonsmusette.bandcamp.com/track/dans-les-bouges-de-paris",
+    "note": "The Bandcamp profile for Les Papillons de Nuit lists Paris, France on the release page for “Dans les bouges de Paris”.",
+    "host": "papillonsmusette",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "The Blood Tub Orchestra",
+    "source": "https://thebloodtuborchestra.bandcamp.com/track/percy-from-pimlico",
+    "note": "The Bandcamp profile for The Blood Tub Orchestra lists London, UK on the release page for “Percy From Pimlico”.",
+    "host": "thebloodtuborchestra",
+    "selected": true
+  },
+  {
+    "code": "ES",
+    "artist": "Sonido Internacional",
+    "source": "https://sonidointernacional.bandcamp.com/track/contrabando-y-traici-n",
+    "note": "The Bandcamp profile for Sonido Internacional lists Málaga, Spain on the release page for “Contrabando Y Traición”.",
+    "host": "sonidointernacional",
+    "selected": true
+  },
+  {
+    "code": "CA",
+    "artist": "Ali Elsayed",
+    "source": "https://alielsayed.bandcamp.com/track/201-names-of-prophet-muhammad-with-duff",
+    "note": "The Bandcamp profile for Ali Elsayed lists Toronto, Ontario on the release page for “201 Names of Prophet Muhammad (With Duff)”.",
+    "host": "alielsayed",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Jimmy Touzel",
+    "source": "https://jimmytouzel.bandcamp.com/track/youre-not-mine-anymore",
+    "note": "The Bandcamp profile for Jimmy Touzel lists San Francisco, California on the release page for “You're Not Mine Anymore”.",
+    "host": "jimmytouzel",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "William Hoshal",
+    "source": "https://williamhoshal.bandcamp.com/track/early-december-light",
+    "note": "The Bandcamp profile for William Hoshal lists Portland, Oregon on the release page for “Early December Light”.",
+    "host": "williamhoshal",
+    "selected": true
+  },
+  {
+    "code": "NL",
+    "artist": "Lui Paard",
+    "source": "https://lui-paard.bandcamp.com/track/de-javastraat",
+    "note": "The Bandcamp profile for Lui Paard lists Amsterdam, Netherlands on the release page for “De Javastraat”.",
+    "host": "lui-paard",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "CSV",
+    "source": "https://chrisspeedvisuals.bandcamp.com/track/iron-clover",
+    "note": "The Bandcamp profile for CSV lists London, UK on the release page for “Iron Clover”.",
+    "host": "chrisspeedvisuals",
+    "selected": true
+  },
+  {
+    "code": "CA",
+    "artist": "Les Tireux d'Roches",
+    "source": "https://lestireuxdroches.bandcamp.com/track/tirelire",
+    "note": "The Bandcamp profile for Les Tireux d'Roches lists Shawinigan, Québec on the release page for “Tirelire”.",
+    "host": "lestireuxdroches",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Zephaniah OHora",
+    "source": "https://zephaniahohora.bandcamp.com/track/this-highway",
+    "note": "The Bandcamp profile for Zephaniah OHora lists Brooklyn, New York on the release page for “This Highway”.",
+    "host": "zephaniahohora",
+    "selected": true
+  },
+  {
+    "code": "CO",
+    "artist": "Nicolas Waldo",
+    "source": "https://nicolaswaldo.bandcamp.com/track/nicolas-waldo-fury-of-shred",
+    "note": "The Bandcamp profile for Nicolas Waldo lists Bogotá, Colombia on the release page for “Fury of Shred”.",
+    "host": "nicolaswaldo",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Out With The Old",
+    "source": "https://outwiththeoldofficial.bandcamp.com/track/san-francisco",
+    "note": "The Bandcamp profile for Out With The Old lists Riverside, California on the release page for “San Francisco”.",
+    "host": "outwiththeoldofficial",
+    "selected": true
+  },
+  {
+    "code": "DE",
+    "artist": "Eisenmann",
+    "source": "https://eisenmann.bandcamp.com/track/renn-schneller",
+    "note": "The Bandcamp profile for Eisenmann lists BW, Germany on the release page for “Renn schneller”.",
+    "host": "eisenmann",
+    "selected": true
+  },
+  {
+    "code": "DE",
+    "artist": "Mauricio Galeano",
+    "source": "https://mauriciogaleano.bandcamp.com/track/brian-ferneyhough-kurze-schatten-ii-ii",
+    "note": "The Bandcamp profile for Mauricio Galeano lists Leipzig, Germany on the release page for “Brian Ferneyhough: Kurze Schatten II: II”.",
+    "host": "mauriciogaleano",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Leroy Jones",
+    "source": "https://leroyjonesjazz.bandcamp.com/track/the-sea-horse",
+    "note": "The Bandcamp profile for Leroy Jones lists New Orleans, Louisiana on the release page for “The Sea Horse”.",
+    "host": "leroyjonesjazz",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Don’t Get Lemon",
+    "source": "https://dontgetlemon.bandcamp.com/track/have-some-shame",
+    "note": "The Bandcamp profile for Don’t Get Lemon lists Austin, Texas on the release page for “Have Some Shame”.",
+    "host": "dontgetlemon",
+    "selected": true
+  },
+  {
+    "code": "DE",
+    "artist": "Schlindwein",
+    "source": "https://schlindwein.bandcamp.com/track/nocturne-iii-uncut",
+    "note": "The Bandcamp profile for Schlindwein lists Berlin, Germany on the release page for “Nocturne III (Uncut)”.",
+    "host": "schlindwein",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "The Gold Tips",
+    "source": "https://thegoldtips.bandcamp.com/track/hold-on",
+    "note": "The Bandcamp profile for The Gold Tips lists Belfast, UK on the release page for “Hold On”.",
+    "host": "thegoldtips",
+    "selected": true
+  },
+  {
+    "code": "CL",
+    "artist": "Nicolas Sanchez",
+    "source": "https://nicosanchez.bandcamp.com/track/victor-jara-vive",
+    "note": "The Bandcamp profile for Nicolas Sanchez lists Quillota, Chile on the release page for “Victor Jara Vive”.",
+    "host": "nicosanchez",
+    "selected": true
+  },
+  {
+    "code": "DE",
+    "artist": "Backtracking",
+    "source": "https://backtracking.bandcamp.com/track/battleship-hardstyle-mix",
+    "note": "The Bandcamp profile for Backtracking lists Germany on the release page for “Battleship (Hardstyle Mix)”.",
+    "host": "backtracking",
+    "selected": true
+  },
+  {
+    "code": "DE",
+    "artist": "Roxxcalibur",
+    "source": "https://roxxcalibur.bandcamp.com/track/demon-preacher",
+    "note": "The Bandcamp profile for Roxxcalibur lists Gimbsheim, Germany on the release page for “Demon Preacher”.",
+    "host": "roxxcalibur",
+    "selected": true
+  },
+  {
+    "code": "PL",
+    "artist": "Sam Kowalski",
+    "source": "https://samkowalski.bandcamp.com/track/dumanie",
+    "note": "The Bandcamp profile for Sam Kowalski lists Warsaw, Poland on the release page for “Dumanie”.",
+    "host": "samkowalski",
+    "selected": true
+  },
+  {
+    "code": "ES",
+    "artist": "Max Adam",
+    "source": "https://maxadam.bandcamp.com/track/nessun-dorma",
+    "note": "The Bandcamp profile for Max Adam lists Spain on the release page for “Nessun Dorma”.",
+    "host": "maxadam",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Eli Schwebel",
+    "source": "https://elischwebel.bandcamp.com/track/shabbos-takes-me-home",
+    "note": "The Bandcamp profile for Eli Schwebel lists New York, New York on the release page for “Shabbos Takes Me Home”.",
+    "host": "elischwebel",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Everyday Outlaw",
+    "source": "https://everydayoutlaw.bandcamp.com/track/born-from-the-fire",
+    "note": "The Bandcamp profile for Everyday Outlaw lists Truckee, California on the release page for “Born From the Fire”.",
+    "host": "everydayoutlaw",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Funkscribe",
+    "source": "https://funkscribemusic.bandcamp.com/track/keep-the-funk-alive-w-bernie-worrell",
+    "note": "The Bandcamp profile for Funkscribe lists Seattle, Washington on the release page for “Keep the Funk Alive (w/ Bernie Worrell)”.",
+    "host": "funkscribemusic",
+    "selected": true
+  },
+  {
+    "code": "BR",
+    "artist": "Vitor Brauer",
+    "source": "https://vitorbrauer.bandcamp.com/track/salvador-lamplight-part-aurata",
+    "note": "The Bandcamp profile for Vitor Brauer lists Governador Valadares, Brazil on the release page for “Salvador Lamplight (part. Aurata)”.",
+    "host": "vitorbrauer",
+    "selected": true
+  },
+  {
+    "code": "UY",
+    "artist": "Grupo Axé Do Samba",
+    "source": "https://grupoaxedosamba.bandcamp.com/track/vamos-pro-pagode-na-casa-do-neguinho",
+    "note": "The Bandcamp profile for Grupo Axé Do Samba lists Uruguay on the release page for “Vamos Pro Pagode Na Casa Do Neguinho”.",
+    "host": "grupoaxedosamba",
+    "selected": true
+  },
+  {
+    "code": "BR",
+    "artist": "Clebinho da Viola",
+    "source": "https://clebinhodaviola.bandcamp.com/track/eu-n-o-sei-dizer-adeus",
+    "note": "The Bandcamp profile for Clebinho da Viola lists Rio De Janeiro, Brazil on the release page for “Eu não sei dizer adeus”.",
+    "host": "clebinhodaviola",
+    "selected": true
+  },
+  {
+    "code": "ES",
+    "artist": "Gerard Gil",
+    "source": "https://gerardgil.bandcamp.com/track/pasodoble-de-amatigu-2",
+    "note": "The Bandcamp profile for Gerard Gil lists Tarragona, Spain on the release page for “Pasodoble de Amatigué”.",
+    "host": "gerardgil",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Traps N Trees",
+    "source": "https://trapsntrees.bandcamp.com/track/falsetto-2k26-philly-club",
+    "note": "The Bandcamp profile for Traps N Trees lists Philadelphia, Pennsylvania on the release page for “FALSETTO 2k26 (PHILLY CLUB)”.",
+    "host": "trapsntrees",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Norma and the Heartaches",
+    "source": "https://normaandtheheartaches.bandcamp.com/track/nice-and-slow",
+    "note": "The Bandcamp profile for Norma and the Heartaches lists London, UK on the release page for “Nice and Slow”.",
+    "host": "normaandtheheartaches",
+    "selected": true
+  },
+  {
+    "code": "SE",
+    "artist": "Jaku Beats",
+    "source": "https://jakubeats.bandcamp.com/track/killah",
+    "note": "The Bandcamp profile for Jaku Beats lists Gothenburg, Sweden on the release page for “KILLAH”.",
+    "host": "jakubeats",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Nick Siegel",
+    "source": "https://nicksiegel.bandcamp.com/track/last-call",
+    "note": "The Bandcamp profile for Nick Siegel lists Kansas City, Missouri on the release page for “Last Call”.",
+    "host": "nicksiegel",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "LOOK’EE HERE!",
+    "source": "https://lookeehere.bandcamp.com/track/cakewalk",
+    "note": "The Bandcamp profile for LOOK’EE HERE! lists Manitou Springs, Colorado on the release page for “Cakewalk”.",
+    "host": "lookeehere",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "OKAN",
+    "source": "https://okanmusica.bandcamp.com/track/mercedes-2",
+    "note": "The Bandcamp profile for OKAN lists Miami, Florida on the release page for “Mercedes”.",
+    "host": "okanmusica",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Wicked Tinkers",
+    "source": "https://wickedtinkers.bandcamp.com/track/a-flame-of-wrath",
+    "note": "The Bandcamp profile for Wicked Tinkers lists Atwater, California on the release page for “A Flame Of Wrath”.",
+    "host": "wickedtinkers",
+    "selected": true
+  },
+  {
+    "code": "IT",
+    "artist": "Le Tre Sorelle",
+    "source": "https://letresorelle.bandcamp.com/track/pizzica-pizzica",
+    "note": "The Bandcamp profile for Le Tre Sorelle lists Italy on the release page for “Pizzica pizzica”.",
+    "host": "letresorelle",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Oliver Brewer-Lennon",
+    "source": "https://obrle.bandcamp.com/track/salve-regina-simple-tone",
+    "note": "The Bandcamp profile for Oliver Brewer-Lennon lists Edinburgh, UK on the release page for “Salve Regina (Simple Tone)”.",
+    "host": "obrle",
+    "selected": true
+  },
+  {
+    "code": "EE",
+    "artist": "Duo Malva & Kirsipu",
+    "source": "https://duomalvakirsipu.bandcamp.com/track/polka",
+    "note": "The Bandcamp profile for Duo Malva & Kirsipu lists Estonia on the release page for “Polka”.",
+    "host": "duomalvakirsipu",
+    "selected": true
+  },
+  {
+    "code": "AU",
+    "artist": "RinRin",
+    "source": "https://rinrinmusicofficial.bandcamp.com/track/tapos-na",
+    "note": "The Bandcamp profile for RinRin lists Perth, Australia on the release page for “Tapos Na”.",
+    "host": "rinrinmusicofficial",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Johnathan Heath",
+    "source": "https://johnathanheath.bandcamp.com/track/pop-pop",
+    "note": "The Bandcamp profile for Johnathan Heath lists Los Angeles, California on the release page for “POP POP”.",
+    "host": "johnathanheath",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "The Civil War in France",
+    "source": "https://thecivilwarinfrance.bandcamp.com/track/maybe-next-time-3",
+    "note": "The Bandcamp profile for The Civil War in France lists Philadelphia, Pennsylvania on the release page for “Maybe Next Time...”.",
+    "host": "thecivilwarinfrance",
+    "selected": true
+  },
+  {
+    "code": "CA",
+    "artist": "Nuela Charles",
+    "source": "https://nuelacharles.bandcamp.com/track/name",
+    "note": "The Bandcamp profile for Nuela Charles lists Edmonton, Alberta on the release page for “NAME”.",
+    "host": "nuelacharles",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "MONEY SHOT",
+    "source": "https://thebandmoneyshot.bandcamp.com/track/swimmers",
+    "note": "The Bandcamp profile for MONEY SHOT lists Raleigh, North Carolina on the release page for “Swimmers”.",
+    "host": "thebandmoneyshot",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "The Calls",
+    "source": "https://thecalls.bandcamp.com/track/i-just-thought-id-say",
+    "note": "The Bandcamp profile for The Calls lists Leeds, UK on the release page for “I Just Thought I'd Say”.",
+    "host": "thecalls",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Hope College Worship",
+    "source": "https://hopecollegeworship.bandcamp.com/track/i-want-to-praise-you-lord",
+    "note": "The Bandcamp profile for Hope College Worship lists Holland, Michigan on the release page for “I Want to Praise You, Lord”.",
+    "host": "hopecollegeworship",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Alvin Lucier",
+    "source": "https://alvinlucierlovely.bandcamp.com/track/i-am-sitting-in-a-room",
+    "note": "The Bandcamp profile for Alvin Lucier lists Middletown, Connecticut on the release page for “I Am Sitting in a Room”.",
+    "host": "alvinlucierlovely",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Paula Riordan",
+    "source": "https://paulariordan.bandcamp.com/track/my-soul-is-at-the-end-of-the-universe",
+    "note": "The Bandcamp profile for Paula Riordan lists UK on the release page for “My Soul is at the End of the Universe”.",
+    "host": "paulariordan",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "The Common Ground Company",
+    "source": "https://thecommongroundcompany.bandcamp.com/track/the-storm",
+    "note": "The Bandcamp profile for The Common Ground Company lists Minneapolis, Minnesota on the release page for “The Storm”.",
+    "host": "thecommongroundcompany",
+    "selected": true
+  },
+  {
+    "code": "JP",
+    "artist": "Abstract Rituals",
+    "source": "https://abstractrituals.bandcamp.com/track/altered-waves",
+    "note": "The Bandcamp profile for Abstract Rituals lists Tokyo, Japan on the release page for “Altered Waves”.",
+    "host": "abstractrituals",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Field Music",
+    "source": "https://fieldmusic.bandcamp.com/track/measure",
+    "note": "The Bandcamp profile for Field Music lists Sunderland, UK on the release page for “Measure”.",
+    "host": "fieldmusic",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Shafiq Husayn",
+    "source": "https://shafiqhusayn.bandcamp.com/track/dmt-the-whill",
+    "note": "The Bandcamp profile for Shafiq Husayn lists Los Angeles, California on the release page for “DMT (The Whill)”.",
+    "host": "shafiqhusayn",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Satan's Pilgrims",
+    "source": "https://satanspilgrims.bandcamp.com/track/in-the-past",
+    "note": "The Bandcamp profile for Satan's Pilgrims lists Portland, Oregon on the release page for “In The Past”.",
+    "host": "satanspilgrims",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Marit and Rona",
+    "source": "https://maritandrona.bandcamp.com/track/puirt-nollaig",
+    "note": "The Bandcamp profile for Marit and Rona lists Edinburgh, UK on the release page for “Puirt Nollaig”.",
+    "host": "maritandrona",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Havana Special",
+    "source": "https://havanaspecial.bandcamp.com/track/yo-soy-el-punto-cubano",
+    "note": "The Bandcamp profile for Havana Special lists New York, New York on the release page for “Yo Soy El Punto Cubano”.",
+    "host": "havanaspecial",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Team Dresch",
+    "source": "https://teamdresch.bandcamp.com/track/freewheel",
+    "note": "The Bandcamp profile for Team Dresch lists Portland, Oregon on the release page for “Freewheel”.",
+    "host": "teamdresch",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Tuba Skinny",
+    "source": "https://tubaskinny.bandcamp.com/track/tricksters-rag",
+    "note": "The Bandcamp profile for Tuba Skinny lists New Orleans, Louisiana on the release page for “Trickster's Rag”.",
+    "host": "tubaskinny",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Fat Ron",
+    "source": "https://everythingmassive.bandcamp.com/track/ratchet-as-i-wanna-be",
+    "note": "The Bandcamp profile for Fat Ron lists Inglewood, California on the release page for “RATCHET AS I WANNA BE”.",
+    "host": "everythingmassive",
+    "selected": true
+  },
+  {
+    "code": "AR",
+    "artist": "Ale Siniestro",
+    "source": "https://alesiniestro.bandcamp.com/track/camino-negro",
+    "note": "The Bandcamp profile for Ale Siniestro lists Rosario, Argentina on the release page for “Camino Negro”.",
+    "host": "alesiniestro",
+    "selected": true
+  },
+  {
+    "code": "CA",
+    "artist": "The Human Rights",
+    "source": "https://thehumanrights.bandcamp.com/track/like-you",
+    "note": "The Bandcamp profile for The Human Rights lists Toronto, Ontario on the release page for “Like You”.",
+    "host": "thehumanrights",
+    "selected": true
+  },
+  {
+    "code": "MX",
+    "artist": "malacarmen",
+    "source": "https://malacarmen.bandcamp.com/track/la-cuenta-ft-banda-forajida",
+    "note": "The Bandcamp profile for malacarmen lists Guadalajara, Mexico on the release page for “La Cuenta ft. Banda Forajida”.",
+    "host": "malacarmen",
+    "selected": true
+  },
+  {
+    "code": "IT",
+    "artist": "Blòt Heathen",
+    "source": "https://blotpaganmusic.bandcamp.com/track/taiga",
+    "note": "The Bandcamp profile for Blòt Heathen lists Bologna, Italy on the release page for “Taiga”.",
+    "host": "blotpaganmusic",
+    "selected": true
+  },
+  {
+    "code": "MX",
+    "artist": "Lion Quintanilla",
+    "source": "https://lionquintanilla.bandcamp.com/track/lion-quintanilla-gostoso",
+    "note": "The Bandcamp profile for Lion Quintanilla lists Monterrey, Mexico on the release page for “Gostoso”.",
+    "host": "lionquintanilla",
+    "selected": true
+  },
+  {
+    "code": "CL",
+    "artist": "Nebis Nak",
+    "source": "https://nebisnak.bandcamp.com/track/rayito-de-luz",
+    "note": "The Bandcamp profile for Nebis Nak lists Santiago, Chile on the release page for “Rayito de Luz”.",
+    "host": "nebisnak",
+    "selected": true
+  },
+  {
+    "code": "ES",
+    "artist": "Malas Pulgas",
+    "source": "https://malaspulgas.bandcamp.com/track/las-primeras-flores",
+    "note": "The Bandcamp profile for Malas Pulgas lists Murcia, Spain on the release page for “Las primeras flores”.",
+    "host": "malaspulgas",
+    "selected": true
+  },
+  {
+    "code": "GR",
+    "artist": "Manos Wild",
+    "source": "https://manoswild.bandcamp.com/track/sealed-with-a-kiss",
+    "note": "The Bandcamp profile for Manos Wild lists Thessaloniki, Greece on the release page for “Sealed With A Kiss”.",
+    "host": "manoswild",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "NormireX",
+    "source": "https://normirex.bandcamp.com/track/j-e-s-u-s",
+    "note": "The Bandcamp profile for NormireX lists Illinois on the release page for “J-E-S-U-S”.",
+    "host": "normirex",
+    "selected": true
+  },
+  {
+    "code": "CA",
+    "artist": "The Sadies",
+    "source": "https://thesadies.bandcamp.com/track/whats-left-behind",
+    "note": "The Bandcamp profile for The Sadies lists Toronto, Ontario on the release page for “What's Left Behind”.",
+    "host": "thesadies",
+    "selected": true
+  },
+  {
+    "code": "ES",
+    "artist": "Micu",
+    "source": "https://micu.bandcamp.com/track/rumba-major",
+    "note": "The Bandcamp profile for Micu lists Barcelona, Spain on the release page for “Rumba major”.",
+    "host": "micu",
+    "selected": true
+  },
+  {
+    "code": "AU",
+    "artist": "gareth koch",
+    "source": "https://garethkoch.bandcamp.com/track/la-rumba-flamenca",
+    "note": "The Bandcamp profile for gareth koch lists Sydney, Australia on the release page for “La Rumba Flamenca”.",
+    "host": "garethkoch",
+    "selected": true
+  },
+  {
+    "code": "IE",
+    "artist": "Cork Sacred Harp",
+    "source": "https://corksacredharp.bandcamp.com/track/01-42-clamanda-amanda-parkes",
+    "note": "The Bandcamp profile for Cork Sacred Harp lists Cork, Ireland on the release page for “01 42 Clamanda - Amanda Parkes”.",
+    "host": "corksacredharp",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "The Campbell Brothers",
+    "source": "https://campbellbrothers.bandcamp.com/track/lets-heal",
+    "note": "The Bandcamp profile for The Campbell Brothers lists Rochester, New York on the release page for “Let's Heal”.",
+    "host": "campbellbrothers",
+    "selected": true
+  },
+  {
+    "code": "ES",
+    "artist": "Karla Leardini y su Mamacity Salsa Orchestra",
+    "source": "https://karlaleardiniysumamacity.bandcamp.com/track/vuelve",
+    "note": "The Bandcamp profile for Karla Leardini y su Mamacity Salsa Orchestra lists Barcelona, Spain on the release page for “Vuelve”.",
+    "host": "karlaleardiniysumamacity",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Rogê",
+    "source": "https://roge.bandcamp.com/track/100-samba",
+    "note": "The Bandcamp profile for Rogê lists California on the release page for “100% Samba”.",
+    "host": "roge",
+    "selected": true
+  },
+  {
+    "code": "BR",
+    "artist": "Germano da Silva",
+    "source": "https://germanodasilva.bandcamp.com/track/o-acaso-do-ar",
+    "note": "The Bandcamp profile for Germano da Silva lists RS, Brazil on the release page for “o acaso do ar”.",
+    "host": "germanodasilva",
+    "selected": true
+  },
+  {
+    "code": "BR",
+    "artist": "Stella Cezar",
+    "source": "https://stellacezar.bandcamp.com/track/mera-impress-o",
+    "note": "The Bandcamp profile for Stella Cezar lists Brazil on the release page for “Mera Impressão”.",
+    "host": "stellacezar",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Natasha Wood",
+    "source": "https://natashawood.bandcamp.com/track/vov-americanizada",
+    "note": "The Bandcamp profile for Natasha Wood lists Los Angeles, California on the release page for “Vovó Americanizada”.",
+    "host": "natashawood",
+    "selected": true
+  },
+  {
+    "code": "BR",
+    "artist": "Respiro",
+    "source": "https://respiropunk.bandcamp.com/track/crente-de-cropped",
+    "note": "The Bandcamp profile for Respiro lists São Paulo, Brazil on the release page for “Crente de Cropped”.",
+    "host": "respiropunk",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Seu Pachequinho",
+    "source": "https://seupachequinho.bandcamp.com/track/sai-fora",
+    "note": "The Bandcamp profile for Seu Pachequinho lists Las Vegas, Nevada on the release page for “Sai Fora!”.",
+    "host": "seupachequinho",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "WEARRWOLF",
+    "source": "https://wearrwolf.bandcamp.com/track/hollywood-lay-low-d-savage-x-weiland-x-six-shooter-sally-remix",
+    "note": "The Bandcamp profile for WEARRWOLF lists New York on the release page for “HOLLYWOOD / LAY LOW (D. Savage x Weiland x Six Shooter Sally Remix)”.",
+    "host": "wearrwolf",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Scotstown Dance Band",
+    "source": "https://scotstowndanceband.bandcamp.com/track/scottish-country-dancing",
+    "note": "The Bandcamp profile for Scotstown Dance Band lists Scotland, UK on the release page for “Scottish Country Dancing”.",
+    "host": "scotstowndanceband",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "The Mangledwurzels",
+    "source": "https://themangledwurzels.bandcamp.com/track/somerset-maid",
+    "note": "The Bandcamp profile for The Mangledwurzels lists England, UK on the release page for “Somerset Maid”.",
+    "host": "themangledwurzels",
+    "selected": true
+  },
+  {
+    "code": "IT",
+    "artist": "Key O' Sea",
+    "source": "https://keyosea.bandcamp.com/track/drunken-sailor",
+    "note": "The Bandcamp profile for Key O' Sea lists Bologna, Italy on the release page for “Drunken Sailor”.",
+    "host": "keyosea",
+    "selected": true
+  },
+  {
+    "code": "BR",
+    "artist": "Reconquista",
+    "source": "https://serestarock.bandcamp.com/track/volte-amor",
+    "note": "The Bandcamp profile for Reconquista lists Rio De Janeiro, Brazil on the release page for “Volte, Amor”.",
+    "host": "serestarock",
+    "selected": true
+  },
+  {
+    "code": "BR",
+    "artist": "Arena Country",
+    "source": "https://arenacountry.bandcamp.com/track/n-o-vou-mentir",
+    "note": "The Bandcamp profile for Arena Country lists Cuiabá, Brazil on the release page for “Não Vou Mentir”.",
+    "host": "arenacountry",
+    "selected": true
+  },
+  {
+    "code": "FI",
+    "artist": "MeNaiset",
+    "source": "https://menaiset.bandcamp.com/track/p-r-juuskmine",
+    "note": "The Bandcamp profile for MeNaiset lists Helsinki, Finland on the release page for “Pööräjuuskmine”.",
+    "host": "menaiset",
+    "selected": true
+  },
+  {
+    "code": "KR",
+    "artist": "J E L L O",
+    "source": "https://jello3.bandcamp.com/track/pop-dat-jessy-jello-edit",
+    "note": "The Bandcamp profile for J E L L O lists Seoul, South Korea on the release page for “POP DAT JESSY (JELLO EDIT)”.",
+    "host": "jello3",
+    "selected": true
+  },
+  {
+    "code": "EG",
+    "artist": "NABO THE DANGER BOY",
+    "source": "https://nabothedangerboy.bandcamp.com/track/al-capone",
+    "note": "The Bandcamp profile for NABO THE DANGER BOY lists Egypt on the release page for “Al capone”.",
+    "host": "nabothedangerboy",
+    "selected": true
+  },
+  {
+    "code": "EG",
+    "artist": "Riff",
+    "source": "https://riff.bandcamp.com/track/-",
+    "note": "The Bandcamp profile for Riff lists Cairo, Egypt on the release page for “ماتِخْسَرنيش”.",
+    "host": "riff",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Leyendas Del Pacifico",
+    "source": "https://leyendasdelpacifico.bandcamp.com/track/esos-ojitos-demo",
+    "note": "The Bandcamp profile for Leyendas Del Pacifico lists Hayward, California on the release page for “Esos Ojitos (Demo)”.",
+    "host": "leyendasdelpacifico",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Johnny Z",
+    "source": "https://spotlightrecordings.bandcamp.com/track/blue-drink",
+    "note": "The Bandcamp profile for Johnny Z lists Owosso, Michigan on the release page for “Blue Drink”.",
+    "host": "spotlightrecordings",
+    "selected": true
+  },
+  {
+    "code": "NL",
+    "artist": "Robin Noppen",
+    "source": "https://robinnoppen.bandcamp.com/track/let-me-feel-alright",
+    "note": "The Bandcamp profile for Robin Noppen lists Leeuwarden, Netherlands on the release page for “Let Me Feel Alright”.",
+    "host": "robinnoppen",
+    "selected": true
+  },
+  {
+    "code": "AU",
+    "artist": "Snake Bite Whisky",
+    "source": "https://snakebitewhisky.bandcamp.com/track/raised-in-hell",
+    "note": "The Bandcamp profile for Snake Bite Whisky lists Brisbane, Australia on the release page for “Raised In Hell”.",
+    "host": "snakebitewhisky",
+    "selected": true
+  },
+  {
+    "code": "CZ",
+    "artist": "We The Same",
+    "source": "https://wethesame.bandcamp.com/track/globular",
+    "note": "The Bandcamp profile for We The Same lists Prague, Czechia on the release page for “Globular”.",
+    "host": "wethesame",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Codeine",
+    "source": "https://codeineband.bandcamp.com/track/sea",
+    "note": "The Bandcamp profile for Codeine lists New York, New York on the release page for “Sea”.",
+    "host": "codeineband",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Reginald C Harris",
+    "source": "https://reginaldcharris.bandcamp.com/track/ridin-thru-campcreek-long-day-instrumental",
+    "note": "The Bandcamp profile for Reginald C Harris lists Atlanta, Georgia on the release page for “Ridin Thru Campcreek - Long Day (Instrumental)”.",
+    "host": "reginaldcharris",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "John Robert Hunter",
+    "source": "https://johnhunter.bandcamp.com/track/what-is-love-a-foolish-word",
+    "note": "The Bandcamp profile for John Robert Hunter lists Salisbury, UK on the release page for “What Is Love? (A Foolish Word)”.",
+    "host": "johnhunter",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Villalobos Brothers",
+    "source": "https://villalobosbrothers.bandcamp.com/track/san-lorenzo",
+    "note": "The Bandcamp profile for Villalobos Brothers lists New York, New York on the release page for “San Lorenzo”.",
+    "host": "villalobosbrothers",
+    "selected": true
+  },
+  {
+    "code": "MX",
+    "artist": "La Bruja De Texcoco",
+    "source": "https://labrujadetexcoco.bandcamp.com/track/laabe-muxhe-2",
+    "note": "The Bandcamp profile for La Bruja De Texcoco lists Mexico on the release page for “Laabe Muxhe”.",
+    "host": "labrujadetexcoco",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Mario y su Timbeko",
+    "source": "https://marioysutimbeko.bandcamp.com/track/llego-lo-que-tu-esperabas",
+    "note": "The Bandcamp profile for Mario y su Timbeko lists Austin, Texas on the release page for “Llego lo que tu esperabas”.",
+    "host": "marioysutimbeko",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Meridian Band",
+    "source": "https://m3ridianband.bandcamp.com/track/new-kind-of-love-2",
+    "note": "The Bandcamp profile for Meridian Band lists Los Angeles, California on the release page for “New Kind of Love”.",
+    "host": "m3ridianband",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "MARK209",
+    "source": "https://mark209.bandcamp.com/track/when-you-pray-pray-for-america",
+    "note": "The Bandcamp profile for MARK209 lists Nashville, Tennessee on the release page for “(When You Pray) Pray For America”.",
+    "host": "mark209",
+    "selected": true
+  },
+  {
+    "code": "NO",
+    "artist": "Lindstrøm",
+    "source": "https://lindstrom.bandcamp.com/track/the-magnificent",
+    "note": "The Bandcamp profile for Lindstrøm lists Norway on the release page for “The Magnificent”.",
+    "host": "lindstrom",
+    "selected": true
+  },
+  {
+    "code": "JP",
+    "artist": "BOMAYE",
+    "source": "https://bomaye.bandcamp.com/track/feat",
+    "note": "The Bandcamp profile for BOMAYE lists Japan on the release page for “天照大御神 (feat. 初音ミク)”.",
+    "host": "bomaye",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Sam Robson",
+    "source": "https://samrobson.bandcamp.com/track/deep-river",
+    "note": "The Bandcamp profile for Sam Robson lists UK on the release page for “Deep River”.",
+    "host": "samrobson",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Oberlin Steel",
+    "source": "https://oberlinsteel.bandcamp.com/track/curry-tabanca",
+    "note": "The Bandcamp profile for Oberlin Steel lists Oberlin, Ohio on the release page for “Curry Tabanca”.",
+    "host": "oberlinsteel",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Dave BanGz",
+    "source": "https://davebangz.bandcamp.com/track/bangbang",
+    "note": "The Bandcamp profile for Dave BanGz lists Greensboro, North Carolina on the release page for “BanGBanG”.",
+    "host": "davebangz",
+    "selected": true
+  },
+  {
+    "code": "IN",
+    "artist": "Moksh",
+    "source": "https://mokshtheband.bandcamp.com/track/shiv-tandav-stotram",
+    "note": "The Bandcamp profile for Moksh lists HP, India on the release page for “Shiv Tandav Stotram”.",
+    "host": "mokshtheband",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Bridgetown Sextet",
+    "source": "https://bridgetownsextet.bandcamp.com/track/old-fashioned-love",
+    "note": "The Bandcamp profile for Bridgetown Sextet lists Portland, Oregon on the release page for “Old Fashioned Love”.",
+    "host": "bridgetownsextet",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "The Revelers",
+    "source": "https://therevelers.bandcamp.com/track/before-i-grow-too-old",
+    "note": "The Bandcamp profile for The Revelers lists Lafayette, Louisiana on the release page for “Before I Grow Too Old”.",
+    "host": "therevelers",
+    "selected": true
+  },
+  {
+    "code": "ES",
+    "artist": "Antonio Fontales",
+    "source": "https://antoniofontales.bandcamp.com/track/poema-sinf-nico-silenciosos-campos",
+    "note": "The Bandcamp profile for Antonio Fontales lists Madrid, Spain on the release page for “Poema sinfónico Silenciosos campos”.",
+    "host": "antoniofontales",
+    "selected": true
+  },
+  {
+    "code": "NO",
+    "artist": "Wobbler",
+    "source": "https://wobbler.bandcamp.com/track/from-silence-to-somewhere",
+    "note": "The Bandcamp profile for Wobbler lists Oslo, Norway on the release page for “From Silence to Somewhere”.",
+    "host": "wobbler",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Tyler Westcott",
+    "source": "https://tylerwestcott.bandcamp.com/track/talkin-pandemic-blues",
+    "note": "The Bandcamp profile for Tyler Westcott lists Buffalo, New York on the release page for “Talkin’ Pandemic Blues”.",
+    "host": "tylerwestcott",
+    "selected": true
+  },
+  {
+    "code": "BO",
+    "artist": "Carolina Rivero",
+    "source": "https://carolinarivero.bandcamp.com/track/el-trasnochador",
+    "note": "The Bandcamp profile for Carolina Rivero lists Santa Cruz, Bolivia on the release page for “El Trasnochador”.",
+    "host": "carolinarivero",
+    "selected": true
+  },
+  {
+    "code": "FR",
+    "artist": "Sangeet Quintet",
+    "source": "https://sangeetquintet.bandcamp.com/track/tarana-darbari",
+    "note": "The Bandcamp profile for Sangeet Quintet lists Lyon, France on the release page for “Tarana Darbari”.",
+    "host": "sangeetquintet",
+    "selected": true
+  },
+  {
+    "code": "PL",
+    "artist": "Cube-[x]",
+    "source": "https://cube-x.bandcamp.com/track/annihilator",
+    "note": "The Bandcamp profile for Cube-[x] lists Katowice, Poland on the release page for “Annihilator”.",
+    "host": "cube-x",
+    "selected": true
+  },
+  {
+    "code": "CA",
+    "artist": "Capri Everitt",
+    "source": "https://caprieveritt.bandcamp.com/track/breathe",
+    "note": "The Bandcamp profile for Capri Everitt lists Vancouver, British Columbia on the release page for “Breathe”.",
+    "host": "caprieveritt",
+    "selected": true
+  },
+  {
+    "code": "RU",
+    "artist": "zzile!",
+    "source": "https://zzile.bandcamp.com/track/lustful-adoration-audio-i-cant-lose-it",
+    "note": "The Bandcamp profile for zzile! lists Russia on the release page for “Lustful adoration audio (I can't lose it)”.",
+    "host": "zzile",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Walter T. Higgs",
+    "source": "https://walterthiggs.bandcamp.com/track/just-a-few-miles-to-go",
+    "note": "The Bandcamp profile for Walter T. Higgs lists Austin, Texas on the release page for “Just A Few Miles To Go”.",
+    "host": "walterthiggs",
+    "selected": true
+  },
+  {
+    "code": "FR",
+    "artist": "Atomiste",
+    "source": "https://atomiste.bandcamp.com/track/this-is-beyond-all-of-us-2",
+    "note": "The Bandcamp profile for Atomiste lists France on the release page for “This is Beyond All of Us”.",
+    "host": "atomiste",
+    "selected": true
+  },
+  {
+    "code": "IN",
+    "artist": "Pt. Satyasheel Deshpande",
+    "source": "https://satyasheel.bandcamp.com/track/thumri-laag-rahi",
+    "note": "The Bandcamp profile for Pt. Satyasheel Deshpande lists Mumbai, India on the release page for “Thumri - Laag Rahi”.",
+    "host": "satyasheel",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Ken Sharp",
+    "source": "https://kensharp.bandcamp.com/track/happy-day-happy-dream",
+    "note": "The Bandcamp profile for Ken Sharp lists Los Angeles, California on the release page for “Happy Day, Happy Dream”.",
+    "host": "kensharp",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "The Po’ Ramblin’ Boys",
+    "source": "https://theporamblinboys.bandcamp.com/track/toil-tears-trouble",
+    "note": "The Bandcamp profile for The Po’ Ramblin’ Boys lists Tennessee on the release page for “Toil, Tears & Trouble”.",
+    "host": "theporamblinboys",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Manifest",
+    "source": "https://manifestsings.bandcamp.com/track/according-to-his-purpose",
+    "note": "The Bandcamp profile for Manifest lists New York, New York on the release page for “According to His Purpose”.",
+    "host": "manifestsings",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Jim Altamore",
+    "source": "https://jimaltamore.bandcamp.com/track/that-old-black-magic",
+    "note": "The Bandcamp profile for Jim Altamore lists New York on the release page for “That Old Black Magic”.",
+    "host": "jimaltamore",
+    "selected": true
+  },
+  {
+    "code": "ZA",
+    "artist": "Mndo",
+    "source": "https://mndo.bandcamp.com/track/going-up",
+    "note": "The Bandcamp profile for Mndo lists Durban, South Africa on the release page for “Going Up”.",
+    "host": "mndo",
+    "selected": true
+  },
+  {
+    "code": "ES",
+    "artist": "KORRONTZI",
+    "source": "https://korrontzi.bandcamp.com/track/akerrak-adarrak-okerrak-2",
+    "note": "The Bandcamp profile for KORRONTZI lists Bilbao, Spain on the release page for “Akerrak Adarrak Okerrak”.",
+    "host": "korrontzi",
+    "selected": true
+  },
+  {
+    "code": "BR",
+    "artist": "Epic Church",
+    "source": "https://epicchurch.bandcamp.com/track/hristos-anesti",
+    "note": "The Bandcamp profile for Epic Church lists São Paulo, Brazil on the release page for “Χριστός Ανέστη - Hristos Anesti”.",
+    "host": "epicchurch",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Tayo Joyce",
+    "source": "https://tayojoyce.bandcamp.com/track/wondering",
+    "note": "The Bandcamp profile for Tayo Joyce lists Los Angeles, California on the release page for “Wondering”.",
+    "host": "tayojoyce",
+    "selected": true
+  },
+  {
+    "code": "BR",
+    "artist": "Tatá Aeroplano",
+    "source": "https://tataaeroplano.bandcamp.com/track/sartriana",
+    "note": "The Bandcamp profile for Tatá Aeroplano lists São Paulo, Brazil on the release page for “Sartriana”.",
+    "host": "tataaeroplano",
+    "selected": true
+  },
+  {
+    "code": "CU",
+    "artist": "Ernesto Díaz",
+    "source": "https://ernestrova.bandcamp.com/track/vas-caminando",
+    "note": "The Bandcamp profile for Ernesto Díaz lists Cuba on the release page for “Vas caminando”.",
+    "host": "ernestrova",
+    "selected": true
+  },
+  {
+    "code": "CA",
+    "artist": "Briga",
+    "source": "https://briga.bandcamp.com/track/dada-do-ta-shes-skuta-en-o-me-vija",
+    "note": "The Bandcamp profile for Briga lists Montreal, Québec on the release page for “Dada do ta shes s'kutaçen o me vija”.",
+    "host": "briga",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Talulah Gosh",
+    "source": "https://talulahgosh.bandcamp.com/track/beatnik-boy",
+    "note": "The Bandcamp profile for Talulah Gosh lists Oxford, UK on the release page for “Beatnik Boy”.",
+    "host": "talulahgosh",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "UnderHeadz",
+    "source": "https://underheadz.bandcamp.com/track/beat-the-system-jackin-mix-3",
+    "note": "The Bandcamp profile for UnderHeadz lists UK on the release page for “Beat The System (Jackin' Mix)”.",
+    "host": "underheadz",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Nick Garza's Get Along",
+    "source": "https://nickgarzasgetalong.bandcamp.com/track/last-urban-cowboy",
+    "note": "The Bandcamp profile for Nick Garza's Get Along lists Austin, Texas on the release page for “Last Urban Cowboy”.",
+    "host": "nickgarzasgetalong",
+    "selected": true
+  },
+  {
+    "code": "NR",
+    "artist": "sadbert",
+    "source": "https://sadbert.bandcamp.com/track/libertyvice",
+    "note": "The Bandcamp profile for sadbert lists Nauru on the release page for “libertyvice”.",
+    "host": "sadbert",
+    "selected": true
+  },
+  {
+    "code": "IT",
+    "artist": "MONDINA",
+    "source": "https://mondina.bandcamp.com/track/el-plebeyo",
+    "note": "The Bandcamp profile for MONDINA lists Turin, Italy on the release page for “El Plebeyo”.",
+    "host": "mondina",
+    "selected": true
+  },
+  {
+    "code": "IT",
+    "artist": "Pablo Despeyroux",
+    "source": "https://pablodespeyroux.bandcamp.com/track/la-partida-vals-venezolano",
+    "note": "The Bandcamp profile for Pablo Despeyroux lists Gonars, Italy on the release page for “La partida (vals venezolano)”.",
+    "host": "pablodespeyroux",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Trial of the Golden Witch",
+    "source": "https://trialofthegoldenwitch.bandcamp.com/track/fly-away-eternally-vapornoise",
+    "note": "The Bandcamp profile for Trial of the Golden Witch lists Norfolk, Virginia on the release page for “fly away eternally (VAPORNOISE)”.",
+    "host": "trialofthegoldenwitch",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "This Way to the Egress",
+    "source": "https://thiswaytotheegress1.bandcamp.com/track/tin-can-alley",
+    "note": "The Bandcamp profile for This Way to the Egress lists Bethlehem, Pennsylvania on the release page for “Tin Can Alley”.",
+    "host": "thiswaytotheegress1",
+    "selected": true
+  },
+  {
+    "code": "IN",
+    "artist": "Sanskrit Sense",
+    "source": "https://sanskritsense108.bandcamp.com/track/shri-suktam-vedic-chant",
+    "note": "The Bandcamp profile for Sanskrit Sense lists Vadodara, India on the release page for “Shri Suktam (Vedic chant)”.",
+    "host": "sanskritsense108",
+    "selected": true
+  },
+  {
+    "code": "FI",
+    "artist": "Markus Junnikkala",
+    "source": "https://markusjunnikkala.bandcamp.com/track/the-breachway-network",
+    "note": "The Bandcamp profile for Markus Junnikkala lists Finland on the release page for “The Breachway Network”.",
+    "host": "markusjunnikkala",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Mjölnerella",
+    "source": "https://mjolnerella.bandcamp.com/track/stolt-och-stark",
+    "note": "The Bandcamp profile for Mjölnerella lists Austin, Texas on the release page for “Stolt och Stark”.",
+    "host": "mjolnerella",
+    "selected": true
+  },
+  {
+    "code": "SE",
+    "artist": "Christer Lindén",
+    "source": "https://christerlindn.bandcamp.com/track/du-duger-fint",
+    "note": "The Bandcamp profile for Christer Lindén lists Karlstad, Sweden on the release page for “Du duger fint”.",
+    "host": "christerlindn",
+    "selected": true
+  },
+  {
+    "code": "JP",
+    "artist": "Malice Mizer",
+    "source": "https://malicemizer.bandcamp.com/track/sadness",
+    "note": "The Bandcamp profile for Malice Mizer lists Osaka, Japan on the release page for “Sadness”.",
+    "host": "malicemizer",
+    "selected": true
+  },
+  {
+    "code": "RU",
+    "artist": "Ashot Danielyan-Kolomin",
+    "source": "https://ashotdanielyan.bandcamp.com/track/waltz-in-a-no-1",
+    "note": "The Bandcamp profile for Ashot Danielyan-Kolomin lists Russia on the release page for “Waltz in A No. 1”.",
+    "host": "ashotdanielyan",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Cionar",
+    "source": "https://cionar.bandcamp.com/track/thig-am-b-ta",
+    "note": "The Bandcamp profile for Cionar lists Inverness, UK on the release page for “Thig am Bàta”.",
+    "host": "cionar",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "djfix & Jek",
+    "source": "https://djfixjek.bandcamp.com/track/planatek",
+    "note": "The Bandcamp profile for djfix & Jek lists Brooklyn, New York on the release page for “Planatek”.",
+    "host": "djfixjek",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "VOLK",
+    "source": "https://livevolk.bandcamp.com/track/simple-western-song",
+    "note": "The Bandcamp profile for VOLK lists Nashville, Tennessee on the release page for “Simple Western Song”.",
+    "host": "livevolk",
+    "selected": true
+  },
+  {
+    "code": "FI",
+    "artist": "Meadow Grove",
+    "source": "https://meadowgrove.bandcamp.com/track/a-winter-fairy-tale",
+    "note": "The Bandcamp profile for Meadow Grove lists Finland on the release page for “A Winter Fairy Tale”.",
+    "host": "meadowgrove",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "AmI",
+    "source": "https://ambientintelligence.bandcamp.com/track/mmm",
+    "note": "The Bandcamp profile for AmI lists London, UK on the release page for “MMM”.",
+    "host": "ambientintelligence",
+    "selected": true
+  },
+  {
+    "code": "NL",
+    "artist": "Trinity",
+    "source": "https://bandtrinity.bandcamp.com/track/rise-again",
+    "note": "The Bandcamp profile for Trinity lists Wezep, Netherlands on the release page for “Rise Again”.",
+    "host": "bandtrinity",
+    "selected": true
+  },
+  {
+    "code": "GB",
+    "artist": "Chantelle Smith & Richard Wileman",
+    "source": "https://smith-wileman.bandcamp.com/track/samhain-tree",
+    "note": "The Bandcamp profile for Chantelle Smith & Richard Wileman lists Swindon, UK on the release page for “Samhain Tree”.",
+    "host": "smith-wileman",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Rue ’66",
+    "source": "https://rue66.bandcamp.com/track/partie-de-dames",
+    "note": "The Bandcamp profile for Rue ’66 lists San Francisco, California on the release page for “Partie de Dames”.",
+    "host": "rue66",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Yulia Musayelyan",
+    "source": "https://yuliamusayelyan.bandcamp.com/track/zamba-de-usted",
+    "note": "The Bandcamp profile for Yulia Musayelyan lists Boston, Massachusetts on the release page for “Zamba de Usted”.",
+    "host": "yuliamusayelyan",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Joey Weisenberg",
+    "source": "https://joeyweisenberg.bandcamp.com/track/lmikdashech-tuv",
+    "note": "The Bandcamp profile for Joey Weisenberg lists Philadelphia, Pennsylvania on the release page for “L'mikdashech Tuv”.",
+    "host": "joeyweisenberg",
+    "selected": true
+  },
+  {
+    "code": "CA",
+    "artist": "I.Con Twins",
+    "source": "https://icontwins.bandcamp.com/track/the-hero-inside",
+    "note": "The Bandcamp profile for I.Con Twins lists Calgary, Alberta on the release page for “The Hero Inside”.",
+    "host": "icontwins",
+    "selected": true
+  },
+  {
+    "code": "US",
+    "artist": "Zydeco Voodoo",
+    "source": "https://zydecovoodoo1.bandcamp.com/track/zydeco-beach",
+    "note": "The Bandcamp profile for Zydeco Voodoo lists Chicago, Illinois on the release page for “Zydeco Beach”.",
+    "host": "zydecovoodoo1",
+    "selected": true
+  }
+]

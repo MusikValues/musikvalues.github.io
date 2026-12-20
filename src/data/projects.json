@@ -1,0 +1,329 @@
+[
+  {
+    "id": "project-jc303",
+    "title": "JC-303 acid bass synth",
+    "source": "midilab · GitHub",
+    "url": "https://github.com/midilab/jc303",
+    "note": "An open TB-303 emulation with source and build options for several plugin formats.",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-kick",
+    "title": "ChowKick drum synthesizer",
+    "source": "Chowdhury DSP · GitHub",
+    "url": "https://github.com/Chowdhury-DSP/ChowKick",
+    "note": "Trace a synthesised kick through a model of an analogue drum machine circuit.",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-surge",
+    "title": "Surge XT hybrid synthesizer",
+    "source": "Surge Synth Team · GitHub",
+    "url": "https://github.com/surge-synthesizer/surge",
+    "note": "Explore oscillators, filters and modulation in the source of a hybrid synthesizer.",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-short",
+    "title": "Shortcircuit XT sampler",
+    "source": "Surge Synth Team · GitHub",
+    "url": "https://github.com/surge-synthesizer/shortcircuit-xt",
+    "note": "The sampler project includes source and development builds for experimenting with layered and mapped samples.",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-matrix",
+    "title": "Chow Matrix delay",
+    "source": "Chowdhury DSP · GitHub",
+    "url": "https://github.com/Chowdhury-DSP/ChowMatrix",
+    "note": "Follow a delay signal through branches of connected echoes in this open-source effect.",
+    "topics": [
+      "vst",
+      "mixing",
+      "sound-design"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-drive",
+    "title": "BYOD distortion modules",
+    "source": "Chowdhury DSP · GitHub",
+    "url": "https://github.com/Chowdhury-DSP/BYOD",
+    "note": "Compare software models of guitar pedals and combine distortion stages in a custom signal path.",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-dexed",
+    "title": "Dexed FM engine",
+    "source": "asb2m10 · GitHub",
+    "url": "https://github.com/asb2m10/dexed",
+    "note": "Study a DX7-style frequency modulation engine, its envelopes and patch format.",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-helm",
+    "title": "Helm polyphonic synthesizer",
+    "source": "Matt Tytel · GitHub",
+    "url": "https://github.com/mtytel/helm",
+    "note": "A software instrument with visible modulation paths and a step sequencer. Includes the source for building it.",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-verb",
+    "title": "Dragonfly reverb suite",
+    "source": "Michael Willis · GitHub",
+    "url": "https://github.com/michaelwillis/dragonfly-reverb",
+    "note": "Compare the source for early reflections, hall, room and plate effects.",
+    "topics": [
+      "vst",
+      "mixing"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-tape",
+    "title": "Chow Tape Model",
+    "source": "Jatin Chowdhury · GitHub",
+    "url": "https://github.com/jatinchowdhury18/AnalogTapeModel",
+    "note": "An audio plugin project that models the physical behaviour of analogue recording tape.",
+    "topics": [
+      "vst",
+      "sound-design",
+      "mixing"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-sfz",
+    "title": "sfizz instrument plugins",
+    "source": "SFZTools · GitHub",
+    "url": "https://github.com/sfztools/sfizz-ui",
+    "note": "Build a sample instrument around the SFZ format. The project includes the VST3 interface.",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-ob",
+    "title": "OB-Xf polyphonic synth",
+    "source": "Surge Synth Team · GitHub",
+    "url": "https://github.com/surge-synthesizer/OB-Xf",
+    "note": "An open virtual analogue instrument inspired by Oberheim polysynths, with code and development builds.",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-vital",
+    "title": "Vital wavetable engine",
+    "source": "Matt Tytel · GitHub",
+    "url": "https://github.com/mtytel/vital",
+    "note": "Inspect the oscillators and spectral processing of a wavetable synthesizer in its public source tree.",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-organ",
+    "title": "setBfree tonewheel organ",
+    "source": "Panther B · GitHub",
+    "url": "https://github.com/pantherb/setBfree",
+    "note": "Explore the DSP behind a MIDI-controlled tonewheel organ, including the rotary speaker effect.",
+    "topics": [
+      "synths",
+      "sound-design"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-radio",
+    "title": "Radio Music sample player",
+    "source": "Music Thing Modular",
+    "url": "https://www.musicthing.co.uk/Radio_Music_Build_Guide/",
+    "note": "Hardware build notes for a Eurorack sample player with a tuning control and a reset input.",
+    "topics": [
+      "diy"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-turing",
+    "title": "Turing Machine sequencer",
+    "source": "Music Thing Modular",
+    "url": "https://www.musicthing.co.uk/Turing-Machine/",
+    "note": "A hardware sequencer that moves between repeating a pattern and generating new values.",
+    "topics": [
+      "diy",
+      "synths"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-spring",
+    "title": "Spring reverb module",
+    "source": "Music Thing Modular",
+    "url": "https://www.musicthing.co.uk/Spring-Reverb/",
+    "note": "Read the design notes for a voltage-controlled reverb with a physical spring tank.",
+    "topics": [
+      "diy"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-controller",
+    "title": "MIDI controller project",
+    "source": "Silveira · GitHub",
+    "url": "https://github.com/silveirago/DIY-Midi-Controller-full",
+    "note": "The project documents controls, components and firmware for a custom MIDI performance controller.",
+    "topics": [
+      "diy",
+      "performance"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-drum",
+    "title": "EDU DIY Kick Drum",
+    "source": "Erica Synths",
+    "url": "https://www.ericasynths.lv/edu-diy-kick-drum-2714/",
+    "note": "Find the dedicated drum module manual and circuit explanations on the designer’s page.",
+    "topics": [
+      "diy",
+      "synths"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-vco",
+    "title": "The x0xb0x build archive",
+    "source": "x0xb0x · GitHub",
+    "url": "https://github.com/x0xb0x/x0xb0x.github.io",
+    "note": "The community maintains build and troubleshooting material for this 303-style kit. Find Ladyada’s original documentation in the pages folder.",
+    "topics": [
+      "diy",
+      "synths"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-rack",
+    "title": "Eurorack schematics archive",
+    "source": "Erica Synths · GitHub",
+    "url": "https://github.com/erica-synths/diy-eurorack",
+    "note": "Legacy module schematics, circuit boards and parts lists released by the manufacturer.",
+    "topics": [
+      "diy",
+      "synths"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-pedal",
+    "title": "Guitar pedal kit workshop",
+    "source": "General Guitar Gadgets",
+    "url": "https://generalguitargadgets.com/how-to-build-it/",
+    "note": "A builder’s reference for effects pedals, with links to enclosure work, soldering and testing.",
+    "topics": [
+      "diy"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-stereo",
+    "title": "Mid-side stereo microphone",
+    "source": "Instructables · MS Alice",
+    "url": "https://www.instructables.com/Build-the-MS-Alice-Stereo-Microphone/",
+    "note": "A microphone project for capturing a central sound source and the space to either side.",
+    "topics": [
+      "diy",
+      "recording"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-head",
+    "title": "Binaural recording head",
+    "source": "Instructables",
+    "url": "https://www.instructables.com/Binaural-Head-for-Stereo-Recording/",
+    "note": "Follow a stereo field recording project built around the placement of two small microphones.",
+    "topics": [
+      "diy",
+      "recording"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-trs",
+    "title": "TRS MIDI adapter specification",
+    "source": "MIDI Association",
+    "url": "https://midi.org/specification-for-trs-adapters-adopted-and-released",
+    "note": "Check the standard wiring for compact MIDI connections before choosing an adapter.",
+    "topics": [
+      "cables"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-jack",
+    "title": "Quarter-inch plug assembly",
+    "source": "Neutrik · PDF",
+    "url": "https://www.neutrik.com/media/19528/download/Assembly%20Instruction%20-%20Professional%20Phone%20Plugs%20PX%20Series.pdf?v=1",
+    "note": "The manufacturer’s drawings for the PX series of jack plugs, including two- and three-contact versions.",
+    "topics": [
+      "cables"
+    ],
+    "genres": []
+  },
+  {
+    "id": "project-speak",
+    "title": "speakON speaker connectors",
+    "source": "Neutrik · PDF",
+    "url": "https://www.neutrik.com/media/17125/download/BDA%20638%20V4%20-%20speakON%20NL2FXX-W-x%20%26%20NL4FXX-W-x.pdf?v=4",
+    "note": "Connector drawings for NL2FXX and NL4FXX speaker cables. Check the exact model and the system wiring at the source.",
+    "topics": [
+      "cables"
+    ],
+    "genres": []
+  }
+]

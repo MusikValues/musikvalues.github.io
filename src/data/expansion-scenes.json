@@ -1,0 +1,2296 @@
+[
+  {
+    "id": "next-scene-group-chicago-house",
+    "title": "House music in Chicago",
+    "source": "Reddit · r/chicagohouse",
+    "url": "https://www.reddit.com/r/chicagohouse/",
+    "note": "Look for Chicago artists and local club history, then follow the community’s listening tips.",
+    "genres": [
+      "chicago-house"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-progressive-house",
+    "title": "Progressive house selectors",
+    "source": "Reddit · r/progressivehouse",
+    "url": "https://www.reddit.com/r/progressivehouse/",
+    "note": "A place to compare long DJ sets, track selections and the different meanings of progressive house.",
+    "genres": [
+      "progressive-house"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-french-house",
+    "title": "French house collectors",
+    "source": "Reddit · r/FrenchHouse",
+    "url": "https://www.reddit.com/r/FrenchHouse/",
+    "note": "Listeners share filter house records and discuss the producers behind the French touch.",
+    "genres": [
+      "french-house"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-acid-techno",
+    "title": "Acid techno heads",
+    "source": "Reddit · r/acidtechno",
+    "url": "https://www.reddit.com/r/acidtechno/",
+    "note": "Find DJ mixes and follow the conversation around tracks built on resonant acid lines.",
+    "genres": [
+      "acid-techno"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-melodic-techno",
+    "title": "Melodic techno listeners",
+    "source": "Reddit · r/MelodicTechno",
+    "url": "https://www.reddit.com/r/MelodicTechno/",
+    "note": "Compare the labels and artists listeners associate with the melodic end of techno.",
+    "genres": [
+      "melodic-techno"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-liquid-dnb",
+    "title": "Liquid DnB community",
+    "source": "Reddit · r/liquiddnb",
+    "url": "https://www.reddit.com/r/liquiddnb/",
+    "note": "Explore listener mixes, new productions and discussions of what gives a track its liquid feel.",
+    "genres": [
+      "liquid-dnb"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-neurofunk",
+    "title": "Neurofunk listeners",
+    "source": "Reddit · r/NeuroFunk",
+    "url": "https://www.reddit.com/r/NeuroFunk/",
+    "note": "Browse bass-heavy releases and hear which albums members recommend for close listening.",
+    "genres": [
+      "neurofunk"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-gabber",
+    "title": "Gabber community",
+    "source": "Reddit · r/gabber",
+    "url": "https://www.reddit.com/r/gabber/",
+    "note": "A meeting place for listeners interested in early hardcore, hard kicks and the gabber scene.",
+    "genres": [
+      "gabber"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-breakcore",
+    "title": "Breakcore exchanges",
+    "source": "Reddit · r/breakcore",
+    "url": "https://www.reddit.com/r/breakcore/",
+    "note": "Find releases and conversations about break manipulation and the boundaries of breakcore.",
+    "genres": [
+      "breakcore"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-synthwave",
+    "title": "New retro wave",
+    "source": "Reddit · r/newretrowave",
+    "url": "https://www.reddit.com/r/newretrowave/",
+    "note": "Fans share synthwave records, instrumental favourites and music with a retro electronic sound.",
+    "genres": [
+      "synthwave"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-vaporwave",
+    "title": "Vaporwave listeners and makers",
+    "source": "Reddit · r/Vaporwave",
+    "url": "https://www.reddit.com/r/Vaporwave/",
+    "note": "Trace aliases, themed releases and the different directions sample-based vaporwave has taken.",
+    "genres": [
+      "vaporwave"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-trip-hop",
+    "title": "Trip-hop listening circle",
+    "source": "Reddit · r/triphop",
+    "url": "https://www.reddit.com/r/triphop/",
+    "note": "Discover records built on slow beats, sampled atmospheres and close vocal performances.",
+    "genres": [
+      "trip-hop"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-downtempo",
+    "title": "Downtempo discoveries",
+    "source": "Reddit · r/downtempo",
+    "url": "https://www.reddit.com/r/downtempo/",
+    "note": "Find spacious electronic tracks and compare album suggestions for slower listening sessions.",
+    "genres": [
+      "downtempo"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-experimental",
+    "title": "Experimental music exchange",
+    "source": "Reddit · r/experimentalmusic",
+    "url": "https://www.reddit.com/r/experimentalmusic/",
+    "note": "Follow unfamiliar composers, small releases and debates about experimental practice.",
+    "genres": [
+      "experimental"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-noise",
+    "title": "Noise music community",
+    "source": "Reddit · r/noisemusic",
+    "url": "https://www.reddit.com/r/noisemusic/",
+    "note": "Artists and listeners trade noise recordings and talk about the records that first caught their attention.",
+    "genres": [
+      "noise"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-drone",
+    "title": "Drone music listeners",
+    "source": "Reddit · r/drone",
+    "url": "https://www.reddit.com/r/drone/",
+    "note": "Follow long-form releases and conversations about hearing small changes in sustained sound.",
+    "genres": [
+      "drone"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-musique-concrete",
+    "title": "Musique concrète exchange",
+    "source": "Reddit · r/musiconcrete",
+    "url": "https://www.reddit.com/r/musiconcrete/",
+    "note": "Use the community’s categories to find work built from manipulated recordings.",
+    "genres": [
+      "musique-concrete"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-industrial",
+    "title": "Industrial music community",
+    "source": "Reddit · r/industrialmusic",
+    "url": "https://www.reddit.com/r/industrialmusic/",
+    "note": "Compare different eras of industrial music through listener recommendations and artist discussions.",
+    "genres": [
+      "industrial"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-gangsta-rap",
+    "title": "West Coast rap community",
+    "source": "Reddit · r/WestCoastRapCommunity",
+    "url": "https://www.reddit.com/r/WestCoastRapCommunity/",
+    "note": "Explore the West Coast strand of gangsta rap through debates about which albums hold up today.",
+    "genres": [
+      "gangsta-rap"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-cloud-rap",
+    "title": "Cloud rap listeners",
+    "source": "Reddit · r/CloudRap",
+    "url": "https://www.reddit.com/r/CloudRap/",
+    "note": "Trace producers, mixtapes and collaborations across the atmospheric side of rap.",
+    "genres": [
+      "cloud-rap"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-gypsy-jazz",
+    "title": "Jazz manouche players",
+    "source": "Reddit · r/gypsyjazz",
+    "url": "https://www.reddit.com/r/gypsyjazz/",
+    "note": "A space for comparing acoustic swing guitar technique, recordings and repertoire.",
+    "genres": [
+      "gypsy-jazz"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-blues-rock",
+    "title": "Blues rock community",
+    "source": "Reddit · r/bluesrock",
+    "url": "https://www.reddit.com/r/bluesrock/",
+    "note": "Follow guitar-led bands across generations, from early blues rock releases to new recordings.",
+    "genres": [
+      "blues-rock"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-hard-rock",
+    "title": "Hard rock listeners",
+    "source": "Reddit · r/HardRock",
+    "url": "https://www.reddit.com/r/HardRock/",
+    "note": "Compare bands and album suggestions at the heavier end of rock.",
+    "genres": [
+      "hard-rock"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-alternative-rock",
+    "title": "Alternative rock exchange",
+    "source": "Reddit · r/Alternativerock",
+    "url": "https://www.reddit.com/r/Alternativerock/",
+    "note": "A group for finding guitar bands and building a collection beyond familiar singles.",
+    "genres": [
+      "alternative-rock"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-post-rock",
+    "title": "Post-rock listeners",
+    "source": "Reddit · r/postrock",
+    "url": "https://www.reddit.com/r/postrock/",
+    "note": "Find new instrumental groups and compare how different bands build tension across a record.",
+    "genres": [
+      "post-rock"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-math-rock",
+    "title": "Math rock players and listeners",
+    "source": "Reddit · r/mathrock",
+    "url": "https://www.reddit.com/r/mathrock/",
+    "note": "Members share guitar parts, rhythmically intricate songs and favourite releases.",
+    "genres": [
+      "math-rock"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-indie-pop",
+    "title": "Indie pop discoveries",
+    "source": "Reddit · r/indiepop",
+    "url": "https://www.reddit.com/r/indiepop/",
+    "note": "Follow independent pop records and recommendations for songwriters with a melodic focus.",
+    "genres": [
+      "indie-pop"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-j-pop",
+    "title": "Japanese pop community",
+    "source": "Reddit · r/jpop",
+    "url": "https://www.reddit.com/r/jpop/",
+    "note": "Browse Japanese pop releases and compare artists recommended by returning listeners.",
+    "genres": [
+      "j-pop"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-city-pop",
+    "title": "City pop collectors",
+    "source": "Reddit · r/citypop",
+    "url": "https://www.reddit.com/r/citypop/",
+    "note": "Listeners discuss Japanese records, standout tracks and how to find unfamiliar city pop artists.",
+    "genres": [
+      "city-pop"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-heavy-metal",
+    "title": "Heavy metal community",
+    "source": "Reddit · r/heavymetal",
+    "url": "https://www.reddit.com/r/heavymetal/",
+    "note": "Explore classic bands and newer groups drawing on traditional heavy metal.",
+    "genres": [
+      "heavy-metal"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-progressive-metal",
+    "title": "Progressive metal listeners",
+    "source": "Reddit · r/progmetal",
+    "url": "https://www.reddit.com/r/progmetal/",
+    "note": "Follow extended compositions and compare the bands listeners recommend to new fans.",
+    "genres": [
+      "progressive-metal"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-power-metal",
+    "title": "Power metal community",
+    "source": "Reddit · r/PowerMetal",
+    "url": "https://www.reddit.com/r/PowerMetal/",
+    "note": "A place to explore melodic metal albums and discuss their influence on later bands.",
+    "genres": [
+      "power-metal"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-nu-metal",
+    "title": "Nu metal community",
+    "source": "Reddit · r/numetal",
+    "url": "https://www.reddit.com/r/numetal/",
+    "note": "Listeners share records and discuss how different groups combine heavy riffs, rap and melody.",
+    "genres": [
+      "nu-metal"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-metalcore",
+    "title": "Metalcore exchange",
+    "source": "Reddit · r/Metalcore",
+    "url": "https://www.reddit.com/r/Metalcore/",
+    "note": "Explore new tracks, album discussions and the changing relationship between hardcore and metal.",
+    "genres": [
+      "metalcore"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-disco",
+    "title": "Disco record collectors",
+    "source": "Reddit · r/Disco",
+    "url": "https://www.reddit.com/r/Disco/",
+    "note": "Find dance floor favourites, vinyl suggestions and full-length disco records.",
+    "genres": [
+      "disco"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-flamenco",
+    "title": "Flamenco players and listeners",
+    "source": "Reddit · r/Flamenco",
+    "url": "https://www.reddit.com/r/Flamenco/",
+    "note": "Discover singers, guitarists and performances through a community interested in flamenco traditions.",
+    "genres": [
+      "flamenco"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-klezmer",
+    "title": "Klezmer players",
+    "source": "Reddit · r/klezmer",
+    "url": "https://www.reddit.com/r/klezmer/",
+    "note": "Players share tune sources, learning material and recordings of traditional Jewish instrumental music.",
+    "genres": [
+      "klezmer"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-bachata",
+    "title": "Bachata dancers and listeners",
+    "source": "Reddit · r/Bachata",
+    "url": "https://www.reddit.com/r/Bachata/",
+    "note": "Dancers compare traditional Dominican bachata with modern recordings and trade song ideas.",
+    "genres": [
+      "bachata"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-afrobeats",
+    "title": "Afrobeats listeners",
+    "source": "Reddit · r/AfroBeats",
+    "url": "https://www.reddit.com/r/AfroBeats/",
+    "note": "A community for exploring contemporary West African pop artists and new releases.",
+    "genres": [
+      "afrobeats"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-soundtrack",
+    "title": "Soundtrack collectors",
+    "source": "Reddit · r/soundtracks",
+    "url": "https://www.reddit.com/r/soundtracks/",
+    "note": "Browse soundtrack albums and discuss how music changes when heard away from the screen.",
+    "genres": [
+      "soundtrack"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-video-game-music",
+    "title": "Game music listeners",
+    "source": "Reddit · r/gamemusic",
+    "url": "https://www.reddit.com/r/gamemusic/",
+    "note": "Follow composers, sound teams and memorable themes across different games and systems.",
+    "genres": [
+      "video-game-music"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-detroit-techno",
+    "title": "Detroit Techno Militia",
+    "source": "Detroit Techno Militia",
+    "url": "https://www.detroittechnomilitia.com/sample-page/",
+    "note": "Meet the collective and read how its members came together around the history and future of Detroit techno.",
+    "genres": [
+      "detroit-techno"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-cool-jazz",
+    "title": "Revisiting Birth of the Cool",
+    "source": "The Jazz Kitchen",
+    "url": "https://calendar.thejazzkitchen.com/shows/kent-hickey-nonet-the-music-of-birth-of-the-cool-miles-at-100-31-mar",
+    "note": "A concert archive lists the musicians and instruments in Kent Hickey’s nine-piece ensemble revisiting the Miles Davis arrangements.",
+    "genres": [
+      "cool-jazz"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-hard-bop",
+    "title": "Hard Bop Ensemble",
+    "source": "The Jazzschool",
+    "url": "https://jazzschool.org/community-programs/event/hard-bop-ensemble/",
+    "note": "This community ensemble studies phrasing and group interplay through the repertoire of Horace Silver, Art Blakey and others.",
+    "genres": [
+      "hard-bop"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-rock-and-roll",
+    "title": "Iowa Rock ’n Roll Music Association",
+    "source": "Iowa Rock ’n Roll Music Association",
+    "url": "https://www.iowarocknroll.com/about-us",
+    "note": "Explore a regional organisation that preserves the history of early rock and roll and the musicians behind it.",
+    "genres": [
+      "rock-and-roll"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-samba",
+    "title": "The London School of Samba bateria",
+    "source": "London School of Samba",
+    "url": "https://londonschoolofsamba.co.uk/bateria-teachers/",
+    "note": "Meet the percussion teachers and find out how beginner and experienced players can join a samba workshop.",
+    "genres": [
+      "samba"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-merengue",
+    "title": "Conjunto Los Quisqueyanos",
+    "source": "New York Folklore",
+    "url": "https://nyfolklore.org/event/new-york-folklore-presents-traditional-merengue/",
+    "note": "Meet the accordion, tambora, güira and marímbula players in a Dominican merengue típico ensemble based in New York.",
+    "genres": [
+      "merengue"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-gospel",
+    "title": "Gospel Music Association",
+    "source": "Gospel Music Association",
+    "url": "https://gospelmusic.org/about-gma",
+    "note": "An introduction to a professional network for gospel performers, writers and people working in the music industry.",
+    "genres": [
+      "gospel"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-traditional-gospel",
+    "title": "The Philly Gospel Choir",
+    "source": "Meetup",
+    "url": "https://www.meetup.com/the-philly-gospel-choir/",
+    "note": "A Philadelphia community group welcomes singers of different experience levels to sing traditional gospel hymns together.",
+    "genres": [
+      "traditional-gospel"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-contemporary-gospel",
+    "title": "Shades of Praise",
+    "source": "Shades of Praise",
+    "url": "https://shadesofpraise.org/about-us",
+    "note": "Meet a New Orleans choir using contemporary African American gospel to bring singers and audiences together.",
+    "genres": [
+      "contemporary-gospel"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-group-film-score",
+    "title": "Society of Composers & Lyricists",
+    "source": "The SCL",
+    "url": "https://thescl.com/mission-and-history/",
+    "note": "Explore a professional community for people writing film music and songs for visual media.",
+    "genres": [
+      "film-score"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-thread-detroit-techno",
+    "title": "Detroit techno beyond the singles",
+    "source": "Reddit · r/Detroit",
+    "url": "https://www.reddit.com/r/Detroit/comments/1lx57tx/detroit_techno_album_recommendations/",
+    "note": "Detroit listeners build an album collection around local producers, including a full-length release by Underground Resistance.",
+    "genres": [
+      "detroit-techno"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-chicago-house",
+    "title": "Who still makes raw Chicago house?",
+    "source": "Reddit · r/House",
+    "url": "https://www.reddit.com/r/House/comments/1eboe51/raw_chicago_house_is_still_alive/",
+    "note": "DJs and collectors point to artists keeping the rougher sound of early Chicago records in circulation.",
+    "genres": [
+      "chicago-house"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-progressive-house",
+    "title": "Progressive house across a whole album",
+    "source": "Reddit · r/ClassicTrance",
+    "url": "https://www.reddit.com/r/ClassicTrance/comments/1x6n81j/what_are_your_favourite_progressive_house_albums/",
+    "note": "Compare suggestions for full-length records with the live mixes listeners name in the same discussion.",
+    "genres": [
+      "progressive-house"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-french-house",
+    "title": "What makes a French house classic?",
+    "source": "Reddit · r/FrenchHouse",
+    "url": "https://www.reddit.com/r/FrenchHouse/comments/qw4dqw/what_is_the_best_french_house_album_in_your/",
+    "note": "Listeners pick the records that best capture the style, then argue the case for their favourites.",
+    "genres": [
+      "french-house"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-acid-techno",
+    "title": "Following acid techno from record to set",
+    "source": "Reddit · r/Techno",
+    "url": "https://www.reddit.com/r/Techno/comments/18z7tps/acid_techno_djs_sets_albums_lets_have_em/",
+    "note": "A DJ thread connects individual tracks to artists, catalogues and longer mixes.",
+    "genres": [
+      "acid-techno"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-melodic-techno",
+    "title": "What belongs under melodic techno?",
+    "source": "Reddit · r/Techno",
+    "url": "https://www.reddit.com/r/Techno/comments/1ag1i6w/favourite_melodic_techno_tracks/",
+    "note": "Track suggestions lead to a debate about where a scene ends and a genre label starts.",
+    "genres": [
+      "melodic-techno"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-liquid-dnb",
+    "title": "Hearing liquid drum and bass in context",
+    "source": "Reddit · r/DnB",
+    "url": "https://www.reddit.com/r/DnB/comments/1tiw2vw/help_me_find_some_good_liquid_dnb/",
+    "note": "Listeners discuss where High Contrast fits between smoother liquid tracks and more break-driven music.",
+    "genres": [
+      "liquid-dnb"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-neurofunk",
+    "title": "Which neurofunk albums changed the sound?",
+    "source": "Reddit · r/NeuroFunk",
+    "url": "https://www.reddit.com/r/NeuroFunk/comments/1fomz67",
+    "note": "Fans nominate records they hear as milestones and compare them as complete albums.",
+    "genres": [
+      "neurofunk"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-gabber",
+    "title": "What follows Nasenbluten?",
+    "source": "Reddit · r/gabber",
+    "url": "https://www.reddit.com/r/gabber/comments/1qynemy/im_looking_for_recs/",
+    "note": "A listener comes from the abrasive end of gabber and asks for records with a similar impact.",
+    "genres": [
+      "gabber"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-breakcore",
+    "title": "Albums that hold a breakcore set together",
+    "source": "Reddit · r/breakcore",
+    "url": "https://www.reddit.com/r/breakcore/comments/1d0rg1a",
+    "note": "Listeners name favourite albums and pick out individual cuts worth hearing first.",
+    "genres": [
+      "breakcore"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-synthwave",
+    "title": "Building a five-album synthwave shelf",
+    "source": "Reddit · r/newretrowave",
+    "url": "https://www.reddit.com/r/newretrowave/comments/1evzhvz/top_5_synthwave_albums/",
+    "note": "Compare ranked lists and the instrumentals that earned each record a place.",
+    "genres": [
+      "synthwave"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-vaporwave",
+    "title": "Five ways into vaporwave",
+    "source": "Reddit · r/Vaporwave",
+    "url": "https://www.reddit.com/r/Vaporwave/comments/1qb6hv7/top_5_albums_to_get_into_vaporwave/",
+    "note": "Listeners compare introductory albums with related projects and more obscure releases.",
+    "genres": [
+      "vaporwave"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-trip-hop",
+    "title": "Where to go after Massive Attack",
+    "source": "Reddit · r/triphop",
+    "url": "https://www.reddit.com/r/triphop/comments/1wa2qoo/new_to_trip_hop/",
+    "note": "A first encounter with trip-hop leads to a discussion of other albums with a similar pull.",
+    "genres": [
+      "trip-hop"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-downtempo",
+    "title": "Music for the hours after a show",
+    "source": "Reddit · r/EDM",
+    "url": "https://www.reddit.com/r/EDM/comments/1j8clpp",
+    "note": "Listeners suggest slower records for winding down after a set.",
+    "genres": [
+      "downtempo"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-experimental",
+    "title": "An introduction for a curious friend",
+    "source": "Reddit · r/experimentalmusic",
+    "url": "https://www.reddit.com/r/experimentalmusic/comments/1vrfo8r/in_your_opinion_which_experimental_albums_are/",
+    "note": "Listeners make the case for approachable albums that still challenge familiar ways of hearing music.",
+    "genres": [
+      "experimental"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-noise",
+    "title": "The first record that made noise click",
+    "source": "Reddit · r/noisemusic",
+    "url": "https://www.reddit.com/r/noisemusic/comments/1mifssw",
+    "note": "Fans recall early encounters with noise and the unlikely records that prepared their ears.",
+    "genres": [
+      "noise"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-drone",
+    "title": "A first listening list for drone music",
+    "source": "Reddit · r/drone",
+    "url": "https://www.reddit.com/r/drone/comments/1raw3g1/new_to_drone_music_need_some_suggestion/",
+    "note": "Listeners suggest starting points across albums, shorter works and sustained textures.",
+    "genres": [
+      "drone"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-musique-concrete",
+    "title": "Listening to unfamiliar recorded sounds",
+    "source": "Reddit · r/industrialmusic",
+    "url": "https://www.reddit.com/r/industrialmusic/comments/1o75rvp/how_do_people_listen_to_musique_concrete_this/",
+    "note": "A discussion of the unease some listeners feel when a familiar sound is taken out of its usual setting.",
+    "genres": [
+      "musique-concrete"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-industrial",
+    "title": "After Nine Inch Nails and Skinny Puppy",
+    "source": "Reddit · r/industrialmusic",
+    "url": "https://www.reddit.com/r/industrialmusic/comments/1qayvv0/album_recommendations/",
+    "note": "Fans recommend paths beyond several widely known industrial records and bands.",
+    "genres": [
+      "industrial"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-gangsta-rap",
+    "title": "Three albums that define gangsta rap",
+    "source": "Reddit · r/90sHipHop",
+    "url": "https://www.reddit.com/r/90sHipHop/comments/1vo9xs6/what_are_your_top_3_gangsta_rap_albums_of_all_time/",
+    "note": "Compare the short lists listeners draw from the genre’s 1990s catalogue.",
+    "genres": [
+      "gangsta-rap"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-cloud-rap",
+    "title": "Cloud rap from single to album",
+    "source": "Reddit · r/CloudRap",
+    "url": "https://www.reddit.com/r/CloudRap/comments/1b3hzbz/best_cloud_rap_songsalbums/",
+    "note": "A listener looking for unfamiliar releases gets suggestions ranging from individual songs to longer projects.",
+    "genres": [
+      "cloud-rap"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-cool-jazz",
+    "title": "Where do listeners draw the cool jazz boundary?",
+    "source": "Reddit · r/Jazz",
+    "url": "https://www.reddit.com/r/Jazz/comments/1vfaci6/cool_jazz_hidden_gems/",
+    "note": "Collectors share less obvious recordings and discuss why the label can be hard to apply.",
+    "genres": [
+      "cool-jazz"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-hard-bop",
+    "title": "Hard bop after Art Blakey",
+    "source": "Reddit · r/Jazz",
+    "url": "https://www.reddit.com/r/Jazz/comments/pf8oc5/hard_bop_recommendations/",
+    "note": "Follow recommendations from the Jazz Messengers to other sessions and soloists.",
+    "genres": [
+      "hard-bop"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-gypsy-jazz",
+    "title": "Favourite records in the string swing tradition",
+    "source": "Reddit · r/gypsyjazz",
+    "url": "https://www.reddit.com/r/gypsyjazz/comments/1fgec0z",
+    "note": "Listeners compare full-length recordings in the jazz manouche tradition.",
+    "genres": [
+      "gypsy-jazz"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-rock-and-roll",
+    "title": "A listening assignment set in the 1950s",
+    "source": "Reddit · r/musicsuggestions",
+    "url": "https://www.reddit.com/r/musicsuggestions/comments/1r0jf7w/what_are_good_1950s_rock_and_roll_songs/",
+    "note": "Suggestions for early rock and roll include recordings by Buddy Holly and Ricky Nelson.",
+    "genres": [
+      "rock-and-roll"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-blues-rock",
+    "title": "Blues rock after the Black Keys",
+    "source": "Reddit · r/bluesrock",
+    "url": "https://www.reddit.com/r/bluesrock/comments/1rx2a0d/recommend_me_modern_bluesrock_like_the_black_keys/",
+    "note": "Listeners connect a contemporary guitar sound with earlier records, including ZZ Top’s debut.",
+    "genres": [
+      "blues-rock"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-hard-rock",
+    "title": "When did rock start sounding heavier?",
+    "source": "Reddit · r/HardRock",
+    "url": "https://www.reddit.com/r/HardRock/comments/nxh0n0/what_is_the_best_hard_rock_album_in_your_opinion/",
+    "note": "A question about favourite albums brings out memories of the style taking shape.",
+    "genres": [
+      "hard-rock"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-alternative-rock",
+    "title": "Expanding an alternative rock collection",
+    "source": "Reddit · r/Alternativerock",
+    "url": "https://www.reddit.com/r/Alternativerock/comments/1i0ha5g",
+    "note": "Listeners compare albums as entry points, including two different sides of Weezer.",
+    "genres": [
+      "alternative-rock"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-post-rock",
+    "title": "Five records for a grunge listener",
+    "source": "Reddit · r/postrock",
+    "url": "https://www.reddit.com/r/postrock/comments/1nhszt8",
+    "note": "Post-rock fans choose albums for someone coming from a different kind of guitar music.",
+    "genres": [
+      "post-rock"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-math-rock",
+    "title": "Where to start with math rock",
+    "source": "Reddit · r/mathrock",
+    "url": "https://www.reddit.com/r/mathrock/comments/1r6vm4n/what_math_rock_songsalbums_would_you_consider/",
+    "note": "Fans discuss essential songs, albums and listening resources, including Piglet’s Lava Land.",
+    "genres": [
+      "math-rock"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-indie-pop",
+    "title": "If you could recommend one indie pop record",
+    "source": "Reddit · r/indiepop",
+    "url": "https://www.reddit.com/r/indiepop/comments/pbbcqz",
+    "note": "A listener exploring a new style every day asks the community to settle on a single album.",
+    "genres": [
+      "indie-pop"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-j-pop",
+    "title": "Finding a way back into J-pop",
+    "source": "Reddit · r/jpop",
+    "url": "https://www.reddit.com/r/jpop/comments/1x57fuk/getting_back_into_jpop_need_album_recs/",
+    "note": "An interest in Japanese rock prompts a request for a fresh set of pop albums.",
+    "genres": [
+      "j-pop"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-city-pop",
+    "title": "Which city pop albums are essential?",
+    "source": "Reddit · r/citypop",
+    "url": "https://www.reddit.com/r/citypop/comments/1cz8cjs/what_are_the_necessary_city_pop_albums/",
+    "note": "Listeners exchange album recommendations and single out the songs that stayed with them.",
+    "genres": [
+      "city-pop"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-heavy-metal",
+    "title": "Traditional heavy metal beyond the obvious",
+    "source": "Reddit · r/MetalForTheMasses",
+    "url": "https://www.reddit.com/r/MetalForTheMasses/comments/1aenbuz/top_5_traditional_heavy_metal_albums/",
+    "note": "Metal listeners use a five-album limit to champion familiar classics and less famous records.",
+    "genres": [
+      "heavy-metal"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-progressive-metal",
+    "title": "First encounters with progressive metal",
+    "source": "Reddit · r/progmetal",
+    "url": "https://www.reddit.com/r/progmetal/comments/11lq1jh/what_are_some_must_listen_prog_metal_albums/",
+    "note": "Compare suggestions for new listeners with the records experienced fans keep coming back to.",
+    "genres": [
+      "progressive-metal"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-power-metal",
+    "title": "Ten records that shaped power metal",
+    "source": "Reddit · r/PowerMetal",
+    "url": "https://www.reddit.com/r/PowerMetal/comments/1oqj1mb/what_are_the_ten_most_essential_power_metal/",
+    "note": "Fans distinguish their personal favourites from albums they hear as influential.",
+    "genres": [
+      "power-metal"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-nu-metal",
+    "title": "Which nu metal albums still stand up?",
+    "source": "Reddit · r/MetalForTheMasses",
+    "url": "https://www.reddit.com/r/MetalForTheMasses/comments/1jbqsjj",
+    "note": "Listeners compare their favourites and discuss the appeal of System of a Down’s Toxicity.",
+    "genres": [
+      "nu-metal"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-metalcore",
+    "title": "Metalcore records without a weak track",
+    "source": "Reddit · r/Metalcore",
+    "url": "https://www.reddit.com/r/Metalcore/comments/16h3gy4/metalcore_albums_you_consider_to_be_perfect/",
+    "note": "Fans discuss albums that reward a complete listen and the records that drew them into the style.",
+    "genres": [
+      "metalcore"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-disco",
+    "title": "Disco records for a new collection",
+    "source": "Reddit · r/Disco",
+    "url": "https://www.reddit.com/r/Disco/comments/1ynucvg/recommendations_favourite_albums/",
+    "note": "The discussion pairs favourite albums with individual tracks to try in a set.",
+    "genres": [
+      "disco"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-flamenco",
+    "title": "First steps into recorded flamenco",
+    "source": "Reddit · r/Flamenco",
+    "url": "https://www.reddit.com/r/Flamenco/comments/toy90w",
+    "note": "Listeners point a newcomer towards singers and albums, including the work of Estrella Morente.",
+    "genres": [
+      "flamenco"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-klezmer",
+    "title": "Where do klezmer players find tunes?",
+    "source": "Reddit · r/klezmer",
+    "url": "https://www.reddit.com/r/klezmer/comments/1uv1s48/where_to_start/",
+    "note": "Musicians share recordings, sheet music and online reference collections.",
+    "genres": [
+      "klezmer"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-samba",
+    "title": "Why does some samba sound so wistful?",
+    "source": "Reddit · r/brasil",
+    "url": "https://www.reddit.com/r/brasil/comments/rf7wnl",
+    "note": "Listeners explore a range of moods in samba and suggest more energetic performances.",
+    "genres": [
+      "samba"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-bachata",
+    "title": "From modern bachata to traditional songs",
+    "source": "Reddit · r/Bachata",
+    "url": "https://www.reddit.com/r/Bachata/comments/1ow0dka/hit_me_with_your_favorite_traditional_bachata/",
+    "note": "Dancers and listeners put together a playlist for a friend exploring earlier Dominican sounds.",
+    "genres": [
+      "bachata"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-merengue",
+    "title": "Finding high-energy merengue tracks",
+    "source": "Reddit · r/asklatinamerica",
+    "url": "https://www.reddit.com/r/asklatinamerica/comments/19dd652",
+    "note": "Listeners expand a short list of contemporary dance songs with their own recommendations.",
+    "genres": [
+      "merengue"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-afrobeats",
+    "title": "Afrobeats albums that work as a whole",
+    "source": "Reddit · r/AfrobeatVibes",
+    "url": "https://www.reddit.com/r/AfrobeatVibes/comments/1yh31im/which_afrobeats_album_can_you_play_front_to_back/",
+    "note": "A discussion of sequencing and what keeps a record interesting beyond a run of hit songs.",
+    "genres": [
+      "afrobeats"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-gospel",
+    "title": "Gospel music for an uplifting playlist",
+    "source": "Reddit · r/gospel",
+    "url": "https://www.reddit.com/r/gospel/comments/1o3or3q",
+    "note": "Listeners share songs they return to when they need encouragement.",
+    "genres": [
+      "gospel"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-traditional-gospel",
+    "title": "Gospel songs passed between generations",
+    "source": "Reddit · r/ChristianMusic",
+    "url": "https://www.reddit.com/r/ChristianMusic/comments/1s7xjc5/can_anyone_recommend_some_good_old_gospel_songs/",
+    "note": "Listeners trace old favourites through family memories and different performances.",
+    "genres": [
+      "traditional-gospel"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-contemporary-gospel",
+    "title": "Contemporary gospel voices to know",
+    "source": "Reddit · r/Gospelmusic",
+    "url": "https://www.reddit.com/r/Gospelmusic/comments/1kqnbxt",
+    "note": "Listeners discuss the influence of Andraé Crouch and Kirk Franklin on later gospel recordings.",
+    "genres": [
+      "contemporary-gospel"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-soundtrack",
+    "title": "Soundtracks that outlive the film",
+    "source": "Reddit · r/soundtracks",
+    "url": "https://www.reddit.com/r/soundtracks/comments/1tp6bx5/whats_your_favorite_movie_soundtrack/",
+    "note": "Film fans share music they return to outside the cinema, including Joe Hisaishi’s work for Studio Ghibli.",
+    "genres": [
+      "soundtrack"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-film-score",
+    "title": "Can another score change the same film?",
+    "source": "Reddit · r/movies",
+    "url": "https://www.reddit.com/r/movies/comments/n3dgfv",
+    "note": "A comparison of two scores for the same silent film opens up a discussion of composers and their work.",
+    "genres": [
+      "film-score"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-thread-video-game-music",
+    "title": "Which game composers shaped your listening?",
+    "source": "Reddit · r/gamemusic",
+    "url": "https://www.reddit.com/r/gamemusic/comments/1r9n0vq/which_game_composers_are_on_your_mt_rushmore/",
+    "note": "Players name composers and sound teams whose themes they still follow across releases.",
+    "genres": [
+      "video-game-music"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-index-detroit-techno",
+    "title": "Detroit techno discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/detroit%20techno",
+    "note": "Compare records credited to Detroit producers with the aliases and labels attached to their releases.",
+    "genres": [
+      "detroit-techno"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-chicago-house",
+    "title": "Chicago house discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/chicago%20house",
+    "note": "Use artists such as Mr. Fingers to trace the relationship between early Chicago singles and later reissues.",
+    "genres": [
+      "chicago-house"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-progressive-house",
+    "title": "Progressive house discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/progressive%20house",
+    "note": "Follow extended versions and remixes across the production credits of progressive house records.",
+    "genres": [
+      "progressive-house"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-french-house",
+    "title": "French house discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/french%20house",
+    "note": "Look for recordings credited to different collaborations within the French touch scene.",
+    "genres": [
+      "french-house"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-acid-techno",
+    "title": "Acid techno discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/acid%20techno",
+    "note": "Follow Emmanuel Top and other tagged producers through vinyl releases and later compilations.",
+    "genres": [
+      "acid-techno"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-melodic-techno",
+    "title": "Melodic techno discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/melodic%20techno",
+    "note": "Compare producer credits across originals, extended mixes and melodic techno compilations.",
+    "genres": [
+      "melodic-techno"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-liquid-dnb",
+    "title": "Liquid drum and bass discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/liquid%20funk",
+    "note": "MusicBrainz uses the term liquid funk here. Follow artists such as Logistics and Seba through the catalogue.",
+    "genres": [
+      "liquid-dnb"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-neurofunk",
+    "title": "Neurofunk discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/neurofunk",
+    "note": "Use artist and release records to trace collaborations across the darker end of drum and bass.",
+    "genres": [
+      "neurofunk"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-gabber",
+    "title": "Gabber discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/gabber",
+    "note": "Check how early hardcore tracks reappear on compilations and under different producer names.",
+    "genres": [
+      "gabber"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-breakcore",
+    "title": "Breakcore discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/breakcore",
+    "note": "Explore releases and aliases in the breakcore index, including the work of Somatic Responses.",
+    "genres": [
+      "breakcore"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-synthwave",
+    "title": "Synthwave discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/synthwave",
+    "note": "Trace electronic artists such as Makeup and Vanity Set across independent releases and screen music.",
+    "genres": [
+      "synthwave"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-vaporwave",
+    "title": "Vaporwave discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/vaporwave",
+    "note": "Follow artists such as Macroblank through the community catalogue of digital and physical editions.",
+    "genres": [
+      "vaporwave"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-trip-hop",
+    "title": "Trip-hop discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/trip%20hop",
+    "note": "Look up the vocalists, producers and alternate versions connected to trip-hop recordings.",
+    "genres": [
+      "trip-hop"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-downtempo",
+    "title": "Downtempo discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/downtempo",
+    "note": "Browse releases tagged by listeners and compare individual tracks with their appearances on compilations.",
+    "genres": [
+      "downtempo"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-experimental",
+    "title": "Experimental music discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/experimental",
+    "note": "Follow links between artist records, collaborations and releases across different experimental practices.",
+    "genres": [
+      "experimental"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-noise",
+    "title": "Noise music discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/noise",
+    "note": "Look up artists’ aliases and the small labels behind noise tapes and other recorded editions.",
+    "genres": [
+      "noise"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-drone",
+    "title": "Drone discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/drone",
+    "note": "Trace releases by drone artists and compare the duration and track structure of long-form works.",
+    "genres": [
+      "drone"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-musique-concrete",
+    "title": "Musique concrète discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/musique%20concr%C3%A8te",
+    "note": "Use work and recording credits to follow compositions made from recorded sounds across different editions.",
+    "genres": [
+      "musique-concrete"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-industrial",
+    "title": "Industrial music discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/industrial",
+    "note": "Explore credited line-ups and side projects across industrial groups and solo recordings.",
+    "genres": [
+      "industrial"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-gangsta-rap",
+    "title": "Gangsta rap discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/gangsta%20rap",
+    "note": "Follow featured performers and producers from group recordings to solo releases.",
+    "genres": [
+      "gangsta-rap"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-cloud-rap",
+    "title": "Cloud rap discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/cloud%20rap",
+    "note": "Look for connections between mixtape credits, producer aliases and later digital editions.",
+    "genres": [
+      "cloud-rap"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-cool-jazz",
+    "title": "Cool jazz discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/cool%20jazz",
+    "note": "Follow Paul Desmond and the Dave Brubeck Quartet through recording credits and release histories.",
+    "genres": [
+      "cool-jazz"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-hard-bop",
+    "title": "Hard bop discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/hard%20bop",
+    "note": "Compare session personnel across hard bop records and trace sidemen into their own projects.",
+    "genres": [
+      "hard-bop"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-gypsy-jazz",
+    "title": "Gypsy jazz discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/gypsy%20jazz",
+    "note": "Follow guitarists and ensembles across recordings of the same jazz manouche standards.",
+    "genres": [
+      "gypsy-jazz"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-rock-and-roll",
+    "title": "Rock and roll discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/rock%20and%20roll",
+    "note": "Check the dates, labels and B-sides of early rock and roll singles against later compilations.",
+    "genres": [
+      "rock-and-roll"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-blues-rock",
+    "title": "Blues rock discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/blues%20rock",
+    "note": "Follow different bands’ interpretations of blues material through the recording credits.",
+    "genres": [
+      "blues-rock"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-hard-rock",
+    "title": "Hard rock discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/hard%20rock",
+    "note": "Compare studio and concert editions in the catalogues of bands such as Led Zeppelin.",
+    "genres": [
+      "hard-rock"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-alternative-rock",
+    "title": "Alternative rock discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/alternative%20rock",
+    "note": "Trace line-up changes and recording credits across independent and major-label releases.",
+    "genres": [
+      "alternative-rock"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-post-rock",
+    "title": "Post-rock discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/post-rock",
+    "note": "Browse artist records and compare the track layouts of extended instrumental albums.",
+    "genres": [
+      "post-rock"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-math-rock",
+    "title": "Math rock discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/math%20rock",
+    "note": "Trace the musicians who move between small groups, side projects and collaborative releases.",
+    "genres": [
+      "math-rock"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-indie-pop",
+    "title": "Indie pop discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/indie%20pop",
+    "note": "Explore the routes from early independent singles to later album and compilation appearances.",
+    "genres": [
+      "indie-pop"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-j-pop",
+    "title": "J-pop discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/j-pop",
+    "note": "Compare Japanese release editions and follow credited writers and arrangers across performers.",
+    "genres": [
+      "j-pop"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-city-pop",
+    "title": "City pop discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/city%20pop",
+    "note": "Look up Japanese artist names, transliterations and recording credits in the city pop catalogue.",
+    "genres": [
+      "city-pop"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-heavy-metal",
+    "title": "Heavy metal discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/heavy%20metal",
+    "note": "Follow albums through regional editions, expanded reissues and changes in band membership.",
+    "genres": [
+      "heavy-metal"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-progressive-metal",
+    "title": "Progressive metal discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/progressive%20metal",
+    "note": "Compare long-form compositions across studio albums, concert recordings and special editions.",
+    "genres": [
+      "progressive-metal"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-power-metal",
+    "title": "Power metal discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/power%20metal",
+    "note": "Trace vocalists and other guest musicians across bands and large collaborative projects.",
+    "genres": [
+      "power-metal"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-nu-metal",
+    "title": "Nu metal discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/nu%20metal",
+    "note": "Use production and guest credits to explore connections between bands, DJs and rappers.",
+    "genres": [
+      "nu-metal"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-metalcore",
+    "title": "Metalcore discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/metalcore",
+    "note": "Compare early EPs, studio releases and changes in credited performers across a band’s catalogue.",
+    "genres": [
+      "metalcore"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-disco",
+    "title": "Disco discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/disco",
+    "note": "Compare single edits and extended mixes, then follow the production and remix credits.",
+    "genres": [
+      "disco"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-flamenco",
+    "title": "Flamenco discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/flamenco",
+    "note": "Follow singers, guitarists and accompanists across credited recordings and later anthologies.",
+    "genres": [
+      "flamenco"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-klezmer",
+    "title": "Klezmer discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/klezmer",
+    "note": "Explore the releases of The Klezmatics, Andy Statman and other musicians in the klezmer catalogue.",
+    "genres": [
+      "klezmer"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-samba",
+    "title": "Samba discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/samba",
+    "note": "Compare versions of Brazilian songs by following performers and songwriter credits.",
+    "genres": [
+      "samba"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-bachata",
+    "title": "Bachata discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/bachata",
+    "note": "Follow singers, guitarists and groups across recorded editions of Dominican bachata.",
+    "genres": [
+      "bachata"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-merengue",
+    "title": "Merengue discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/merengue",
+    "note": "Trace the recorded work of artists such as Alex Bueno and Eddy Herrera.",
+    "genres": [
+      "merengue"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-afrobeats",
+    "title": "Afrobeats discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/afrobeats",
+    "note": "Use guest appearances and production credits to follow collaborations in contemporary West African pop.",
+    "genres": [
+      "afrobeats"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-gospel",
+    "title": "Gospel discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/gospel",
+    "note": "Compare performances of the same gospel song by soloists, vocal groups and choirs.",
+    "genres": [
+      "gospel"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-traditional-gospel",
+    "title": "Traditional gospel discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/traditional%20black%20gospel",
+    "note": "Explore the traditional Black gospel catalogue through choir recordings, quartets and solo voices.",
+    "genres": [
+      "traditional-gospel"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-contemporary-gospel",
+    "title": "Contemporary gospel discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/contemporary%20gospel",
+    "note": "Look up the vocalists, musicians and producers credited across contemporary gospel releases.",
+    "genres": [
+      "contemporary-gospel"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-soundtrack",
+    "title": "SoundtrackCollector catalogue",
+    "source": "SoundtrackCollector",
+    "url": "https://www.soundtrackcollector.com/",
+    "note": "Compare soundtrack releases across labels, formats and countries through a database maintained by collectors.",
+    "genres": [
+      "soundtrack"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-film-score",
+    "title": "Silent film scores and arrangements",
+    "source": "Library of Congress",
+    "url": "https://www.loc.gov/collections/silent-film-scores-and-arrangements/about-this-collection/",
+    "note": "Explore digitised music for silent films and the practice of accompanying moving images in the cinema.",
+    "genres": [
+      "film-score"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-video-game-music",
+    "title": "Game music MIDI archive",
+    "source": "VGMusic",
+    "url": "https://www.vgmusic.com/music/",
+    "note": "Browse fan-made MIDI arrangements by game platform and compare interpretations of the same theme.",
+    "genres": [
+      "video-game-music"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-gospel-collection",
+    "title": "Black Gospel Music Preservation Program",
+    "source": "Baylor University Libraries",
+    "url": "https://library.web.baylor.edu/bgmpp",
+    "note": "Follow the preservation of gospel recordings and explore a research collection devoted to Black gospel musicians.",
+    "genres": [
+      "gospel",
+      "traditional-gospel"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-index-dub-poetry",
+    "title": "Dub poetry discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/dub%20poetry",
+    "note": "Follow the voice from printed poem to recorded performance through the credits for spoken-word releases.",
+    "genres": [
+      "dub-poetry"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-thread-dub-poetry",
+    "title": "Where reggae lyrics meet poetry",
+    "source": "Reddit · r/reggae",
+    "url": "https://www.reddit.com/r/reggae/comments/1f3gomu",
+    "note": "Listeners distinguish verse written for the page from the recorded work of dub poets such as Linton Kwesi Johnson.",
+    "genres": [
+      "dub-poetry"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-group-dub-poetry",
+    "title": "Toronto Dub Poets Collective",
+    "source": "Afua Cooper",
+    "url": "https://afuacooper.com/works/performances/",
+    "note": "A founding member recalls a collective of Canadian dub poets and an international festival that brought performers to Toronto.",
+    "genres": [
+      "dub-poetry"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-index-ballet",
+    "title": "Ballet music discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/ballet",
+    "note": "Look up the artists and release histories behind different recordings of the same ballet repertoire.",
+    "genres": [
+      "ballet"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-thread-ballet",
+    "title": "Ballet scores beyond The Nutcracker",
+    "source": "Reddit · r/BALLET",
+    "url": "https://www.reddit.com/r/BALLET/comments/1tie1bd/whats_your_favourite_ballett_music/",
+    "note": "Dancers compare the music they revisit outside class, from Tchaikovsky to La Fille mal gardée.",
+    "genres": [
+      "ballet"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-group-ballet",
+    "title": "International Guild of Musicians in Dance",
+    "source": "IGMD",
+    "url": "https://igmd.clubexpress.com/content.aspx?club_id=745623&module_id=310929&page_id=22",
+    "note": "An association for dance accompanists, including ballet pianists, with an email discussion group and professional gatherings.",
+    "genres": [
+      "ballet"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-index-electric-blues",
+    "title": "Electric blues discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/electric%20blues",
+    "note": "Compare band line-ups, guitar credits and live versions across the electric blues catalogue.",
+    "genres": [
+      "electric-blues"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-thread-electric-blues",
+    "title": "What makes an electric blues record worth keeping?",
+    "source": "Reddit · r/blues",
+    "url": "https://www.reddit.com/r/blues/comments/v7sq7z",
+    "note": "Listeners share albums and point out the guitar work that led them to recommend each one.",
+    "genres": [
+      "electric-blues"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-group-electric-blues",
+    "title": "Electric blues jam in Bristol",
+    "source": "Bristol Students’ Union",
+    "url": "https://www.bristolsu.org.uk/groups/bristol-university-blues-society/events/electric-blues-jam-give-it-a-go",
+    "note": "An event listing introduces the Blues Society and its open invitation to play amplified blues together.",
+    "genres": [
+      "electric-blues"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-index-post-hardcore",
+    "title": "Post-hardcore discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/post-hardcore",
+    "note": "Use the earliest release dates and label credits to trace a band’s move from short releases to studio albums.",
+    "genres": [
+      "post-hardcore"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-thread-post-hardcore",
+    "title": "Five post-hardcore records to keep",
+    "source": "Reddit · r/PostHardcore",
+    "url": "https://www.reddit.com/r/PostHardcore/comments/1vfdn7e/what_are_your_top_5_posthardcore_records/",
+    "note": "Fans compare their short lists and discuss the songs that make a favourite album worth hearing in full.",
+    "genres": [
+      "post-hardcore"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-group-post-hardcore",
+    "title": "Post-hardcore exchange",
+    "source": "Reddit · r/PostHardcore",
+    "url": "https://www.reddit.com/r/PostHardcore/",
+    "note": "Members share new singles and discuss the bands, vocal styles and records that shaped post-hardcore.",
+    "genres": [
+      "post-hardcore"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-index-outlaw-country",
+    "title": "Outlaw country discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/outlaw%20country",
+    "note": "Trace the songwriting and guest credits connecting outlaw country performers and their collaborators.",
+    "genres": [
+      "outlaw-country"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-thread-outlaw-country",
+    "title": "A rock listener’s route into outlaw country",
+    "source": "Reddit · r/OutlawCountry",
+    "url": "https://www.reddit.com/r/OutlawCountry/comments/1rxt2ct/recommend_me_some_outlaw_country/",
+    "note": "A listener coming from post-punk and metal asks how outlaw country relates to older country styles.",
+    "genres": [
+      "outlaw-country"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-group-outlaw-country",
+    "title": "Outlaw country listeners",
+    "source": "Reddit · r/OutlawCountry",
+    "url": "https://www.reddit.com/r/OutlawCountry/",
+    "note": "Find classic records and contemporary musicians through a community interested in the outlaw tradition.",
+    "genres": [
+      "outlaw-country"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "next-scene-index-bhangra",
+    "title": "Bhangra discography",
+    "source": "MusicBrainz",
+    "url": "https://musicbrainz.org/tag/bhangra",
+    "note": "Explore Punjabi dance releases through singer, producer and group credits on singles and albums.",
+    "genres": [
+      "bhangra"
+    ],
+    "topics": [
+      "archives"
+    ]
+  },
+  {
+    "id": "next-scene-thread-bhangra",
+    "title": "Bhangra with a stronger rhythmic punch",
+    "source": "Reddit · r/punjabimusic",
+    "url": "https://www.reddit.com/r/punjabimusic/comments/1op6767",
+    "note": "Listeners look for recent tracks with a driving bhangra beat and less emphasis on hip-hop production.",
+    "genres": [
+      "bhangra"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "next-scene-group-bhangra",
+    "title": "Bhangra Empire",
+    "source": "Bhangra Empire",
+    "url": "https://www.bhangraempire.com/",
+    "note": "A California-based Punjabi dance community shares its performances, choreography and classes for learning bhangra through movement.",
+    "genres": [
+      "bhangra"
+    ],
+    "topics": [
+      "groups"
+    ]
+  }
+]

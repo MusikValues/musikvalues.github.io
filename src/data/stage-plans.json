@@ -1,0 +1,506 @@
+[
+  {
+    "id": "plan-jazz",
+    "title": "Piano trio stage layout",
+    "source": "Pocket Jazz Trio",
+    "url": "https://www.pocketjazztrio.com/wp-content/uploads/Technical-Rider_POCKET-JAZZ-TRIO_English.pdf#page=1",
+    "note": "Check the grand piano, bass and drum positions against the gear the trio supplies (PDF).",
+    "genres": [
+      "jazz"
+    ],
+    "topics": [
+      "diy",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-swing",
+    "title": "Swing band patch list",
+    "source": "Katie and the Swing Aces",
+    "url": "https://www.swingaces.de/media/swingaces_tech-rider.pdf#page=1",
+    "note": "Trace five stage wedges back to four separate monitor feeds (PDF).",
+    "genres": [
+      "swing"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-free-jazz",
+    "title": "London Jazz Composers Orchestra rider",
+    "source": "Maya Recordings",
+    "url": "https://mayarecordings.com/london_jazz_composers_orchestra",
+    "note": "Compare a lightly amplified orchestra with a full microphone plan for less forgiving rooms.",
+    "genres": [
+      "free-jazz"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-jazz-fusion",
+    "title": "Jazz fusion on a psychedelic rock stage",
+    "source": "Marcel Gidote’s Holy Crab",
+    "url": "https://marcelgidotesholycrab.com/press-kit/",
+    "note": "Open the technical rider for a five-piece band that moves between sax, flute, guitars and keys.",
+    "genres": [
+      "jazz-fusion",
+      "psych-rock"
+    ],
+    "topics": [
+      "diy",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-texas-blues",
+    "title": "Texas blues stage and input plan",
+    "source": "Gerbman & Blues Flood",
+    "url": "https://gerbman.com/wp-content/themes/gerbman-theme/assets/downloads/gerbman-blues-flood-technical-rider.pdf",
+    "note": "Follow three XLR feeds to the band’s in-ear system and compare the floor wedge alternative (PDF).",
+    "genres": [
+      "blues",
+      "texas-blues"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-garage-rock",
+    "title": "Garage rock stage plan",
+    "source": "HERE TODAY",
+    "url": "https://heretoday.nl/en/press-kit/",
+    "note": "Choose the English rider for the guitar, bass and drums setup and backline arrangements.",
+    "genres": [
+      "garage-rock"
+    ],
+    "topics": [
+      "diy",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-death-metal",
+    "title": "Death metal backline and monitors",
+    "source": "Mytherine",
+    "url": "https://mytherine.com/wp-content/uploads/2024/03/Mytherine-Tech-Rider-2024.pdf#page=1",
+    "note": "Check the bass DI, separate guitar cabinets and four floor monitors for a five-piece band (PDF).",
+    "genres": [
+      "death-metal"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-djent",
+    "title": "ONKT live technical rider",
+    "source": "ONKT",
+    "url": "https://www.onkt.nl/",
+    "note": "Find the band’s technical rider below its account of touring with a djent setup.",
+    "genres": [
+      "djent"
+    ],
+    "topics": [
+      "diy",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-hardcore-punk",
+    "title": "Bangkok hardcore stage plot",
+    "source": "Crapgum",
+    "url": "https://crapgum2025.wongarai.com/epk",
+    "note": "Follow each microphone or DI from the stage layout to the channel list and monitor sends.",
+    "genres": [
+      "hardcore-punk"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-post-punk",
+    "title": "Three guitars on a post-punk stage",
+    "source": "Jools",
+    "url": "https://gigmit-production.s3.amazonaws.com/uploads/media_item/736397/fa1eca89.pdf#page=1",
+    "note": "Locate the guitarists and see how they share wedges when individual monitors are unavailable (PDF).",
+    "genres": [
+      "post-punk"
+    ],
+    "topics": [
+      "diy",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-midwest-emo",
+    "title": "Midwest emo and math rock stage layout",
+    "source": "Scumma do Mar",
+    "url": "https://www.scummadomar.it/en/homepage-en/",
+    "note": "Open the Italian rider from the English page to see the input list and monitor options.",
+    "genres": [
+      "midwest-emo"
+    ],
+    "topics": [
+      "diy",
+      "soundsystem",
+      "cables"
+    ]
+  },
+  {
+    "id": "plan-pop",
+    "title": "Five-piece pop band patch plan",
+    "source": "MAALO",
+    "url": "https://www.maalo.at/pdf/MAALO_Rider.pdf#page=4",
+    "note": "Follow XLR and stereo routing marks between the instruments, DI boxes and monitors (PDF).",
+    "genres": [
+      "pop"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-funk",
+    "title": "Funk band inputs and monitoring",
+    "source": "The Ill Funk Ensemble",
+    "url": "https://illfunk.com/book-us/stage-plot/",
+    "note": "Compare the stage plot and separate input list with the band’s in-ear monitoring setup.",
+    "genres": [
+      "funk"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-memphis-soul",
+    "title": "Holly Hyatt’s full-band stage plot",
+    "source": "Holly Hyatt",
+    "url": "https://hollyhyatt.com/epk",
+    "note": "Find the stage plot and input list for the artist behind the Memphis soul-influenced single River Flows.",
+    "genres": [
+      "memphis-soul"
+    ],
+    "topics": [
+      "diy",
+      "soundsystem",
+      "cables"
+    ]
+  },
+  {
+    "id": "plan-neo-soul",
+    "title": "Neo-soul monitor and PA requirements",
+    "source": "Elena Shirin",
+    "url": "https://gigmit-production.s3.amazonaws.com/uploads/media_item/1233822/a89f86df.pdf#page=3",
+    "note": "Trace the stereo aux sends for drums, keys and vocals and check the cabling requirements (PDF).",
+    "genres": [
+      "neo-soul"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-contemporary-rnb",
+    "title": "Contemporary R&B stage requirements",
+    "source": "Sadé Awele",
+    "url": "https://www.sadeawele.com/epk",
+    "note": "Check the five-piece lineup, PA and monitor crew requirements in the technical section.",
+    "genres": [
+      "rnb-soul",
+      "contemporary-rnb"
+    ],
+    "topics": [
+      "diy",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-rocksteady",
+    "title": "Ska and rocksteady for ten players",
+    "source": "SKArtacus",
+    "url": "https://skartacus.com/wp-content/uploads/2024/01/SKArtacus-Technical-Rider-2024.3.pdf#page=1",
+    "note": "Read how a ten-piece band organizes its stage layout and requests monitor changes (PDF).",
+    "genres": [
+      "ska",
+      "rocksteady"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-reggae",
+    "title": "Seven-piece Ugandan reggae band rider",
+    "source": "Sama Sojah",
+    "url": "https://www.samasojah.com/technical-rider",
+    "note": "Follow 20 patched inputs and seven monitor mixes across a set spanning roots reggae, lovers rock and dancehall.",
+    "genres": [
+      "reggae-dub",
+      "reggae",
+      "roots-reggae",
+      "dancehall",
+      "lovers-rock"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-dub",
+    "title": "Live dub fly-in backline",
+    "source": "Dub Spencer & Trance Hill",
+    "url": "https://www.dubspencer.com/D%26T_BACKLINE.pdf#page=3",
+    "note": "Match the stage plan to microphone connections, phantom power and processing notes (PDF).",
+    "genres": [
+      "dub"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-bebop",
+    "title": "Club and festival setups for jazz saxophone",
+    "source": "Radovan Tariška",
+    "url": "https://radovantariska.com/stage-plot.html",
+    "note": "Compare a compact club layout with a full festival patch for Tariška’s saxophone-led band.",
+    "genres": [
+      "bebop"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-piedmont-blues",
+    "title": "Piedmont blues duo amplification",
+    "source": "Spice Cake Music",
+    "url": "https://www.spicecakemusic.com/media-kit",
+    "note": "See how a guitar DI and two vocal microphones fit a small PA for a blues duo.",
+    "genres": [
+      "piedmont-blues"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-chicago-blues",
+    "title": "Chicago Blues Reunion stage plot",
+    "source": "Chicago Blues Reunion",
+    "url": "https://www.chicagobluesreunionband.com/forpresenters.html",
+    "note": "Find the band’s technical rider and stage plot under the presenter materials.",
+    "genres": [
+      "chicago-blues"
+    ],
+    "topics": [
+      "diy",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-black-metal",
+    "title": "Victimarum’s four-piece stage setup",
+    "source": "NecroFury Agency",
+    "url": "https://www.necrofuryagency.com/bands/victimarum.html",
+    "note": "Open the combined stage plot and technical rider for the Finnish black metal quartet.",
+    "genres": [
+      "black-metal"
+    ],
+    "topics": [
+      "diy",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-synth-pop",
+    "title": "Synth-pop duo and trio stage plots",
+    "source": "NITE",
+    "url": "https://wearethenite.com/nite-music-submission",
+    "note": "Compare two stage diagrams for the same act with different band sizes.",
+    "genres": [
+      "synth-pop"
+    ],
+    "topics": [
+      "diy"
+    ]
+  },
+  {
+    "id": "plan-dream-pop",
+    "title": "Shoegaze and dream pop patch list",
+    "source": "The Upper Strata",
+    "url": "https://www.sanchezartwerk.com/theupperstrata_techrider.pdf#page=1",
+    "note": "Trace guitars, vocals and backing tracks to their DI and XLR inputs and two monitors (PDF).",
+    "genres": [
+      "shoegaze",
+      "dream-pop"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-motown",
+    "title": "O-Town Motown eight-piece rider",
+    "source": "Entertainment Central Productions",
+    "url": "https://www.entertainmentcentralproductions.com/wp-content/uploads/2021/11/OtownMotown.BAND_.8.TechnicalRider.06.05.18.pdf#page=4",
+    "note": "Compare the input list, monitor sends and stage diagram for a Motown tribute show (PDF).",
+    "genres": [
+      "rnb-soul",
+      "motown"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-new-orleans-jazz",
+    "title": "New Orleans brass band monitoring",
+    "source": "Hot 8 Brass Band",
+    "url": "https://www.eidenmusicagency.com/documents/hot8rider.pdf#page=2",
+    "note": "Compare the group’s monitor mix requirements with its stage layout (PDF).",
+    "genres": [
+      "new-orleans-jazz"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-hill-country-blues",
+    "title": "Hill country blues duo and band plots",
+    "source": "Julian James & Beci Kate",
+    "url": "https://julianjames.com.au/about/",
+    "note": "Compare the duo stage layout with the full band’s stage plot and input list.",
+    "genres": [
+      "hill-country-blues"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-doom-metal",
+    "title": "Munich doom metal technical rider",
+    "source": "Kesurapan",
+    "url": "https://kesurapan.com/",
+    "note": "Use the Eventkit section to find the four-piece band’s technical rider.",
+    "genres": [
+      "doom-metal"
+    ],
+    "topics": [
+      "diy",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-art-pop",
+    "title": "Art pop vocal stage plan",
+    "source": "Mary Roswell",
+    "url": "https://www.maryroswell.com/",
+    "note": "Open the technical rider and stage plan in the vocalist’s download section.",
+    "genres": [
+      "art-pop"
+    ],
+    "topics": [
+      "diy",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-delta-blues",
+    "title": "Acoustic Delta blues stage plan",
+    "source": "Catfish Keith",
+    "url": "https://www.catfishkeith.com/bio-and-press/",
+    "note": "Find the technical requirements and stage plot for Keith’s solo blues shows.",
+    "genres": [
+      "delta-blues"
+    ],
+    "topics": [
+      "diy",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-hyperpop",
+    "title": "Pia Maria’s live production documents",
+    "source": "Oakville Management",
+    "url": "https://www.oakville-mgmt.com/piamaria",
+    "note": "The German-language artist page links to the tech rider alongside press materials.",
+    "genres": [
+      "hyperpop"
+    ],
+    "topics": [
+      "diy"
+    ]
+  },
+  {
+    "id": "plan-modal-jazz",
+    "title": "Firas Zreik’s technical rider",
+    "source": "Firas Zreik",
+    "url": "https://www.firaszreik.com/epk",
+    "note": "Find the live rider in the press kit for the artist behind the modal jazz project Tarabesque.",
+    "genres": [
+      "modal-jazz"
+    ],
+    "topics": [
+      "diy",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "plan-dead-lights",
+    "title": "Routing triggered drums and vocals",
+    "source": "Dead Lights",
+    "url": "https://www.deadlights.band/_files/ugd/82a261_8ac1339b53b7474889b80e350ae2373d.pdf",
+    "note": "Check the stereo feed from the drum mixer and the separate channel for processed vocals (PDF).",
+    "genres": [
+      "synth-pop"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  }
+]

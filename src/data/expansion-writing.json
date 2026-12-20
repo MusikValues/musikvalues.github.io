@@ -1,0 +1,532 @@
+[
+  {
+    "id": "next-writing-indie-pop",
+    "title": "From laptop demos to ensemble writing with Clairo",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/music/2024/dec/19/clairo-on-making-one-of-2024-best-albums-charm-interview",
+    "note": "Clairo remembers her first lo-fi recordings and describes how bringing a group of musicians into the room changed her approach to writing Charm.",
+    "genres": [
+      "indie-pop"
+    ],
+    "topics": [
+      "composition",
+      "innovation",
+      "production"
+    ]
+  },
+  {
+    "id": "next-writing-indie-pop-profile",
+    "title": "From diary to song with Clairo",
+    "source": "NME",
+    "url": "https://www.nme.com/big-reads/big-read-clairo-interview-2019-2534565",
+    "note": "A profile explores the relationship between private writing, home recording and the songs on Immunity.",
+    "genres": [
+      "indie-pop"
+    ],
+    "topics": [
+      "composition"
+    ]
+  },
+  {
+    "id": "next-writing-j-pop",
+    "title": "YOASOBI’s short stories in song",
+    "source": "Nylon",
+    "url": "https://www.nylon.com/entertainment/yoasobi-j-pop-music",
+    "note": "The duo explain how a work of fiction becomes a Vocaloid melody and then a performance by Ikura.",
+    "genres": [
+      "j-pop"
+    ],
+    "topics": [
+      "composition",
+      "innovation"
+    ]
+  },
+  {
+    "id": "next-writing-city-pop",
+    "title": "Arranging the sound of city pop",
+    "source": "VICE",
+    "url": "https://www.vice.com/en/article/city-pop-guide-history-interview/",
+    "note": "Follow the major sevenths and diminished chords from American soft rock into the arrangements of Tatsuro Yamashita and Toshiki Kadomatsu.",
+    "genres": [
+      "city-pop"
+    ],
+    "topics": [
+      "composition",
+      "innovation"
+    ]
+  },
+  {
+    "id": "next-writing-city-pop-chords",
+    "title": "Three city pop chord sequences",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Hbt7FCVHyfE",
+    "note": "A keyboard lesson breaks down three progressions, including a favourite of Tatsuro Yamashita.",
+    "genres": [
+      "city-pop"
+    ],
+    "topics": [
+      "composition"
+    ]
+  },
+  {
+    "id": "next-writing-heavy-metal",
+    "title": "How Black Sabbath built a new guitar language",
+    "source": "Rolling Stone Australia",
+    "url": "https://au.rollingstone.com/music/music-features/black-sabbath-debut-album-heavy-metal-origin-interview-7306",
+    "note": "The musicians recall how a figure from Holst’s Mars and a shift in guitar writing helped establish the sound of heavy metal.",
+    "genres": [
+      "heavy-metal"
+    ],
+    "topics": [
+      "composition",
+      "innovation"
+    ]
+  },
+  {
+    "id": "next-writing-progressive-metal",
+    "title": "Writing Scenes from a Memory",
+    "source": "Guitarra Total · DT World",
+    "url": "https://dreamtheater.club/through-my-words/2001/guitarra-total-magazine-44-2001-john-petrucci-interview/",
+    "note": "John Petrucci discusses Dream Theater’s concept album and the challenge of carrying its narrative through music and projected images.",
+    "genres": [
+      "progressive-metal"
+    ],
+    "topics": [
+      "composition",
+      "innovation"
+    ]
+  },
+  {
+    "id": "next-writing-power-metal",
+    "title": "Making room for multiple songwriters in Helloween",
+    "source": "Kevy Metal",
+    "url": "https://kevy-metal.com/2024/06/26/interview-kai-hansen-it-would-have-been-stupid-not-to-reunite/",
+    "note": "Kai Hansen describes the band’s writing process and how different musical backgrounds feed into one power metal record.",
+    "genres": [
+      "power-metal"
+    ],
+    "topics": [
+      "composition"
+    ]
+  },
+  {
+    "id": "next-writing-nu-metal",
+    "title": "Korn’s two-guitar approach",
+    "source": "Premier Guitar",
+    "url": "https://www.premierguitar.com/artists/korn-got-the-life?page=3",
+    "note": "James Shaffer and Brian Welch describe how the group combined detuning, funk rhythms and rap phrasing in a new kind of metal riff.",
+    "genres": [
+      "nu-metal"
+    ],
+    "topics": [
+      "composition",
+      "innovation"
+    ]
+  },
+  {
+    "id": "next-writing-metalcore",
+    "title": "The twin guitar lines of Killswitch Engage",
+    "source": "Premier Guitar",
+    "url": "https://www.premierguitar.com/features/artist-features/killswitch-engage-on-this-consequence",
+    "note": "The guitarists discuss the balance of precise riff writing and melody in a band that helped shape modern metalcore.",
+    "genres": [
+      "metalcore"
+    ],
+    "topics": [
+      "composition",
+      "innovation"
+    ]
+  },
+  {
+    "id": "next-writing-disco",
+    "title": "How I Feel Love changed dance music",
+    "source": "Pitchfork",
+    "url": "https://pitchfork.com/features/article/song-from-the-future-the-story-of-donna-summer-and-giorgio-moroders-i-feel-love/",
+    "note": "The history of Donna Summer and Giorgio Moroder’s single traces how a repeating electronic bass figure became the foundation of a disco song.",
+    "genres": [
+      "disco"
+    ],
+    "topics": [
+      "composition",
+      "innovation"
+    ]
+  },
+  {
+    "id": "next-writing-flamenco",
+    "title": "Paco de Lucía’s dialogue with jazz",
+    "source": "Analytical Approaches to World Music",
+    "url": "https://journal.iftawm.org/wp-content/uploads/2022/12/Zagalaz_AAWM_Vol_10_2.pdf#page=23",
+    "note": "A close analysis distinguishes elements of jazz in de Lucía’s composed material from the ideas he introduced during solos.",
+    "genres": [
+      "flamenco"
+    ],
+    "topics": [
+      "composition",
+      "innovation"
+    ]
+  },
+  {
+    "id": "next-writing-klezmer",
+    "title": "Writing for violin, voice and silent film",
+    "source": "Xtra Magazine",
+    "url": "https://xtramagazine.com/culture/klezmer-musician-enters-new-territory-with-silent-film-score-1292",
+    "note": "Alicia Svigals explains how she adapted her experience as a klezmer musician to writing an original film score.",
+    "genres": [
+      "klezmer"
+    ],
+    "topics": [
+      "composition",
+      "innovation"
+    ]
+  },
+  {
+    "id": "next-writing-samba",
+    "title": "How samba found its rhythmic identity",
+    "source": "Riffs, Beats and Codas",
+    "url": "https://www.riffsbeatsandcodas.com/blog/2017/4/30/the-story-behind-the-rhythm-notes-on-a-brazilian-love-affair-part-1-samba",
+    "note": "A history of samba traces the dance forms and musicians that contributed to early examples such as Pelo Telefone.",
+    "genres": [
+      "samba"
+    ],
+    "topics": [
+      "composition",
+      "innovation"
+    ]
+  },
+  {
+    "id": "next-writing-samba-rhythm",
+    "title": "Two rhythmic layers in a samba arrangement",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=ARYhHV4WVVs",
+    "note": "A demonstration contrasts the recurring surdo figure with the syncopation placed above it.",
+    "genres": [
+      "samba"
+    ],
+    "topics": [
+      "composition"
+    ]
+  },
+  {
+    "id": "next-writing-bachata",
+    "title": "Juan Luis Guerra on rewriting a song as bachata",
+    "source": "Berklee College of Music",
+    "url": "https://www.berklee.edu/berklee-today/summer-2005/juan-luis-guerra",
+    "note": "The songwriter explains the choices involved in replacing a lyric and arranging the song for a different rhythmic setting.",
+    "genres": [
+      "bachata"
+    ],
+    "topics": [
+      "composition",
+      "innovation"
+    ]
+  },
+  {
+    "id": "next-writing-merengue",
+    "title": "Juan Luis Guerra’s new approach to merengue",
+    "source": "Recording Academy",
+    "url": "https://www.grammy.com/news/juan-luis-guerra-never-ending-evolution-interview/",
+    "note": "Guerra discusses songwriting and borrowing chords in an interview that traces the influence of rock, folk and jazz on his Dominican dance music.",
+    "genres": [
+      "merengue"
+    ],
+    "topics": [
+      "composition",
+      "innovation"
+    ]
+  },
+  {
+    "id": "next-writing-merengue-notation",
+    "title": "Notating merengue percussion",
+    "source": "Diario Libre",
+    "url": "https://www.diariolibre.com/revista/cultura/2023/02/08/janina-rosado-publica-primer-manual-de-base-del-merengue/2221702",
+    "note": "A Spanish-language report introduces Janina Rosado’s notation system for the percussion patterns at the heart of a merengue arrangement.",
+    "genres": [
+      "merengue"
+    ],
+    "topics": [
+      "composition",
+      "innovation"
+    ]
+  },
+  {
+    "id": "next-writing-afrobeats",
+    "title": "Andre Vibez on building Calm Down",
+    "source": "OkayAfrica",
+    "url": "https://www.okayafrica.com/meet-andre-vibez-the-producer-behind-remas-calm-down/104027",
+    "note": "A producer’s account of the creative partnership behind Rema’s hit and the production decisions that shaped the song.",
+    "genres": [
+      "afrobeats"
+    ],
+    "topics": [
+      "composition",
+      "production"
+    ]
+  },
+  {
+    "id": "next-writing-traditional-gospel",
+    "title": "Thomas A. Dorsey’s gospel songwriting",
+    "source": "Carnegie Hall",
+    "url": "https://timeline.carnegiehall.org/genres/traditional-gospel",
+    "note": "Trace the meeting of blues harmony, ragtime rhythm and religious texts in the work of an influential gospel songwriter.",
+    "genres": [
+      "traditional-gospel",
+      "gospel"
+    ],
+    "topics": [
+      "composition",
+      "innovation"
+    ]
+  },
+  {
+    "id": "next-writing-contemporary-gospel",
+    "title": "Kirk Franklin on writing Long Live Love",
+    "source": "BMI · YouTube",
+    "url": "https://www.youtube.com/watch?v=ftju4bI-Ulg",
+    "note": "Franklin visits BMI to discuss how he writes songs and the ideas that informed his gospel album Long Live Love.",
+    "genres": [
+      "contemporary-gospel",
+      "gospel"
+    ],
+    "topics": [
+      "composition"
+    ]
+  },
+  {
+    "id": "next-writing-contemporary-gospel-hymn",
+    "title": "A hymn becomes Why We Sing",
+    "source": "PBS · KPBS",
+    "url": "https://video.kpbs.org/video/gospels-second-century/",
+    "note": "A documentary transcript follows the transformation of a familiar church hymn into one of Kirk Franklin’s early gospel recordings.",
+    "genres": [
+      "contemporary-gospel",
+      "gospel"
+    ],
+    "topics": [
+      "composition",
+      "innovation"
+    ]
+  },
+  {
+    "id": "next-writing-film-score",
+    "title": "Recurring themes in John Williams’ film scores",
+    "source": "IRCAM",
+    "url": "https://ressources.ircam.fr/en/composer/john-williams/workcourse",
+    "note": "A survey of Williams’ scores examines the dramatic roles of recurring themes and the return of large orchestral writing to Hollywood.",
+    "genres": [
+      "film-score",
+      "soundtrack"
+    ],
+    "topics": [
+      "composition",
+      "innovation"
+    ]
+  },
+  {
+    "id": "next-writing-video-game-music",
+    "title": "Scoring Return to Monkey Island",
+    "source": "Game Developers Conference",
+    "url": "https://gdcvault.com/free/gdc-23/play/1029371/Thirty-Years-Later-Scoring-Return",
+    "note": "Three LucasArts composers revisit the musical problems of an interactive adventure three decades after the original games.",
+    "genres": [
+      "video-game-music",
+      "soundtrack"
+    ],
+    "topics": [
+      "composition",
+      "innovation"
+    ]
+  },
+  {
+    "id": "next-writing-video-game-music-imuse",
+    "title": "Writing music that changes with the player",
+    "source": "Game Informer",
+    "url": "https://gameinformer.com/b/features/archive/2013/02/12/music-spotlight-sly-cooper-thieves-in-time-composer-peter-mcconnell.aspx",
+    "note": "Peter McConnell recalls the development of iMUSE and explains the creative opportunities of an adaptive score.",
+    "genres": [
+      "video-game-music",
+      "soundtrack"
+    ],
+    "topics": [
+      "composition",
+      "innovation"
+    ]
+  },
+  {
+    "id": "next-writing-power-metal-pioneers",
+    "title": "Helloween and the sound of German power metal",
+    "source": "FaceOff Rock Show",
+    "url": "https://www.faceoffrockshow.com/en/post/helloween-keeper-of-the-seven-keys-part-ii-1",
+    "note": "A track-by-track review of Keeper of the Seven Keys Part II examines how twin guitar lines, double bass drums and soaring melodies helped define power metal.",
+    "genres": [
+      "power-metal"
+    ],
+    "topics": [
+      "innovation"
+    ]
+  },
+  {
+    "id": "next-writing-afrobeats-origins",
+    "title": "New sounds from Lagos studios",
+    "source": "Splice",
+    "url": "https://splice.com/blog/beyond-afrobeats/",
+    "note": "Hear how Nigerian producers bring older local styles into dialogue with contemporary pop production in their Afrobeats tracks.",
+    "genres": [
+      "afrobeats"
+    ],
+    "topics": [
+      "innovation",
+      "production"
+    ]
+  },
+  {
+    "id": "next-writing-dub-poetry",
+    "title": "Linton Kwesi Johnson and the rise of dub poetry",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/books/2002/may/04/poetry.books",
+    "note": "A profile explores how Johnson brought the bass and rhythmic patterns of reggae into his spoken verse.",
+    "genres": [
+      "dub-poetry"
+    ],
+    "topics": [
+      "composition",
+      "innovation"
+    ]
+  },
+  {
+    "id": "next-writing-dub-poetry-band",
+    "title": "Writing with the Dennis Bovell Dub Band",
+    "source": "Linton Kwesi Johnson",
+    "url": "https://lintonkwesijohnson.co.uk/the-dennis-bovell-dub-band/",
+    "note": "Johnson’s account distinguishes his written bass lines and poems from the arrangements Bovell prepared for the group.",
+    "genres": [
+      "dub-poetry"
+    ],
+    "topics": [
+      "composition"
+    ]
+  },
+  {
+    "id": "next-writing-ballet",
+    "title": "How melody tells the story of The Rite of Spring",
+    "source": "Music Theory Online",
+    "url": "https://mtosmt.org/issues/mto.22.28.4/mto.22.28.4.straus.html",
+    "note": "An analysis of Stravinsky’s ballet examines how different melodic lines represent the individual and the crowd.",
+    "genres": [
+      "ballet"
+    ],
+    "topics": [
+      "composition"
+    ]
+  },
+  {
+    "id": "next-writing-ballet-rhythm",
+    "title": "Stravinsky’s rhythmic departures",
+    "source": "Chicago Symphony Orchestra",
+    "url": "https://chicagosymphony.org/inside-the-music/article/27772/how-stravinsky-changed-the-course-of-20th-cen",
+    "note": "The orchestra traces the impact of The Rite of Spring and its approach to rhythm on twentieth-century music.",
+    "genres": [
+      "ballet"
+    ],
+    "topics": [
+      "innovation"
+    ]
+  },
+  {
+    "id": "next-writing-ballet-creature",
+    "title": "Composing Creature with Akram Khan",
+    "source": "English National Ballet",
+    "url": "https://www.youtube.com/watch?v=V8InQuBU0uY",
+    "note": "Composer Vincenzo Lamagna introduces the sound world he developed for the choreographer’s ballet in a short film from the company.",
+    "genres": [
+      "ballet"
+    ],
+    "topics": [
+      "composition",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "next-writing-electric-blues",
+    "title": "Willie Dixon’s writing for Muddy Waters",
+    "source": "Louder",
+    "url": "https://www.loudersound.com/features/willie-dixon-i-am-the-blues",
+    "note": "Follow a short guitar figure from Dixon’s first demonstration of Hoochie Coochie Man to the band’s electric arrangement in Chicago.",
+    "genres": [
+      "electric-blues"
+    ],
+    "topics": [
+      "composition",
+      "innovation"
+    ]
+  },
+  {
+    "id": "next-writing-post-hardcore",
+    "title": "Writing parts for Fugazi",
+    "source": "Lollipop Magazine",
+    "url": "https://lollipopmagazine.com/2002/04/fugazi-furniture-interview/",
+    "note": "The band explain how an idea written for one instrument can change hands and become a different part during rehearsal.",
+    "genres": [
+      "post-hardcore"
+    ],
+    "topics": [
+      "composition"
+    ]
+  },
+  {
+    "id": "next-writing-post-hardcore-guitars",
+    "title": "How a second guitar changed Fugazi",
+    "source": "diskant",
+    "url": "https://www.diskant.net/features/fugazi-guy-picciotto/",
+    "note": "Guy Picciotto recalls the shift in the group’s writing process when he picked up a guitar and all four musicians began shaping each song.",
+    "genres": [
+      "post-hardcore"
+    ],
+    "topics": [
+      "composition",
+      "innovation"
+    ]
+  },
+  {
+    "id": "next-writing-outlaw-country",
+    "title": "Willie Nelson’s method for a concept album",
+    "source": "David Breskin",
+    "url": "https://davidbreskin.com/magazines/1-interviews/willie-nelson/",
+    "note": "Nelson describes assembling existing songs into the story of Red Headed Stranger and singing the sequence into a tape recorder.",
+    "genres": [
+      "outlaw-country"
+    ],
+    "topics": [
+      "composition",
+      "innovation"
+    ]
+  },
+  {
+    "id": "next-writing-bhangra",
+    "title": "Arranging British bhangra",
+    "source": "The Guardian",
+    "url": "https://www.theguardian.com/music/2007/oct/14/urban",
+    "note": "Musicians recall borrowing synthesizer sounds from pop, layering bass lines with dhol rhythms and placing samples in new arrangements.",
+    "genres": [
+      "bhangra"
+    ],
+    "topics": [
+      "composition",
+      "innovation",
+      "production"
+    ]
+  },
+  {
+    "id": "next-writing-bhangra-synths",
+    "title": "Synthesizers in British bhangra",
+    "source": "University of Kent",
+    "url": "https://kar.kent.ac.uk/96631/",
+    "note": "A research summary considers the role of synthesizer technology in the meeting of Punjabi music with reggae, soca, rock and pop.",
+    "genres": [
+      "bhangra"
+    ],
+    "topics": [
+      "production",
+      "innovation"
+    ]
+  }
+]

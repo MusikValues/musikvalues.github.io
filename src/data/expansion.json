@@ -1,0 +1,1504 @@
+[
+  {
+    "id": "detroit-techno",
+    "name": "Detroit techno",
+    "parent": "electronic",
+    "aliases": [
+      "Motor City techno"
+    ],
+    "intro": "Machine rhythms, jazz harmony and futuristic synthesizers meet in Detroit’s club and radio culture.",
+    "artist": "Jeff Mills",
+    "focus": "ride cymbal accents",
+    "note": "Listen for the offbeat cymbal strokes that make a rigid drum pattern lean forward.",
+    "related": [
+      "techno",
+      "electro"
+    ],
+    "picks": {
+      "diy": "project-drum",
+      "synths": "project-kick",
+      "vst": "project-kick",
+      "cables": "bench-euro",
+      "soundsystem": "box-hd15",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "chicago-house",
+    "name": "Chicago house",
+    "parent": "electronic",
+    "aliases": [
+      "early house"
+    ],
+    "intro": "Chicago DJs stretched disco breaks into extended grooves with drum machines, sung refrains and piano chords.",
+    "artist": "Frankie Knuckles",
+    "focus": "piano and machine drums",
+    "note": "Follow the piano as it arrives over the drum machine. Notice how long the DJ waits to bring the voice back.",
+    "related": [
+      "house",
+      "disco"
+    ],
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-midi",
+      "soundsystem": "box-cubo-kick-15",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "progressive-house",
+    "name": "Progressive house",
+    "parent": "electronic",
+    "aliases": [
+      "prog house"
+    ],
+    "intro": "Long blends allow tiny changes in bass, texture and harmony to reshape a dance floor over several minutes.",
+    "artist": "Sasha & John Digweed",
+    "focus": "long transitions",
+    "note": "Pick one percussion sound and follow it across a transition between tracks.",
+    "related": [
+      "deep-house",
+      "trance"
+    ],
+    "picks": {
+      "diy": "bench-clock",
+      "synths": "project-surge",
+      "vst": "project-surge",
+      "cables": "project-trs",
+      "soundsystem": "box-hd215",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "french-house",
+    "name": "French house",
+    "parent": "electronic",
+    "aliases": [
+      "French touch",
+      "filter house"
+    ],
+    "intro": "French producers turn disco fragments into new hooks by cutting loops and moving a filter across them.",
+    "artist": "Daft Punk",
+    "focus": "filter movement",
+    "note": "Listen for the instant when the upper frequencies of a loop open up and the snare comes into focus.",
+    "related": [
+      "disco",
+      "house"
+    ],
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-midi",
+      "soundsystem": "box-cubo-kick-15",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "acid-techno",
+    "name": "Acid techno",
+    "parent": "electronic",
+    "aliases": [],
+    "intro": "A resonant bass sequence twists against hard, repeating drums in the club and free party traditions.",
+    "artist": "Chris Liberator",
+    "focus": "filter accents",
+    "note": "Follow the accented notes as the squelch grows brighter and the bass line changes shape.",
+    "related": [
+      "acid-house",
+      "hardtek"
+    ],
+    "picks": {
+      "diy": "bench-clock",
+      "synths": "project-jc303",
+      "vst": "project-jc303",
+      "cables": "project-trs",
+      "soundsystem": "box-hd15",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "melodic-techno",
+    "name": "Melodic techno",
+    "parent": "electronic",
+    "aliases": [],
+    "intro": "A firm pulse gives repeating pitched motifs room to rise, thin out and return with the bass.",
+    "artist": "Anyma",
+    "focus": "arpeggiator voicing",
+    "note": "Follow the top note of the sequence when the bass disappears. Which notes still imply a chord?",
+    "related": [
+      "progressive-house",
+      "techno"
+    ],
+    "picks": {
+      "diy": "bench-clock",
+      "synths": "project-surge",
+      "vst": "project-surge",
+      "cables": "project-trs",
+      "soundsystem": "box-hd215",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "liquid-dnb",
+    "name": "Liquid drum and bass",
+    "parent": "electronic",
+    "aliases": [
+      "liquid funk",
+      "liquid DnB",
+      "liquid drum & bass"
+    ],
+    "intro": "Fast broken drums carry smoother bass lines, jazz chords and soul samples.",
+    "artist": "Calibre",
+    "focus": "chords over fast breaks",
+    "note": "Listen to the chord changes at half the speed of the drums and notice where the two rhythms meet.",
+    "related": [
+      "drum-and-bass",
+      "neo-soul"
+    ],
+    "picks": {
+      "diy": "bench-drummic",
+      "synths": "project-vital",
+      "vst": "project-vital",
+      "cables": "bench-insert",
+      "soundsystem": "box-x1",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "neurofunk",
+    "name": "Neurofunk",
+    "parent": "electronic",
+    "aliases": [
+      "neuro drum and bass",
+      "neuro dnb"
+    ],
+    "intro": "Moving bass timbres lock into tightly edited drum and bass patterns.",
+    "artist": "Noisia",
+    "focus": "bass modulation",
+    "note": "Try following the changing vowels of the bass sound as a melody in their own right.",
+    "related": [
+      "drum-and-bass",
+      "dubstep"
+    ],
+    "picks": {
+      "diy": "bench-drummic",
+      "synths": "project-vital",
+      "vst": "project-vital",
+      "cables": "bench-insert",
+      "soundsystem": "box-x1",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "gabber",
+    "name": "Gabber",
+    "parent": "electronic",
+    "aliases": [
+      "gabba",
+      "early hardcore",
+      "hardcore techno"
+    ],
+    "intro": "A clipped, pitched kick drives the fast Dutch hardcore sound associated with Rotterdam.",
+    "artist": "Paul Elstak",
+    "focus": "kick distortion",
+    "note": "Hear where the kick’s attack ends and its pitched tail becomes the bass part.",
+    "related": [
+      "hardstyle",
+      "hard-techno"
+    ],
+    "picks": {
+      "diy": "project-drum",
+      "synths": "project-kick",
+      "vst": "project-kick",
+      "cables": "project-speak",
+      "soundsystem": "box-hd215",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "breakcore",
+    "name": "Breakcore",
+    "parent": "electronic",
+    "aliases": [],
+    "intro": "Rapid break edits, abrupt changes of metre and unlikely samples pull a dance rhythm apart and put it back together.",
+    "artist": "Venetian Snares",
+    "focus": "break edits",
+    "note": "Count the gaps between snare hits. Listen for a pattern that repeats across the apparent interruptions.",
+    "related": [
+      "jungle",
+      "idm"
+    ],
+    "picks": {
+      "diy": "project-radio",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-headphones",
+      "soundsystem": "box-18-super-scooper",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "synthwave",
+    "name": "Synthwave",
+    "parent": "electronic",
+    "aliases": [
+      "retrowave",
+      "outrun"
+    ],
+    "intro": "Synthesizer themes, pulsing sequences and large drum sounds recall imagined journeys through 1980s film and game music.",
+    "artist": "Kavinsky",
+    "focus": "bass ostinato",
+    "note": "Trace the low pulse beneath the lead and listen for changes in the length of each bass note.",
+    "related": [
+      "synth-pop",
+      "film-score"
+    ],
+    "picks": {
+      "diy": "bench-clock",
+      "synths": "project-ob",
+      "vst": "project-ob",
+      "cables": "bench-midi",
+      "soundsystem": "box-es18bph",
+      "recording": "project-midi",
+      "mixing": "project-matrix",
+      "mastering": "project-side"
+    }
+  },
+  {
+    "id": "vaporwave",
+    "name": "Vaporwave",
+    "parent": "electronic",
+    "aliases": [
+      "vapourwave"
+    ],
+    "intro": "Slowed samples and deliberately worn textures reframe fragments of pop, advertising and background music.",
+    "artist": "Macintosh Plus",
+    "focus": "pitch and time",
+    "note": "Compare the stretched vocal with the original rhythm implied by the drum hits.",
+    "related": [
+      "city-pop",
+      "ambient"
+    ],
+    "picks": {
+      "diy": "bench-tape",
+      "synths": "project-organ",
+      "vst": "project-tape",
+      "cables": "bench-insert",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-midi",
+      "mixing": "project-tape",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "trip-hop",
+    "name": "Trip-hop",
+    "parent": "electronic",
+    "aliases": [
+      "trip hop",
+      "triphop",
+      "Bristol sound"
+    ],
+    "intro": "Bristol’s blend of dub space, hip-hop breaks and intimate singing leaves room for unusual instrumental colours.",
+    "artist": "Portishead",
+    "focus": "voice against a loop",
+    "note": "Listen for a small change in the singer’s phrasing against a drum figure that repeats almost unchanged.",
+    "related": [
+      "dub",
+      "downtempo"
+    ],
+    "picks": {
+      "diy": "project-radio",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-headphones",
+      "soundsystem": "box-g-sub",
+      "recording": "project-midi",
+      "mixing": "project-tape",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "downtempo",
+    "name": "Downtempo",
+    "parent": "electronic",
+    "aliases": [
+      "chillout",
+      "chill-out"
+    ],
+    "intro": "Unhurried beats and layered instruments bring a slower pulse to electronic listening music.",
+    "artist": "Bonobo",
+    "focus": "acoustic and sampled layers",
+    "note": "Find the point where a live instrument takes over a pattern first heard as a loop.",
+    "related": [
+      "trip-hop",
+      "ambient"
+    ],
+    "picks": {
+      "diy": "bench-tape",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-euro",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-side"
+    }
+  },
+  {
+    "id": "experimental",
+    "name": "Experimental",
+    "parent": null,
+    "aliases": [
+      "experimental music"
+    ],
+    "intro": "Explore music that changes the rules of composition, performance or listening itself.",
+    "artist": "John Cage",
+    "focus": "chance and silence",
+    "note": "Listen for a moment when a performer’s action makes you aware of the room around the music.",
+    "related": [
+      "classical-minimalism",
+      "electronic"
+    ],
+    "picks": {
+      "diy": "project-turing",
+      "synths": "project-helm",
+      "vst": "project-helm",
+      "cables": "bench-euro",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-midi",
+      "mixing": "project-matrix",
+      "mastering": "project-side"
+    }
+  },
+  {
+    "id": "noise",
+    "name": "Noise music",
+    "parent": "experimental",
+    "aliases": [
+      "noise",
+      "harsh noise"
+    ],
+    "intro": "Feedback, distortion and electrical interference become material for shaping density and movement.",
+    "artist": "Merzbow",
+    "focus": "density and feedback",
+    "note": "At a comfortable level, follow a single pitch as it emerges from a broader band of noise.",
+    "related": [
+      "industrial",
+      "free-jazz"
+    ],
+    "picks": {
+      "diy": "bench-tape",
+      "synths": "project-kick",
+      "vst": "project-drive",
+      "cables": "bench-euro",
+      "soundsystem": "box-hd15",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "drone",
+    "name": "Drone",
+    "parent": "experimental",
+    "aliases": [
+      "drone music"
+    ],
+    "intro": "Long sustained tones reveal minute changes in tuning, beating and the acoustics of a space.",
+    "artist": "Éliane Radigue",
+    "focus": "slow beating",
+    "note": "Choose two nearby pitches and listen for the pulse between them as they drift.",
+    "related": [
+      "ambient",
+      "classical-minimalism"
+    ],
+    "picks": {
+      "diy": "bench-tape",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-euro",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-side"
+    }
+  },
+  {
+    "id": "musique-concrete",
+    "name": "Musique concrète",
+    "parent": "experimental",
+    "aliases": [
+      "musique concrete",
+      "concrete music"
+    ],
+    "intro": "Recordings of ordinary objects become compositional material through splicing, repetition and changes of speed.",
+    "artist": "Pierre Schaeffer",
+    "focus": "recorded objects",
+    "note": "Notice the point where a familiar sound begins to register as a repeating musical shape.",
+    "related": [
+      "experimental",
+      "breakcore"
+    ],
+    "picks": {
+      "diy": "bench-tape",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-euro",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-side"
+    }
+  },
+  {
+    "id": "industrial",
+    "name": "Industrial",
+    "parent": "experimental",
+    "aliases": [
+      "industrial music"
+    ],
+    "intro": "Early industrial artists brought tape, amplified objects and abrasive electronics into confrontational performances.",
+    "artist": "Throbbing Gristle",
+    "focus": "tape and machinery",
+    "note": "Separate the mechanical pulse from the voice and listen for noise that joins the rhythm.",
+    "related": [
+      "noise",
+      "metal"
+    ],
+    "picks": {
+      "diy": "project-drum",
+      "synths": "project-kick",
+      "vst": "project-kick",
+      "cables": "bench-euro",
+      "soundsystem": "box-hd15",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "gangsta-rap",
+    "name": "Gangsta rap",
+    "parent": "hip-hop",
+    "aliases": [
+      "gangster rap"
+    ],
+    "intro": "Direct rhythmic delivery, place names and vivid first-person storytelling describe street life from a local perspective.",
+    "artist": "N.W.A",
+    "focus": "narrative flow",
+    "note": "Track how the handover between voices changes the pace and point of view of a verse.",
+    "related": [
+      "g-funk",
+      "boom-bap"
+    ],
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-ob",
+      "vst": "project-ob",
+      "cables": "project-trs",
+      "soundsystem": "box-cubo-sub",
+      "recording": "project-bv",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "cloud-rap",
+    "name": "Cloud rap",
+    "parent": "hip-hop",
+    "aliases": [],
+    "intro": "Drifting samples and reverberant vocals float over sparse hip-hop drums.",
+    "artist": "Yung Lean",
+    "focus": "voice depth",
+    "note": "Listen for the gap between each dry syllable and the blurred echo that follows it.",
+    "related": [
+      "trap",
+      "vaporwave"
+    ],
+    "picks": {
+      "diy": "bench-tape",
+      "synths": "project-organ",
+      "vst": "project-tape",
+      "cables": "bench-insert",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-midi",
+      "mixing": "project-tape",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "cool-jazz",
+    "name": "Cool jazz",
+    "parent": "jazz",
+    "aliases": [
+      "West Coast jazz"
+    ],
+    "intro": "Restrained attacks and carefully voiced ensemble lines give improvised phrases a spacious setting.",
+    "artist": "Chet Baker",
+    "focus": "soft horn attacks",
+    "note": "Hear how a breath at the beginning of a trumpet note can change the shape of the whole phrase.",
+    "related": [
+      "bebop",
+      "modal-jazz"
+    ],
+    "picks": {
+      "diy": "bench-mic",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "guide-xx-14-series-xlr-connectors",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-side"
+    }
+  },
+  {
+    "id": "hard-bop",
+    "name": "Hard bop",
+    "parent": "jazz",
+    "aliases": [],
+    "intro": "Blues and gospel gestures enter small-group jazz through repeating horn figures and a forceful rhythm section.",
+    "artist": "Art Blakey",
+    "focus": "horn riffs and drum fills",
+    "note": "Follow the drummer’s replies as the horns repeat their opening figure.",
+    "related": [
+      "bebop",
+      "gospel"
+    ],
+    "picks": {
+      "diy": "bench-mic",
+      "synths": "project-ob",
+      "vst": "project-sfz",
+      "cables": "guide-xx-14-series-xlr-connectors",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-side"
+    }
+  },
+  {
+    "id": "gypsy-jazz",
+    "name": "Gypsy jazz",
+    "parent": "jazz",
+    "aliases": [
+      "jazz manouche",
+      "Manouche jazz",
+      "hot club jazz"
+    ],
+    "intro": "Rapid acoustic guitar lines and a percussive rhythm guitar pulse grew out of the European Hot Club tradition.",
+    "artist": "Django Reinhardt",
+    "focus": "la pompe",
+    "note": "Follow the short chord strokes below the solo. Notice the differences between the four beats.",
+    "related": [
+      "swing",
+      "flamenco"
+    ],
+    "picks": {
+      "diy": "bench-mic",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-multicore",
+      "soundsystem": "box-smt212",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-side"
+    }
+  },
+  {
+    "id": "rock-and-roll",
+    "name": "Rock and roll",
+    "parent": "rock",
+    "aliases": [
+      "rock ’n’ roll",
+      "rock n roll",
+      "rock & roll"
+    ],
+    "intro": "A firm backbeat meets blues guitar riffs, boogie piano and the direct energy of early rhythm and blues.",
+    "artist": "Chuck Berry",
+    "focus": "double stops",
+    "note": "Listen for two strings sounding together as a short guitar answer to a vocal line.",
+    "related": [
+      "blues-rock",
+      "rock"
+    ],
+    "picks": {
+      "diy": "bench-mic",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-guitar",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-guitar",
+      "mixing": "project-tape",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "blues-rock",
+    "name": "Blues rock",
+    "parent": "rock",
+    "aliases": [
+      "blues-rock"
+    ],
+    "intro": "Electric blues phrases move into louder ensembles, extended improvisations and heavier riffs.",
+    "artist": "Cream",
+    "focus": "bends and sustain",
+    "note": "Listen for the space between the highest point of a guitar bend and its return to pitch.",
+    "related": [
+      "blues",
+      "hard-rock"
+    ],
+    "picks": {
+      "diy": "bench-mic",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-guitar",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-guitar",
+      "mixing": "project-tape",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "hard-rock",
+    "name": "Hard rock",
+    "parent": "rock",
+    "aliases": [],
+    "intro": "Guitar riffs and a powerful backbeat carry vocal hooks built for a crowded room.",
+    "artist": "AC/DC",
+    "focus": "interlocking guitars",
+    "note": "Follow the rhythm guitar under a lead phrase and listen for the short rests that give the riff its weight.",
+    "related": [
+      "heavy-metal",
+      "blues-rock"
+    ],
+    "picks": {
+      "diy": "bench-baffle",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-multicore",
+      "soundsystem": "box-fr215",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "alternative-rock",
+    "name": "Alternative rock",
+    "parent": "rock",
+    "aliases": [
+      "alt rock",
+      "alt-rock"
+    ],
+    "intro": "Independent scenes brought unexpected guitar colours, vocal styles and song structures to rock radio.",
+    "artist": "R.E.M.",
+    "focus": "guitar and vocal counterpoint",
+    "note": "Try singing the guitar figure independently of the vocal melody. Listen for where they share a note.",
+    "related": [
+      "indie-rock",
+      "grunge"
+    ],
+    "picks": {
+      "diy": "project-pedal",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-patch",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "post-rock",
+    "name": "Post-rock",
+    "parent": "rock",
+    "aliases": [
+      "postrock"
+    ],
+    "intro": "Ensembles use guitars, bass and drums to build instrumental forms around texture, repetition and change in volume.",
+    "artist": "Mogwai",
+    "focus": "layered crescendos",
+    "note": "Count the new layers that appear before the loudest section. Which one changes the perceived size of the room?",
+    "related": [
+      "ambient",
+      "shoegaze"
+    ],
+    "picks": {
+      "diy": "bench-midifoot",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-patch",
+      "soundsystem": "box-fr215",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "math-rock",
+    "name": "Math rock",
+    "parent": "rock",
+    "aliases": [
+      "math-rock"
+    ],
+    "intro": "Cleanly articulated guitar figures interlock across shifting accents, irregular metres and sudden stops.",
+    "artist": "toe",
+    "focus": "crossing accents",
+    "note": "Keep a pulse with the hi-hat while the guitar phrase repeats across the bar line.",
+    "related": [
+      "midwest-emo",
+      "prog-rock"
+    ],
+    "picks": {
+      "diy": "bench-midifoot",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-patch",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "indie-pop",
+    "name": "Indie pop",
+    "parent": "pop",
+    "aliases": [
+      "indiepop"
+    ],
+    "intro": "Independent pop writers pair memorable tunes with everything from jangling guitars to small-scale home recordings.",
+    "artist": "Belle and Sebastian",
+    "focus": "countermelodies",
+    "note": "Listen for a second melody in the spaces between the sung lines.",
+    "related": [
+      "indie-rock",
+      "dream-pop"
+    ],
+    "picks": {
+      "diy": "project-pedal",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-patch",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "j-pop",
+    "name": "J-pop",
+    "parent": "pop",
+    "aliases": [
+      "Jpop",
+      "Japanese pop"
+    ],
+    "intro": "Japanese pop production brings tightly arranged vocal hooks into dialogue with rock, dance music and electronic storytelling.",
+    "artist": "YOASOBI",
+    "focus": "fast vocal lines",
+    "note": "Listen for the brief pauses that let a long stream of syllables turn into a hook.",
+    "related": [
+      "city-pop",
+      "k-pop"
+    ],
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-midi",
+      "soundsystem": "box-smt212",
+      "recording": "project-bv",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "city-pop",
+    "name": "City pop",
+    "parent": "pop",
+    "aliases": [
+      "Japanese city pop",
+      "citypop"
+    ],
+    "intro": "Japanese studio musicians drew on funk, disco and jazz harmony to create polished urban pop arrangements.",
+    "artist": "Mariya Takeuchi",
+    "focus": "syncopated bass",
+    "note": "Follow the bass under the chorus and listen for the notes that anticipate a chord change.",
+    "related": [
+      "disco",
+      "j-pop"
+    ],
+    "picks": {
+      "diy": "bench-di",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-guitar",
+      "soundsystem": "box-hd15",
+      "recording": "project-guitar",
+      "mixing": "project-bass",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "heavy-metal",
+    "name": "Heavy metal",
+    "parent": "metal",
+    "aliases": [
+      "traditional heavy metal",
+      "classic metal"
+    ],
+    "intro": "Heavy guitar riffs, emphatic drum accents and soaring vocal lines shape the early metal tradition.",
+    "artist": "Black Sabbath",
+    "focus": "riff weight",
+    "note": "Listen for the exact moments when guitar and bass separate after playing a riff together.",
+    "related": [
+      "hard-rock",
+      "doom-metal"
+    ],
+    "picks": {
+      "diy": "bench-drummic",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-patch",
+      "soundsystem": "box-fr215",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "progressive-metal",
+    "name": "Progressive metal",
+    "parent": "metal",
+    "aliases": [
+      "prog metal"
+    ],
+    "intro": "Long forms, changing metres and technical ensemble playing connect progressive rock with heavy metal.",
+    "artist": "Dream Theater",
+    "focus": "unison figures",
+    "note": "Follow a fast passage as guitar and keyboards share a line and then split into different parts.",
+    "related": [
+      "prog-rock",
+      "djent"
+    ],
+    "picks": {
+      "diy": "bench-midifoot",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-patch",
+      "soundsystem": "box-cubo-kick-15",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "power-metal",
+    "name": "Power metal",
+    "parent": "metal",
+    "aliases": [],
+    "intro": "Rapid drums, harmonised guitars and high melodic singing build expansive, often anthemic choruses.",
+    "artist": "Helloween",
+    "focus": "twin guitar harmony",
+    "note": "Follow the lower guitar melody beneath the lead, especially when the harmony changes direction.",
+    "related": [
+      "heavy-metal",
+      "progressive-metal"
+    ],
+    "picks": {
+      "diy": "project-pedal",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-patch",
+      "soundsystem": "box-hd15",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "nu-metal",
+    "name": "Nu metal",
+    "parent": "metal",
+    "aliases": [
+      "nu-metal",
+      "nü metal"
+    ],
+    "intro": "Low guitar tunings and syncopated riffs meet turntable techniques, rap phrasing and sharply contrasting vocal textures.",
+    "artist": "Linkin Park",
+    "focus": "sample and guitar attacks",
+    "note": "Listen for the difference between a clipped sample and a muted guitar stroke on the same beat.",
+    "related": [
+      "turntablism",
+      "alternative-rock"
+    ],
+    "picks": {
+      "diy": "bench-midifoot",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-patch",
+      "soundsystem": "box-cubo-kick-15",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "metalcore",
+    "name": "Metalcore",
+    "parent": "metal",
+    "aliases": [
+      "metallic hardcore"
+    ],
+    "intro": "Metal riffing and hardcore punk meet in abrupt breakdowns, melodic interludes and contrasts between vocal styles.",
+    "artist": "Killswitch Engage",
+    "focus": "breakdown accents",
+    "note": "Keep counting through the shift into half time and hear the new weight placed on the snare.",
+    "related": [
+      "hardcore-punk",
+      "death-metal"
+    ],
+    "picks": {
+      "diy": "bench-drummic",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-guitar",
+      "soundsystem": "box-fr215",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "disco",
+    "name": "Disco",
+    "parent": "rnb-soul",
+    "aliases": [],
+    "intro": "Four-on-the-floor drums, syncopated bass and orchestral or electronic arrangements sustain an extended dance groove.",
+    "artist": "Chic",
+    "focus": "rhythm guitar subdivisions",
+    "note": "Follow the muted guitar strokes between the snare beats and compare them with the bass pattern.",
+    "related": [
+      "funk",
+      "chicago-house"
+    ],
+    "picks": {
+      "diy": "bench-di",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-guitar",
+      "soundsystem": "box-hd15",
+      "recording": "project-guitar",
+      "mixing": "project-bass",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "flamenco",
+    "name": "Flamenco",
+    "parent": "folk",
+    "aliases": [
+      "cante flamenco"
+    ],
+    "intro": "Andalusian traditions of singing, dance, handclaps and guitar meet in a shared cycle of accents known as compás.",
+    "artist": "Paco de Lucía",
+    "focus": "compás and handclaps",
+    "note": "Follow the handclaps across the guitar phrase and listen for the accent that brings the cycle home.",
+    "related": [
+      "gypsy-jazz",
+      "fado"
+    ],
+    "picks": {
+      "diy": "bench-ortf",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-piezo",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "klezmer",
+    "name": "Klezmer",
+    "parent": "folk",
+    "aliases": [
+      "klezmer music"
+    ],
+    "intro": "Instrumental Jewish dance music carries the inflections of a singing voice into the clarinet, violin and other ensemble parts.",
+    "artist": "The Klezmatics",
+    "focus": "clarinet ornaments",
+    "note": "Listen for a catch or slide in a sustained note and compare it with a singer taking a breath.",
+    "related": [
+      "new-orleans-jazz",
+      "romanian-folk"
+    ],
+    "picks": {
+      "diy": "bench-mic",
+      "synths": "project-ob",
+      "vst": "project-sfz",
+      "cables": "bench-multicore",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-side"
+    }
+  },
+  {
+    "id": "samba",
+    "name": "Samba",
+    "parent": "latin",
+    "aliases": [
+      "Brazilian samba"
+    ],
+    "intro": "Brazilian samba players build a shared swing from layered percussion, singing and syncopated string parts.",
+    "artist": "Cartola",
+    "focus": "surdo and cavaquinho",
+    "note": "Find the deep drum pulse and then follow the quick strums that fall around it.",
+    "related": [
+      "bossa-nova",
+      "salsa"
+    ],
+    "picks": {
+      "diy": "bench-xlr",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-multicore",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-percussion",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "bachata",
+    "name": "Bachata",
+    "parent": "latin",
+    "aliases": [],
+    "intro": "Dominican bachata combines a singing lead guitar with tightly interlocking bass, güira and bongo patterns.",
+    "artist": "Juan Luis Guerra",
+    "focus": "lead guitar replies",
+    "note": "Listen for a short response on the lead guitar at the end of each sung phrase.",
+    "related": [
+      "merengue",
+      "salsa"
+    ],
+    "picks": {
+      "diy": "bench-piezo",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-piezo",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "merengue",
+    "name": "Merengue",
+    "parent": "latin",
+    "aliases": [
+      "Dominican merengue"
+    ],
+    "intro": "In Dominican merengue, the tambora and güira support a quick dance pulse beneath accordion, brass or vocal melodies.",
+    "artist": "Johnny Ventura",
+    "focus": "tambora and güira",
+    "note": "Pick out the steady scrape of the güira, then follow the changing accents of the drum.",
+    "related": [
+      "bachata",
+      "salsa"
+    ],
+    "picks": {
+      "diy": "bench-xlr",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-multicore",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-percussion",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "afrobeats",
+    "name": "Afrobeats",
+    "parent": "african",
+    "aliases": [
+      "Afropop",
+      "Afro pop"
+    ],
+    "intro": "A broad West African pop movement brings syncopated beats and melodic hooks from Lagos, Accra and their diasporas to global audiences.",
+    "artist": "Burna Boy",
+    "focus": "percussion and vocal placement",
+    "note": "Tap the pulse under the vocal line and listen for the places where the singer lands just behind it.",
+    "related": [
+      "afrobeat",
+      "highlife",
+      "amapiano"
+    ],
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-dexed",
+      "vst": "project-dexed",
+      "cables": "bench-midi",
+      "soundsystem": "box-cubo-sub",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "gospel",
+    "name": "Gospel",
+    "parent": null,
+    "aliases": [
+      "gospel music"
+    ],
+    "intro": "Explore the choir traditions, solo voices and instrumental arrangements of Black gospel music and its wider influence.",
+    "artist": "Aretha Franklin",
+    "focus": "lead and response",
+    "note": "Follow a line from the soloist into the choir and notice how its meaning changes with the harmony.",
+    "related": [
+      "rnb-soul",
+      "blues"
+    ],
+    "picks": {
+      "diy": "project-stereo",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "guide-xx-14-series-xlr-connectors",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-bv",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "traditional-gospel",
+    "name": "Traditional gospel",
+    "parent": "gospel",
+    "aliases": [
+      "black gospel",
+      "quartet gospel"
+    ],
+    "intro": "Church choirs, quartets and soloists shape biblical narratives through call and response, repetition and improvised vocal detail.",
+    "artist": "Mahalia Jackson",
+    "focus": "building a repeated line",
+    "note": "Listen to how the singer changes the length and emphasis of the same words on each repetition.",
+    "related": [
+      "gospel",
+      "blues"
+    ],
+    "picks": {
+      "diy": "bench-mic",
+      "synths": "project-organ",
+      "vst": "project-tape",
+      "cables": "project-jack",
+      "soundsystem": "box-smt212",
+      "recording": "project-bv",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "contemporary-gospel",
+    "name": "Contemporary gospel",
+    "parent": "gospel",
+    "aliases": [
+      "urban contemporary gospel"
+    ],
+    "intro": "Choir arrangements and worship lyrics meet modern soul, hip-hop production and amplified church ensembles.",
+    "artist": "Kirk Franklin",
+    "focus": "choir voicings",
+    "note": "Follow the inner voices of the choir as the harmony changes around a repeated lead phrase.",
+    "related": [
+      "neo-soul",
+      "hip-hop"
+    ],
+    "picks": {
+      "diy": "project-stereo",
+      "synths": "project-surge",
+      "vst": "project-matrix",
+      "cables": "bench-insert",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-bv",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "soundtrack",
+    "name": "Soundtracks",
+    "parent": null,
+    "aliases": [
+      "soundtrack",
+      "screen music"
+    ],
+    "intro": "Explore how composers and sound teams shape music around a story, a moving image or a player’s choices.",
+    "artist": "Ennio Morricone",
+    "focus": "recurring themes",
+    "note": "Follow a melody across scenes and listen for how an unexpected change of instrument shifts its meaning.",
+    "related": [
+      "classical",
+      "electronic"
+    ],
+    "picks": {
+      "diy": "bench-ortf",
+      "synths": "project-ob",
+      "vst": "project-sfz",
+      "cables": "bench-multicore",
+      "soundsystem": "box-smt212",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "film-score",
+    "name": "Film score",
+    "parent": "soundtrack",
+    "aliases": [
+      "film music",
+      "film scoring",
+      "cinematic music"
+    ],
+    "intro": "Composers use themes, silence and precise musical timing to guide attention through a film.",
+    "artist": "John Williams",
+    "focus": "orchestral colour",
+    "note": "Listen for the return of a character’s theme in a different register or family of instruments.",
+    "related": [
+      "orchestral",
+      "classical"
+    ],
+    "picks": {
+      "diy": "bench-ortf",
+      "synths": "project-ob",
+      "vst": "project-sfz",
+      "cables": "bench-multicore",
+      "soundsystem": "box-smt212",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "video-game-music",
+    "name": "Video game music",
+    "parent": "soundtrack",
+    "aliases": [
+      "game music",
+      "VGM",
+      "video game soundtrack"
+    ],
+    "intro": "Loops, adaptive layers and recurring themes let music respond to a player’s actions over time.",
+    "artist": "Nobuo Uematsu",
+    "focus": "loop boundaries",
+    "note": "Listen for the way a phrase approaches its ending so that the opening can return without a jolt.",
+    "related": [
+      "synthwave",
+      "film-score"
+    ],
+    "picks": {
+      "diy": "bench-clock",
+      "synths": "project-surge",
+      "vst": "project-surge",
+      "cables": "bench-midi",
+      "soundsystem": "box-hd15",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "dub-poetry",
+    "name": "Dub poetry",
+    "parent": "reggae-dub",
+    "aliases": [
+      "dub poet",
+      "reggae poetry"
+    ],
+    "intro": "Spoken verse locks into a reggae rhythm, with delay and the spaces between words shaping the delivery.",
+    "artist": "Linton Kwesi Johnson",
+    "focus": "spoken accents over the bass",
+    "note": "Follow a single line of verse across the bass pattern. Listen to the pauses that land where you might expect another word.",
+    "related": [
+      "dub",
+      "roots-reggae"
+    ],
+    "picks": {
+      "diy": "project-spring",
+      "synths": "project-surge",
+      "vst": "project-matrix",
+      "cables": "bench-insert",
+      "soundsystem": "box-18-super-scooper",
+      "recording": "project-guitar",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "ballet",
+    "name": "Ballet music",
+    "parent": "classical",
+    "aliases": [
+      "ballet",
+      "classical ballet"
+    ],
+    "intro": "A score for dancers can mark individual steps, sustain a long gesture or bring back a character through a familiar musical theme.",
+    "artist": "Pyotr Ilyich Tchaikovsky",
+    "focus": "dance cues in Swan Lake",
+    "note": "In the Dance of the Cygnets, match the small, even steps to the woodwind attacks and listen for changes in the accompaniment.",
+    "related": [
+      "orchestral",
+      "opera",
+      "film-score"
+    ],
+    "picks": {
+      "diy": "bench-ortf",
+      "synths": "project-ob",
+      "vst": "project-sfz",
+      "cables": "bench-multicore",
+      "soundsystem": "box-smt212",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "electric-blues",
+    "name": "Electric blues",
+    "parent": "blues",
+    "aliases": [
+      "amplified blues"
+    ],
+    "intro": "Amplification lets the guitar answer the singer with a sustained bend, a clipped chord or a rough edge of distortion.",
+    "artist": "Muddy Waters",
+    "focus": "vocal and guitar responses",
+    "note": "Listen to Mannish Boy for the short band figure that answers each line. Notice how much time the singer can take before the response.",
+    "related": [
+      "chicago-blues",
+      "texas-blues",
+      "blues-rock"
+    ],
+    "picks": {
+      "diy": "bench-mic",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-guitar",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-guitar",
+      "mixing": "project-tape",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "post-hardcore",
+    "name": "Post-hardcore",
+    "parent": "punk",
+    "aliases": [
+      "post hardcore"
+    ],
+    "intro": "Hardcore’s intensity meets abrupt changes in volume, angular guitar parts and vocal lines that move between speech, melody and shouts.",
+    "artist": "Fugazi",
+    "focus": "rhythmic stops",
+    "note": "In Waiting Room, follow the bass line into the sudden gap and listen for the cue that brings the whole band back.",
+    "related": [
+      "hardcore-punk",
+      "math-rock",
+      "midwest-emo"
+    ],
+    "picks": {
+      "diy": "bench-drummic",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-guitar",
+      "soundsystem": "box-fr215",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "outlaw-country",
+    "name": "Outlaw country",
+    "parent": "country",
+    "aliases": [
+      "country outlaw",
+      "outlaw country music"
+    ],
+    "intro": "Independent-minded country songwriters put road stories and blunt observations against a band sound shaped by honky-tonk and rock.",
+    "artist": "Waylon Jennings",
+    "focus": "two-chord grooves",
+    "note": "Listen to the changing stress on the words of Are You Sure Hank Done It This Way as the band holds the pattern steady.",
+    "related": [
+      "honky-tonk",
+      "bakersfield-sound",
+      "country"
+    ],
+    "picks": {
+      "diy": "bench-baffle",
+      "synths": "project-organ",
+      "vst": "project-tape",
+      "cables": "bench-guitar",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-ensemble",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "bhangra",
+    "name": "Bhangra",
+    "parent": "south-asian",
+    "aliases": [
+      "Punjabi bhangra",
+      "British bhangra",
+      "UK bhangra"
+    ],
+    "intro": "Punjabi dance rhythms travel from the dhol and tumbi to amplified bands and electronic productions in South Asia and the diaspora.",
+    "artist": "Apna Sangeet",
+    "focus": "dhol accents and sung replies",
+    "note": "Follow the low and high strokes of the drum across a vocal phrase, then listen for the answering voices over the same pulse.",
+    "related": [
+      "dancehall",
+      "hip-hop"
+    ],
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-dexed",
+      "vst": "project-dexed",
+      "cables": "bench-midi",
+      "soundsystem": "box-cubo-sub",
+      "recording": "project-bv",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  }
+]

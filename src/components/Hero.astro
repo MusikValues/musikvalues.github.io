@@ -1,0 +1,12 @@
+---
+interface Props {label:string; title:string; scene?:string; tint?:string}
+const {label,title,scene='genres',tint}=Astro.props
+---
+<section class="hero">
+  <div class="intro">
+    <div class="eyebrow">{label}</div>
+    <h1>{title}</h1>
+    <slot/>
+  </div>
+  <canvas width="1440" height="800" aria-hidden="true" id="art" data-scene={scene} data-tint={tint}></canvas>
+</section>

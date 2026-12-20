@@ -1,0 +1,729 @@
+[
+  {
+    "id": "el-studio-mutek",
+    "title": "Three ways to play electronic music live",
+    "source": "Ableton",
+    "url": "https://www.ableton.com/en/blog/approaches-to-live-performance/",
+    "note": "Compare how Ouri, Martyn Bootyspoon and Yu Su prepare for a live set.",
+    "genres": [
+      "electronic"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "el-studio-field-sounds",
+    "title": "Field recording for electronic musicians",
+    "source": "Ableton",
+    "url": "https://www.ableton.com/en/blog/art-of-field-recording/",
+    "note": "Learn how location and listening habits shape the sounds you bring back to the studio.",
+    "genres": [
+      "electronic"
+    ],
+    "topics": [
+      "recording"
+    ]
+  },
+  {
+    "id": "el-studio-edm-mix",
+    "title": "Mixing electronic dance music",
+    "source": "EDMProd",
+    "url": "https://www.edmprod.com/mixing-edm/",
+    "note": "Work through a dance mix from the first level balance to the final checks.",
+    "genres": [
+      "electronic"
+    ],
+    "topics": [
+      "mixing"
+    ]
+  },
+  {
+    "id": "el-studio-pretolesi",
+    "title": "Inside a dance music mastering session",
+    "source": "DJ TechTools",
+    "url": "https://djtechtools.com/2015/07/31/mixing-mastering-dance-music-interview-with-luca-pretolesi/",
+    "note": "Luca Pretolesi explains how he uses dynamic EQ to bring out movement in a mix.",
+    "genres": [
+      "electronic"
+    ],
+    "topics": [
+      "mixing",
+      "mastering"
+    ]
+  },
+  {
+    "id": "el-studio-techno-studios",
+    "title": "Eight techno producers in the studio",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/music-tech/record-everything-all-the-time-and-keep-it-all-8-pro-techno-producers-explain-how-they-create-their-tracks",
+    "note": "Explore processed percussion, hardware recording and Tomy DeClerque’s mastering techniques.",
+    "genres": [
+      "techno"
+    ],
+    "topics": [
+      "recording",
+      "production",
+      "mastering"
+    ]
+  },
+  {
+    "id": "el-studio-surgeon",
+    "title": "How Surgeon reshapes a DJ set",
+    "source": "Ableton",
+    "url": "https://www.ableton.com/en/blog/surgeon-plugging-moment/",
+    "note": "Learn how real-time edits let Surgeon respond to the crowd and change a familiar track.",
+    "genres": [
+      "techno"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "el-studio-vcoadsr",
+    "title": "Playing the mixer with VCOADSR",
+    "source": "DivKid",
+    "url": "https://divkidvideo.com/interview-vcoadsr/",
+    "note": "Trace a modular jam through multitrack recording and a second pass on the effects sends.",
+    "genres": [
+      "dub-techno"
+    ],
+    "topics": [
+      "performance",
+      "recording",
+      "mixing"
+    ]
+  },
+  {
+    "id": "el-studio-lna-move",
+    "title": "Melodic house on Ableton Move",
+    "source": "Ableton",
+    "url": "https://www.ableton.com/en/blog/make-a-melodic-house-track-in-10-minutes-on-ableton-move/",
+    "note": "Watch LNA sketch a melodic house track from scratch in ten minutes.",
+    "genres": [
+      "house"
+    ],
+    "topics": [
+      "production",
+      "composition"
+    ]
+  },
+  {
+    "id": "el-studio-house-master",
+    "title": "Mastering house music",
+    "source": "UJAM",
+    "url": "https://www.ujam.com/tutorials/tips-for-mastering-house-music/",
+    "note": "Compare a reference track with your mix before shaping the low end and compression.",
+    "genres": [
+      "house"
+    ],
+    "topics": [
+      "mastering",
+      "mixing"
+    ]
+  },
+  {
+    "id": "el-studio-rhodes",
+    "title": "Resampling a Rhodes hook",
+    "source": "Attack Magazine",
+    "url": "https://www.attackmagazine.com/technique/synth-secrets/resampled-deep-house-rhodes/",
+    "note": "Turn an electric piano part into a deep house hook using Logic’s Alchemy sampler.",
+    "genres": [
+      "deep-house"
+    ],
+    "topics": [
+      "production",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "el-studio-chandler",
+    "title": "Kerri Chandler’s chord voicings",
+    "source": "Attack Magazine",
+    "url": "https://www.attackmagazine.com/technique/passing-notes/kerri-chandler-chords-part2/",
+    "note": "Hear how the bass note clarifies the harmony in short loops from Chandler’s tracks.",
+    "genres": [
+      "deep-house"
+    ],
+    "topics": [
+      "composition"
+    ]
+  },
+  {
+    "id": "el-studio-ambient-constraints",
+    "title": "How ambient artists decide when a piece is done",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/news/claire-rousay-michael-scott-dawson-ambient",
+    "note": "claire rousay and Michael Scott Dawson discuss creative limits and finishing a track.",
+    "genres": [
+      "ambient"
+    ],
+    "topics": [
+      "composition",
+      "production"
+    ]
+  },
+  {
+    "id": "el-studio-atmosphere",
+    "title": "Creating depth in ambient music",
+    "source": "iZotope",
+    "url": "https://izotope.com/community/blog/understanding-atmosphere-in-music-and-how-to-create-it",
+    "note": "Explore how sound selection and mixing place listeners inside an imagined environment.",
+    "genres": [
+      "ambient"
+    ],
+    "topics": [
+      "mixing",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "el-studio-rolling-bass",
+    "title": "Layering a rolling trance bass line",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/tuition/tech/creating-a-trance-style-rolling-bassline-606885",
+    "note": "Hear how bus compression and saturation help separate bass parts work together.",
+    "genres": [
+      "trance"
+    ],
+    "topics": [
+      "production",
+      "mixing"
+    ]
+  },
+  {
+    "id": "el-studio-trance-tension",
+    "title": "Building tension in trance",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/tuition/tech/26-trance-tips-34006",
+    "note": "Compare atmospheric intros with filtered lead lines that build toward a return of the beat.",
+    "genres": [
+      "trance"
+    ],
+    "topics": [
+      "composition",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "el-studio-fracture",
+    "title": "Drum breaks and sub bass with DJ Fracture",
+    "source": "Ableton",
+    "url": "https://www.ableton.com/en/blog/dnb-beats-and-sub-bass-tutorial-dj/",
+    "note": "Study how Fracture cuts and arranges breaks against a sub bass line in Live.",
+    "genres": [
+      "drum-and-bass"
+    ],
+    "topics": [
+      "production",
+      "composition"
+    ]
+  },
+  {
+    "id": "el-studio-dnb-master",
+    "title": "Mastering drum and bass from start to finish",
+    "source": "Audio Animals",
+    "url": "https://www.audioanimals.co.uk/blogs/mixing-mastering-masterclasses/mastering-drum-bass-from-start-to-finish",
+    "note": "Hear what each analog and digital processor does to punch, width and bass control.",
+    "genres": [
+      "drum-and-bass"
+    ],
+    "topics": [
+      "mastering"
+    ]
+  },
+  {
+    "id": "el-studio-akaizer",
+    "title": "Time-stretching jungle breaks with Akaizer",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/tuition/tech/how-to-create-authentic-timestretched-jungle-breaks-with-akaizer-611255",
+    "note": "Explore the grainy sound of early sampler time-stretching on a drum break.",
+    "genres": [
+      "jungle"
+    ],
+    "topics": [
+      "production",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "el-studio-jungle-chops",
+    "title": "Programming old-school jungle breaks",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/tuition/tech/how-to-make-old-skool-jungle-style-breaks-464788",
+    "note": "Follow the steps from choosing a drum loop to rearranging its hits.",
+    "genres": [
+      "jungle"
+    ],
+    "topics": [
+      "production",
+      "composition"
+    ]
+  },
+  {
+    "id": "el-studio-garage-fm",
+    "title": "Designing an FM garage bass",
+    "source": "Attack Magazine",
+    "url": "https://www.attackmagazine.com/technique/synth-secrets/garage-bass/",
+    "note": "Build the bass tone with frequency modulation, then reinforce its low end.",
+    "genres": [
+      "uk-garage"
+    ],
+    "topics": [
+      "sound-design",
+      "production"
+    ]
+  },
+  {
+    "id": "el-studio-silva-bumpa",
+    "title": "Silva Bumpa on sub bass and swing",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/music-tech/sometimes-swinging-all-the-elements-of-the-drums-doesnt-make-it-groove-better-breakout-producer-silva-bumpa-on-the-secret-to-creating-sub-bass-and-ukg-rhythms",
+    "note": "Hear why the producer applies swing to selected drum parts in a UK garage groove.",
+    "genres": [
+      "uk-garage"
+    ],
+    "topics": [
+      "production",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "el-studio-uk-140",
+    "title": "Arranging a deep UK dubstep track",
+    "source": "EDMProd",
+    "url": "https://www.edmprod.com/how-to-make-dubstep/",
+    "note": "Map out the arrangement, then layer a sub with moving midrange bass and fills.",
+    "genres": [
+      "dubstep"
+    ],
+    "topics": [
+      "composition",
+      "production",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "el-studio-dubstep-space",
+    "title": "Leaving space in a dubstep groove",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/tuition/tech/14-dubstep-production-tips-178489",
+    "note": "Explore how sparse drums and a change at the end of a phrase frame a busy bass line.",
+    "genres": [
+      "dubstep"
+    ],
+    "topics": [
+      "composition",
+      "production"
+    ]
+  },
+  {
+    "id": "el-studio-fleer",
+    "title": "A first IDM track with Felix Fleer",
+    "source": "Sonic State",
+    "url": "https://sonicstate.com/news/2023/02/18/how-to-create-idm/",
+    "note": "Follow a video walkthrough of breakbeat programming and melodic textures.",
+    "genres": [
+      "idm"
+    ],
+    "topics": [
+      "production"
+    ]
+  },
+  {
+    "id": "el-studio-grain-delay",
+    "title": "IDM textures in Ableton Live",
+    "source": "Studio Brootle",
+    "url": "https://www.studiobrootle.com/idm-techniques/",
+    "note": "Turn short sounds into pitched patterns with tuned grain delay and feedback.",
+    "genres": [
+      "idm"
+    ],
+    "topics": [
+      "sound-design",
+      "production"
+    ]
+  },
+  {
+    "id": "el-studio-paradox",
+    "title": "Choosing breaks with Paradox",
+    "source": "Ableton",
+    "url": "https://www.ableton.com/en/blog/paradox-breakbeat-mastery/",
+    "note": "Learn to spot drum patterns that retain their swing when played at faster tempos.",
+    "genres": [
+      "breakbeat",
+      "drum-and-bass"
+    ],
+    "topics": [
+      "production",
+      "composition"
+    ]
+  },
+  {
+    "id": "el-studio-plump-djs",
+    "title": "How Plump DJs made Eargasm",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/news/classic-album-plump-djs-eargasm",
+    "note": "Follow the duo from a small studio setup to testing new tracks on dubplate in clubs.",
+    "genres": [
+      "breakbeat"
+    ],
+    "topics": [
+      "production"
+    ]
+  },
+  {
+    "id": "el-studio-snare-electro",
+    "title": "Making an electro track from one snare",
+    "source": "Attack Magazine",
+    "url": "https://www.attackmagazine.com/technique/tutorials/making-an-electro-track-with-nothing-but-a-snare-sample/",
+    "note": "Hear how far a single drum sample can stretch when it supplies every sound in the track.",
+    "genres": [
+      "electro"
+    ],
+    "topics": [
+      "sound-design",
+      "production"
+    ]
+  },
+  {
+    "id": "el-studio-drexciya",
+    "title": "An electro loop inspired by Drexciya",
+    "source": "Studio Brootle",
+    "url": "https://www.studiobrootle.com/drexciya-electro-beat-tutorial/",
+    "note": "Combine 808 drums, sub bass, a distorted stab and a pad in a short electro loop.",
+    "genres": [
+      "electro"
+    ],
+    "topics": [
+      "production",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "el-studio-grime-hits",
+    "title": "Layering drums and synths in grime",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/tuition/tech/22-pro-grime-production-tricks-170428",
+    "note": "Compare stacked percussion hits with raw oscillator tones for a sparse grime beat.",
+    "genres": [
+      "grime"
+    ],
+    "topics": [
+      "production",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "el-studio-flava-d",
+    "title": "Flava D on grime and garage",
+    "source": "Ableton",
+    "url": "https://www.ableton.com/en/blog/flava-d-evolution-of-a-producer-interview/",
+    "note": "Follow Flava D’s route from producing beats for MCs to developing her own club sound.",
+    "genres": [
+      "grime",
+      "uk-garage"
+    ],
+    "topics": [
+      "production"
+    ]
+  },
+  {
+    "id": "el-studio-sting",
+    "title": "Generating acid bass lines with Sting",
+    "source": "Ableton",
+    "url": "https://www.ableton.com/en/blog/a-beginners-guide-to-generating-acid-basslines/",
+    "note": "Explore Iftah’s sequencer and turn a generated pattern into an acid bass part.",
+    "genres": [
+      "acid-house"
+    ],
+    "topics": [
+      "production",
+      "composition"
+    ]
+  },
+  {
+    "id": "el-studio-beyond-303",
+    "title": "Unexpected sounds from a TB-303",
+    "source": "Roland",
+    "url": "https://articles.roland.com/beyond-acid-pushing-the-tb-303-into-new-sonic-territory/",
+    "note": "Explore how the same synth can produce sliding bass, percussive clicks and drones.",
+    "genres": [
+      "acid-house"
+    ],
+    "topics": [
+      "sound-design",
+      "synths"
+    ]
+  },
+  {
+    "id": "el-studio-fisher",
+    "title": "Building a tech house track in the style of FISHER",
+    "source": "EDMProd",
+    "url": "https://www.edmprod.com/how-to-make-tech-house/",
+    "note": "Sketch a club arrangement and plan when to bring in each new element.",
+    "genres": [
+      "tech-house"
+    ],
+    "topics": [
+      "composition",
+      "production"
+    ]
+  },
+  {
+    "id": "el-studio-tech-house-fills",
+    "title": "Drum fills for tech house",
+    "source": "EDMProd",
+    "url": "https://www.edmprod.com/tech-house-drum-fills/",
+    "note": "Compare using a sampled fill with programming your own transition from scratch.",
+    "genres": [
+      "tech-house"
+    ],
+    "topics": [
+      "production",
+      "composition"
+    ]
+  },
+  {
+    "id": "el-studio-afro-house",
+    "title": "Afro house from the ground up",
+    "source": "Native Instruments",
+    "url": "https://www.native-instruments.com/blogs/blog/afro-house-production-101",
+    "note": "Follow a step-by-step session that fits a bass line around syncopated percussion.",
+    "genres": [
+      "afro-house"
+    ],
+    "topics": [
+      "production",
+      "composition"
+    ]
+  },
+  {
+    "id": "el-studio-hexen",
+    "title": "How Ambivalent arranged “Hexen”",
+    "source": "Ableton",
+    "url": "https://www.ableton.com/en/blog/ambivalent-deconstructs-hexen-free-live-set-and-interview/",
+    "note": "Hear how Kevin McHugh develops a full track from a small set of sounds and sequences.",
+    "genres": [
+      "minimal-techno"
+    ],
+    "topics": [
+      "composition",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "el-studio-buji-tek",
+    "title": "Marc Houle’s live rhythm section",
+    "source": "Ableton",
+    "url": "https://www.ableton.com/en/blog/marc-houle-buji-tek/",
+    "note": "Explore how automated clip changes keep a live set’s drums and sub bass evolving.",
+    "genres": [
+      "minimal-techno",
+      "techno"
+    ],
+    "topics": [
+      "performance",
+      "production"
+    ]
+  },
+  {
+    "id": "el-studio-vlad-caia",
+    "title": "Vlad Caia’s sampler textures in Bitwig",
+    "source": "Bitwig",
+    "url": "https://www.bitwig.com/artists/vlad-caia-86/",
+    "note": "See how Caia uses custom FX Grid patches to give digital tracks a hardware sampler’s grit.",
+    "genres": [
+      "romanian-minimal"
+    ],
+    "topics": [
+      "sound-design",
+      "mixing"
+    ]
+  },
+  {
+    "id": "el-studio-minimal-swing",
+    "title": "Swing and space in minimal house",
+    "source": "Decloak Music",
+    "url": "https://www.decloakmusic.com/blog/how-to-make-minimal-ableton",
+    "note": "Explore the small timing edits and rolling grooves behind the Romanian strand of minimal.",
+    "genres": [
+      "romanian-minimal"
+    ],
+    "topics": [
+      "production",
+      "composition"
+    ]
+  },
+  {
+    "id": "el-studio-gallop",
+    "title": "The hard techno bass gallop",
+    "source": "Studio Brootle",
+    "url": "https://www.studiobrootle.com/techno-technique-hard-techno-bass-gallop/",
+    "note": "Turn a copy of the kick into a rolling bass part and process the two together.",
+    "genres": [
+      "hard-techno"
+    ],
+    "topics": [
+      "production",
+      "mixing"
+    ]
+  },
+  {
+    "id": "el-studio-rumble",
+    "title": "Designing a rumbling kick",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/how-to/rumbling-techno-kick",
+    "note": "Follow the effects chain that turns a drum hit into a sustained layer of low end.",
+    "genres": [
+      "hard-techno",
+      "techno"
+    ],
+    "topics": [
+      "sound-design",
+      "production"
+    ]
+  },
+  {
+    "id": "el-studio-nitts",
+    "title": "Hardgroove from the first kick to a full track",
+    "source": "Andrew Nitts · TechnoTube",
+    "url": "https://technotube.org/v/bailey-ibbs-inspired-hardgroove-techno-tutorial-start-to-fin-PpPJYBcix2Y/",
+    "note": "Jump to chapters on bass, toms, congas and sidechain triggers in a 95-minute session.",
+    "genres": [
+      "hardgroove"
+    ],
+    "topics": [
+      "production",
+      "mixing"
+    ]
+  },
+  {
+    "id": "el-studio-sundog",
+    "title": "Psytrance bass line variations",
+    "source": "FeelYourSound",
+    "url": "https://feelyoursound.com/articles/psytrance-basslines/",
+    "note": "Compare melodic and rhythmic bass patterns in a video demonstration using Sundog.",
+    "genres": [
+      "psytrance"
+    ],
+    "topics": [
+      "production",
+      "composition"
+    ]
+  },
+  {
+    "id": "el-studio-martian-arts",
+    "title": "Martian Arts on making psytrance",
+    "source": "Trancentral",
+    "url": "https://trancentral.tv/2024/05/martian-arts-new-album-interview/",
+    "note": "Hear how two 303 sequences started “Galilean Moons” and why he still reaches for Eurorack.",
+    "genres": [
+      "psytrance"
+    ],
+    "topics": [
+      "production",
+      "composition",
+      "synths"
+    ]
+  },
+  {
+    "id": "el-studio-juno-reactor",
+    "title": "How Juno Reactor made Bible of Dreams",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/news/juno-reactor-bible-of-dreams",
+    "note": "Ben Watkins recalls blending live percussion, vocals and analog drums on a Raindirk console.",
+    "genres": [
+      "goa-trance"
+    ],
+    "topics": [
+      "recording",
+      "mixing",
+      "production"
+    ]
+  },
+  {
+    "id": "el-studio-sun-project",
+    "title": "SUN Project on bringing rock into Goa trance",
+    "source": "Trancentral",
+    "url": "https://trancentral.tv/2019/08/sun-project/",
+    "note": "The group discusses combining its rock background with Goa trance and collaborating in the studio.",
+    "genres": [
+      "goa-trance"
+    ],
+    "topics": [
+      "production"
+    ]
+  },
+  {
+    "id": "el-studio-hardstyle-leads",
+    "title": "Pitched kicks and supersaw leads",
+    "source": "EDMProd",
+    "url": "https://www.edmprod.com/how-to-make-hardstyle/",
+    "note": "Build a pitched hardstyle kick and design the lead sound that plays above it.",
+    "genres": [
+      "hardstyle"
+    ],
+    "topics": [
+      "sound-design",
+      "production"
+    ]
+  },
+  {
+    "id": "el-studio-hardstyle-distortion",
+    "title": "Processing a hardstyle kick",
+    "source": "On Point Samples",
+    "url": "https://onpointsamples.com/blogs/tutorials/kick-processing",
+    "note": "Hear how asymmetrical distortion changes a hardstyle kick in a detailed effects walkthrough.",
+    "genres": [
+      "hardstyle"
+    ],
+    "topics": [
+      "sound-design",
+      "mixing"
+    ]
+  },
+  {
+    "id": "el-studio-hardtek-bass",
+    "title": "How producers get a rolling hardtek bass",
+    "source": "Dogs on Acid",
+    "url": "https://www.dogsonacid.com/threads/hardtek-bass-help.762996/",
+    "note": "Compare kick velocity changes, layered sub bass and sidechain techniques in a producer discussion.",
+    "genres": [
+      "hardtek"
+    ],
+    "topics": [
+      "production",
+      "mixing",
+      "discussions"
+    ]
+  },
+  {
+    "id": "el-studio-iyer",
+    "title": "Tamil film samples in footwork",
+    "source": "Ableton",
+    "url": "https://www.ableton.com/en/blog/footwork-celebrating-culture-iyers-tamil-touch/",
+    "note": "Iyer explains how his South Indian musical background shapes the samples in his footwork tracks.",
+    "genres": [
+      "footwork"
+    ],
+    "topics": [
+      "production",
+      "composition"
+    ]
+  },
+  {
+    "id": "el-studio-rp-boo",
+    "title": "RP Boo and the Roland R-70",
+    "source": "Red Bull Music Academy",
+    "url": "https://daily.redbullmusicacademy.com/2015/10/interview-rp-boo/",
+    "note": "The Chicago producer recalls learning his drum machine and finding his own rhythmic voice.",
+    "genres": [
+      "footwork"
+    ],
+    "topics": [
+      "production"
+    ]
+  }
+]

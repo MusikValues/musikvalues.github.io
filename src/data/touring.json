@@ -1,0 +1,572 @@
+[
+  {
+    "id": "rider-lost-objects",
+    "title": "Lost Objects stage and sound plan",
+    "source": "Bang on a Can",
+    "url": "https://cdn.bangonacan.org/wp-content/uploads/2021/02/BOAC_lost_objects_sample_tech_rider.pdf",
+    "note": "Study a sample PDF rider for an opera combining Baroque orchestra, choir, rock band and DJ.",
+    "genres": [
+      "classical",
+      "baroque",
+      "opera"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-opera-house",
+    "title": "Main stage audio inventory",
+    "source": "Hungarian State Opera",
+    "url": "https://www.opera.hu/media/kiadvany/fajlok/7333/Opera_sound_riderhang_rider.pdf",
+    "note": "Compare stage box capacities, cable lengths and the house speaker system in this venue PDF.",
+    "genres": [
+      "opera"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-nospr",
+    "title": "Katowice chamber hall sound system",
+    "source": "Polish National Radio Symphony Orchestra",
+    "url": "https://nospr.org.pl/public/upload/files/NOSPR_Rider_Techniczny_CH.pdf",
+    "note": "Follow the hall’s signal distribution through a digital matrix to its d&b loudspeaker system in this PDF.",
+    "genres": [
+      "orchestral",
+      "classical"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-american-style",
+    "title": "American Style concert rider",
+    "source": "Philip Glass and Laurie Anderson",
+    "url": "https://laurieanderson.com/2018site/wp-content/uploads/2018/01/American-Style-Master-Rider.pdf",
+    "note": "Review piano microphone mounting, front-of-house patching and monitor requirements in this PDF.",
+    "genres": [
+      "classical-minimalism"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-bandolier",
+    "title": "Folk band inputs and monitor mixes",
+    "source": "BANDØLIER",
+    "url": "https://www.band-o-lier.com/rider",
+    "note": "Compare the six-piece band’s 16-channel plan and in-ear setup with its wedge monitor alternative.",
+    "genres": [
+      "folk"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-gallowglass",
+    "title": "Bodhrán and bouzouki stage connections",
+    "source": "Gallowglass",
+    "url": "https://static1.squarespace.com/static/58d87e07a5790a257a9a9d77/t/671699ca4c571214d415d86b/1729534410360/Gallowglass%2BTech%2BRider%2B2024.pdf",
+    "note": "See how the band combines clip-on microphones, a direct box and separate monitor mixes in this PDF.",
+    "genres": [
+      "irish-traditional"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-cornmaiz",
+    "title": "Old-time string band technical rider",
+    "source": "CornMaiz String Band",
+    "url": "https://cornmaizstringband.com/files/1131165/cornmaiz-tech-rider.pdf",
+    "note": "Check the Kentucky string band’s stage requirements against your venue’s equipment in this PDF.",
+    "genres": [
+      "old-time"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-berlin-choir",
+    "title": "Reinforcing a shanty choir",
+    "source": "Shanty-Chor Berlin",
+    "url": "https://www.shantychor-berlin.de/shanty-chor-berlin-buchung",
+    "note": "Read the German choir’s overview of microphones and speaker systems for events of different sizes.",
+    "genres": [
+      "sea-shanties"
+    ],
+    "topics": [
+      "diy",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-resende",
+    "title": "Fado Jazz Ensemble stage plot",
+    "source": "Júlio Resende & Fado Jazz Ensemble",
+    "url": "https://www.accesconcert.com/medias/File/ft/2023%20Technical%20Rider%20EN.pdf",
+    "note": "Compare the PDF input list with the placement of five wedges carrying four monitor mixes.",
+    "genres": [
+      "fado"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-saddle-creek",
+    "title": "Country stage layout and monitor routing",
+    "source": "Saddle Creek Country Band",
+    "url": "https://s0ff36813c02bdb2c.jimcontent.com/download/version/1755001564/module/10432230493/name/Technical%20Rider%202025%20SaddleCreek.pdf",
+    "note": "See the German PDF for the input connections and mix of stage wedges and in-ear monitors.",
+    "genres": [
+      "country"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-five-string",
+    "title": "A single microphone for a bluegrass band",
+    "source": "5 on a String",
+    "url": "https://5onastring.com/wp-content/uploads/2015/06/5-on-a-string-stage-plot-tech-rider.pdf",
+    "note": "Compare the circle around the shared microphone with the separate bass connection in this PDF.",
+    "genres": [
+      "bluegrass"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-eleven-hundred",
+    "title": "Steel guitar and five monitor mixes",
+    "source": "Eleven Hundred Springs",
+    "url": "https://elevenhundredsprings.wordpress.com/tech-stage-plot-input-list/",
+    "note": "Compare the steel amp’s XLR output with a microphone option on this Texas country band’s input list.",
+    "genres": [
+      "country",
+      "honky-tonk",
+      "western-swing"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-juliking",
+    "title": "JULIKING’s DJ booth requirements",
+    "source": "Subground Agency",
+    "url": "https://subgroundagency.com/juliking.html",
+    "note": "Compare linked players and a mixer with two alternative standalone setups in this Spanish rider.",
+    "genres": [
+      "reggaeton"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "rider-hansen",
+    "title": "Eight-piece salsa band technical rider",
+    "source": "Susie Hansen Latin Band",
+    "url": "https://susiehansen.com/wp-content/uploads/2015/06/Susie_Hansen_tech_rider_8-piece_band.pdf",
+    "note": "Check the PDF for the house PA, guitar microphone and keyboard amplification requirements.",
+    "genres": [
+      "latin",
+      "salsa"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-chicharrones",
+    "title": "Cumbia stage inputs and monitor sends",
+    "source": "Los Chicharrones",
+    "url": "https://chicharrones.com.ar/wp-content/uploads/2022/05/Los-Chicharrones-Cumbia-Dossier-Rider-Tecnico-2022.pdf",
+    "note": "Match the vocal microphones and guitar direct boxes to their monitor mixes in this Spanish PDF.",
+    "genres": [
+      "cumbia"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-hotel-bossa",
+    "title": "Hotel Bossa Nova technical rider",
+    "source": "Liza da Costa & Hotel Bossa Nova",
+    "url": "https://hotelbossanova.com/wp-content/uploads/2024/09/Hotel-Bossa-Nova-Technischer-Rider-2024.pdf",
+    "note": "Review the band’s 2024 technical requirements for a live bossa nova show in this German PDF.",
+    "genres": [
+      "bossa-nova"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-cielo",
+    "title": "Sharing a stage with tango dancers",
+    "source": "Tango del Cielo",
+    "url": "https://www.powerpresskits.com/ppks/download.aspx?dl=1&doc=1&id=0C_P2eqrNfQ-.pdf",
+    "note": "Compare the harp and percussion layout with the ensemble’s monitor positions in this PDF.",
+    "genres": [
+      "tango"
+    ],
+    "topics": [
+      "diy",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-khan-brothers",
+    "title": "Khan Brothers vocal setup",
+    "source": "Eventmaster International",
+    "url": "https://www.eventmasterinternational.com/khan-brothers-qawaali.html",
+    "note": "Check the six vocal microphones, stage monitors and PA requested for this qawwali group.",
+    "genres": [
+      "qawwali"
+    ],
+    "topics": [
+      "diy",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-sarod",
+    "title": "Sarod concert technical rider",
+    "source": "Amjad Ali Khan · Riot Artists",
+    "url": "https://www.riotartists.com/wp-content/uploads/2014/07/A-K10SoloTechRider.pdf",
+    "note": "Trace the sarod microphones and separate monitor sends for each artist in this PDF.",
+    "genres": [
+      "south-asian",
+      "hindustani"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rider-maya",
+    "title": "Māyā violin and mridangam stage setup",
+    "source": "Anantha R. Krishnan and Charumathi Raghuraman",
+    "url": "https://www.misterdangam.com/_files/ugd/878306_11e7d3b07ebc4d638792f0dff19ddb81.pdf",
+    "note": "Read the PDF for a seated duo’s microphone stands, stage requirements and PA specifications.",
+    "genres": [
+      "carnatic"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "tour-romanian-field",
+    "title": "A Romanian folk concert on a limited microphone budget",
+    "source": "Forum Power Audio",
+    "url": "https://www.forumpoweraudio.ro/viewtopic.php?f=38&t=1754",
+    "note": "Read a Romanian engineer’s account of covering violins, țambal, panpipes and bass with a small mic collection.",
+    "genres": [
+      "romanian-folk"
+    ],
+    "topics": [
+      "diy",
+      "soundsystem",
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "tour-rhodope",
+    "title": "Three microphone perspectives on a Bulgarian folk choir",
+    "source": "Strezov Sampling",
+    "url": "https://www.strezov-sampling.com/products/view/rhodope2.html",
+    "note": "Compare close, Decca and hall perspectives in the demo of a commercial choir library recorded in Sofia.",
+    "genres": [
+      "bulgarian-folk"
+    ],
+    "topics": [
+      "diy",
+      "recording"
+    ]
+  },
+  {
+    "id": "tour-priory",
+    "title": "Recording Gregorian chant in a priory",
+    "source": "Gearspace",
+    "url": "https://gearspace.com/threads/recording-gregorian-chant-in-a-priory.154948/",
+    "note": "Compare omnidirectional mic placement and phantom-powered XLR inputs for a quiet group of singers.",
+    "genres": [
+      "gregorian-chant"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "recording",
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "tour-church",
+    "title": "Steerable loudspeakers at St. John Cantius",
+    "source": "ProSoundWeb",
+    "url": "https://www.prosoundweb.com/renkus-heinz-iconyx-renews-classic-chicago-church/",
+    "note": "See how a Chicago church preserved its choir acoustics while improving speech coverage and adding recording equipment.",
+    "genres": [
+      "gregorian-chant",
+      "renaissance-polyphony"
+    ],
+    "topics": [
+      "diy",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "tour-crazy",
+    "title": "Building the control room behind Patsy Cline’s Crazy",
+    "source": "Mix",
+    "url": "https://www.mixonline.com/recording/classic-tracks/classic-tracks-patsy-clines-crazy-365112",
+    "note": "Read how Owen Bradley and Glenn Snoddy adapted the Quonset Hut for a three-track console.",
+    "genres": [
+      "nashville-sound"
+    ],
+    "topics": [
+      "diy",
+      "recording"
+    ]
+  },
+  {
+    "id": "tour-mama-tried",
+    "title": "Merle Haggard’s Mama Tried at Capitol",
+    "source": "Mix",
+    "url": "https://www.mixonline.com/recording/classic-tracks/classic-tracks-merle-haggards-mama-tried-366094",
+    "note": "Explore the studio setup and live echo chamber behind this Bakersfield recording.",
+    "genres": [
+      "bakersfield-sound"
+    ],
+    "topics": [
+      "diy",
+      "recording"
+    ]
+  },
+  {
+    "id": "tour-anderson",
+    "title": "Pete Anderson’s stereo guitar rig",
+    "source": "Premier Guitar",
+    "url": "https://www.premierguitar.com/gear/rig-rundown-pete-anderson",
+    "note": "Trace the Dwight Yoakam collaborator’s signal path through a stereo power amp and two open-back cabinets.",
+    "genres": [
+      "bakersfield-sound"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "tour-yoakam",
+    "title": "Dwight Yoakam’s touring sound",
+    "source": "Mix",
+    "url": "https://www.mixonline.com/live-sound/dwight-yoakam-tour-368328",
+    "note": "See which monitor equipment the crew travels with and which parts of the house PA it rents locally.",
+    "genres": [
+      "bakersfield-sound"
+    ],
+    "topics": [
+      "diy",
+      "soundsystem",
+      "mixing"
+    ]
+  },
+  {
+    "id": "tour-symphonic",
+    "title": "Amapiano meets an orchestra in Johannesburg",
+    "source": "Plus Audio",
+    "url": "https://www.plus.audio/2025/06/30/red-bull-symphonic/",
+    "note": "Compare the flown loudspeaker arrays with the 18 microphones used to bring the orchestra into the mix.",
+    "genres": [
+      "african",
+      "amapiano"
+    ],
+    "topics": [
+      "diy",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "tour-fela-d20",
+    "title": "Two kick drums at Fela Kuti’s Abbey Road session",
+    "source": "Abbey Road · Art of Recording",
+    "url": "https://www.abbeyroadartofrecording.com/arts/fela-and-ginger",
+    "note": "Find out why the engineers chose AKG D20 microphones for Tony Allen and Ginger Baker.",
+    "genres": [
+      "african",
+      "afrobeat"
+    ],
+    "topics": [
+      "diy",
+      "recording"
+    ]
+  },
+  {
+    "id": "tour-vortexion",
+    "title": "How Ghanaian highlife bands amplified their shows",
+    "source": "Journal of Advanced Research and Multidisciplinary Studies",
+    "url": "https://abjournals.org/article-pdf/JARMS_TJFBWNME.pdf",
+    "note": "Read the PDF study of Vortexion amplifiers in big-band performances of the 1940s and 1950s.",
+    "genres": [
+      "african",
+      "highlife"
+    ],
+    "topics": [
+      "diy",
+      "soundsystem",
+      "studies"
+    ]
+  },
+  {
+    "id": "tour-kenduli",
+    "title": "Recording Tarak Das Baul in Kenduli",
+    "source": "The Travelling Archive",
+    "url": "https://www.thetravellingarchive.org/related-research/sound-expeditions-recording-tarak-das-baul-in-kenduli/",
+    "note": "Follow the field recordist’s six microphone cables from the performance room to a workstation outside.",
+    "genres": [
+      "baul"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "recording"
+    ]
+  },
+  {
+    "id": "tour-baul-live",
+    "title": "Setting up sound for a Baul performance",
+    "source": "ÀJOY LIGHT AND SOUND",
+    "url": "https://www.youtube.com/watch?v=-mEwNcZ7UHY",
+    "note": "Watch a local sound crew document its equipment setup for a live Baul program.",
+    "genres": [
+      "baul"
+    ],
+    "topics": [
+      "diy",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "tour-fela-matrix",
+    "title": "Routing the Afrobeat orchestra in Fela!",
+    "source": "Live Design",
+    "url": "https://www.livedesignonline.com/theatre/dancing-at-fela-s-shrine",
+    "note": "Follow the sound designer’s 15-input, 80-output delay matrix from the Yamaha console to the loudspeakers.",
+    "genres": [
+      "african",
+      "afrobeat"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "tour-atkins-gretsch",
+    "title": "Chet Atkins Country Gentleman wiring",
+    "source": "Gretsch via Manualzz",
+    "url": "https://manualzz.com/doc/63399176/gretsch-g6122-wiring-diagram",
+    "note": "Trace the pickup selector and controls in the G6122-1959 Nashville Classic wiring diagram.",
+    "genres": [
+      "nashville-sound"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "tour-born-pink",
+    "title": "Blackpink’s Born Pink Encore tour signal path",
+    "source": "Mix",
+    "url": "https://www.mixonline.com/live-sound/tours/exclusive-inside-the-audio-of-blackpinks-born-pink-tour",
+    "note": "Compare the MADI, AES and analog feeds tested between the console and outboard rack.",
+    "genres": [
+      "k-pop"
+    ],
+    "topics": [
+      "cables",
+      "diy",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "tour-golden-disc",
+    "title": "Broadcast routing at the Golden Disc Awards",
+    "source": "NEXO",
+    "url": "https://www.nexo-sa.com/golden-disc-awards-celebrate-k-pop-with-nexo/",
+    "note": "Follow the front-of-house mix from the K-pop stage to the television broadcast truck.",
+    "genres": [
+      "k-pop"
+    ],
+    "topics": [
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "tour-tucker",
+    "title": "Corin Tucker’s guitar and speaker setup",
+    "source": "Premier Guitar",
+    "url": "https://www.premierguitar.com/artists/guitarists/sleater-kinney-summons-a-new-resilience?rebelltitem=12",
+    "note": "See how the Sleater-Kinney guitarist pairs a Fender Showman head with a four-speaker cabinet.",
+    "genres": [
+      "riot-grrrl"
+    ],
+    "topics": [
+      "cables",
+      "diy"
+    ]
+  }
+]

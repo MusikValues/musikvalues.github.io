@@ -1,0 +1,455 @@
+[
+  {
+    "id": "forum-latin-quarter",
+    "title": "Latin Quarter listening club",
+    "source": "Elektronauts",
+    "url": "https://www.elektronauts.com/t/latin-quarter-latin-american-musik-affairs/214130",
+    "note": "Follow members’ selections of Latin American music and the playlist built from their posts.",
+    "genres": [
+      "latin"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "forum-bossa-guitar",
+    "title": "Bossa nova guitar with a bass player",
+    "source": "Jazz Guitar Online",
+    "url": "https://www.jazzguitar.be/forum/comping-chords-chord-progressions/18480-bossa-nova-comping.html",
+    "note": "Guitarists compare chord voicings that leave the bass player room to move.",
+    "genres": [
+      "latin",
+      "bossa-nova"
+    ],
+    "topics": [
+      "forums",
+      "discussions",
+      "performance"
+    ]
+  },
+  {
+    "id": "forum-african-bass",
+    "title": "African records with standout bass lines",
+    "source": "TalkBass",
+    "url": "https://www.talkbass.com/threads/african-music-with-great-bass-lines.1381904/",
+    "note": "Collect listening suggestions from bass players trading recordings from across the continent.",
+    "genres": [
+      "african"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "forum-afrobeat-bass",
+    "title": "Learning Fela Kuti’s bass parts",
+    "source": "TalkBass",
+    "url": "https://www.talkbass.com/threads/afrobeat-learning-curve.530038/",
+    "note": "A player joining an Afrobeat band asks how to pick out bass lines from the original records.",
+    "genres": [
+      "african",
+      "afrobeat"
+    ],
+    "topics": [
+      "forums",
+      "discussions",
+      "performance"
+    ]
+  },
+  {
+    "id": "forum-blues-harmonica",
+    "title": "Blues harmonica players’ forum",
+    "source": "BluesHarmonica.com",
+    "url": "https://www.bluesharmonica.com/forums/general_discussion",
+    "note": "Browse questions from harmonica players about practice, technique and repertoire.",
+    "genres": [
+      "blues"
+    ],
+    "topics": [
+      "forums",
+      "performance"
+    ]
+  },
+  {
+    "id": "forum-harp-mics",
+    "title": "Harmonica microphones with Greg Heumann",
+    "source": "BluesHarmonica.com",
+    "url": "https://www.bluesharmonica.com/forums/ask_harp_mic_expert_greg_heumann",
+    "note": "Read practical questions about bullet mics, direct boxes and connecting a harmonica mic to a laptop.",
+    "genres": [
+      "blues",
+      "chicago-blues"
+    ],
+    "topics": [
+      "forums",
+      "recording"
+    ]
+  },
+  {
+    "id": "forum-blues-open-mic",
+    "title": "Choosing songs for a blues open mic",
+    "source": "JustinGuitar Community",
+    "url": "https://community.justinguitar.com/t/blues-open-mic-night-what-songs-should-i-learn/396246",
+    "note": "Compare suggestions for a first blues set with other guitarists.",
+    "genres": [
+      "blues"
+    ],
+    "topics": [
+      "forums",
+      "discussions",
+      "performance"
+    ]
+  },
+  {
+    "id": "forum-punk-records",
+    "title": "The punk thread",
+    "source": "Chorus.fm",
+    "url": "https://forum.chorus.fm/threads/the-punk-thread-official-thread.107/",
+    "note": "Follow a long-running exchange about punk bands, records and past shows.",
+    "genres": [
+      "punk"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "forum-ramones-strumming",
+    "title": "Playing Sheena Is a Punk Rocker",
+    "source": "JustinGuitar Community",
+    "url": "https://community.justinguitar.com/t/sheena-is-a-punk-rocker-by-ramones-lesson/3636",
+    "note": "Compare downstrokes, barre chords and power chords in this Ramones lesson discussion.",
+    "genres": [
+      "punk"
+    ],
+    "topics": [
+      "forums",
+      "discussions",
+      "performance"
+    ]
+  },
+  {
+    "id": "forum-pop-punk",
+    "title": "The pop-punk thread",
+    "source": "Chorus.fm",
+    "url": "https://forum.chorus.fm/threads/pop-punk-thread-official-thread.101/",
+    "note": "Browse album recommendations and debates about where pop-punk overlaps with emo.",
+    "genres": [
+      "punk",
+      "pop-punk"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "forum-pop-singles",
+    "title": "Pop singles and charts",
+    "source": "Chorus.fm",
+    "url": "https://forum.chorus.fm/threads/pop-music-general.310/",
+    "note": "Find individual songs that listeners recommend outside the main artist threads.",
+    "genres": [
+      "pop"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "forum-classic-rock",
+    "title": "Classic rock by decade",
+    "source": "Classic Rock Forums",
+    "url": "https://www.classicrockforums.com/categories/classic-rock-forums.56/",
+    "note": "Browse discussions of bands, albums and the decades that shaped their sound.",
+    "genres": [
+      "rock"
+    ],
+    "topics": [
+      "forums"
+    ]
+  },
+  {
+    "id": "forum-shoegaze-kemper",
+    "title": "A shoegaze rig with sound clips",
+    "source": "Kemper Profiler Forum",
+    "url": "https://forum.kemper-amps.com/forum/thread/63309-shoegaze-rig-clips-tuto/",
+    "note": "Compare a guitarist’s sound examples with the rig settings behind them.",
+    "genres": [
+      "rock",
+      "shoegaze"
+    ],
+    "topics": [
+      "forums",
+      "discussions",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "forum-hip-hop-production",
+    "title": "Hip-hop production and feedback",
+    "source": "Elektronauts",
+    "url": "https://www.elektronauts.com/t/the-big-elektronauts-hip-hop-thread-production-tips-sharing-our-music-feedback-and-inspiration/166694",
+    "note": "Read production tips and hear beats posted by other producers for feedback.",
+    "genres": [
+      "hip-hop"
+    ],
+    "topics": [
+      "forums",
+      "discussions",
+      "production"
+    ]
+  },
+  {
+    "id": "forum-rap-beats",
+    "title": "Rap and beat feedback",
+    "source": "Future Producers",
+    "url": "https://www.futureproducers.com/forums/forums/rap-chill-rap-boom-bap-trap-dirty-south-etc.102/",
+    "note": "Browse producers’ beat submissions across boom bap, trap and Southern rap.",
+    "genres": [
+      "hip-hop",
+      "boom-bap",
+      "trap"
+    ],
+    "topics": [
+      "forums",
+      "production"
+    ]
+  },
+  {
+    "id": "forum-beat-battle",
+    "title": "Hip-hop Beat Battle 18",
+    "source": "Elektronauts",
+    "url": "https://www.elektronauts.com/t/hiphop-beat-battle-18-voting-and-feedback/188844",
+    "note": "Compare entries from one beat challenge with the feedback each producer received.",
+    "genres": [
+      "hip-hop",
+      "instrumental-hip-hop"
+    ],
+    "topics": [
+      "forums",
+      "discussions",
+      "production"
+    ]
+  },
+  {
+    "id": "forum-pedal-steel",
+    "title": "Pedal steel players’ forum",
+    "source": "The Steel Guitar Forum",
+    "url": "https://bb.steelguitarforum.com/viewforum.php?f=5",
+    "note": "Compare pedal setups, tunings and playing techniques with pedal steel guitarists.",
+    "genres": [
+      "country"
+    ],
+    "topics": [
+      "forums",
+      "performance"
+    ]
+  },
+  {
+    "id": "forum-steel-tabs",
+    "title": "Steel guitar tablature exchange",
+    "source": "The Steel Guitar Forum",
+    "url": "https://bb.steelguitarforum.com/viewforum.php?f=8",
+    "note": "Find player transcriptions and requests for help working out particular parts.",
+    "genres": [
+      "country"
+    ],
+    "topics": [
+      "forums",
+      "performance"
+    ]
+  },
+  {
+    "id": "forum-roots-records",
+    "title": "Reggae record discussions",
+    "source": "Roots Archives",
+    "url": "https://www.roots-archives.com/forum/viewforum.php?f=2",
+    "note": "Compare pressing details and help listeners identify hard-to-place reggae recordings.",
+    "genres": [
+      "reggae-dub",
+      "reggae",
+      "roots-reggae"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "forum-sitar-archives",
+    "title": "Sitar forum archive",
+    "source": "Chandrakantha",
+    "url": "https://chandrakantha.com/archives/2/",
+    "note": "Browse archived questions on sitar technique, instrument setup and tuning.",
+    "genres": [
+      "south-asian",
+      "hindustani"
+    ],
+    "topics": [
+      "forums",
+      "archives"
+    ]
+  },
+  {
+    "id": "forum-tabla-archives",
+    "title": "Tabla forum archive",
+    "source": "Chandrakantha",
+    "url": "https://chandrakantha.com/archives/1/",
+    "note": "Explore older conversations about tabla strokes, practice and rhythm cycles.",
+    "genres": [
+      "south-asian",
+      "hindustani"
+    ],
+    "topics": [
+      "forums",
+      "archives"
+    ]
+  },
+  {
+    "id": "forum-old-time-fiddle",
+    "title": "What makes a fiddle tune sound old-time?",
+    "source": "Fiddle Hangout",
+    "url": "https://www.fiddlehangout.com/archive/18135/1",
+    "note": "Fiddlers compare the elements that give old-time playing its distinctive rhythm.",
+    "genres": [
+      "folk",
+      "old-time"
+    ],
+    "topics": [
+      "forums",
+      "discussions",
+      "performance"
+    ]
+  },
+  {
+    "id": "forum-wide-jazz-standards",
+    "title": "A strategy for learning jazz standards",
+    "source": "Jazz Guitar Online",
+    "url": "https://www.jazzguitar.be/forum/getting-started/81792-strategy-learning-jazz-standards.html",
+    "note": "Compare ways to learn a tune well enough to play its melody and changes from memory.",
+    "genres": [
+      "jazz"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "forum-wide-album-lists",
+    "title": "Ten essential rock albums",
+    "source": "Classic Rock Forums",
+    "url": "https://www.classicrockforums.com/threads/ten-best-rock-albums-of-all-time.45275/",
+    "note": "Compare listeners’ top-ten lists and find records that recur across different eras of rock.",
+    "genres": [
+      "rock"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "forum-wide-dub-gear",
+    "title": "Making reggae, dub and dancehall on hardware",
+    "source": "Elektronauts",
+    "url": "https://www.elektronauts.com/t/does-anyone-else-here-make-reggae-dub-dancehall-with-elektron-gear/165532",
+    "note": "Follow producers sharing their tracks and comparing how they build rhythms on Elektron machines.",
+    "genres": [
+      "reggae-dub"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "forum-wide-personal-essentials",
+    "title": "Personal essentials for classical listeners",
+    "source": "Good Music Guide",
+    "url": "https://www.good-music-guide.com/community/index.php/topic,17174.0.html",
+    "note": "Compare the works and recordings that forum members would put in a first collection.",
+    "genres": [
+      "classical"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "forum-wide-metal-bass",
+    "title": "Learning metal bass",
+    "source": "TalkBass",
+    "url": "https://www.talkbass.com/threads/technique-and-theory-surrounding-metal-played-on-bass-recommendations.1578797/",
+    "note": "Bassists recommend ways to develop the technique and theory needed to play metal.",
+    "genres": [
+      "metal"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "forum-wide-rnb-repertoire",
+    "title": "Choosing a soul and R&B repertoire",
+    "source": "TalkBass",
+    "url": "https://www.talkbass.com/threads/essential-funk-soul-old-school-r-and-b-songs.660196/",
+    "note": "Compare song suggestions for a bassist learning a set of funk, soul and R&B standards.",
+    "genres": [
+      "rnb-soul"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "forum-wide-soul-community",
+    "title": "Soul Source community",
+    "source": "Soul Source",
+    "url": "https://www.soul-source.co.uk/about-soul-source-northern-and-beyond/",
+    "note": "Meet an independent community of soul and R&B listeners, collectors and event organisers.",
+    "genres": [
+      "rnb-soul"
+    ],
+    "topics": [
+      "groups"
+    ]
+  },
+  {
+    "id": "forum-wide-shruti-drones",
+    "title": "Choosing a drone for Indian music practice",
+    "source": "Elektronauts",
+    "url": "https://www.elektronauts.com/t/buying-a-shruti-box-not-the-synth/211259",
+    "note": "Players compare acoustic shruti boxes, electronic tanpuras and accompaniment apps.",
+    "genres": [
+      "south-asian"
+    ],
+    "topics": [
+      "forums",
+      "discussions"
+    ]
+  },
+  {
+    "id": "forum-wide-indian-music",
+    "title": "Indian Music Forum archive",
+    "source": "Chandrakantha",
+    "url": "https://chandrakantha.com/archives/4/",
+    "note": "Browse archived exchanges on Indian instruments, recordings and approaches to tuning.",
+    "genres": [
+      "south-asian"
+    ],
+    "topics": [
+      "forums",
+      "archives"
+    ]
+  }
+]

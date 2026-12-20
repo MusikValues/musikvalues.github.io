@@ -1,0 +1,138 @@
+---
+import {groups,nearby,sources,type IndexEntry} from '../lib/genre-index'
+import {byId,colors} from '../lib/catalog'
+import {listening} from '../lib/listening'
+import {featuredRecording,musicFor} from '../lib/music'
+import {path,genrePath} from '../lib/path'
+import Icon from './Icon.astro'
+import Thumbnail from './Thumbnail.astro'
+import SoundLink from './SoundLink.astro'
+import Ribbon from './Ribbon.astro'
+import StyleResearch from './StyleResearch.astro'
+import Listening from './Listening.astro'
+import {styleNews} from '../lib/news'
+interface Props {entry:IndexEntry}
+const {entry:g}=Astro.props
+const refs=sources(g)
+for(const pick of Object.values(musicFor(g.id)).flat()){
+  if(pick.reference&&!refs.some(ref=>ref.url===pick.reference))refs.push({
+    name:new URL(pick.reference).hostname.replace(/^www\./,''),title:[pick.artist,pick.title].filter(Boolean).join(' — '),url:pick.reference
+  })
+}
+const {guide,prompt,areas}=listening(g)
+const recording=featuredRecording(g.id)
+const related=nearby(g)
+const i=Object.keys(groups).indexOf(g.family)
+const tint=colors[i%colors.length]
+const parent=byId.get(g.family)
+const number=Number.parseInt(g.mbid.slice(0,6),16)
+---
+<article class="entry" style={'--tint:'+tint}>
+  <header class="profile">
+    <svg class="sleeve" viewBox="0 0 160 160" aria-hidden="true">
+      <rect width="160" height="160" fill={tint}/>
+      <g transform={'rotate('+(number%180)+' 80 80)'}>
+        {Array.from({length:27},(_,j)=><ellipse cx={42+j*3} cy={80+16*Math.sin(j/6)} rx={28+number%30} ry="79" fill="none" stroke="#111110" stroke-width="2.4" transform={'rotate('+(j*(1+number%6))+' 80 80)'}/>)}
+      </g>
+      <circle cx="80" cy="80" r="20" fill="#f3edda"/><circle cx="80" cy="80" r="5"/>
+    </svg>
+    <div>
+      <div class="crumbs mono"><a href={path('genres/?view=all')}>Genre index</a> / <a href={path('genres/?view=all&family='+g.family)}>{groups[g.family]}</a></div>
+      <h1>{g.name}</h1>
+      <p class="prompt world-only">{prompt}</p>
+      <SoundLink name={g.name}/>
+      {g.note&&<p>{g.note}</p>}
+      {g.region?.length&&<p>Places of origin · {g.region.join(' · ')}</p>}
+      {g.instruments?.length&&<p>Instruments · {g.instruments.join(' · ')}</p>}
+      {related.length>0&&<div class="related">Related {related.map(e=><a href={genrePath(e.id)}>{e.name}</a>)}</div>}
+      <button class="save-entry" data-bookmark={'style-'+g.id} data-title={g.name}><Icon name="save"/> Save this entry</button>
+    </div>
+  </header>
+  <Ribbon feed={styleNews(g.label)}/>
+  <Listening genre={g.id} name={g.name}/>
+  <StyleResearch genre={g.id} name={g.name}/>
+  <div class="jumps" aria-label="Jump to an area">
+    <a href="#sources">Sources</a>
+    {areas.map(area=><a href={'#'+area.id}>{area.name}</a>)}
+  </div>
+  <div class="listbar" id="sources"><h2>Sources for {g.name}</h2><small>Index entry</small></div>
+  <p class="explain">Explore records linked by MusicBrainz and Wikidata. Community tags and credits can change. {parent&&<a href={genrePath(parent.id)}>Open the {parent.name} guide →</a>}</p>
+  <div class="source-grid">
+    {refs.map(ref=><a href={ref.url} target="_blank" rel="noopener noreferrer">
+      <Thumbnail item={ref}/>
+      <div><small>{ref.name}</small><strong>{ref.title}</strong></div><Icon name="out"/>
+    </a>)}
+  </div>
+  <h2 id="topics">Explore by topic</h2>
+  <p class="explain world-only">Start with the {g.name} sources, then listen alongside <a href={genrePath(guide.id)}>{guide.name} →</a>.
+    Each comparison comes from that guide. Technical projects are independent suggestions. We’re still collecting dedicated references for all 18 topics.</p>
+  {areas.map(area=><section id={area.id}>
+    <div class="area-head">
+      <h3>{area.name}</h3>
+      <a href={area.anchor.url} rel="noopener noreferrer" target="_blank">
+        <Thumbnail item={area.anchor}/>
+        <span><small>{g.name} · {area.anchor.name}</small>{area.anchor.title} ↗</span>
+      </a>
+    </div>
+    <div class="topic-grid">
+      {area.topics.map(({search,record,exact,example,technique})=><div class="topic" id={area.id+'-'+search.id}>
+        <h4>{search.title}</h4>
+        {search.id==='performance'&&<a class="local-only" href="#listen">Local recordings ↑</a>}
+        {exact.map(item=><a class="own" href={item.url} target="_blank" rel="noopener noreferrer">
+          <Thumbnail item={item}/>
+          <span><small>{g.name} · {item.source}</small>{item.title} ↗
+          <span class="context">{item.note}</span></span>
+        </a>)}
+        {record&&<a class="own" href={record.url} target="_blank" rel="noopener noreferrer">
+          <Thumbnail item={record}/>
+          <span><small>{g.name} · {record.name}</small>{record.title} ↗</span>
+        </a>}
+        {example&&<a class="world-only" href={example.url} target="_blank" rel="noopener noreferrer">
+          <Thumbnail item={example}/>
+          <span><small>Compare · {guide.name}</small>{example.title} ↗</span>
+        </a>}
+        {technique&&<a href={technique.url} target="_blank" rel="noopener noreferrer">
+          <Thumbnail item={technique}/>
+          <span><small>Technical guide · {technique.source}</small>{technique.title} ↗</span>
+        </a>}
+        {search.id==='performance'?recording?.direct&&<a class="own world-only" href={recording.direct.url} target="_blank" rel="noopener noreferrer">
+          <Thumbnail item={recording.direct}/>
+          <span><small>{g.name} · Recording</small>{recording.artist} — {recording.title} ↗</span>
+        </a>:<a class="search-link" href={search.url} target="_blank" rel="noopener noreferrer"
+          aria-label={'Search '+search.source+' for '+g.name+' · '+search.title}>
+          <Icon name="search"/> Search {search.source}
+        </a>}
+      </div>)}
+    </div>
+  </section>)}
+  <div class="related"><a href={path('genres/?view=all&family='+g.family)}>Browse {groups[g.family]} →</a></div>
+</article>
+<style>
+  .entry{padding-bottom:32px}
+  .entry .listbar{padding:18px 0;border-top:1px solid var(--rule);gap:24px}
+  .entry .listbar small{color:var(--tint);white-space:nowrap}
+  .entry p{margin:8px 0}
+  .entry .explain{color:var(--fade);max-width:740px;margin:17px 0 10px}
+  .entry .explain a{color:var(--tint);white-space:normal}
+  .source-grid,.topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));column-gap:32px;margin-bottom:42px}
+  .source-grid a,.save-entry{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0;border-bottom:1px solid var(--rule);overflow-wrap:anywhere}
+  .source-grid a div{flex:1}
+  .topic a,.area-head a{display:flex;align-items:start;gap:10px;max-width:100%}
+  .topic :global(.thumb),.area-head :global(.thumb){width:38px;margin-top:3px}
+  .save-entry{border:0;width:fit-content;padding-bottom:0}
+  .save-entry[aria-pressed=true]{color:var(--tint)}
+  .source-grid :global(svg),.topic-grid :global(svg){width:17px;color:var(--tint)}
+  .entry .prompt{font-style:italic;color:var(--paper);font-size:clamp(20px,1.8vw,25px)}
+  .jumps,.area-head{display:flex;align-items:center;gap:12px 28px;flex-wrap:wrap;padding:16px 0}
+  .jumps a,h3,.own small,.area-head small{color:var(--tint)}
+  .jumps a:hover{color:var(--paper)}
+  .area-head{justify-content:space-between;border-top:1px solid var(--rule);margin-top:24px}
+  .area-head a{overflow-wrap:anywhere}
+  h3,h4{margin:0;font-size:23px}
+  h4{font-size:19px;margin-bottom:7px}
+  .topic{display:flex;flex-direction:column;align-items:start;padding:15px 0;border-top:1px solid var(--rule);overflow-wrap:anywhere}
+  .topic a{padding:5px 0 9px}
+  .context{display:block;color:var(--fade);font-size:15px;margin-top:4px}
+  .topic .search-link{margin-top:auto;display:flex;align-items:center;gap:6px;color:var(--fade);font-size:15px}
+  .topic .search-link:hover{color:var(--mint)}
+</style>

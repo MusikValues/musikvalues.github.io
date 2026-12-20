@@ -1,0 +1,1986 @@
+[
+  {
+    "id": "electronic",
+    "artist": "Kraftwerk",
+    "focus": "sequencer timing",
+    "note": "Compare a sequenced synth line with the same phrase played from a controller. Listen for changes in note length and timing.",
+    "picks": {
+      "diy": "bench-clock",
+      "synths": "project-surge",
+      "vst": "project-surge",
+      "cables": "bench-midi",
+      "soundsystem": "box-hd15",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "techno",
+    "artist": "Jeff Mills",
+    "focus": "909 kick and ride",
+    "note": "Listen to the space between the ride cymbal and the kick. The drum circuit and its software counterpart offer two ways to study the kick decay.",
+    "picks": {
+      "diy": "project-drum",
+      "synths": "project-kick",
+      "vst": "project-kick",
+      "cables": "bench-euro",
+      "soundsystem": "box-hd15",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "dub-techno",
+    "artist": "Basic Channel",
+    "focus": "chord echoes",
+    "note": "Follow one chord through its delay repeats. Compare the branching echoes with the metallic tail of a spring return.",
+    "picks": {
+      "diy": "project-spring",
+      "synths": "project-surge",
+      "vst": "project-matrix",
+      "cables": "bench-euro",
+      "soundsystem": "box-cubo-sub",
+      "recording": "project-midi",
+      "mixing": "project-matrix",
+      "mastering": "project-side"
+    }
+  },
+  {
+    "id": "house",
+    "artist": "Frankie Knuckles",
+    "focus": "piano stabs",
+    "note": "Listen for how a short piano sample answers the offbeat hats, especially when the player varies the release.",
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-midi",
+      "soundsystem": "box-cubo-kick-15",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "deep-house",
+    "artist": "Larry Heard",
+    "focus": "electric piano voicings",
+    "note": "Compare the attack of the electric piano with the sustained chords underneath. The FM engine offers a close look at both envelopes.",
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-dexed",
+      "vst": "project-dexed",
+      "cables": "project-jack",
+      "soundsystem": "box-g-sub",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "ambient",
+    "artist": "Brian Eno",
+    "focus": "field recording textures",
+    "note": "Listen for the boundary between the original recording space and an added reverb tail. The binaural project is useful for comparing perspectives.",
+    "picks": {
+      "diy": "bench-tape",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-euro",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-side"
+    }
+  },
+  {
+    "id": "trance",
+    "artist": "Ferry Corsten",
+    "focus": "supersaw leads",
+    "note": "Compare a wide detuned lead with the narrower arp below it. Listen for the moment the two start masking each other.",
+    "picks": {
+      "diy": "bench-clock",
+      "synths": "project-surge",
+      "vst": "project-surge",
+      "cables": "project-trs",
+      "soundsystem": "box-hd215",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "drum-and-bass",
+    "artist": "Goldie",
+    "focus": "Reese bass and break edits",
+    "note": "Follow the pitch movement of the bass underneath each break edit. The wavetable engine and sample player cover the two layers.",
+    "picks": {
+      "diy": "bench-drummic",
+      "synths": "project-vital",
+      "vst": "project-vital",
+      "cables": "bench-insert",
+      "soundsystem": "box-x1",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "jungle",
+    "artist": "Remarc",
+    "focus": "Amen break chopping",
+    "note": "Track the changing start points of the snare hits while the sub holds steady. Both sampler projects address this kind of cut.",
+    "picks": {
+      "diy": "project-radio",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-headphones",
+      "soundsystem": "box-18-super-scooper",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "uk-garage",
+    "artist": "MJ Cole",
+    "focus": "two-step swing",
+    "note": "Listen for clipped vocal samples in the gaps left by the two-step kick. Compare early and late triggers against the hats.",
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-midi",
+      "soundsystem": "box-cubo-sub",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "dubstep",
+    "artist": "Mala",
+    "focus": "sub bass modulation",
+    "note": "Compare a sustained sub with the movement of a filtered midrange bass. Follow the filter options in hardware and software.",
+    "picks": {
+      "diy": "project-rack",
+      "synths": "project-vital",
+      "vst": "project-vital",
+      "cables": "project-speak",
+      "soundsystem": "box-hog-scoop",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "idm",
+    "artist": "Autechre",
+    "focus": "generative drum patterns",
+    "note": "Listen for a repeating rhythm whose accents gradually shift. The looping sequencer illustrates how a pattern can evolve.",
+    "picks": {
+      "diy": "project-turing",
+      "synths": "project-helm",
+      "vst": "project-helm",
+      "cables": "bench-euro",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-midi",
+      "mixing": "project-matrix",
+      "mastering": "project-side"
+    }
+  },
+  {
+    "id": "breakbeat",
+    "artist": "The Chemical Brothers",
+    "focus": "distorted drum loops",
+    "note": "Compare a clean drum break with the bite of a driven loop. Pay attention to which transients still cut through.",
+    "picks": {
+      "diy": "bench-drummic",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-insert",
+      "soundsystem": "box-es18bph",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "electro",
+    "artist": "Drexciya",
+    "focus": "syncopated drum machines",
+    "note": "Focus on the gaps between kick hits and the length of the electronic toms. Compare the analogue and modelled drum voices.",
+    "picks": {
+      "diy": "bench-clock",
+      "synths": "project-kick",
+      "vst": "project-kick",
+      "cables": "bench-midi",
+      "soundsystem": "box-184-sub",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "grime",
+    "artist": "Wiley",
+    "focus": "square wave bass",
+    "note": "Listen to the release on a square-wave bass phrase and how the vocal enters the gap before the next note.",
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-helm",
+      "vst": "project-helm",
+      "cables": "bench-midi",
+      "soundsystem": "box-cubo-sub",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "acid-house",
+    "artist": "DJ Pierre",
+    "focus": "303 slides and accents",
+    "note": "Trace the oscillator behind an acid line, then compare how slides and accents change the contour in a software 303.",
+    "picks": {
+      "diy": "bench-clock",
+      "synths": "project-jc303",
+      "vst": "project-jc303",
+      "cables": "project-trs",
+      "soundsystem": "box-hd15",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "tech-house",
+    "artist": "Chris Lake",
+    "focus": "bass and kick separation",
+    "note": "Compare the kick tail with the first bass note. The drum projects expose how pitch drop and decay affect that transition.",
+    "picks": {
+      "diy": "project-drum",
+      "synths": "project-kick",
+      "vst": "project-kick",
+      "cables": "bench-midi",
+      "soundsystem": "box-cubo-kick-15",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "afro-house",
+    "artist": "Black Coffee",
+    "focus": "layered percussion",
+    "note": "Pick out one hand drum against the shaker pattern. The sampler and controller are useful references for mapping different strike strengths.",
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "project-jack",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-percussion",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "minimal-techno",
+    "artist": "Robert Hood",
+    "focus": "repeating synth motifs",
+    "note": "Follow a short motif across several repeats. The sequencer project puts small pitch changes and locked rhythmic loops side by side.",
+    "picks": {
+      "diy": "project-turing",
+      "synths": "project-helm",
+      "vst": "project-helm",
+      "cables": "bench-euro",
+      "soundsystem": "box-hd15",
+      "recording": "project-midi",
+      "mixing": "project-matrix",
+      "mastering": "project-side"
+    }
+  },
+  {
+    "id": "romanian-minimal",
+    "artist": "Rhadoo",
+    "focus": "microhouse percussion swing",
+    "note": "Listen for a quiet percussion figure that drifts behind the groove. Compare the space created by delay with variations in the pattern itself.",
+    "picks": {
+      "diy": "project-turing",
+      "synths": "project-turing",
+      "vst": "project-matrix",
+      "cables": "bench-euro",
+      "soundsystem": "box-g-sub",
+      "recording": "project-midi",
+      "mixing": "project-matrix",
+      "mastering": "project-side"
+    }
+  },
+  {
+    "id": "hard-techno",
+    "artist": "Paula Temple",
+    "focus": "distorted kick layers",
+    "note": "Compare the initial drum hit and the rough tail that follows. The hardware drum and distortion models separate the source from the processing.",
+    "picks": {
+      "diy": "project-drum",
+      "synths": "project-drum",
+      "vst": "project-drive",
+      "cables": "bench-insert",
+      "soundsystem": "box-hd215",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "hardgroove",
+    "artist": "Ben Sims",
+    "focus": "layered percussion loops",
+    "note": "Trace the conga accents across two overlapping drum loops. The sample players show different ways to change the start of a phrase.",
+    "picks": {
+      "diy": "bench-clock",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-euro",
+      "soundsystem": "box-cubo-kick-15",
+      "recording": "project-percussion",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "psytrance",
+    "artist": "Astrix",
+    "focus": "rolling bass articulation",
+    "note": "Listen to the short bass notes between kicks. Compare how an envelope and a low-pass filter shape their attack.",
+    "picks": {
+      "diy": "bench-clock",
+      "synths": "project-surge",
+      "vst": "project-surge",
+      "cables": "bench-euro",
+      "soundsystem": "box-hd15",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "goa-trance",
+    "artist": "Astral Projection",
+    "focus": "interlocking acid arpeggios",
+    "note": "Follow one resonant line through the other arpeggios. Compare its changing filter colour with the raw oscillator sound.",
+    "picks": {
+      "diy": "bench-clock",
+      "synths": "project-jc303",
+      "vst": "project-jc303",
+      "cables": "bench-euro",
+      "soundsystem": "box-es18bph",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "hardstyle",
+    "artist": "Headhunterz",
+    "focus": "pitched kick tails",
+    "note": "Separate the pitched tail of the kick from its initial click. Compare the pitch contour with the lead melody.",
+    "picks": {
+      "diy": "project-drum",
+      "synths": "project-kick",
+      "vst": "project-kick",
+      "cables": "project-speak",
+      "soundsystem": "box-hd215",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "hardtek",
+    "artist": "Mandidextrous",
+    "focus": "offbeat bass stabs",
+    "note": "Track the offbeat bass between the short kick hits. Compare how distortion changes the apparent length of each sound.",
+    "picks": {
+      "diy": "project-drum",
+      "synths": "project-drum",
+      "vst": "project-drive",
+      "cables": "bench-midi",
+      "soundsystem": "box-usb",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "footwork",
+    "artist": "Jlin",
+    "focus": "triplet sample cuts",
+    "note": "Follow one vocal or percussion cut through its triplet variations. The sampler and controller projects suit this kind of rapid retriggering.",
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-headphones",
+      "soundsystem": "box-x1",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "hip-hop",
+    "artist": "DJ Premier",
+    "focus": "sample layering",
+    "note": "Listen for the space the drum edit leaves for a vocal. Compare the sampler’s zones with the layout of a pad controller.",
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-midi",
+      "soundsystem": "box-cubo-sub",
+      "recording": "project-bv",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "boom-bap",
+    "artist": "Pete Rock",
+    "focus": "snare placement",
+    "note": "Listen for the grain on the sample and the snare that cuts through it. The tape model isolates one source of that texture.",
+    "picks": {
+      "diy": "project-radio",
+      "synths": "project-organ",
+      "vst": "project-tape",
+      "cables": "bench-headphones",
+      "soundsystem": "box-hd15",
+      "recording": "project-midi",
+      "mixing": "project-tape",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "trap",
+    "artist": "Metro Boomin",
+    "focus": "808 glide",
+    "note": "Track how the pitch of the kick follows the harmony. Compare its sustained tail with the quick subdivisions on the hi-hat.",
+    "picks": {
+      "diy": "project-drum",
+      "synths": "project-kick",
+      "vst": "project-kick",
+      "cables": "bench-midi",
+      "soundsystem": "box-x1",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "drill",
+    "artist": "808Melo",
+    "focus": "sliding sub bass",
+    "note": "Follow the pitch glide across the bar line and mark where the snare lands in relation to it.",
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-vital",
+      "vst": "project-vital",
+      "cables": "bench-headphones",
+      "soundsystem": "box-184-sub",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "instrumental-hip-hop",
+    "artist": "J Dilla",
+    "focus": "sample timing",
+    "note": "Focus on the endings of the sample chops. The gap before the next hit can change the whole feel of a beat.",
+    "picks": {
+      "diy": "project-radio",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-headphones",
+      "soundsystem": "box-g-sub",
+      "recording": "project-midi",
+      "mixing": "project-tape",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "lo-fi-hip-hop",
+    "artist": "Nujabes",
+    "focus": "loop texture",
+    "note": "Listen for the piano’s pitch stability and the background noise around a loop. Compare tape movement with captured room ambience.",
+    "picks": {
+      "diy": "bench-tape",
+      "synths": "project-organ",
+      "vst": "project-tape",
+      "cables": "bench-insert",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-midi",
+      "mixing": "project-tape",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "jazz-rap",
+    "artist": "A Tribe Called Quest",
+    "focus": "upright bass samples",
+    "note": "Listen for the bass pickup before the rapper’s first syllable. Compare the recorded ensemble sound with the edited sample.",
+    "picks": {
+      "diy": "project-stereo",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-headphones",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-bv",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "g-funk",
+    "artist": "Warren G",
+    "focus": "portamento lead",
+    "note": "Follow the high, sliding synth line above a much lower bass part. Compare their note lengths and the amount of pitch glide.",
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-ob",
+      "vst": "project-ob",
+      "cables": "project-trs",
+      "soundsystem": "box-cubo-sub",
+      "recording": "project-bv",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "turntablism",
+    "artist": "DJ Qbert",
+    "focus": "scratch phrasing",
+    "note": "Count the separate attacks made from one sound. A controller mapping offers another view of the relationship between gesture and playback.",
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-headphones",
+      "soundsystem": "box-hd15",
+      "recording": "project-midi",
+      "mixing": "project-tape",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "jazz",
+    "artist": "Miles Davis",
+    "focus": "small ensemble balance",
+    "note": "Compare the apparent distance of the soloist and the rhythm section. The mid-side project and room reverb illustrate two ways to shape depth.",
+    "picks": {
+      "diy": "bench-baffle",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-multicore",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-side"
+    }
+  },
+  {
+    "id": "new-orleans-jazz",
+    "artist": "Louis Armstrong",
+    "focus": "collective improvisation",
+    "note": "Trace the cornet part against the clarinet counterline. Listen for changes in their relative position as the ensemble responds.",
+    "picks": {
+      "diy": "bench-mic",
+      "synths": "project-ob",
+      "vst": "project-sfz",
+      "cables": "bench-multicore",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-side"
+    }
+  },
+  {
+    "id": "swing",
+    "artist": "Count Basie",
+    "focus": "big band dynamics",
+    "note": "Listen to the room just after a brass section stops. Compare the length of that decay with the next piano pickup.",
+    "picks": {
+      "diy": "bench-mic",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-multicore",
+      "soundsystem": "box-smt212",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-side"
+    }
+  },
+  {
+    "id": "bebop",
+    "artist": "Charlie Parker",
+    "focus": "chromatic enclosures",
+    "note": "Follow the notes that surround the next chord tone. Compare the different attacks that keep a fast single-note line intelligible.",
+    "picks": {
+      "diy": "bench-mic",
+      "synths": "project-ob",
+      "vst": "project-sfz",
+      "cables": "guide-xx-14-series-xlr-connectors",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-side"
+    }
+  },
+  {
+    "id": "modal-jazz",
+    "artist": "John Coltrane",
+    "focus": "quartal piano chords",
+    "note": "Listen for sustained pedal notes under changing piano shapes. Compare the acoustic decay with the space around each saxophone phrase.",
+    "picks": {
+      "diy": "bench-mic",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "guide-xx-14-series-xlr-connectors",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-side"
+    }
+  },
+  {
+    "id": "free-jazz",
+    "artist": "Ornette Coleman",
+    "focus": "ensemble interaction",
+    "note": "Follow a single instrumental response as the texture changes. A binaural perspective helps separate simultaneous lines by position.",
+    "picks": {
+      "diy": "bench-baffle",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-multicore",
+      "soundsystem": "box-smt212",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-side"
+    }
+  },
+  {
+    "id": "jazz-fusion",
+    "artist": "Weather Report",
+    "focus": "electric keyboard layers",
+    "note": "Compare the bell-like attack of the keyboard with the bass articulation. An FM instrument offers independent control of each part of the envelope.",
+    "picks": {
+      "diy": "bench-di",
+      "synths": "project-dexed",
+      "vst": "project-dexed",
+      "cables": "bench-patch",
+      "soundsystem": "box-fr215",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-side"
+    }
+  },
+  {
+    "id": "rock",
+    "artist": "Led Zeppelin",
+    "focus": "room drum microphones",
+    "note": "Listen to the decay of the drum room between guitar phrases. The stereo microphone and room models offer contrasting perspectives.",
+    "picks": {
+      "diy": "bench-baffle",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-multicore",
+      "soundsystem": "box-fr215",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "psych-rock",
+    "artist": "Jimi Hendrix",
+    "focus": "fuzz guitar",
+    "note": "Compare a sustained fuzz note with a short muted one. Listen for the change in upper harmonics as the guitar volume falls.",
+    "picks": {
+      "diy": "project-pedal",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-patch",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "prog-rock",
+    "artist": "Yes",
+    "focus": "keyboard counterpoint",
+    "note": "Trace the keyboard melody through a change in metre. The polyphonic synth is a useful reference for simultaneous lead and chord layers.",
+    "picks": {
+      "diy": "bench-midifoot",
+      "synths": "project-ob",
+      "vst": "project-ob",
+      "cables": "project-trs",
+      "soundsystem": "box-smt212",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "grunge",
+    "artist": "Nirvana",
+    "focus": "quiet and loud guitar layers",
+    "note": "Compare the clean verse attack with the dense chorus. Follow how the distortion changes the apparent size of the guitar.",
+    "picks": {
+      "diy": "project-pedal",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-guitar",
+      "soundsystem": "box-fr215",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "indie-rock",
+    "artist": "The Strokes",
+    "focus": "interlocking guitars",
+    "note": "Separate the two guitar patterns by register and tone. Compare how small amounts of drive affect their overlap.",
+    "picks": {
+      "diy": "project-pedal",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-patch",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "shoegaze",
+    "artist": "My Bloody Valentine",
+    "focus": "reverb and fuzz",
+    "note": "Listen for the point where a chord loses its attack in the wash of reverb. Compare the dry string noise with the sustained layer.",
+    "picks": {
+      "diy": "bench-midifoot",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-patch",
+      "soundsystem": "box-fr215",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "garage-rock",
+    "artist": "The Sonics",
+    "focus": "overdriven live takes",
+    "note": "Compare the rasp of the vocal with the sharper distortion on the guitar. The two projects cover saturation at different stages.",
+    "picks": {
+      "diy": "bench-mic",
+      "synths": "project-organ",
+      "vst": "project-tape",
+      "cables": "bench-guitar",
+      "soundsystem": "box-smt212",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "reggae-dub",
+    "artist": "Lee Scratch Perry",
+    "focus": "send effects",
+    "note": "Listen to when an echo is brought in and cut away. Separate the spring splash from the longer feedback trail.",
+    "picks": {
+      "diy": "project-spring",
+      "synths": "project-surge",
+      "vst": "project-matrix",
+      "cables": "bench-insert",
+      "soundsystem": "box-18-super-scooper",
+      "recording": "project-guitar",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "ska",
+    "artist": "The Skatalites",
+    "focus": "offbeat guitar chops",
+    "note": "Count the short guitar strokes between horn accents. Listen for the room response after the whole horn section stops.",
+    "picks": {
+      "diy": "bench-multicore",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-multicore",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-guitar",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "rocksteady",
+    "artist": "Alton Ellis",
+    "focus": "melodic bass",
+    "note": "Follow a held bass note under the clipped offbeat chords. Compare the warmth of tape with the brighter spring return.",
+    "picks": {
+      "diy": "bench-baffle",
+      "synths": "project-organ",
+      "vst": "project-tape",
+      "cables": "bench-guitar",
+      "soundsystem": "box-g-sub",
+      "recording": "project-guitar",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "reggae",
+    "artist": "Bob Marley and the Wailers",
+    "focus": "one drop rhythm",
+    "note": "Find the kick and snare accent and listen for the echo that answers it. Compare the space occupied by the guitar and organ.",
+    "picks": {
+      "diy": "bench-di",
+      "synths": "project-surge",
+      "vst": "project-matrix",
+      "cables": "bench-multicore",
+      "soundsystem": "box-18-super-scooper",
+      "recording": "project-guitar",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "roots-reggae",
+    "artist": "Burning Spear",
+    "focus": "bass weight and horn parts",
+    "note": "Compare the shape of the bass attack with the swell of the horns. Listen for the small changes in saturation when they coincide.",
+    "picks": {
+      "diy": "bench-di",
+      "synths": "project-organ",
+      "vst": "project-tape",
+      "cables": "bench-insert",
+      "soundsystem": "box-hog-scoop",
+      "recording": "project-guitar",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "dub",
+    "artist": "King Tubby",
+    "focus": "feedback delay",
+    "note": "Trace the snare through successive repeats after the dry signal disappears. The two effects projects cover different parts of that return.",
+    "picks": {
+      "diy": "project-spring",
+      "synths": "project-surge",
+      "vst": "project-matrix",
+      "cables": "bench-insert",
+      "soundsystem": "box-18-super-scooper",
+      "recording": "project-guitar",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "dancehall",
+    "artist": "King Jammy",
+    "focus": "digital riddims",
+    "note": "Follow the repeating keyboard bass under successive vocal lines. Listen for changes in its envelope and the spaces between syllables.",
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-dexed",
+      "vst": "project-dexed",
+      "cables": "bench-midi",
+      "soundsystem": "box-cubo-sub",
+      "recording": "project-bv",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "lovers-rock",
+    "artist": "Janet Kay",
+    "focus": "stacked vocal harmony",
+    "note": "Listen for where the backing harmony ends relative to the lead voice. Compare its room tail with the foreground vocal.",
+    "picks": {
+      "diy": "project-stereo",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-insert",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-bv",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "classical",
+    "artist": "Berlin Philharmonic",
+    "focus": "orchestral microphone placement",
+    "note": "Listen to the width of the strings and the depth of the winds. Compare how the hall responds to a quiet entrance and a full crescendo.",
+    "picks": {
+      "diy": "bench-ortf",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-multicore",
+      "soundsystem": "box-smt212",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "gregorian-chant",
+    "artist": "Schola Gregoriana Pragensis",
+    "focus": "unison chant acoustics",
+    "note": "Follow a final consonant into the room decay. Compare its duration with the breath before the next unison phrase.",
+    "picks": {
+      "diy": "bench-ortf",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "guide-xx-14-series-xlr-connectors",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-choir",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "renaissance-polyphony",
+    "artist": "The Tallis Scholars",
+    "focus": "imitative vocal entries",
+    "note": "Follow the same motif across successive voice entries. Listen to the point where hall reflections begin to blend the words.",
+    "picks": {
+      "diy": "bench-ortf",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-multicore",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-choir",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "baroque",
+    "artist": "Jordi Savall",
+    "focus": "continuo articulation",
+    "note": "Compare the plucked attack and bowed sustain of the continuo. Sample mapping offers another way to study those contrasting articulations.",
+    "picks": {
+      "diy": "bench-ortf",
+      "synths": "project-ob",
+      "vst": "project-sfz",
+      "cables": "bench-xlr",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "opera",
+    "artist": "Maria Callas",
+    "focus": "vocal projection",
+    "note": "Follow the voice from quiet diction to a sustained note over the orchestra. Compare direct tone and hall reflections.",
+    "picks": {
+      "diy": "bench-ortf",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-multicore",
+      "soundsystem": "box-smt212",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "orchestral",
+    "artist": "London Symphony Orchestra",
+    "focus": "section balance",
+    "note": "Compare string attacks at different dynamics. The sample engine shows how recorded articulations and velocity layers can be organised.",
+    "picks": {
+      "diy": "bench-ortf",
+      "synths": "project-ob",
+      "vst": "project-sfz",
+      "cables": "bench-multicore",
+      "soundsystem": "box-smt212",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "classical-minimalism",
+    "artist": "Steve Reich",
+    "focus": "phase shifting",
+    "note": "Follow a repeating figure until two attacks separate. The looping sequencer offers a hardware perspective on repeating cells.",
+    "picks": {
+      "diy": "bench-tape",
+      "synths": "project-turing",
+      "vst": "project-short",
+      "cables": "bench-euro",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "pop",
+    "artist": "Max Martin",
+    "focus": "vocal doubles",
+    "note": "Compare the lead vocal width between verse and chorus. Listen for the contribution of the doubles and the short ambience.",
+    "picks": {
+      "diy": "project-stereo",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-insert",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-bv",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "synth-pop",
+    "artist": "Depeche Mode",
+    "focus": "sequenced bass patches",
+    "note": "Trace one bass patch through the song and listen for envelope changes under the vocal line.",
+    "picks": {
+      "diy": "bench-clock",
+      "synths": "project-ob",
+      "vst": "project-ob",
+      "cables": "bench-midi",
+      "soundsystem": "box-es18bph",
+      "recording": "project-midi",
+      "mixing": "project-matrix",
+      "mastering": "project-side"
+    }
+  },
+  {
+    "id": "dream-pop",
+    "artist": "Beach House",
+    "focus": "reverb on keyboards",
+    "note": "Listen for the keyboard attack behind a long vocal tail. Compare the smooth hall sound with the more uneven reflections of a spring.",
+    "picks": {
+      "diy": "bench-tape",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-insert",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-bv",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "k-pop",
+    "artist": "Red Velvet",
+    "focus": "stacked vocal production",
+    "note": "Listen to how short vocal cuts connect two contrasting sections. Compare those edits with the sustained backing harmonies.",
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-midi",
+      "soundsystem": "box-smt212",
+      "recording": "project-bv",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "hyperpop",
+    "artist": "100 gecs",
+    "focus": "clipped synth layers",
+    "note": "Compare the hard edges of a clipped synth hit with the smoother sustained note behind it. The distortion project exposes several distinct transfer curves.",
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "project-trs",
+      "soundsystem": "box-hd15",
+      "recording": "project-bv",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "art-pop",
+    "artist": "Kate Bush",
+    "focus": "sampled orchestration",
+    "note": "Follow an unusual sampled sound through changes of pitch and register. Compare the sampler engine with the hardware player.",
+    "picks": {
+      "diy": "project-radio",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-midi",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-bv",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "metal",
+    "artist": "Black Sabbath",
+    "focus": "layered heavy guitars",
+    "note": "Listen for the transition from a single guitar to doubled rhythm parts. Compare how much definition remains under distortion.",
+    "picks": {
+      "diy": "bench-drummic",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-patch",
+      "soundsystem": "box-fr215",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "thrash-metal",
+    "artist": "Slayer",
+    "focus": "palm muted rhythm guitar",
+    "note": "Follow the stops between tightly picked notes. Compare their edges with the drum hits underneath the riff.",
+    "picks": {
+      "diy": "project-pedal",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-patch",
+      "soundsystem": "box-hd15",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "death-metal",
+    "artist": "Death",
+    "focus": "blast beat separation",
+    "note": "Listen for individual pick attacks against rapid kicks. Compare how different distortion stages affect the upper midrange.",
+    "picks": {
+      "diy": "bench-drummic",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-patch",
+      "soundsystem": "box-hd215",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "black-metal",
+    "artist": "Darkthrone",
+    "focus": "tremolo picking texture",
+    "note": "Trace the high guitar voice through the wash of cymbals and listen for saturation on the sustained notes.",
+    "picks": {
+      "diy": "project-pedal",
+      "synths": "project-organ",
+      "vst": "project-tape",
+      "cables": "bench-patch",
+      "soundsystem": "box-smt212",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "doom-metal",
+    "artist": "Candlemass",
+    "focus": "sustained low riffs",
+    "note": "Follow the sustain of a low chord into the next hit. Compare its initial rasp with the slower bloom of the bass.",
+    "picks": {
+      "diy": "project-pedal",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-patch",
+      "soundsystem": "box-g-sub",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "djent",
+    "artist": "Meshuggah",
+    "focus": "syncopated low guitar",
+    "note": "Listen for where the guitar mutes and kick drum coincide. Compare the pick transient with the tail of the distorted note.",
+    "picks": {
+      "diy": "bench-midifoot",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-patch",
+      "soundsystem": "box-cubo-kick-15",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "rnb-soul",
+    "artist": "Aretha Franklin",
+    "focus": "lead vocal dynamics",
+    "note": "Listen for the change in room sound when the singer moves from a close phrase to a full belt. Compare that space with the backing voices.",
+    "picks": {
+      "diy": "project-stereo",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "guide-xx-14-series-xlr-connectors",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-bv",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "funk",
+    "artist": "James Brown",
+    "focus": "interlocking rhythm guitar",
+    "note": "Choose one muted guitar stroke and follow it against the bass accents. Compare a clean pick sound with a lightly driven one.",
+    "picks": {
+      "diy": "bench-di",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-guitar",
+      "soundsystem": "box-hd15",
+      "recording": "project-guitar",
+      "mixing": "project-bass",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "motown",
+    "artist": "The Temptations",
+    "focus": "melodic electric bass",
+    "note": "Follow a bass fill through the vocal response. Listen to the rounded attack where the rhythm instruments play together.",
+    "picks": {
+      "diy": "bench-baffle",
+      "synths": "project-organ",
+      "vst": "project-tape",
+      "cables": "bench-guitar",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-bv",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "memphis-soul",
+    "artist": "Otis Redding",
+    "focus": "horn and organ voicings",
+    "note": "Listen for the way a sustained organ chord supports a short horn response. Compare the saturation on each part.",
+    "picks": {
+      "diy": "bench-mic",
+      "synths": "project-organ",
+      "vst": "project-tape",
+      "cables": "project-jack",
+      "soundsystem": "box-smt212",
+      "recording": "project-bv",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "neo-soul",
+    "artist": "D’Angelo",
+    "focus": "electric piano pocket",
+    "note": "Listen to the keyboard chord just behind the drum accent. Compare the bell tone of its attack with the softer sustained voicing.",
+    "picks": {
+      "diy": "bench-di",
+      "synths": "project-dexed",
+      "vst": "project-dexed",
+      "cables": "project-jack",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-bv",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "contemporary-rnb",
+    "artist": "Aaliyah",
+    "focus": "breathy vocal layers",
+    "note": "Trace the stereo answers to the lead voice. Compare the timing of vocal doubles with the first clear delay repeat.",
+    "picks": {
+      "diy": "project-stereo",
+      "synths": "project-surge",
+      "vst": "project-matrix",
+      "cables": "bench-insert",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-bv",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "blues",
+    "artist": "B.B. King",
+    "focus": "vibrato and vocal responses",
+    "note": "Compare a sung line with the guitar answer. Listen for changes in the overtones as the bent note settles.",
+    "picks": {
+      "diy": "bench-mic",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-guitar",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-guitar",
+      "mixing": "project-tape",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "delta-blues",
+    "artist": "Robert Johnson",
+    "focus": "bottleneck guitar resonance",
+    "note": "Follow the slide above the steady thumb pulse. Listen for the resonance of the guitar body between phrases.",
+    "picks": {
+      "diy": "bench-piezo",
+      "synths": "project-organ",
+      "vst": "project-tape",
+      "cables": "bench-piezo",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-ensemble",
+      "mixing": "project-tape",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "piedmont-blues",
+    "artist": "Elizabeth Cotten",
+    "focus": "alternating thumb bass",
+    "note": "Separate the alternating bass from the treble melody. Close acoustic recordings reveal the changing attack of each finger.",
+    "picks": {
+      "diy": "bench-piezo",
+      "synths": "project-ob",
+      "vst": "project-sfz",
+      "cables": "bench-piezo",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-ensemble",
+      "mixing": "project-tape",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "chicago-blues",
+    "artist": "Little Walter",
+    "focus": "amplified harmonica",
+    "note": "Compare a cupped harmonica phrase with the more open sound at its end. Follow the way the amplifier responds.",
+    "picks": {
+      "diy": "bench-mic",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-guitar",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-guitar",
+      "mixing": "project-tape",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "hill-country-blues",
+    "artist": "R.L. Burnside",
+    "focus": "repeating electric guitar vamp",
+    "note": "Listen for changes in the repeated riff as the vocal enters. Compare the attack on single notes and double stops.",
+    "picks": {
+      "diy": "project-pedal",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-guitar",
+      "soundsystem": "box-fr215",
+      "recording": "project-guitar",
+      "mixing": "project-tape",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "texas-blues",
+    "artist": "Stevie Ray Vaughan",
+    "focus": "overdriven shuffle guitar",
+    "note": "Follow the shuffle underneath the solo and listen for changes in drive between a light touch and an accented upstroke.",
+    "picks": {
+      "diy": "bench-mic",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-guitar",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-guitar",
+      "mixing": "project-tape",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "folk",
+    "artist": "Joan Baez",
+    "focus": "voice and acoustic guitar",
+    "note": "Compare the apparent distance of the singer and guitar. Listen for the reflections after the last chord of a verse.",
+    "picks": {
+      "diy": "bench-ortf",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-xlr",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "romanian-folk",
+    "artist": "Maria Tănase",
+    "focus": "doina vocal ornaments",
+    "note": "Listen for free stretches of time between vocal ornaments and the answering instruments. Compare the voice with its room tail.",
+    "picks": {
+      "diy": "bench-ortf",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "guide-xx-14-series-xlr-connectors",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "bulgarian-folk",
+    "artist": "The Mystery of the Bulgarian Voices",
+    "focus": "close harmony and drones",
+    "note": "Follow a sustained drone as the upper voices move in close intervals. Listen for how stereo width affects their separation.",
+    "picks": {
+      "diy": "bench-ortf",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-multicore",
+      "soundsystem": "box-smt212",
+      "recording": "project-choir",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "irish-traditional",
+    "artist": "The Bothy Band",
+    "focus": "fiddle ornaments and reels",
+    "note": "Listen for cuts and rolls that distinguish repeated notes in a reel. Compare the fiddle articulation with the flute.",
+    "picks": {
+      "diy": "bench-ortf",
+      "synths": "project-ob",
+      "vst": "project-sfz",
+      "cables": "bench-piezo",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "old-time",
+    "artist": "Doc Watson",
+    "focus": "fiddle and clawhammer banjo",
+    "note": "Compare the short banjo stroke with the longer bow motion across the same beat. A stereo pair preserves their positions.",
+    "picks": {
+      "diy": "bench-piezo",
+      "synths": "project-ob",
+      "vst": "project-sfz",
+      "cables": "bench-piezo",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "sea-shanties",
+    "artist": "The Longest Johns",
+    "focus": "call and response singing",
+    "note": "Track the gap between the caller’s final word and the crew response. Listen for the change in apparent ensemble width.",
+    "picks": {
+      "diy": "bench-ortf",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-multicore",
+      "soundsystem": "box-smt212",
+      "recording": "project-choir",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "fado",
+    "artist": "Amália Rodrigues",
+    "focus": "Portuguese guitar and voice",
+    "note": "Listen to the metallic attack of the Portuguese guitar in the spaces between sung phrases. Compare its decay with the voice.",
+    "picks": {
+      "diy": "bench-ortf",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-piezo",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "latin",
+    "artist": "Tito Puente",
+    "focus": "layered Latin percussion",
+    "note": "Follow the bell pattern through a percussion break. Compare the timbre of a repeated sample with successive live strikes.",
+    "picks": {
+      "diy": "bench-xlr",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-multicore",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-percussion",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "reggaeton",
+    "artist": "Tainy",
+    "focus": "dembow drum pattern",
+    "note": "Trace the kick and snare relationship below the vocal. Compare kick lengths against the beginning of each bass note.",
+    "picks": {
+      "diy": "project-drum",
+      "synths": "project-kick",
+      "vst": "project-kick",
+      "cables": "bench-midi",
+      "soundsystem": "box-cubo-sub",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "salsa",
+    "artist": "Celia Cruz",
+    "focus": "clave and piano montuno",
+    "note": "Follow the piano figure over two bars of clave. Listen for where the arrangement opens up for a vocal response.",
+    "picks": {
+      "diy": "bench-xlr",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-multicore",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-percussion",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "cumbia",
+    "artist": "Los Gaiteros de San Jacinto",
+    "focus": "gaita and hand drums",
+    "note": "Listen to the breath in the gaita part above the repeated percussion. Compare the distinct attacks of the answering drums.",
+    "picks": {
+      "diy": "bench-xlr",
+      "synths": "project-ob",
+      "vst": "project-sfz",
+      "cables": "bench-xlr",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-percussion",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "bossa-nova",
+    "artist": "João Gilberto",
+    "focus": "syncopated nylon string guitar",
+    "note": "Listen to how the bass notes stay clear while the upper guitar chords shift against the voice. Compare the breath and string noise.",
+    "picks": {
+      "diy": "bench-piezo",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-piezo",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "tango",
+    "artist": "Aníbal Troilo",
+    "focus": "bandoneon phrasing",
+    "note": "Follow the bellows accent at the start of a phrase and the string response that carries it forward.",
+    "picks": {
+      "diy": "bench-ortf",
+      "synths": "project-ob",
+      "vst": "project-sfz",
+      "cables": "bench-xlr",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "punk",
+    "artist": "The Clash",
+    "focus": "rhythm guitar attack",
+    "note": "Compare open chords with muted strokes against the snare. Listen for what stays audible when the whole band enters.",
+    "picks": {
+      "diy": "bench-multicore",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-guitar",
+      "soundsystem": "box-fr215",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "hardcore-punk",
+    "artist": "Minor Threat",
+    "focus": "fast downstrokes",
+    "note": "Listen for how quickly a guitar chord stops before the next downstroke. Compare the attack with the short vocal phrases.",
+    "picks": {
+      "diy": "bench-drummic",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-guitar",
+      "soundsystem": "box-fr215",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "post-punk",
+    "artist": "Joy Division",
+    "focus": "melodic bass lines",
+    "note": "Trace the high bass melody against the guitar texture. Compare the dry pluck with the reflected notes behind it.",
+    "picks": {
+      "diy": "bench-midifoot",
+      "synths": "project-surge",
+      "vst": "project-matrix",
+      "cables": "bench-patch",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "pop-punk",
+    "artist": "blink-182",
+    "focus": "doubled power chords",
+    "note": "Listen for small differences between the left and right guitar takes. Compare their combined attack at the first chorus.",
+    "picks": {
+      "diy": "bench-multicore",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-patch",
+      "soundsystem": "box-smt212",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "riot-grrrl",
+    "artist": "Bikini Kill",
+    "focus": "shouted vocal and guitar",
+    "note": "Follow the vocal through a change in guitar intensity. Listen for the different edges of the voice and the driven guitar.",
+    "picks": {
+      "diy": "project-pedal",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-guitar",
+      "soundsystem": "box-fr215",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "midwest-emo",
+    "artist": "American Football",
+    "focus": "open tuning arpeggios",
+    "note": "Follow the notes that keep ringing while the chord shape changes. Compare the sustain of open strings with the room reflections.",
+    "picks": {
+      "diy": "bench-midifoot",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-patch",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-guitar",
+      "mixing": "project-wall",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "country",
+    "artist": "Dolly Parton",
+    "focus": "vocal storytelling and harmony",
+    "note": "Listen for the point where a harmony joins the lead. Compare the apparent distance of the voices and the acoustic instruments.",
+    "picks": {
+      "diy": "bench-baffle",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-guitar",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-ensemble",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "bluegrass",
+    "artist": "Bill Monroe",
+    "focus": "mandolin chop rhythm",
+    "note": "Locate the short mandolin chop between the bass notes. Compare the ensemble balance as a soloist takes the foreground.",
+    "picks": {
+      "diy": "bench-ortf",
+      "synths": "project-ob",
+      "vst": "project-sfz",
+      "cables": "bench-multicore",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "western-swing",
+    "artist": "Bob Wills",
+    "focus": "steel guitar and fiddle",
+    "note": "Compare the slides on steel guitar with a bowed answer from the fiddle. Listen for the shared dance pulse beneath them.",
+    "picks": {
+      "diy": "bench-baffle",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-guitar",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-ensemble",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "honky-tonk",
+    "artist": "Hank Williams",
+    "focus": "steel guitar fills",
+    "note": "Listen for the steel guitar answer at the end of a sung line. Compare the bright transient with the softer recording texture.",
+    "picks": {
+      "diy": "bench-baffle",
+      "synths": "project-organ",
+      "vst": "project-tape",
+      "cables": "bench-guitar",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-ensemble",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "nashville-sound",
+    "artist": "Patsy Cline",
+    "focus": "string and vocal arrangement",
+    "note": "Follow the string swell behind a held vocal. Compare its room depth with the directness of the lead voice.",
+    "picks": {
+      "diy": "bench-baffle",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-multicore",
+      "soundsystem": "box-smt212",
+      "recording": "project-ensemble",
+      "mixing": "project-vox",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "bakersfield-sound",
+    "artist": "Buck Owens",
+    "focus": "bright electric guitar twang",
+    "note": "Listen to the sharp pick attack against the snare and the way a bent note fades into a cleaner tone.",
+    "picks": {
+      "diy": "bench-mic",
+      "synths": "project-organ",
+      "vst": "project-drive",
+      "cables": "bench-guitar",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-guitar",
+      "mixing": "project-tape",
+      "mastering": "project-over"
+    }
+  },
+  {
+    "id": "african",
+    "artist": "Oumou Sangaré",
+    "focus": "layered percussion and voices",
+    "note": "Start with a Malian ensemble and follow one recurring percussion figure under the vocal response. Compare the timbre of successive strikes.",
+    "picks": {
+      "diy": "bench-xlr",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-multicore",
+      "soundsystem": "box-smt212",
+      "recording": "project-percussion",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "amapiano",
+    "artist": "Kabza De Small",
+    "focus": "log drum bass",
+    "note": "Track the changing pitch of the log drum beneath a steady shaker. The FM engine offers a way to study the attack separately from the low tone.",
+    "picks": {
+      "diy": "project-controller",
+      "synths": "project-dexed",
+      "vst": "project-dexed",
+      "cables": "bench-midi",
+      "soundsystem": "box-cubo-sub",
+      "recording": "project-midi",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "afrobeat",
+    "artist": "Fela Kuti",
+    "focus": "interlocking guitar parts",
+    "note": "Separate the two guitar patterns and compare their accents with the horn entrance. Listen for the small changes within a repeated groove.",
+    "picks": {
+      "diy": "bench-multicore",
+      "synths": "project-helm",
+      "vst": "project-short",
+      "cables": "bench-multicore",
+      "soundsystem": "box-fr215",
+      "recording": "project-percussion",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "highlife",
+    "artist": "E.T. Mensah",
+    "focus": "palm wine guitar patterns",
+    "note": "Follow a bright guitar figure against the brass reply. Compare the length of the muted stroke with the ringing upper notes.",
+    "picks": {
+      "diy": "bench-di",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-guitar",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-percussion",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "gnawa",
+    "artist": "Hassan Hakmoun",
+    "focus": "guembri and qraqeb",
+    "note": "Compare the low guembri pluck with the sharp metallic pulse of the qraqeb. Listen for changing accent patterns below the vocal response.",
+    "picks": {
+      "diy": "bench-piezo",
+      "synths": "project-ob",
+      "vst": "project-sfz",
+      "cables": "bench-piezo",
+      "soundsystem": "box-ps112-nd3",
+      "recording": "project-percussion",
+      "mixing": "project-bass",
+      "mastering": "project-low"
+    }
+  },
+  {
+    "id": "south-asian",
+    "artist": "Ravi Shankar",
+    "focus": "melody against a drone",
+    "note": "Begin with a sitar performance and follow one sustained drone through the melodic ornaments. Compare the plucked attack and sympathetic resonance.",
+    "picks": {
+      "diy": "bench-ortf",
+      "synths": "project-ob",
+      "vst": "project-sfz",
+      "cables": "guide-xx-14-series-xlr-connectors",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "hindustani",
+    "artist": "Ali Akbar Khan",
+    "focus": "sarod slides and alap",
+    "note": "Trace a single glide between pitches over the drone. Listen for the change in plucked articulation as the rhythmic section begins.",
+    "picks": {
+      "diy": "bench-piezo",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-xlr",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "carnatic",
+    "artist": "M.S. Subbulakshmi",
+    "focus": "gamaka and tala",
+    "note": "Follow an ornament across a held syllable and listen for the violin reply. Compare their timing against the rhythmic cycle.",
+    "picks": {
+      "diy": "bench-xlr",
+      "synths": "project-ob",
+      "vst": "project-sfz",
+      "cables": "bench-xlr",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "qawwali",
+    "artist": "Nusrat Fateh Ali Khan",
+    "focus": "chorus responses and clapping",
+    "note": "Track a lead phrase into the choral response. Listen for how the claps remain distinct when the voices reach their peak.",
+    "picks": {
+      "diy": "bench-ortf",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-multicore",
+      "soundsystem": "box-smt212",
+      "recording": "project-choir",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  },
+  {
+    "id": "baul",
+    "artist": "Purna Das Baul",
+    "focus": "ektara pulse and voice",
+    "note": "Listen for the repeated string pulse beneath the singer’s changes of pitch and intensity. A field recording gives a sense of the surrounding space.",
+    "picks": {
+      "diy": "bench-piezo",
+      "synths": "project-ob",
+      "vst": "project-verb",
+      "cables": "bench-piezo",
+      "soundsystem": "box-ps110-nd2",
+      "recording": "project-ensemble",
+      "mixing": "project-verb",
+      "mastering": "project-loud"
+    }
+  }
+]

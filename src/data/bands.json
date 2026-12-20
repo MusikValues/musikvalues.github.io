@@ -1,0 +1,1035 @@
+{
+  "genres": [
+    {
+      "id": "rock",
+      "name": "Rock",
+      "intro": "Follow the links between guitar riffs, the drum backbeat and the way a band sounds in a room.",
+      "aliases": [
+        "rock music"
+      ],
+      "children": [
+        {
+          "id": "psych-rock",
+          "name": "Psychedelic rock",
+          "intro": "Extended improvisations, studio effects and shifting textures stretch songs beyond the verse and chorus.",
+          "aliases": [
+            "psych rock",
+            "psychedelia"
+          ]
+        },
+        {
+          "id": "prog-rock",
+          "name": "Progressive rock",
+          "intro": "Long forms, changing meters and recurring themes give a band room to develop an idea.",
+          "aliases": [
+            "prog",
+            "prog rock"
+          ]
+        },
+        {
+          "id": "grunge",
+          "name": "Grunge",
+          "intro": "Listen for the jump from restrained verses to choruses full of saturated guitars.",
+          "aliases": [
+            "Seattle sound"
+          ]
+        },
+        {
+          "id": "indie-rock",
+          "name": "Indie rock",
+          "intro": "Independent scenes put their own stamp on guitar music through unusual arrangements and recording choices.",
+          "aliases": [
+            "indie guitar"
+          ]
+        },
+        {
+          "id": "shoegaze",
+          "name": "Shoegaze",
+          "intro": "Fuzz, modulation and reverb let a guitar chord hang in the air as the vocals drift through it.",
+          "aliases": [
+            "shoegazing"
+          ]
+        },
+        {
+          "id": "garage-rock",
+          "name": "Garage rock",
+          "intro": "Ragged riffs, shouted hooks and short takes capture the energy of a rehearsal room.",
+          "aliases": [
+            "garage punk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "metal",
+      "name": "Metal",
+      "intro": "Hear how a riff changes when the bass doubles it, the drums cut across it or the guitars sustain it.",
+      "aliases": [],
+      "children": [
+        {
+          "id": "thrash-metal",
+          "name": "Thrash metal",
+          "intro": "Fast picking, tightly muted low strings and abrupt accents drive the rhythm guitar.",
+          "aliases": [
+            "thrash"
+          ]
+        },
+        {
+          "id": "death-metal",
+          "name": "Death metal",
+          "intro": "Growled vocals and double-kick drums frame riffs that twist through chromatic lines.",
+          "aliases": [
+            "deathmetal"
+          ]
+        },
+        {
+          "id": "black-metal",
+          "name": "Black metal",
+          "intro": "Rapid tremolo picking and piercing vocals can blur into a sustained layer of sound.",
+          "aliases": [
+            "blackmetal"
+          ]
+        },
+        {
+          "id": "doom-metal",
+          "name": "Doom metal",
+          "intro": "Slow tempos leave space for the weight and decay of each distorted chord.",
+          "aliases": [
+            "doom"
+          ]
+        },
+        {
+          "id": "djent",
+          "name": "Djent",
+          "intro": "Short, percussive low notes form repeating patterns that move against a steady beat.",
+          "aliases": [
+            "djent metal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "punk",
+      "name": "Punk",
+      "intro": "Fast, direct songs move through a network of small venues, independent labels, radio shows and zines.",
+      "aliases": [
+        "punk rock"
+      ],
+      "children": [
+        {
+          "id": "hardcore-punk",
+          "name": "Hardcore punk",
+          "intro": "Compact riffs, shouted vocals and sharp tempo changes turn a short song into a burst of energy.",
+          "aliases": [
+            "hardcore punk rock",
+            "hardcore"
+          ]
+        },
+        {
+          "id": "post-punk",
+          "name": "Post-punk",
+          "intro": "The bass often carries the hook while guitars add clipped rhythms and unexpected textures.",
+          "aliases": [
+            "postpunk"
+          ]
+        },
+        {
+          "id": "pop-punk",
+          "name": "Pop punk",
+          "intro": "Bright vocal hooks ride over fast power chords and emphatic drum fills.",
+          "aliases": [
+            "pop-punk",
+            "punk pop"
+          ]
+        },
+        {
+          "id": "riot-grrrl",
+          "name": "Riot grrrl",
+          "intro": "Bands, zines and local organizing brought feminist voices to the front of punk scenes.",
+          "aliases": [
+            "riot grrl",
+            "riot girl"
+          ]
+        },
+        {
+          "id": "midwest-emo",
+          "name": "Midwest emo",
+          "intro": "Open tunings, interlocking guitar lines and conversational vocals give the music an intimate feel.",
+          "aliases": [
+            "midwestern emo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pop",
+      "name": "Pop",
+      "intro": "Listen for the hook and hear how writers and producers set it up, repeat it and change its meaning.",
+      "aliases": [
+        "pop music"
+      ],
+      "children": [
+        {
+          "id": "synth-pop",
+          "name": "Synth-pop",
+          "intro": "Keyboard riffs and programmed rhythms take the lead in compact vocal arrangements.",
+          "aliases": [
+            "synthpop",
+            "synth pop"
+          ]
+        },
+        {
+          "id": "dream-pop",
+          "name": "Dream pop",
+          "intro": "Soft vocals and sustained keyboard or guitar lines make the edges of a melody feel indistinct.",
+          "aliases": [
+            "dream-pop",
+            "dreampop"
+          ]
+        },
+        {
+          "id": "k-pop",
+          "name": "K-pop",
+          "intro": "Korean pop brings vocal arrangements, contrasting sections and choreography into close conversation.",
+          "aliases": [
+            "kpop",
+            "Korean pop"
+          ]
+        },
+        {
+          "id": "hyperpop",
+          "name": "Hyperpop",
+          "intro": "Pitch-shifted voices, bright synths and hard clipping push familiar pop gestures to extremes.",
+          "aliases": [
+            "hyper pop"
+          ]
+        },
+        {
+          "id": "art-pop",
+          "name": "Art pop",
+          "intro": "Unusual timbres and song forms let a strong vocal hook sit inside a stranger world.",
+          "aliases": [
+            "art-pop",
+            "artpop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rnb-soul",
+      "name": "R&B and soul",
+      "intro": "Hear how a vocal phrase leans into the beat while bass, keys and guitar answer in the gaps.",
+      "aliases": [
+        "R&B",
+        "RnB",
+        "rhythm and blues",
+        "soul",
+        "R&B & soul"
+      ],
+      "children": [
+        {
+          "id": "funk",
+          "name": "Funk",
+          "intro": "Bass, drums and clipped guitar parts interlock around a strong first beat.",
+          "aliases": [
+            "funk music"
+          ]
+        },
+        {
+          "id": "motown",
+          "name": "Motown soul",
+          "intro": "Melodic bass lines, tambourine accents and backing vocals shape the Detroit label’s signature sound.",
+          "aliases": [
+            "Motown",
+            "Motown sound"
+          ]
+        },
+        {
+          "id": "memphis-soul",
+          "name": "Memphis soul",
+          "intro": "Horn punctuations and spare guitar figures leave space for expressive lead vocals.",
+          "aliases": [
+            "Memphis sound",
+            "Stax soul"
+          ]
+        },
+        {
+          "id": "neo-soul",
+          "name": "Neo-soul",
+          "intro": "Extended chords and a relaxed rhythmic pocket connect soul singing to jazz and hip-hop.",
+          "aliases": [
+            "neo soul",
+            "neosoul"
+          ]
+        },
+        {
+          "id": "contemporary-rnb",
+          "name": "Contemporary R&B",
+          "intro": "Layered harmonies and detailed vocal production carry the melody over programmed grooves.",
+          "aliases": [
+            "contemporary RnB",
+            "modern R&B",
+            "R&B slow jams"
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "garage-nuggets",
+      "title": "The singles behind Nuggets",
+      "source": "Rhino",
+      "url": "https://www.rhino.com/article/make-it-a-double-nuggets-original-artyfacts-from-the-first-psychedelic-era-1965-1968",
+      "note": "Revisit the short garage rock singles that Lenny Kaye collected for the 1972 compilation.",
+      "genres": [
+        "rock",
+        "garage-rock",
+        "psych-rock"
+      ],
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "tame-impala-textures",
+      "title": "The sound of Tame Impala",
+      "source": "Reverb Machine",
+      "url": "https://reverbmachine.com/blog/tame-impala-production-tricks/",
+      "note": "Compare recreations of Kevin Parker’s drum, bass and synth sounds in isolation.",
+      "genres": [
+        "rock",
+        "psych-rock"
+      ],
+      "topics": [
+        "production",
+        "sound-design"
+      ]
+    },
+    {
+      "id": "prog-guitar-phrases",
+      "title": "Progressive rock guitar phrasing",
+      "source": "Premier Guitar",
+      "url": "https://www.premierguitar.com/lessons/style-guide-progressive-rock",
+      "note": "Try phrases in odd meters and hear how moving a rhythmic accent changes the riff.",
+      "genres": [
+        "rock",
+        "prog-rock"
+      ],
+      "topics": [
+        "performance",
+        "composition"
+      ]
+    },
+    {
+      "id": "new-order-elegia",
+      "title": "Sampling in New Order’s “Elegia”",
+      "source": "Reverb Machine",
+      "url": "https://reverbmachine.com/blog/new-order-elegia-synth-sounds/",
+      "note": "Hear how layered Emulator II samples give the instrumental its changing texture.",
+      "genres": [
+        "pop",
+        "synth-pop",
+        "punk",
+        "post-punk"
+      ],
+      "topics": [
+        "production",
+        "sound-design",
+        "synths"
+      ]
+    },
+    {
+      "id": "rock-hall-catalog",
+      "title": "Rock & Roll Hall of Fame catalog",
+      "source": "Rock Hall Library & Archives",
+      "url": "https://catalog.rockhall.com/rrhof-ais/Home",
+      "note": "Search the museum’s holdings and bookmark records for a research visit.",
+      "genres": [
+        "rock"
+      ],
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "rock-drumming",
+      "title": "Rock drumming through the decades",
+      "source": "Drumeo",
+      "url": "https://www.drumeo.com/beat/a-drummers-guide-to-rock/",
+      "note": "Compare the feel of early rock and roll with later rock grooves using playable drum examples.",
+      "genres": [
+        "rock"
+      ],
+      "topics": [
+        "performance"
+      ]
+    },
+    {
+      "id": "mixing-rock",
+      "title": "Making space in a rock mix",
+      "source": "iZotope",
+      "url": "https://izotope.com/community/blog/6-tips-for-mixing-good-ol-fashioned-rock-and-roll",
+      "note": "Hear how giving the bass room in the low end changes the balance of a rock band.",
+      "genres": [
+        "rock"
+      ],
+      "topics": [
+        "mixing"
+      ]
+    },
+    {
+      "id": "cadential-four",
+      "title": "How rock songs end",
+      "source": "David Temperley · Music Theory Online",
+      "url": "https://mtosmt.org/issues/mto.11.17.1/mto.11.17.1.temperley.html",
+      "note": "A music theory paper traces the role of the IV chord at the ends of sections and songs.",
+      "genres": [
+        "rock"
+      ],
+      "topics": [
+        "composition",
+        "studies"
+      ]
+    },
+    {
+      "id": "sf-summer-1967",
+      "title": "San Francisco in 1967",
+      "source": "TeachRock",
+      "url": "https://curriculum.teachrock.org/lessons/the-san-francisco-scene-1967",
+      "note": "Explore the music and psychedelic art of Haight-Ashbury through period documents and video.",
+      "genres": [
+        "rock",
+        "psych-rock"
+      ],
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "progarchives-forum",
+      "title": "Progressive Rock Music Forum",
+      "source": "ProgArchives",
+      "url": "https://www.progarchives.com/forum/",
+      "note": "Browse debates about prog styles, compare albums and find recommendations from other listeners.",
+      "genres": [
+        "rock",
+        "prog-rock"
+      ],
+      "topics": [
+        "forums"
+      ]
+    },
+    {
+      "id": "nirvana-five-pedals",
+      "title": "Five pedals behind Nirvana’s guitar sound",
+      "source": "Reverb",
+      "url": "https://reverb.com/news/video-how-to-achieve-nirvana-guitar-tones-with-5-cheap-pedals",
+      "note": "Listen to examples of Kurt Cobain’s distortion and chorus sounds and how they fit the riffs.",
+      "genres": [
+        "rock",
+        "grunge"
+      ],
+      "topics": [
+        "sound-design",
+        "performance"
+      ]
+    },
+    {
+      "id": "built-to-spill-guitar",
+      "title": "Doug Martsch on guitar solos",
+      "source": "Premier Guitar",
+      "url": "https://www.premierguitar.com/gear/built-to-spills-doug-martsch-the-lure-of-limitations",
+      "note": "The Built to Spill guitarist explains his approach to solos and his stripped-down Strat.",
+      "genres": [
+        "rock",
+        "indie-rock"
+      ],
+      "topics": [
+        "performance",
+        "composition"
+      ]
+    },
+    {
+      "id": "dummy-recording",
+      "title": "Inside Dummy’s recording process",
+      "source": "Ableton",
+      "url": "https://www.ableton.com/en/blog/dummy-inside-the-machine-outside-the-box/",
+      "note": "The band describes trading files and processing guitars track by track to build dense arrangements.",
+      "genres": [
+        "rock",
+        "indie-rock",
+        "shoegaze"
+      ],
+      "topics": [
+        "recording",
+        "production",
+        "sound-design"
+      ]
+    },
+    {
+      "id": "shoegaze-pedals",
+      "title": "Building a shoegaze pedalboard",
+      "source": "Reverb",
+      "url": "https://reverb.com/news/video-how-to-build-a-shoegaze-pedalboard",
+      "note": "Hear how placing fuzz after reverb changes the sound of a sustained chord.",
+      "genres": [
+        "rock",
+        "shoegaze"
+      ],
+      "topics": [
+        "sound-design"
+      ]
+    },
+    {
+      "id": "maximum-rocknroll-radio",
+      "title": "Maximum Rocknroll Radio archive",
+      "source": "Maximum Rocknroll",
+      "url": "https://radio.maximumrocknroll.com/radio-archive/",
+      "note": "Browse weekly shows drawing on the station’s collection of DIY punk, garage rock and hardcore.",
+      "genres": [
+        "rock",
+        "garage-rock",
+        "punk",
+        "hardcore-punk"
+      ],
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "metal-archives-forum",
+      "title": "Metal Archives forums",
+      "source": "Encyclopaedia Metallum",
+      "url": "https://forum.metal-archives.com/index.php?c=2",
+      "note": "Find a musicians’ board for songwriting, tabs, technique and equipment alongside album discussions.",
+      "genres": [
+        "metal"
+      ],
+      "topics": [
+        "forums",
+        "composition",
+        "performance"
+      ]
+    },
+    {
+      "id": "barry-pointer-studio",
+      "title": "Barry Pointer on producing metal",
+      "source": "iZotope",
+      "url": "https://izotope.com/community/blog/modern-metal-production",
+      "note": "The owner of Riott House Studio talks about working with heavy bands from recording to mix.",
+      "genres": [
+        "metal"
+      ],
+      "topics": [
+        "production",
+        "recording",
+        "mixing"
+      ]
+    },
+    {
+      "id": "metal-mix-midrange",
+      "title": "Making room for distorted guitars",
+      "source": "iZotope",
+      "url": "https://izotope.com/community/blog/mixing-metal-sessions",
+      "note": "Work through the midrange competition between heavy guitars, bass and drums.",
+      "genres": [
+        "metal"
+      ],
+      "topics": [
+        "mixing"
+      ]
+    },
+    {
+      "id": "metal-mastering",
+      "title": "Mastering metal with Ian Shepherd",
+      "source": "iZotope",
+      "url": "https://www.izotope.com/community/blog/how-to-master-metal",
+      "note": "Shepherd explains how to preserve impact when pushing a dense metal mix toward a louder master.",
+      "genres": [
+        "metal"
+      ],
+      "topics": [
+        "mastering"
+      ]
+    },
+    {
+      "id": "metal-drumming",
+      "title": "Double kicks and blast beats",
+      "source": "Drumeo",
+      "url": "https://www.drumeo.com/beat/a-drummers-guide-to-metal/",
+      "note": "Compare metal drum patterns and practice how the hands and feet divide the pulse.",
+      "genres": [
+        "metal",
+        "death-metal",
+        "black-metal"
+      ],
+      "topics": [
+        "performance"
+      ]
+    },
+    {
+      "id": "thrash-rhythms",
+      "title": "Thrash rhythm guitar",
+      "source": "Premier Guitar",
+      "url": "https://www.premierguitar.com/lessons/cram-session-thrash-metal-rhythms",
+      "note": "Picking exercises and notation put the emphasis on right-hand endurance and tight accents.",
+      "genres": [
+        "metal",
+        "thrash-metal"
+      ],
+      "topics": [
+        "performance"
+      ]
+    },
+    {
+      "id": "death-metal-riffs",
+      "title": "Writing death metal riffs",
+      "source": "Premier Guitar",
+      "url": "https://www.premierguitar.com/mort-deaths-apprentice-brutal-death-metal-riffs",
+      "note": "Use the notated examples to hear how chromatic movement and dissonance shape a riff.",
+      "genres": [
+        "metal",
+        "death-metal"
+      ],
+      "topics": [
+        "composition",
+        "performance"
+      ]
+    },
+    {
+      "id": "black-metal-nature",
+      "title": "Black metal and the sounds of nature",
+      "source": "Richard Millington · University of Huddersfield",
+      "url": "https://eprints.hud.ac.uk/id/eprint/34736/1/Millington%20THESIS.pdf",
+      "note": "A master’s thesis turns the pitches and rhythms of animal sounds into black metal motifs (PDF).",
+      "genres": [
+        "metal",
+        "black-metal"
+      ],
+      "topics": [
+        "studies",
+        "composition",
+        "innovation"
+      ]
+    },
+    {
+      "id": "doom-guitar",
+      "title": "First steps in doom guitar",
+      "source": "Does It Doom?",
+      "url": "https://doesitdoom.com/getting-started-with-doom-metal-guitar/",
+      "note": "Windhand songs provide a starting point for exploring low tunings and slow riffs.",
+      "genres": [
+        "metal",
+        "doom-metal"
+      ],
+      "topics": [
+        "performance"
+      ]
+    },
+    {
+      "id": "meshuggah-groove",
+      "title": "Mårten Hagström on Meshuggah’s groove",
+      "source": "Premier Guitar",
+      "url": "https://www.premierguitar.com/artists/meshuggahs-marten-hagstrom-a-higher-standard",
+      "note": "Hagström discusses writing rhythmic guitar patterns and tracking The Violent Sleep of Reason.",
+      "genres": [
+        "metal",
+        "djent"
+      ],
+      "topics": [
+        "recording",
+        "composition"
+      ]
+    },
+    {
+      "id": "punk-community",
+      "title": "r/punk",
+      "source": "Reddit",
+      "url": "https://www.reddit.com/r/punk/",
+      "note": "Fans and bands share recordings, local show flyers and interviews from punk scenes worldwide.",
+      "genres": [
+        "punk"
+      ],
+      "topics": [
+        "groups"
+      ]
+    },
+    {
+      "id": "punk-drums",
+      "title": "Punk drumming from the ground up",
+      "source": "Drumeo",
+      "url": "https://www.drumeo.com/beat/a-drummers-guide-to-punk/",
+      "note": "Follow the evolution of punk drumming and try the beat examples at your own tempo.",
+      "genres": [
+        "punk"
+      ],
+      "topics": [
+        "performance"
+      ]
+    },
+    {
+      "id": "punk-guitar",
+      "title": "Punk guitar beyond power chords",
+      "source": "Premier Guitar",
+      "url": "https://www.premierguitar.com/lessons/punk-rock-madness-its-more-than-power-chords",
+      "note": "Study the guitar parts of players like Robert Quine to find new shapes for punk riffs.",
+      "genres": [
+        "punk"
+      ],
+      "topics": [
+        "performance",
+        "composition"
+      ]
+    },
+    {
+      "id": "minor-threat",
+      "title": "Minor Threat in Washington, DC",
+      "source": "Dischord Records",
+      "url": "https://dischord.com/band/minor-threat",
+      "note": "The band’s label traces its lineup changes and the release of “Straight Edge.”",
+      "genres": [
+        "punk",
+        "hardcore-punk"
+      ],
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "hook-bass",
+      "title": "Peter Hook on melodic bass",
+      "source": "Premier Guitar",
+      "url": "https://www.premierguitar.com/artists/peter-hooks-sweet-revenge",
+      "note": "Hook explains how he gave the bass a lead role in Joy Division and New Order.",
+      "genres": [
+        "punk",
+        "post-punk"
+      ],
+      "topics": [
+        "performance",
+        "composition"
+      ]
+    },
+    {
+      "id": "blink-182-rig",
+      "title": "Blink-182’s touring gear",
+      "source": "Premier Guitar",
+      "url": "https://www.premierguitar.com/videos/rig-rundown/blink-182",
+      "note": "A tour of the instruments and stage rigs behind the band’s live sound.",
+      "genres": [
+        "punk",
+        "pop-punk"
+      ],
+      "topics": [
+        "performance",
+        "sound-design"
+      ]
+    },
+    {
+      "id": "riot-grrrl-zines",
+      "title": "Gina Johnson’s riot grrrl zines",
+      "source": "NYU Special Collections",
+      "url": "https://findingaids.library.nyu.edu/fales/mss_524/",
+      "note": "Browse the collection inventory online and request the original zines in advance for on-site study.",
+      "genres": [
+        "punk",
+        "riot-grrrl"
+      ],
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "american-football-rig",
+      "title": "American Football’s open tunings",
+      "source": "Premier Guitar",
+      "url": "https://www.premierguitar.com/videos/rig-rundown/american-football",
+      "note": "Explore the tunings, guitars and effects behind the band’s interlocking melodies.",
+      "genres": [
+        "punk",
+        "midwest-emo"
+      ],
+      "topics": [
+        "sound-design",
+        "performance"
+      ]
+    },
+    {
+      "id": "pop-mixing",
+      "title": "Ten ways to improve a pop mix",
+      "source": "Chrissy Tignor · iZotope",
+      "url": "https://www.izotope.com/community/blog/10-tips-for-mixing-pop-music",
+      "note": "Start with a pop vocal mix and consider how the whole track translates across playback systems.",
+      "genres": [
+        "pop"
+      ],
+      "topics": [
+        "mixing"
+      ]
+    },
+    {
+      "id": "ambiguous-forms",
+      "title": "Where does the chorus begin?",
+      "source": "Trevor de Clercq · Music Theory Online",
+      "url": "https://mtosmt.org/issues/mto.17.23.3/mto.17.23.3.de_clercq.html",
+      "note": "A study of pop and rock songs from 1982 to 1991 asks how reliably we can name each section.",
+      "genres": [
+        "pop",
+        "rock"
+      ],
+      "topics": [
+        "studies",
+        "composition"
+      ]
+    },
+    {
+      "id": "popheads",
+      "title": "r/popheads",
+      "source": "Reddit",
+      "url": "https://www.reddit.com/r/popheads/",
+      "note": "Join album discussions and compare reactions to new pop releases.",
+      "genres": [
+        "pop"
+      ],
+      "topics": [
+        "groups"
+      ]
+    },
+    {
+      "id": "synth-pop-gear",
+      "title": "The instruments of classic synth-pop",
+      "source": "Reverb",
+      "url": "https://reverb.com/news/the-gear-of-classic-synth-pop-gary-numan-depeche-mode-and-more",
+      "note": "Trace the keyboards behind early synth-pop records by Gary Numan, Depeche Mode and others.",
+      "genres": [
+        "pop",
+        "synth-pop"
+      ],
+      "topics": [
+        "synths",
+        "sound-design"
+      ]
+    },
+    {
+      "id": "space-song",
+      "title": "The keyboard layers in “Space Song”",
+      "source": "Reverb Machine",
+      "url": "https://reverbmachine.com/blog/how-beach-house-created-space-song/",
+      "note": "Hear how organ and string sounds combine in a reconstruction of the Beach House arrangement.",
+      "genres": [
+        "pop",
+        "dream-pop"
+      ],
+      "topics": [
+        "production",
+        "sound-design",
+        "synths"
+      ]
+    },
+    {
+      "id": "kenzie-k-pop",
+      "title": "KENZIE on K-pop writing camps",
+      "source": "Berklee College of Music",
+      "url": "https://college.berklee.edu/alumni/news/k-pop-hitmaker-and-alum-kenzie-visits-berklee",
+      "note": "The SM Entertainment songwriter describes how teams develop a song after the initial writing session.",
+      "genres": [
+        "pop",
+        "k-pop"
+      ],
+      "topics": [
+        "composition",
+        "production"
+      ]
+    },
+    {
+      "id": "hyperpop-studio",
+      "title": "Three approaches to hyperpop production",
+      "source": "Splice",
+      "url": "https://splice.com/blog/look-at-hyperpop-production/",
+      "note": "Angelus, Blackwinterwells and Alice Gas discuss how they build beats and treat voices.",
+      "genres": [
+        "pop",
+        "hyperpop"
+      ],
+      "topics": [
+        "production",
+        "sound-design"
+      ]
+    },
+    {
+      "id": "kate-bush-fairlight",
+      "title": "The sounds of “Running Up That Hill”",
+      "source": "Reverb Machine",
+      "url": "https://reverbmachine.com/blog/kate-bush-running-up-that-hill-synth-sounds/",
+      "note": "Follow a reconstruction of the Fairlight textures that shaped Kate Bush’s arrangement.",
+      "genres": [
+        "pop",
+        "art-pop"
+      ],
+      "topics": [
+        "production",
+        "sound-design",
+        "synths"
+      ]
+    },
+    {
+      "id": "soul-source",
+      "title": "All About the Soul",
+      "source": "Soul Source",
+      "url": "https://www.soul-source.co.uk/forums/forum/1-all-about-the-soul/",
+      "note": "Collectors and listeners discuss artists, recordings and the stories behind soul records.",
+      "genres": [
+        "rnb-soul"
+      ],
+      "topics": [
+        "forums"
+      ]
+    },
+    {
+      "id": "soul-rhythm-guitar",
+      "title": "Rhythm guitar in 1960s soul",
+      "source": "Premier Guitar",
+      "url": "https://www.premierguitar.com/sweet-soul-music",
+      "note": "Practice triad inversions and hear how players used them on classic soul records.",
+      "genres": [
+        "rnb-soul",
+        "memphis-soul"
+      ],
+      "topics": [
+        "performance"
+      ]
+    },
+    {
+      "id": "funk-call-response",
+      "title": "Funk guitar in conversation",
+      "source": "Avi Bortnick · Premier Guitar",
+      "url": "https://www.premierguitar.com/rhythm-rules-call-and-response-funk-guitar",
+      "note": "Try call-and-response patterns that make a single guitar sound like two interlocking parts.",
+      "genres": [
+        "rnb-soul",
+        "funk"
+      ],
+      "topics": [
+        "composition",
+        "performance"
+      ]
+    },
+    {
+      "id": "funk-community",
+      "title": "r/funk",
+      "source": "Reddit",
+      "url": "https://www.reddit.com/r/funk/",
+      "note": "Discover individual tracks and discuss the players and records behind funk’s many styles.",
+      "genres": [
+        "rnb-soul",
+        "funk"
+      ],
+      "topics": [
+        "groups"
+      ]
+    },
+    {
+      "id": "jamerson-bass",
+      "title": "James Jamerson’s Motown bass sound",
+      "source": "Reverb",
+      "url": "https://reverb.com/news/video-how-to-sound-like-motowns-james-jamerson",
+      "note": "A video demonstrates how Jamerson’s strings and plucking technique shaped his electric bass tone.",
+      "genres": [
+        "rnb-soul",
+        "motown"
+      ],
+      "topics": [
+        "performance",
+        "sound-design"
+      ]
+    },
+    {
+      "id": "stax-1968",
+      "title": "The 1968 Stax singles",
+      "source": "Stax Records",
+      "url": "https://staxrecords.com/stax-68-a-memphis-story/",
+      "note": "Explore the label’s retrospective of a year in Memphis soul through its singles and artists.",
+      "genres": [
+        "rnb-soul",
+        "memphis-soul"
+      ],
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "soul-man-essay",
+      "title": "The story behind “Soul Man”",
+      "source": "Robert Pruter · Library of Congress",
+      "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/SoulMan_Pruter.pdf",
+      "note": "Read how Isaac Hayes and David Porter found the idea for Sam & Dave’s 1967 recording (PDF).",
+      "genres": [
+        "rnb-soul",
+        "memphis-soul"
+      ],
+      "topics": [
+        "archives",
+        "composition"
+      ]
+    },
+    {
+      "id": "neo-soul-guitar",
+      "title": "Neo-soul guitar chords",
+      "source": "Pickup Music",
+      "url": "https://www.pickupmusic.com/blog/neo-soul-guitar-chords-for-beginners",
+      "note": "Explore chord shapes and progressions for a first neo-soul guitar arrangement.",
+      "genres": [
+        "rnb-soul",
+        "neo-soul"
+      ],
+      "topics": [
+        "composition",
+        "performance"
+      ]
+    },
+    {
+      "id": "neo-soul-piano",
+      "title": "Voicing neo-soul chords on piano",
+      "source": "Piano With Jonny",
+      "url": "https://pianowithjonny.com/piano-lessons/4-steps-to-play-neo-soul-chords-on-piano/",
+      "note": "Start with major and minor sevenths and hear what changes when you add notes to each voicing.",
+      "genres": [
+        "rnb-soul",
+        "neo-soul"
+      ],
+      "topics": [
+        "composition",
+        "performance"
+      ]
+    },
+    {
+      "id": "rnb-slow-jam",
+      "title": "Producing an R&B slow jam",
+      "source": "BandLab",
+      "url": "https://blog.bandlab.com/how-to-make-an-rb-slow-jam-beat-on-bandlab-beat-maker-series/",
+      "note": "Watch a slow jam beat take shape and explore the linked BandLab project.",
+      "genres": [
+        "rnb-soul",
+        "contemporary-rnb"
+      ],
+      "topics": [
+        "production"
+      ]
+    },
+    {
+      "id": "rnb-community",
+      "title": "r/rnb",
+      "source": "Reddit",
+      "url": "https://www.reddit.com/r/rnb/",
+      "note": "Discuss R&B releases and rediscover vocal performances across several decades.",
+      "genres": [
+        "rnb-soul",
+        "contemporary-rnb"
+      ],
+      "topics": [
+        "groups"
+      ]
+    }
+  ]
+}

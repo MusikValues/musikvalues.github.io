@@ -1,0 +1,45 @@
+[
+  {
+    "code": "US",
+    "artist": "Daniel Schmidt",
+    "source": "https://www.orima-arts.org/history/77-83/instBuilders/D.Schmidt.html",
+    "note": "The California composer and instrument builder directed the Berkeley Gamelan.",
+    "host": "recitalprogram",
+    "genre": "american-gamelan",
+    "release": "https://recitalprogram.bandcamp.com/album/in-my-arms-many-flowers"
+  },
+  {
+    "code": "US",
+    "artist": "Daniel Schmidt",
+    "source": "https://www.orima-arts.org/history/77-83/instBuilders/D.Schmidt.html",
+    "note": "The California composer and instrument builder directed the Berkeley Gamelan.",
+    "host": "recitalprogram",
+    "genre": "american-gamelan",
+    "release": "https://recitalprogram.bandcamp.com/album/cloud-shadows"
+  },
+  {
+    "code": "GB",
+    "artist": "Henry Cow",
+    "source": "https://www.allmusic.com/artist/henry-cow-mn0000672182",
+    "note": "The experimental group formed in Cambridge, England, in 1968.",
+    "host": "henrycow2",
+    "genre": "avant-prog"
+  },
+  {
+    "code": "US",
+    "artist": "The Flying Luttenbachers",
+    "source": "https://www.allmusic.com/artist/mn0000196254",
+    "note": "The ensemble grew out of the free jazz and experimental music scene around Chicago’s Wicker Park.",
+    "host": "theflyingluttenbachers",
+    "genre": "brutal-prog"
+  },
+  {
+    "code": "DE",
+    "artist": "GLOBE UNITY ORCHESTRA",
+    "source": "https://www.transcript-verlag.de/media/pdf/d6/86/c9/oa97838394093055snUZpbQYwRJS.pdf#page=139",
+    "note": "Alexander von Schlippenbach assembled the free jazz orchestra for the 1966 Berlin jazz festival.",
+    "host": "destination-out",
+    "genre": "experimental-big-band",
+    "release": "https://destination-out.bandcamp.com/album/20th-anniversary"
+  }
+]

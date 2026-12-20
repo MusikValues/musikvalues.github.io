@@ -1,0 +1,51 @@
+---
+import Site from '../layouts/Site.astro'
+import Hero from '../components/Hero.astro'
+import Icon from '../components/Icon.astro'
+import {path} from '../lib/path'
+import {contactLink,donationProfile} from '../lib/support'
+import {fullIndex} from '../lib/genre-index'
+const profile = donationProfile(process.env.PUBLIC_DONATION_URL)
+const work = [
+  ['Keep the archive online','Cover a domain, backups and hosting as the collection grows.'],
+  ['Check the credits','Trace the people behind small releases, check dates and replace broken links.'],
+  ['Make research easier to find','Read the original papers and explain what the authors found for each musical style.']
+]
+---
+<Site active="donations" title="Donations" description="Support the independent music directory. Learn what contributions would fund and how to help with research, credits and local scenes.">
+  <Hero label="Support Musik Values" title="Donations" scene="genres">
+    <p>A single record can take you from a local sound system to a whole family of styles. We want anyone to be able to follow that trail for free.</p>
+    {profile ? <a class="action" href={profile.url} target="_blank" rel="noopener noreferrer">Support us on {profile.label} <Icon name="out"/></a>
+      : <a class="action" href={contactLink('Supporting Musik Values')}>Talk to us about support <Icon name="out"/></a>}
+    <small>{profile ? 'You choose the amount and complete the payment on '+profile.label+'.' : 'Donations are not open yet. This link opens your email app.'}</small>
+  </Hero>
+  <section aria-labelledby="funds">
+    <h2 id="funds">What your support would fund</h2>
+    <ol>
+      {work.map(([heading,detail],i)=><li>
+        <span aria-hidden="true">0{i+1}</span><h3>{heading}</h3>
+        <p>{detail}</p>
+      </li>)}
+    </ol>
+    <p>Contributions are voluntary. We choose recordings and sources independently. Financial support never buys a listing or a higher position.</p>
+  </section>
+  <aside>
+    <h2>Share what you know</h2>
+    <p>There are {fullIndex.length.toLocaleString('en')} styles in the directory. A missing credit, a better recording or a paper you found can change what the next listener discovers.</p>
+    <a href={path('contact/')}>Suggest a source or correction <Icon name="right"/></a>
+  </aside>
+</Site>
+<style>
+  .action,aside a{display:inline-flex;align-items:center;gap:12px;margin-top:18px;font-size:18px;font-weight:bold}
+  .action{background:var(--red);color:var(--ink);padding:10px 17px;border-radius:4px}
+  .action:hover{background:var(--paper)}
+  small{display:block;margin-top:10px;color:var(--fade);font-size:16px}
+  section,aside{border-top:1px solid var(--rule);padding:26px 0}
+  ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4%;padding:0;list-style:none;margin:23px 0}
+  li span{color:var(--red);font-size:16px;letter-spacing:.07em}
+  h3{margin:4px 0 7px;font-size:22px;line-height:1.15}
+  section p,aside p{color:var(--fade);max-width:75ch;line-height:1.45}
+  aside p{margin-top:10px}
+  aside a{color:var(--mint)}
+  @media(max-width:690px){ol{grid-template-columns:1fr;gap:18px}li{padding-left:34px;position:relative}li span{position:absolute;left:0;top:3px}}
+</style>

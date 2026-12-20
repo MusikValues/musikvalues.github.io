@@ -1,0 +1,833 @@
+[
+  {
+    "id": "rig-review-2-tone-rb-0",
+    "title": "Madness on the C’est La Vie tour",
+    "source": "22live",
+    "note": "The arena crew describe the d&b KSL loudspeaker system and the division of equipment between the band and the rental company.",
+    "url": "https://www.22live.com/news/madness-cest-la-vie",
+    "genres": [
+      "2-tone"
+    ],
+    "topics": [
+      "diy",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-speed-garage-ra2-2",
+    "title": "A cassette deck on the master output",
+    "source": "Waiting For Zyo · Bandcamp",
+    "note": "Find the 2-step and speed garage jam in this set. A vintage cassette deck adds saturation to the output of a Korg Volca Sample.",
+    "url": "https://waitingforzyo.bandcamp.com/album/hardware-jams-1",
+    "genres": [
+      "speed-garage",
+      "2-step"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "rig-review-2-step-rb-0",
+    "title": "StepTwice at the Boxing Gym",
+    "source": "Headfirst Bristol",
+    "note": "The promoters identify RC1 as the system for a Bristol night bringing 2-step garage and dubplates to three stages.",
+    "url": "https://www.headfirstbristol.co.uk/whats-on/the-boxing-gym/sat-1-feb-steptwice-w-rc1-sound-system-119845",
+    "genres": [
+      "2-step"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-3-step-rk-1",
+    "title": "A linked DJ booth for South African 3-step",
+    "source": "Gig Heaven",
+    "note": "AfroSenses requests two networked Pioneer decks, a mixer and booth speakers with an independent level control.",
+    "url": "https://www.gigheaven.com/members/afrosenses.html",
+    "genres": [
+      "3-step"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-3-step-ri-0",
+    "title": "Vancouver’s iAMi SoundSystem plays 3-step",
+    "source": "Resident Advisor",
+    "note": "The Release & Sustain programme explains how the organisers built a night around 3-step, gqom and other South African dance styles.",
+    "url": "https://ra.co/events/2377013",
+    "genres": [
+      "3-step"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-aak-ra-0",
+    "title": "The first electrical recording of Joseon Aak",
+    "source": "National Gugak Center",
+    "note": "The archive traces the use of a microphone to record Korean court music in 1928 and identifies the repertory captured in those sessions.",
+    "url": "https://artsandculture.google.com/story/recordings-of-sounds-from-100-years-ago-national-gugak-center-gugakwon/tgXRIkrtjAEnRA?hl=en",
+    "genres": [
+      "aak"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "rig-review-aak-rd-1",
+    "title": "Court music at Seoul’s National Gugak Center",
+    "source": "Meyer Sound",
+    "note": "The Yeak-Dang Theatre installation separates voice announcements from the main arrays in a hall devoted to Korean traditional performance.",
+    "url": "https://meyersound.com/news/gugak-center/",
+    "genres": [
+      "aak"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-abhang-rb-1",
+    "title": "Amplifying abhang singers at AbhangaNaad",
+    "source": "Fast-and-Wide",
+    "note": "The crew in Kolhapur explains how the main arrays, front fills, delay towers and processors carried singers and drums across the university grounds.",
+    "url": "https://www.fast-and-wide.com/faw-news/fast-news/1452-abhanganaad",
+    "genres": [
+      "abhang"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-aboio-rb-2",
+    "title": "A singer’s equipment for a vaquejada",
+    "source": "Olhos Jornalismo",
+    "note": "This Portuguese profile traces the influence of aboio on forró and describes a performer bringing a microphone and mixer to a hired speaker wall.",
+    "url": "https://olhosjornalismo.com.br/kara-veia-a-memoria-o-sucesso-arrebatador-e-a-celebracao-da-breve-vida-do-vaqueiro/",
+    "genres": [
+      "aboio"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-abstract-hip-hop-rd-1",
+    "title": "DJ Shadow’s sampling chain on Endtroducing",
+    "source": "Keyboard · Solesides",
+    "note": "Shadow explains why he adjusts EQ before sampling. The interview identifies the MPC60, Technics deck and ADAT used to make the album.",
+    "url": "https://www.solesides.com/dj-shadow-mdj-shadow-keyboard-october-1997.html",
+    "genres": [
+      "abstract-hip-hop"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "rig-review-abstract-hip-hop-re-0",
+    "title": "DJ Shadow’s vocal samples on a London PA",
+    "source": "Resident Advisor",
+    "note": "The reviewer describes a set in which the sound system sometimes overwhelmed the vocal samples.",
+    "url": "https://ra.co/reviews/9721",
+    "genres": [
+      "abstract-hip-hop"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-acholitronix-ra-2",
+    "title": "Leo PaLayeng’s path from four-track tape to Acholitronix",
+    "source": "The Psychic Garden",
+    "note": "PaLayeng recalls his first microphone and four-track recorder, building a computer studio and working with sound technicians at Nyege Nyege.",
+    "url": "https://www.thepsychicgarden.org/post/music-culture-leo-palayeng-memoirs-of-an-elephant-warrior",
+    "genres": [
+      "acholitronix"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-acid-breaks-ra-0",
+    "title": "Modular instruments in an acid breaks jam",
+    "source": "ALLbion · YouTube",
+    "note": "Watch a hardware sequence unfold and consult the list of instruments and the UMC1820 audio and MIDI interface used in the performance.",
+    "url": "https://www.youtube.com/watch?v=clm3VvYJGYM",
+    "genres": [
+      "acid-breaks"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "rig-review-acid-breaks-rb-0",
+    "title": "Two turntables at the Zombie Shack",
+    "source": "DJ Cherokee · Mixcloud",
+    "note": "A recording of the Energy ’91 event pairs acid breaks with breakbeat hardcore. The DJ describes the two-channel mixer and the club sound system.",
+    "url": "https://www.mixcloud.com/dj_cherokee/energy-91-zombie-shack-11-05-2024/",
+    "genres": [
+      "acid-breaks",
+      "breakbeat-hardcore"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-acid-jazz-rc-2",
+    "title": "Jamiroquai’s live patch bay",
+    "source": "ProSoundWeb",
+    "note": "Rick Pope explains how he checks the signal at an input or output on the Midas XL8 when troubleshooting the live mix.",
+    "url": "https://www.prosoundweb.com/current-jamiroquai-tour-features-midas-xl8-systems-supplied-by-britannia-row/",
+    "genres": [
+      "acid-jazz"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "rig-review-acid-jazz-re-2",
+    "title": "Jamiroquai’s Wembley Arena system",
+    "source": "ETNow",
+    "note": "The engineer explains the cable run between the front-of-house desk and XTA processing racks driving the Funktion-One system.",
+    "url": "https://www.etnow.com/news/2002/3/xta-go-deeper-underground-with-jamiroquai",
+    "genres": [
+      "acid-jazz"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-acid-rock-rb-2",
+    "title": "Feedback control on the Wall of Sound",
+    "source": "Macmillan",
+    "note": "An excerpt from Brian Anderson’s history of the Grateful Dead’s PA explains why the band paired microphones to reject sound from the speakers.",
+    "url": "https://us.macmillan.com/books/9781250319678/loudandclear/",
+    "genres": [
+      "acid-rock"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-acid-trance-ra-2",
+    "title": "Triggering a sidechain in an acid trance jam",
+    "source": "YouTube",
+    "note": "Compare the Circuit Tracks sequence with the MiniBrute’s internal pattern and the trigger supplied by an MPC One.",
+    "url": "https://www.youtube.com/watch?v=Oz_Q8AfYV9Y",
+    "genres": [
+      "acid-trance"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "rig-review-acid-trance-rh-1",
+    "title": "Acid trance at Noir Antre",
+    "source": "Resident Advisor",
+    "note": "This Peruvian event listing names the BQESTIA sound system and places acid trance alongside hard techno and gabber in the programme.",
+    "url": "https://ra.co/events/2144409",
+    "genres": [
+      "acid-trance"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-acidcore-ra-2",
+    "title": "Two acid lines, drums and a mixer",
+    "source": "Gearspace",
+    "note": "An acidcore setup discussion covers pairing two TD-3 units with a drum machine, mixer and delay.",
+    "url": "https://gearspace.com/threads/basic-set-up-for-acidcore.1330447/",
+    "genres": [
+      "acidcore"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "rig-review-acoustic-rock-ra-0",
+    "title": "An acoustic rock trio’s input list",
+    "source": "Solar Fingers",
+    "note": "The Swiss trio lists two acoustic guitar DIs, two vocal microphones and a separate percussion setup.",
+    "url": "https://www.solarfingers.ch/",
+    "genres": [
+      "acoustic-rock"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "rig-review-acoustic-rock-rc-1",
+    "title": "Deciding when to amplify an acoustic duo",
+    "source": "Gig Heaven",
+    "note": "Duology describes the choice between an unamplified guitar and violin set and bringing a sound system to a larger venue.",
+    "url": "https://www.gigheaven.com/members/duology.html",
+    "genres": [
+      "acoustic-rock"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-afoxe-ra-0",
+    "title": "Afoxé Omõrisá Odé’s technical rider",
+    "source": "Mapa Cultural do Ceará",
+    "note": "The group’s cultural registry entry links to its Portuguese rider and stage layout under “Rider técnico e mapa de palco”.",
+    "url": "https://mapacultural.senadorpompeu.ce.gov.br/agente/38993/",
+    "genres": [
+      "afoxe"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-afro-trap-rf-0",
+    "title": "An Afro trap producer’s studio setup",
+    "source": "Seventh Beats · YouTube",
+    "note": "The producer links an audio interface and MIDI keyboard alongside this short Afro trap beat demonstration.",
+    "url": "https://www.youtube.com/watch?v=PGeM2hlCQMg",
+    "genres": [
+      "afro-trap"
+    ],
+    "topics": [
+      "diy"
+    ]
+  },
+  {
+    "id": "rig-review-afro-trap-rd-0",
+    "title": "An Afro trap vocal mix from start to finish",
+    "source": "YouTube",
+    "note": "This Turkish-language demonstration follows the processing of a rap vocal in FL Studio.",
+    "url": "https://www.youtube.com/watch?v=nxpOTXmlDhY",
+    "genres": [
+      "afro-trap"
+    ],
+    "topics": [
+      "cables"
+    ]
+  },
+  {
+    "id": "rig-review-afro-trap-re-0",
+    "title": "Afro trap in The Box",
+    "source": "Ministry of Sound",
+    "note": "The London club explains how Afro trap fits the main room and how the adjoining spaces host different styles on the same night.",
+    "url": "https://ministryofsound.com/genres/afrobeats/",
+    "genres": [
+      "afro-trap"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-afro-cuban-jazz-ra-0",
+    "title": "Luis Nubiola’s saxophone setup",
+    "source": "Gig Heaven",
+    "note": "The bandleader’s brief for a set including Afro-Cuban jazz lists saxophone microphone options, a stage monitor and a PA sized to the audience.",
+    "url": "https://www.gigheaven.com/members/ln.html",
+    "genres": [
+      "afro-cuban-jazz"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-alte-rf-0",
+    "title": "Odunsi’s production setup",
+    "source": "Image-Line",
+    "note": "The Nigerian alté producer explains why a laptop and studio monitors are usually all he needs and when he adds a MIDI controller.",
+    "url": "https://www.image-line.com/artists/odunsi-the-engine",
+    "genres": [
+      "alte"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "rig-review-alte-rg-2",
+    "title": "Arena reinforcement for a Tems guest appearance",
+    "source": "Live Design",
+    "note": "The production team describes the d&b system on Dave’s tour, which included guest spots by Tems, James Blake and Stormzy.",
+    "url": "https://www.livedesignonline.com/news/skan-pa-hz-audio-power-live-sound-and-comms-boy-who-played-harp",
+    "genres": [
+      "alte"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-alte-rk-2",
+    "title": "Tems’ vocal sound at Somerset House",
+    "source": "The Standard",
+    "note": "The reviewer describes a live vocal without added reverb, backed by two singers and a four-piece band.",
+    "url": "https://www.standard.co.uk/culture/music/tems-somerset-house-london-review-b1011050.html",
+    "genres": [
+      "alte"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "rig-review-alternative-hip-hop-rd-2",
+    "title": "The Roots’ live signal path on The Tonight Show",
+    "source": "Mix",
+    "note": "Follow the band’s house desk into the production console, through the D-Mitri processor and out to the studio speakers.",
+    "url": "https://www.mixonline.com/live-sound/rooting-around-the-tonight-shows-sound",
+    "genres": [
+      "alternative-hip-hop"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-ambient-dub-ra2-0",
+    "title": "Mapping dub delay feedback to a Syntakt",
+    "source": "YouTube",
+    "note": "The player controls the delay on an ambient dub chord part from the hardware over MIDI.",
+    "url": "https://www.youtube.com/watch?v=qgAyzzlJXJM",
+    "genres": [
+      "ambient-dub"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "rig-review-ambient-house-rb2-0",
+    "title": "Moving sounds around the room with The Orb",
+    "source": "Test Pressing",
+    "note": "The author remembers how voices moved between the speakers during the group’s Brixton Academy shows.",
+    "url": "https://www.testpressing.org/magazine/the-orbadventures-beyond-the-ultraworld-live",
+    "genres": [
+      "ambient-house",
+      "ambient-dub"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-ambient-house-ra2-2",
+    "title": "The Orb’s ambient house booth",
+    "source": "Sound On Sound · mu:zines",
+    "note": "Alex Paterson recalls connecting four or five record decks to an eight-track mixer at the Land of Oz.",
+    "url": "https://www.muzines.co.uk/articles/the-orb/10572",
+    "genres": [
+      "ambient-house"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "rig-review-ambient-techno-ra2-0",
+    "title": "Recording ambient techno to reel-to-reel tape",
+    "source": "YouTube",
+    "note": "This performance lists the synthesizers and effects alongside a Roland Space Echo and the Revox B77 used for recording.",
+    "url": "https://www.youtube.com/watch?v=6bM-c06wDc8",
+    "genres": [
+      "ambient-techno"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "rig-review-ambient-techno-rh-0",
+    "title": "Ambient techno through DUAL’s system",
+    "source": "Resident Advisor",
+    "note": "The Bangkok organisers describe how OLLE builds a gradual ambient techno set for a movement session using the venue’s main system.",
+    "url": "https://ra.co/events/2537149",
+    "genres": [
+      "ambient-techno"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-atmospheric-drum-and-bass-ra2-0",
+    "title": "Graham Sutton’s drum loop equipment",
+    "source": "God Is No Longer a DJ",
+    "note": "This atmospheric drum and bass retrospective quotes Sutton on using a computer to send MIDI sequences to a hardware sampler.",
+    "url": "https://godisnolongeradj.wordpress.com/2021/02/28/portals-atmospheric-drum-bass-vistas/",
+    "genres": [
+      "atmospheric-drum-and-bass"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "rig-review-atmospheric-drum-and-bass-re2-2",
+    "title": "LTJ Bukem and MC Conrad on stage",
+    "source": "Resident Advisor",
+    "note": "The reviewer recalls problems with stage foldback while MC Conrad performed over Bukem’s records.",
+    "url": "https://ra.co/reviews/1188",
+    "genres": [
+      "atmospheric-drum-and-bass"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-bass-house-ra2-1",
+    "title": "Jauz’s studio and booth gear",
+    "source": "TrueRecs",
+    "note": "The equipment guide covers studio monitoring, the CDJ-3000 players and DJM-900NXS2 mixer, and processing on the master channel.",
+    "url": "https://truerecs.com/guides/jauz-gear",
+    "genres": [
+      "bass-house"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-big-room-house-ra2-0",
+    "title": "Martin Garrix at RAI Amsterdam",
+    "source": "Mix",
+    "note": "The production team deployed an Adamson E-Series loudspeaker system for two hometown arena shows.",
+    "url": "https://www.mixonline.com/live-sound/martin-garrix-plays-amsterdam-with-adamson-loudspeakers",
+    "genres": [
+      "big-room-house"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-big-room-house-rb2-0",
+    "title": "Inside Martin Garrix’s studio",
+    "source": "Sound On Sound",
+    "note": "Garrix describes tracking in Pro Tools, moving recordings to FL Studio and comparing mixes on PMC and Genelec monitors.",
+    "url": "https://www.soundonsound.com/people/martin-garrix-superstar-dj",
+    "genres": [
+      "big-room-house"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "rig-review-breakbeat-hardcore-ra2-0",
+    "title": "A vinyl-only breakbeat hardcore set",
+    "source": "YouTube",
+    "note": "The DJ mixes records from the early 1990s using two Technics 1200 Mk2 turntables and a mixer.",
+    "url": "https://www.youtube.com/watch?v=l4N13CUPxvg",
+    "genres": [
+      "breakbeat-hardcore"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "rig-review-electro-house-ra2-0",
+    "title": "The deadmau5 festival rider",
+    "source": "ReadKong",
+    "note": "The 2010 production sheet separates the main PA from the stereo monitor feed, active wedges and subs at the DJ console.",
+    "url": "https://www.readkong.com/page/deadmau5-touring-production-festival-rider-2010-9124669",
+    "genres": [
+      "electro-house"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-future-garage-ra2-1",
+    "title": "Three synths in a future garage jam",
+    "source": "Undulae Music · YouTube",
+    "note": "The live version of Deadlines brings together a Prophet-6, DeepMind 12 and Model D.",
+    "url": "https://www.youtube.com/watch?v=J-h76NYsBJQ",
+    "genres": [
+      "future-garage"
+    ],
+    "topics": [
+      "diy"
+    ]
+  },
+  {
+    "id": "rig-review-future-garage-rc2-0",
+    "title": "Future garage drum group processing",
+    "source": "Side Brain",
+    "note": "This paid project overview lists the controls of an effects rack used on individual drum channels or the entire group.",
+    "url": "https://sidebrain.net/product/future-garage/",
+    "genres": [
+      "future-garage"
+    ],
+    "topics": [
+      "cables"
+    ]
+  },
+  {
+    "id": "rig-review-future-garage-rb2-1",
+    "title": "Future garage at Brixton Jamm",
+    "source": "Resident Advisor",
+    "note": "The Vagabondz programme pairs Phaeleh, Synkro and George FitzGerald with an Electro-Voice sound system.",
+    "url": "https://ra.co/events/205938",
+    "genres": [
+      "future-garage"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-happy-hardcore-rh-0",
+    "title": "A happy hardcore project in 22 channels",
+    "source": "Orange Groove Samples · YouTube",
+    "note": "The demonstration shows how a late-1990s-style arrangement fits into a mixture of MIDI and audio tracks in Ableton Live.",
+    "url": "https://www.youtube.com/watch?v=Qzcu96ezzj8",
+    "genres": [
+      "happy-hardcore"
+    ],
+    "topics": [
+      "cables"
+    ]
+  },
+  {
+    "id": "rig-review-happy-hardcore-rb2-1",
+    "title": "A Turbosound system for a hardcore night",
+    "source": "HappyHardcore.com",
+    "note": "The February 2005 calendar describes the Floodlight system on a bill featuring Hixxy and other hardcore DJs.",
+    "url": "https://www.happyhardcore.com/forums/events.asp?date=20050213&view=week",
+    "genres": [
+      "happy-hardcore"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-happy-hardcore-rj-0",
+    "title": "A happy hardcore vinyl session on two Technics decks",
+    "source": "Sonicrampage",
+    "note": "Pearsall describes a set of 1994 and 1995 records played through a Pioneer DJM-600 mixer with two Technics 1210 turntables.",
+    "url": "https://sonicrampage.org/blog/2012/11/pearsall-presents-what-is-happiness-happy-hardcore/",
+    "genres": [
+      "happy-hardcore"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "rig-review-hard-trance-ra2-1",
+    "title": "A hard trance bassline on the Virus B",
+    "source": "YouTube",
+    "note": "Hear a pattern captured as MIDI on an Access Virus B alongside the Nord Lead A1 and Roland JP-8000.",
+    "url": "https://www.youtube.com/watch?v=a5PsDvqk0YA",
+    "genres": [
+      "hard-trance"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "rig-review-hard-trance-re2-1",
+    "title": "Hard trance on the Visceral Soundsystem",
+    "source": "Headfirst Bristol",
+    "note": "The promoters identify the system used at Green Works for a night of hard trance, hardtek and acid.",
+    "url": "https://www.headfirstbristol.co.uk/whats-on/green-works/fri-3-oct-beaten-track-x-hooney-tunes-all-night-136974",
+    "genres": [
+      "hard-trance"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-microhouse-ra2-0",
+    "title": "Connecting a groovebox for microhouse",
+    "source": "Musikhaus Korn",
+    "note": "The Sonicware Deconstruct Minimal specifications cover line connections, USB audio and MIDI, and a separate headphone output.",
+    "url": "https://www.musikhaus-korn.de/en/sonicware-deconstruct-minimal/pd/232746",
+    "genres": [
+      "microhouse"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "rig-review-microhouse-rb2-0",
+    "title": "Listening at Club Guesthouse",
+    "source": "Trommel",
+    "note": "A retrospective on Bucharest’s microhouse scene describes the tuned sound system and the rooms of the original club.",
+    "url": "https://trommelmusic.com/featured/farewell-club-guesthouse/",
+    "genres": [
+      "microhouse"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-progressive-trance-ra2-0",
+    "title": "The MPC One in a progressive trance performance",
+    "source": "YouTube",
+    "note": "The notes to Tueor identify how the MPC handles sequencing, drums and sampled material during the jam.",
+    "url": "https://www.youtube.com/watch?v=NSYKcN2anX0",
+    "genres": [
+      "progressive-trance"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "rig-review-progressive-trance-rb2-0",
+    "title": "Above & Beyond at NEX Music Festival",
+    "source": "TW Audio",
+    "note": "The system provider documents the main PA for the progressive trance trio’s show in Hanoi.",
+    "url": "https://twaudio.de/en/references/nex-music-festival-in-hanoi/",
+    "genres": [
+      "progressive-trance"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-speed-garage-rb2-0",
+    "title": "The bass at Sheffield’s Niche",
+    "source": "Red Bull Music Academy",
+    "note": "The club’s history follows the sound system and the crowds who travelled to hear speed garage and bassline.",
+    "url": "https://daily.redbullmusicacademy.com/2015/09/nightclubbing-niche/",
+    "genres": [
+      "speed-garage"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-tropical-house-ra2-0",
+    "title": "Kygo’s wireless monitor rack",
+    "source": "Sennheiser",
+    "note": "The touring crew explains how a Spectera base station beside the monitor console delivers low-latency audio to the performers.",
+    "url": "https://newsroom.sennheiser.com/kygo-on-a-world-tour-in-ear-monitoring-re-defined-with-sennheiser-spectera-ov38bw",
+    "genres": [
+      "tropical-house"
+    ],
+    "topics": [
+      "diy",
+      "cables",
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-witch-house-ra2-0",
+    "title": "Witch house on a Circuit Tracks and two synths",
+    "source": "Matrixsynth",
+    "note": "No Signal Jams explains how layered sequences and live modulation shape the signal from a Volca FM2, MicroKorg XL and Circuit Tracks.",
+    "url": "https://www.matrixsynth.com/2026/02/witch-house-hardware-synth-jam-circuit.html",
+    "genres": [
+      "witch-house"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "rig-review-witch-house-rb2-0",
+    "title": "How witch house translates to a club system",
+    "source": "StageOS",
+    "note": "A profile of MAN1K describes the physical impact of the genre’s low end in a room with a full sound system.",
+    "url": "https://stageosapp.com/news/what-is-witch-house-guide-man1k",
+    "genres": [
+      "witch-house"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "rig-review-witch-house-rc2-2",
+    "title": "Sidechain routing in a witch house arrangement",
+    "source": "GitHub",
+    "note": "The project notes describe using the kick to control the 808 bass and sending percussion through delay.",
+    "url": "https://github.com/ronantakizawa/WitchHouse_ShadowRitual",
+    "genres": [
+      "witch-house"
+    ],
+    "topics": [
+      "cables"
+    ]
+  }
+]

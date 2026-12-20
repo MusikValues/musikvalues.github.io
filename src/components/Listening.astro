@@ -1,0 +1,98 @@
+---
+import {availableShelves,musicFor,shelves} from '../lib/music'
+import {path} from '../lib/path'
+import {inRomania} from '../lib/romania'
+import {scenesForGenre} from '../lib/world'
+import Tracks from './Tracks.astro'
+interface Props {genre:string; name:string}
+const {genre,name}=Astro.props
+const options=availableShelves(genre)
+const places=(key:string)=>scenesForGenre.get(key+'/'+genre)??[]
+---
+<section id="listen" aria-label={'Listen to '+name}>
+  <div class="local-only" data-local-style={genre}>
+    <div class="listbar"><h2>Listen · <span data-place/></h2><a id="local-more"></a></div>
+    <div class="local-clips"></div>
+  </div>
+  <div class="world-only">
+  <div class="switcher">
+    <h2>Listen</h2>
+    {options.length===1?<span class="single">{shelves[options[0]].label}</span>:
+      <div class="tabs" role="group" aria-label="Listening selections">
+        {options.map((key,i)=><button type="button" aria-pressed={i===0?'true':'false'}
+          aria-controls={'picks-'+shelves[key].slug} data-shelf={shelves[key].slug}>
+          {shelves[key].label} <sup>{musicFor(genre)[key].length}</sup>
+        </button>)}
+      </div>}
+  </div>
+  {options.map((key,i)=><div id={'picks-'+shelves[key].slug} data-picks={shelves[key].slug} hidden={i!==0}>
+    <div class="shelf-note">
+      <span>{shelves[key].note}</span>
+      <a href={path('listen/'+shelves[key].slug+'/')}>Browse {shelves[key].label} →</a>
+    </div>
+    {(key==='scene'&&inRomania.has(genre)||places(key).length>0)&&<div class="places">
+      <span>Local scenes</span>
+      {key==='scene'&&inRomania.has(genre)&&<a class="explore" href={path('romania/?genre='+genre+'#recordings')}>Romania →</a>}
+      {places(key).map(c=><a class="explore" href={path(c.route+'?genre='+genre+'#recordings')}>{c.name} →</a>)}
+    </div>}
+    <Tracks {genre} shelf={key} groupReferences/>
+  </div>)}
+  </div>
+</section>
+<style>
+  #listen{padding:5px 0 24px;border-bottom:1px solid var(--rule)}
+  .switcher,.shelf-note{display:flex;align-items:center;flex-wrap:wrap}
+  .switcher{gap:0 40px;border-bottom:1px solid var(--rule)}
+  .single{font-weight:bold;font-size:19px;border-bottom:3px solid var(--red);padding:19px 0 16px}
+  .places{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:20px}
+  .explore{display:inline-block;color:var(--mint)}
+  .explore:hover{color:var(--paper)}
+  .shelf-note{justify-content:space-between;color:var(--fade);font-size:15px;gap:3px 16px;margin:12px 0 20px}
+  .shelf-note a{color:var(--mint)}
+  .shelf-note a:hover{color:var(--paper)}
+  @media(max-width:690px){
+    .switcher:not(:has(.single)) h2{width:100%;margin-top:12px}
+    .single{font-size:16px;padding:14px 0 11px}
+    .tabs{gap:0 13px}
+    .shelf-note{margin:10px 0 16px}
+  }
+</style>
+<script>
+  const section=document.getElementById('listen')!
+  import {code,place,archive,region,localList} from '../lib/scope'
+  if(code)void region.then(local=>{
+    if(!local)return
+    const id=section.querySelector<HTMLElement>('[data-local-style]')!.dataset.localStyle!
+    const clips=section.querySelector<HTMLElement>('.local-clips')!
+    const items=local.samples[id]??[]
+    const more=section.querySelector<HTMLAnchorElement>('#local-more')!
+    more.href=archive+(items.length?'?genre='+id+'#recordings':'')
+    more.textContent=items.length?'All local recordings in this style →':'Explore '+place+' →'
+    if(items.length)localList(clips,items)
+    else clips.textContent='No recordings in this style are cataloged for '+place+' yet.'
+    if(!local.ids.includes(id)&&!local.families.includes(id)){
+      const message=document.createElement('p')
+      message.className='notice'
+      message.textContent='This style is outside the '+place+' catalog. Switch to World to browse its sources.'
+      const main=document.getElementById('main')!
+      main.replaceChildren(message)
+    }
+  })
+  const switches=section.querySelectorAll<HTMLButtonElement>('[data-shelf]')
+  const panels=section.querySelectorAll<HTMLElement>('[data-picks]')
+  function choose(slug:string){
+    for(const button of switches)button.setAttribute('aria-pressed',String(button.dataset.shelf===slug))
+    for(const panel of panels)panel.hidden=panel.dataset.picks!==slug
+  }
+  const initial=new URL(location.href).searchParams.get('listen')
+  for(const button of switches){
+    const slug=button.dataset.shelf!
+    if(slug===initial)choose(slug)
+    button.onclick=()=>{
+      choose(slug)
+      const url=new URL(location.href)
+      url.searchParams.set('listen',slug)
+      history.replaceState(null,'',url)
+    }
+  }
+</script>

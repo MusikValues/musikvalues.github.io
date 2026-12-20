@@ -1,0 +1,177 @@
+[
+  {
+    "id": "practice-routine",
+    "title": "Plan a practice routine",
+    "source": "Berklee",
+    "url": "https://pulse.berklee.edu/content/public/pub_unit_assets/Casio_Video_Series/video_1/Lesson1_planning_practice_routine.pdf",
+    "note": "A printable lesson on setting goals and structuring a rehearsal.",
+    "topics": [
+      "performance"
+    ],
+    "genres": []
+  },
+  {
+    "id": "arrange",
+    "title": "Play with song structures",
+    "source": "Ableton",
+    "url": "https://learningmusic.ableton.com/song-structure/song-structure.html",
+    "note": "Compare the feel of different arrangements with an interactive song sketch.",
+    "topics": [
+      "composition",
+      "production"
+    ],
+    "genres": []
+  },
+  {
+    "id": "arrangement-guide",
+    "title": "From a sketch to a song",
+    "source": "MusicRadar",
+    "url": "https://www.musicradar.com/how-to/turn-your-song-ideas-into-a-great-arrangement-14-tips-and-tricks-to-try",
+    "note": "Explore ways to build a full arrangement from a short idea.",
+    "topics": [
+      "composition",
+      "production"
+    ],
+    "genres": []
+  },
+  {
+    "id": "recording-mics",
+    "title": "Microphone techniques for recording",
+    "source": "Shure",
+    "url": "https://content-files.shure.com/Pubs/microphone-techniques-for-studio-recording/microphonetechniques-recording-guide.pdf",
+    "note": "A PDF reference for selecting and positioning microphones for different instruments.",
+    "topics": [
+      "recording"
+    ],
+    "genres": []
+  },
+  {
+    "id": "mix-live",
+    "title": "Mixing a live session",
+    "source": "Ardour community",
+    "url": "https://discourse.ardour.org/t/how-to-mix-live-recorded-session/101893",
+    "note": "Follow a practical discussion about working with tracks from a live recording.",
+    "topics": [
+      "recording",
+      "mixing",
+      "discussions"
+    ],
+    "genres": []
+  },
+  {
+    "id": "learn-synths",
+    "title": "Learning Synths",
+    "source": "Ableton",
+    "url": "https://learningsynths.ableton.com/",
+    "note": "Listen to oscillators, filters and envelopes in an interactive synthesizer.",
+    "topics": [
+      "sound-design",
+      "synths"
+    ],
+    "genres": []
+  },
+  {
+    "id": "mix-master",
+    "title": "From mixing to mastering",
+    "source": "iZotope",
+    "url": "https://izotope.com/community/blog/what-is-the-difference-between-mixing-and-mastering",
+    "note": "Compare the choices made while balancing tracks with the final work on a stereo master.",
+    "topics": [
+      "mixing",
+      "mastering"
+    ],
+    "genres": []
+  },
+  {
+    "id": "mastering-gearspace",
+    "title": "Mastering forum",
+    "source": "Gearspace",
+    "url": "https://gearspace.com/forums/mastering-forum.67/",
+    "note": "Engineers discuss monitoring, delivery formats and the tools behind a finished master.",
+    "topics": [
+      "forums",
+      "mastering"
+    ],
+    "genres": []
+  },
+  {
+    "id": "ismir-research",
+    "title": "Music information retrieval",
+    "source": "ISMIR",
+    "url": "https://ismir.net/conferences/",
+    "note": "Browse conference proceedings on rhythm, transcription, timbre and music discovery.",
+    "topics": [
+      "studies"
+    ],
+    "genres": []
+  },
+  {
+    "id": "nime-library",
+    "title": "New Interfaces for Musical Expression",
+    "source": "NIME",
+    "url": "https://nime.org/archives/",
+    "note": "Research on new instruments, performance interfaces and how musicians use them.",
+    "topics": [
+      "studies",
+      "innovation",
+      "performance"
+    ],
+    "genres": []
+  },
+  {
+    "id": "musicbrainz",
+    "title": "MusicBrainz",
+    "source": "MetaBrainz",
+    "url": "https://musicbrainz.org/",
+    "note": "Look up artists, recording credits, releases and connections between musicians.",
+    "topics": [
+      "archives"
+    ],
+    "genres": []
+  },
+  {
+    "id": "musicmakers",
+    "title": "We Are The Music Makers",
+    "source": "Reddit",
+    "url": "https://www.reddit.com/r/WeAreTheMusicMakers/",
+    "note": "A group for songwriters, musicians and producers. A Reddit account is needed to post.",
+    "topics": [
+      "groups"
+    ],
+    "genres": []
+  },
+  {
+    "id": "recording-manuals",
+    "title": "Studio hardware manuals",
+    "source": "DIY Recording Equipment",
+    "url": "https://www.diyrecordingequipment.com/pages/manuals",
+    "note": "The manufacturer’s own manuals for studio electronics. Hardware kits are sold separately.",
+    "topics": [
+      "diy"
+    ],
+    "genres": []
+  },
+  {
+    "id": "vst-sdk",
+    "title": "VST 3 Developer Portal",
+    "source": "Steinberg",
+    "url": "https://steinbergmedia.github.io/vst3_dev_portal/",
+    "note": "Read the official VST 3 interface documentation and developer tutorials.",
+    "topics": [
+      "vst",
+      "innovation"
+    ],
+    "genres": []
+  },
+  {
+    "id": "xlr-mixer",
+    "title": "Connectors and signal wiring",
+    "source": "Shure",
+    "url": "https://content-files.shure.com/Pubs/connecting-your-devices-to-a-shure-mixer/us_pro_connecting_to_mixers_ea.pdf",
+    "note": "A PDF with reference diagrams for connecting microphones and line-level devices.",
+    "topics": [
+      "cables"
+    ],
+    "genres": []
+  }
+]

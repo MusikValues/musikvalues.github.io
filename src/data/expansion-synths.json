@@ -1,0 +1,457 @@
+[
+  {
+    "id": "next-synths-cool-jazz",
+    "title": "Take Five with a modular rhythm section",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8Nj_ej_g_oI",
+    "note": "Compare Paul Desmond’s familiar cool jazz melody on alto sax with a modular synth accompaniment.",
+    "genres": [
+      "cool-jazz"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-gypsy-jazz",
+    "title": "Django Reinhardt through electric keys",
+    "source": "All About Jazz",
+    "url": "https://www.allaboutjazz.com/django-shift-rez-abbasi-whirlwind-recordings__27944/",
+    "note": "A review of Rez Abbasi’s Django-shift follows the exchange between acoustic guitar and Neil Alexander’s synthesizers.",
+    "genres": [
+      "gypsy-jazz"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-rock-and-roll",
+    "title": "Early Moog experiments in rock and roll",
+    "source": "Matrixsynth",
+    "url": "https://www.matrixsynth.com/2009/05/moog-early-days-in-rock.html",
+    "note": "A historical discussion compares claims about the first rock and roll recordings to feature a Moog.",
+    "genres": [
+      "rock-and-roll"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-blues-rock",
+    "title": "The keyboards behind ZZ Top’s Eliminator",
+    "source": "Billy Gibbons",
+    "url": "https://billygibbons.com/2018/03/how-zz-tops-eliminator-became-one-of-the-best-selling-albums-of-all-time-released-35-years-ago-today/",
+    "note": "Read how an electronic backing helped the guitar stand out on the trio’s blues rock recordings.",
+    "genres": [
+      "blues-rock"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-hard-rock",
+    "title": "Van Halen’s Jump on an OB-8",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=GlPiqfgN79w",
+    "note": "A patch demonstration recreates the bright opening chords on an Oberheim synthesizer.",
+    "genres": [
+      "hard-rock"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-alternative-rock",
+    "title": "The opening keys of Everything in Its Right Place",
+    "source": "Soundfly",
+    "url": "https://flypaper.soundfly.com/discovery/how-to-recreate-that-unmistakable-keyboard-sound-in-radioheads-everything-in-its-right-place/",
+    "note": "A patch walkthrough recreates the warm keyboard sound at the start of Radiohead’s Kid A.",
+    "genres": [
+      "alternative-rock"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-post-rock",
+    "title": "Barry Burns on synthesizers in Mogwai",
+    "source": "Elektron",
+    "url": "https://www.elektron.se/kulture/mogwai",
+    "note": "The multi-instrumentalist discusses how his background as a player shaped his approach to synthesis.",
+    "genres": [
+      "post-rock"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-math-rock",
+    "title": "The percussive synth parts of Goings",
+    "source": "The Scene",
+    "url": "https://www.scenemusicmedia.com/interview/goings",
+    "note": "The band explain how a sharp keyboard patch fits among the shifting instrumental parts of I’m Talking.",
+    "genres": [
+      "math-rock"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-indie-pop",
+    "title": "Indie pop patches for Omnisphere",
+    "source": "ILIO · Commercial presets",
+    "url": "https://www.ilio.com/the-fame-series-indie-pop",
+    "note": "Audition a bank of sounds inspired by artists including MGMT and The 1975. The patches require Omnisphere.",
+    "genres": [
+      "indie-pop"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-j-pop",
+    "title": "Japanese pop sounds for the Yamaha MX series",
+    "source": "Yamaha Japan",
+    "url": "https://jp.yamaha.com/products/contents/music_production/library/mx_90s/index.html",
+    "note": "This Japanese-language library reconstructs the keyboard parts of 1990s J-pop songs for the MX series.",
+    "genres": [
+      "j-pop"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-city-pop",
+    "title": "Synthesizers in Japanese city pop",
+    "source": "Baby Audio",
+    "url": "https://babyaud.io/blog/what-is-city-pop",
+    "note": "A producer’s guide connects Japanese keyboard technology with the harmony and arrangements of 1980s city pop.",
+    "genres": [
+      "city-pop"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-heavy-metal",
+    "title": "Iron Maiden’s move into synthesis",
+    "source": "Ultimate Classic Rock",
+    "url": "https://ultimateclassicrock.com/iron-maiden-synths-heavy-metal/",
+    "note": "An account of the change in the band’s sound when guitar synthesizers entered its heavy metal arrangements.",
+    "genres": [
+      "heavy-metal"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-progressive-metal",
+    "title": "Dream Theater’s The Dance of Eternity",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=LUknLohfN48",
+    "note": "Focus on the changing keyboard voices in this demonstration of a Jordan Rudess part.",
+    "genres": [
+      "progressive-metal"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-power-metal",
+    "title": "Jens Johansson’s Stratovarius lead",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=luWXWT9UoFA",
+    "note": "A Roland Fantom demonstration recreates the Polysix-style lead associated with the power metal keyboardist.",
+    "genres": [
+      "power-metal"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-nu-metal",
+    "title": "Playing the synth line from Numb",
+    "source": "Oleg Martõnenko · YouTube",
+    "url": "https://www.youtube.com/watch?v=Hu8ivuOE9uI",
+    "note": "A controller performance isolates the keyboard part in Linkin Park’s song.",
+    "genres": [
+      "nu-metal"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-metalcore",
+    "title": "Synthesizer layers for a metalcore track",
+    "source": "Mike Trubetskov · YouTube",
+    "url": "https://www.youtube.com/watch?v=vLmyb_k9KiA",
+    "note": "A production demonstration uses Northlane as a reference for building electronic parts alongside guitars.",
+    "genres": [
+      "metalcore"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-disco",
+    "title": "The sequenced pulse of I Feel Love",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/techniques/classic-tracks-donna-summer-feel-love?lang=en",
+    "note": "The story of Donna Summer’s recording follows the relationship between the electronic pulse and the vocal.",
+    "genres": [
+      "disco"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-flamenco",
+    "title": "Pau Figueres on guitar and synthesizer",
+    "source": "WOMEX",
+    "url": "https://www.womex.com/virtual/let_the_music_flow/pau_figueres",
+    "note": "A musician profile describes how Figueres combines the physical attack of flamenco guitar with electronic sound.",
+    "genres": [
+      "flamenco"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-klezmer",
+    "title": "Klezmer through a trap arrangement",
+    "source": "Warner Chappell Production Music",
+    "url": "https://www.warnerchappellpm.com/track/cactus-cac105-020/NjA1ODAwOTMtYmUzMzAz",
+    "note": "The cue’s instrument list separates synthesised strings and brass from clarinet, bassoon and other acoustic players.",
+    "genres": [
+      "klezmer"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-samba",
+    "title": "Synths and samba on Sramba",
+    "source": "Bandcamp",
+    "url": "https://domenico2.bandcamp.com/album/sramba",
+    "note": "Domenico Lancellotti’s album notes describe a collaboration bringing electronic textures into samba.",
+    "genres": [
+      "samba"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-bachata",
+    "title": "Bachata meets synth-pop",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=O_Mr3w4uCRg",
+    "note": "A contemporary instrumental sets bright, retro synth textures against the pulse of bachata.",
+    "genres": [
+      "bachata"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-merengue",
+    "title": "The DX7 in Dominican merengue",
+    "source": "Junior Cabrera · YouTube",
+    "url": "https://www.youtube.com/watch?v=u3CCdqwtk1E",
+    "note": "A keyboard demonstration revisits the Yamaha FM sounds heard in merengue orchestras.",
+    "genres": [
+      "merengue"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-afrobeats",
+    "title": "Granular sounds for Afrobeats",
+    "source": "Krizbeatz · YouTube",
+    "url": "https://www.youtube.com/watch?v=isyAOCAqDTI",
+    "note": "At 4:19 the producer turns to the granular synthesis controls in a demonstration of Serum 2.",
+    "genres": [
+      "afrobeats"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-gospel",
+    "title": "Gospel sounds on Nord Stage keyboards",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=dR08PivR__c",
+    "note": "Jump to 13:55 for gospel synthesizer patches in a broader demonstration of church keyboard sounds.",
+    "genres": [
+      "gospel"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-contemporary-gospel",
+    "title": "Moog and keyboard layers in contemporary gospel",
+    "source": "Big Fish Audio · Commercial samples",
+    "url": "https://www.bigfishaudio.com/citi-gospel-awards-vol-1",
+    "note": "Listen to the construction kit demos for the relationship between synth, organ and drum parts.",
+    "genres": [
+      "contemporary-gospel"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-soundtrack",
+    "title": "The sound of Tears in Rain",
+    "source": "Reverb Machine",
+    "url": "https://reverbmachine.com/blog/vangelis-tears-in-rain-blade-runner/",
+    "note": "An analysis of Vangelis’ Blade Runner music traces its brass-like swells to the Yamaha CS-80.",
+    "genres": [
+      "soundtrack"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-film-score",
+    "title": "Hans Zimmer’s RadioPhonic system",
+    "source": "AJH Synth · YouTube",
+    "url": "https://www.youtube.com/watch?v=X7LE7cCQagQ",
+    "note": "A Superbooth demonstration introduces the large modular system commissioned by the film composer.",
+    "genres": [
+      "film-score"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-video-game-music",
+    "title": "Hearing FM synthesis on the Sega Genesis",
+    "source": "YouTube",
+    "url": "https://www.youtube.com/watch?v=Tkt3WyhwYWI",
+    "note": "A listening guide to the onboard synthesis that shaped the sound of the Mega Drive and Genesis.",
+    "genres": [
+      "video-game-music"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-hard-bop",
+    "title": "The programmed sounds of Butterfly",
+    "source": "Julius Rodriguez · Bandcamp",
+    "url": "https://orangejuliusmusic.bandcamp.com/album/butterfly",
+    "note": "The pianist tags this crossover release as hard bop and post-bop and credits Dan Chmielinski with synthesizer programming.",
+    "genres": [
+      "hard-bop"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-traditional-gospel",
+    "title": "Modelling the church organ",
+    "source": "Sound On Sound",
+    "url": "https://www.soundonsound.com/news/gospel-musicians-release-gospel-organ",
+    "note": "The Gospel Organ instrument combines sampling and physical modelling to recreate the Hammond A100 sound associated with traditional gospel accompaniment.",
+    "genres": [
+      "traditional-gospel"
+    ],
+    "topics": [
+      "synths"
+    ]
+  },
+  {
+    "id": "next-synths-ballet",
+    "title": "Four synthesizers play Swan Lake",
+    "source": "YouTube",
+    "note": "An ambient treatment of the ballet theme on a Moog Mother-32, Korg Minilogue, Arturia MiniBrute and Roland JU-06A.",
+    "url": "https://www.youtube.com/watch?v=4fkrt0XILvQ",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "ballet"
+    ]
+  },
+  {
+    "id": "next-synths-electric-blues",
+    "title": "Deviant Blues with modular synth",
+    "source": "Bandcamp",
+    "note": "Łukasz Kacperczyk pairs his modular synthesizer with Maciej Szwarc’s guitar in an experimental take on electric blues.",
+    "url": "https://deviantblues.bandcamp.com/album/deviant-blues",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "electric-blues"
+    ]
+  },
+  {
+    "id": "next-synths-post-hardcore",
+    "title": "Enter Shikari on stage",
+    "source": "The Guardian",
+    "note": "A 2006 live review describes the high synth lines and sampler parts in the band’s early post-hardcore performances.",
+    "url": "https://www.theguardian.com/music/2006/dec/12/popandrock2",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "post-hardcore"
+    ]
+  },
+  {
+    "id": "next-synths-outlaw-country",
+    "title": "Ezra Carey’s country arrangements",
+    "source": "Bandcamp",
+    "note": "Carey’s artist notes describe the synthesizer pads and string parts he brings to a blend of outlaw country and rock.",
+    "url": "https://ezracarey1.bandcamp.com/track/bloodshot-baby-blues",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "outlaw-country"
+    ]
+  },
+  {
+    "id": "next-synths-bhangra",
+    "title": "Kuljit Bhamra’s early electronic setup",
+    "source": "Naya Beat",
+    "note": "The notes to Mohinder Kaur Bhamra’s Nainan Da Pyar De Gaya describe a Roland SH-1000 and a CR-8000 drum machine.",
+    "url": "https://nayabeat.bandcamp.com/album/nainan-da-pyar-de-gaya",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "bhangra"
+    ]
+  }
+]

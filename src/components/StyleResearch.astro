@@ -1,0 +1,33 @@
+---
+import {scienceFor} from '../lib/science'
+import {path} from '../lib/path'
+import Thumbnail from './Thumbnail.astro'
+interface Props {genre:string;name:string}
+const {genre,name}=Astro.props
+const groups=scienceFor(genre)
+---
+<section id="style-research" aria-label={'Research on '+name}>
+  <div class="listbar"><h2>Research · {name}</h2><a href={path('research/styles/')}>All styles →</a></div>
+  <p class="local-only">These sources cover {name}, a style represented in <span data-place/>. The research and technical guides may come from other countries.</p>
+  <div class="papers">
+    {groups.map(group=><div>
+      <h3 id={'science-'+group.topic}>{group.label}</h3>
+      {group.items.length===0&&<small>No dedicated source yet.</small>}
+      {group.items.map(r=><a href={r.url} target="_blank" rel="noopener noreferrer">
+        <Thumbnail item={r}/>
+        <span><small>{r.source}</small><strong>{r.title} ↗</strong><span>{r.note}</span></span>
+      </a>)}
+    </div>)}
+  </div>
+</section>
+<style>
+  #style-research{padding:10px 0 24px;border-bottom:1px solid var(--rule)}
+  .papers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+  .papers h3{margin:0 0 12px;color:var(--mint);font-size:19px}
+  .papers a{display:flex;align-items:flex-start;gap:12px;overflow-wrap:anywhere}
+  .papers a+a{margin-top:20px}
+  .papers strong{display:block;font-size:18px;margin:3px 0 6px}
+  .papers span span{display:block;color:var(--fade);font-size:16px;line-height:1.35}
+  .listbar a{color:var(--mint)}
+  @media(max-width:890px){.papers{grid-template-columns:1fr}}
+</style>

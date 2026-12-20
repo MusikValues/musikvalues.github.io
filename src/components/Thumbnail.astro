@@ -1,0 +1,10 @@
+---
+import {thumbnail,type PreviewItem} from '../lib/thumbnails'
+interface Props {item:PreviewItem}
+const {photo,icon}=thumbnail(Astro.props.item)
+---
+<span class="thumb" aria-hidden="true">
+  {(photo||icon)&&<img src={photo??icon} alt="" width="108" height="80" loading="lazy"
+    decoding="async" referrerpolicy="no-referrer" class:list={{'site-icon':!photo}}
+    data-fallback={photo?icon:undefined}/>}
+</span>

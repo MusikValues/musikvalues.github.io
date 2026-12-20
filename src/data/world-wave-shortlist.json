@@ -1,0 +1,32 @@
+[
+  {
+    "host": "gutgermany",
+    "artist": "GUT",
+    "code": "DE"
+  },
+  {
+    "host": "kampfarofnorway",
+    "artist": "Kampfar",
+    "code": "NO"
+  },
+  {
+    "host": "earthsl",
+    "artist": "Earth",
+    "code": "US"
+  },
+  {
+    "host": "b-l-a-z-e",
+    "artist": "Blaze",
+    "code": "US"
+  },
+  {
+    "host": "2814",
+    "artist": "２８１４",
+    "code": "GB"
+  },
+  {
+    "host": "familymusic",
+    "artist": "Family",
+    "code": "ES"
+  }
+]

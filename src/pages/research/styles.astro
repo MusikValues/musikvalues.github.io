@@ -1,0 +1,78 @@
+---
+import Site from '../../layouts/Site.astro'
+import {fullIndex,groups} from '../../lib/genre-index'
+import {scienceFor,topics,scienceTopics} from '../../lib/science'
+import {path,genrePath} from '../../lib/path'
+const catalog=fullIndex.map(g=>({...g,areas:scienceFor(g.id).filter(a=>a.items.length)})).filter(g=>g.areas.length)
+---
+<Site active="research" title="Research by style">
+  <header class="pagehead">
+    <div class="eyebrow"><a href={path('research/')}>Research</a> / <a href={path('soundnews/')}>SoundNews</a></div>
+    <h1>Research by style</h1>
+    <p>Browse academic studies, reported findings and innovations in performance, instruments and production. Choose a topic to open its sources.</p>
+    <p class="local-only">Styles connected with <span data-place/>. The research itself may come from anywhere.</p>
+  </header>
+  <div class="filters">
+    <input id="style-term" type="search" placeholder="Search styles or subjects" aria-label="Search styles or subjects"/>
+    <select aria-label="Select topic" id="research-topic">
+      <option value="">All topics</option>
+      {topics.map(t=><option value={t}>{scienceTopics[t]}</option>)}
+    </select>
+    <small id="found" role="status"></small>
+  </div>
+  <section id="research-styles">
+  {catalog.map(g=><article data-id={g.id} data-terms={[g.name,groups[g.family],...g.aliases].join(' ')}>
+    <h2><a href={genrePath(g.id)+'#style-research'}>{g.name}</a><small>{groups[g.family]}</small></h2>
+    <div>{g.areas.map(a=><a data-science={a.topic} data-terms={a.items.map(r=>r.title+' '+r.source).join(' ')} href={genrePath(g.id)+'#science-'+a.topic}>{a.label} <sup>{a.items.length}</sup> ↗</a>)}</div>
+  </article>)}
+  </section>
+  <p class="notice" hidden>No styles with matching sources yet.</p>
+</Site>
+<script>
+  import {code,region} from '../../lib/scope'
+  const field=document.querySelector<HTMLInputElement>('#style-term')!
+  const topic=document.querySelector<HTMLSelectElement>('#research-topic')!
+  const normalize=(s:string)=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'')
+  const rows=Array.from(document.querySelectorAll<HTMLElement>('#research-styles article')).map(row=>({
+    row,links:Array.from(row.querySelectorAll<HTMLAnchorElement>('[data-science]')).map(link=>({
+      link,terms:normalize(row.dataset.terms+' '+link.dataset.terms)
+    }))
+  }))
+  const url=new URL(location.href)
+  field.value=url.searchParams.get('q')??''
+  topic.value=url.searchParams.get('topic')??''
+  let ids=new Set<string>()
+  function filter(){
+    const words=normalize(field.value).trim().split(/\s+/)
+    let count=0
+    for(const {row,links} of rows){
+      const eligible=!code||ids.has(row.dataset.id!)
+      let match=false
+      for(const {link,terms} of links){
+        link.hidden=!eligible||!!topic.value&&topic.value!==link.dataset.science||!words.every(w=>terms.includes(w))
+        if(!link.hidden)match=true
+      }
+      row.hidden=!match
+      if(match)count++
+    }
+    document.getElementById('found')!.textContent=count+' styles'
+    document.querySelector<HTMLElement>('.notice')!.hidden=!!count
+    for(const [key,value] of [['q',field.value],['topic',topic.value]]){
+      if(value)url.searchParams.set(key,value)
+      else url.searchParams.delete(key)
+    }
+    history.replaceState(null,'',url)
+  }
+  field.oninput=topic.onchange=filter
+  filter()
+  if(code)void region.then(local=>{if(local){ids=new Set(local.ids);filter()}})
+</script>
+<style>
+  #style-term{flex:1;min-width:190px}
+  article,article div{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap}
+  article{justify-content:space-between;padding:18px 0;border-top:1px solid var(--rule)}
+  h2{margin:0;font-size:23px}
+  small{display:block;font-weight:400}
+  article div a,.eyebrow a{color:var(--mint)}
+  article a:hover{color:var(--red)}
+</style>

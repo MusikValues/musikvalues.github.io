@@ -1,0 +1,601 @@
+[
+  {
+    "id": "gear-rock-guitars",
+    "title": "Big Rock Guitars for EZmix",
+    "source": "Toontrack",
+    "url": "https://www.toontrack.com/product/big-rock-guitars-ezmix-pack/",
+    "note": "Audition guitar presets modeled on the classic rock sounds of the 1970s.",
+    "genres": [
+      "rock"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "gear-page-switching",
+    "title": "Jimmy Page’s Les Paul switching system",
+    "source": "Seymour Duncan",
+    "url": "https://www.seymourduncan.com/blog/faqs/what-is-the-jimmy-page-wiring",
+    "note": "Explore how Page’s wiring scheme expands the pickup combinations on a two-humbucker guitar.",
+    "genres": [
+      "rock"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "gear-hendrix-coil",
+    "title": "Simulating a vintage coiled guitar cable",
+    "source": "Premier Guitar",
+    "url": "https://www.premierguitar.com/gear/the-vintage-coiled-cable-simulator-mod",
+    "note": "Study the wiring mod that recreates the tonal effect of Hendrix’s long coiled leads.",
+    "genres": [
+      "psych-rock"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "gear-impala-patches",
+    "title": "Tame Impala synth sounds",
+    "source": "Reverb Machine",
+    "url": "https://reverbmachine.com/blog/tame-impala-synth-sounds/",
+    "note": "Follow a reconstruction of Kevin Parker’s layered parts with instrument patches and audio examples.",
+    "genres": [
+      "psych-rock"
+    ],
+    "topics": [
+      "synths",
+      "vst"
+    ]
+  },
+  {
+    "id": "gear-prog-diva",
+    "title": "Prog Rock 2 for Diva",
+    "source": "Vicious Antelope",
+    "url": "https://www.viciousantelope.com/products/prog-rock-2-diva",
+    "note": "Preview 100 synth presets drawing on the keyboard sounds of seventies progressive rock.",
+    "genres": [
+      "prog-rock"
+    ],
+    "topics": [
+      "synths",
+      "vst"
+    ]
+  },
+  {
+    "id": "gear-gilmour-switch",
+    "title": "The Gilmour seven-sound Strat mod",
+    "source": "Premier Guitar",
+    "url": "https://www.premierguitar.com/columns/diy/mod-garage-unlocking-a-strats-hidden-tones",
+    "note": "Trace how an extra switch gives a Strat two additional pickup combinations.",
+    "genres": [
+      "prog-rock"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "gear-lithium-chorus",
+    "title": "Lithium analog chorus",
+    "source": "Aion FX",
+    "url": "https://aionfx.com/project/lithium-analog-chorus/",
+    "note": "Study a Small Clone project based on the chorus sound heard on Nirvana’s Come As You Are.",
+    "genres": [
+      "grunge"
+    ],
+    "topics": [
+      "diy"
+    ]
+  },
+  {
+    "id": "gear-grunge-fx69",
+    "title": "Modifying an FX69 Grunge build",
+    "source": "PedalPCB",
+    "url": "https://forum.pedalpcb.com/threads/butt-head-fx69-grunge-with-tweaks.17175/",
+    "note": "Hear a builder’s distortion demo and compare changes to the pedal’s controls.",
+    "genres": [
+      "grunge"
+    ],
+    "topics": [
+      "diy"
+    ]
+  },
+  {
+    "id": "gear-mustang-switch",
+    "title": "Kurt Cobain Mustang pickup wiring",
+    "source": "Seymour Duncan Forums",
+    "url": "https://forum.seymourduncan.com/threads/fender-kurt-cobain-mustang-wiring-questions.283074/",
+    "note": "Compare bridge pickup wiring options for switching between full humbucker and split sounds.",
+    "genres": [
+      "grunge"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "gear-demarco-keys",
+    "title": "Mac DeMarco synth sounds",
+    "source": "Reverb Machine",
+    "url": "https://reverbmachine.com/blog/mac-demarco-synth-sounds/",
+    "note": "Explore the keyboard layers of Chamber of Reflection through recreated synth patches.",
+    "genres": [
+      "indie-rock"
+    ],
+    "topics": [
+      "synths",
+      "vst"
+    ]
+  },
+  {
+    "id": "gear-marr-jaguar",
+    "title": "Johnny Marr’s Fender Jaguar wiring",
+    "source": "Premier Guitar",
+    "url": "https://www.premierguitar.com/diy/mod-garage/johnny-marr-fender-jaguar-wiring",
+    "note": "Follow the diagram for Marr’s pickup selector and compare it with a standard Jaguar.",
+    "genres": [
+      "indie-rock",
+      "post-punk"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "gear-shoegaze-board",
+    "title": "Building a shoegaze pedalboard",
+    "source": "Reverb",
+    "url": "https://reverb.com/news/video-building-the-perfect-shoegaze-pedalboard-for-250-dollars-steal-this-sound",
+    "note": "Watch Andy Martin assemble a budget effects chain for layers of modulated guitar.",
+    "genres": [
+      "shoegaze"
+    ],
+    "topics": [
+      "diy"
+    ]
+  },
+  {
+    "id": "gear-merky-fuzz",
+    "title": "Merky Fuzz kit",
+    "source": "FuzzDog",
+    "url": "https://shop.pedalparts.co.uk/product/merky",
+    "note": "Inspect a Fuzz Rite adaptation designed for the raspy garage guitar sound of the sixties.",
+    "genres": [
+      "garage-rock"
+    ],
+    "topics": [
+      "diy"
+    ]
+  },
+  {
+    "id": "gear-metal-guitars",
+    "title": "Heavy Metal Guitars for EZmix",
+    "source": "Toontrack",
+    "url": "https://www.toontrack.com/product/heavy-metal-guitars-ezmix-pack/",
+    "note": "Compare guitar presets inspired by different eras of heavy metal.",
+    "genres": [
+      "metal"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "gear-hetfield-wiring",
+    "title": "James Hetfield pickup installation guide",
+    "source": "EMG Pickups",
+    "url": "https://www.emgpickups.com/pub/media/Mageants/j/h/jh_set_0230-0210rb.pdf",
+    "note": "Follow the wiring diagrams for the JH active pickup set in this manufacturer PDF.",
+    "genres": [
+      "metal",
+      "thrash-metal"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "gear-thrash-gojira",
+    "title": "Thrash metal presets for Archetype Gojira X",
+    "source": "Omega Station",
+    "url": "https://omegastation.gumroad.com/l/archetypegojiraxthrashmetal",
+    "note": "Compare twelve guitar amp presets for the Neural DSP plugin.",
+    "genres": [
+      "thrash-metal"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "gear-graviton-hm2",
+    "title": "Graviton metal distortion",
+    "source": "Aion FX",
+    "url": "https://aionfx.com/project/graviton-metal-distortion/",
+    "note": "Study a Boss HM-2 build and the control settings behind the Swedish death metal guitar sound.",
+    "genres": [
+      "death-metal"
+    ],
+    "topics": [
+      "diy"
+    ]
+  },
+  {
+    "id": "gear-death-ezx",
+    "title": "Death Metal EZX",
+    "source": "Toontrack",
+    "url": "https://www.toontrack.com/product/death-metal-ezx/",
+    "note": "Hear two drum kits recorded by Mark Lewis for this EZdrummer expansion.",
+    "genres": [
+      "death-metal"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "gear-black-metallier",
+    "title": "Ampenstein Black Metallier",
+    "source": "Ugritone",
+    "url": "https://ugritone.com/products/ampenstein-black-metallier-amp-sim-plugin",
+    "note": "Inspect the amp model and four presets in this black metal guitar plugin.",
+    "genres": [
+      "black-metal"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "gear-meat-grinder",
+    "title": "Meat Grinder octave fuzz",
+    "source": "DIY Guitar Pedals",
+    "url": "https://www.diyguitarpedals.com.au/shop/boms/Meat%20Grinder%20Fuzz.pdf",
+    "note": "Read Erik Vincent’s PDF build guide for a doom guitar fuzz with an upper octave.",
+    "genres": [
+      "doom-metal"
+    ],
+    "topics": [
+      "diy"
+    ]
+  },
+  {
+    "id": "gear-djent-god",
+    "title": "Amped Stevie T Free",
+    "source": "ML Sound Lab",
+    "url": "https://ml-sound-lab.com/collections/best-selling-products/products/amped-stevie-t-free",
+    "note": "Try the Djent God amp simulation and compare the included cabinet with an external impulse response.",
+    "genres": [
+      "djent"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "gear-abasi-wiring",
+    "title": "Tosin Abasi Fluence pickup wiring",
+    "source": "Fishman",
+    "url": "https://fishman.com/wp-content/uploads/2025/05/Fluence-Tosin-Abasi-Rev2-2xV-1xT-3-way-Toggle-Switch.pdf",
+    "note": "Read the PDF diagram for a three-way selector and separate volume controls on six to eight strings.",
+    "genres": [
+      "djent"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "gear-punk-amps",
+    "title": "Punk & Hardcore Amps for EZmix",
+    "source": "Toontrack",
+    "url": "https://www.toontrack.com/product/punk-hardcore-amps-ezmix-pack/",
+    "note": "Compare early punk grit, post-punk crunch, polished pop-punk and heavier hardcore amp presets.",
+    "genres": [
+      "punk",
+      "post-punk",
+      "pop-punk",
+      "hardcore-punk"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "gear-strummer-wiring",
+    "title": "Joe Strummer replica tone circuits",
+    "source": "Garageland",
+    "url": "https://garageland.co.uk/2025/12/04/joe-strummer-replica-guitars-2025-tone-circuit-wiring/",
+    "note": "Compare Telecaster and Esquire wiring diagrams in a builder’s account of recreating Strummer’s guitars.",
+    "genres": [
+      "punk"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "gear-delonge-wiring",
+    "title": "Tom DeLonge Stratocaster service manual",
+    "source": "Fender via AxeFiles",
+    "url": "https://www.axefiles.com/download/service-manuals/0138200-tom-delonge-service-manual.pdf",
+    "note": "See the single-pickup wiring and pickguard layout in Fender’s service PDF.",
+    "genres": [
+      "pop-punk"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "gear-pop-punk-kit",
+    "title": "Pop Punk EZX",
+    "source": "Toontrack",
+    "url": "https://www.toontrack.com/product/pop-punk-ezx/",
+    "note": "Audition three sampled kits for the drum sound of radio pop-punk.",
+    "genres": [
+      "pop-punk"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "gear-karren-helix",
+    "title": "Bikini Kill’s Rebel Girl in Helix",
+    "source": "Rig Recipe",
+    "url": "https://rigrecipe.app/players/billy-karren/",
+    "note": "Build a Helix approximation of Billy Karren’s fuzz tone and check which gear choices remain uncertain.",
+    "genres": [
+      "riot-grrrl"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "gear-qingx-clean",
+    "title": "QingX Clean Amp Pro",
+    "source": "Saint Mike DSP",
+    "url": "https://saintmikedsp.com/plugins/qingx-clean-amp-pro",
+    "note": "Hear the Midwest Emo Riffage example to judge the Fish Amp model on clean guitar parts.",
+    "genres": [
+      "midwest-emo"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "gear-cerulean",
+    "title": "Cerulean amp overdrive",
+    "source": "Aion FX",
+    "url": "https://aionfx.com/project/cerulean-amp-overdrive/",
+    "note": "Explore the circuit and build documents for a Marshall Bluesbreaker pedal adaptation.",
+    "genres": [
+      "blues"
+    ],
+    "topics": [
+      "diy"
+    ]
+  },
+  {
+    "id": "gear-johnson-box",
+    "title": "Robert Johnson tribute box guitar",
+    "source": "DeltaBluesClassics",
+    "url": "https://www.youtube.com/watch?v=_fQg9pfn_Os",
+    "note": "Watch part four of a nine-part electric resonator guitar build using reclaimed materials.",
+    "genres": [
+      "delta-blues"
+    ],
+    "topics": [
+      "diy"
+    ]
+  },
+  {
+    "id": "gear-chicago-harp",
+    "title": "Building a blues harmonica microphone",
+    "source": "Simple Mics",
+    "url": "https://simplemics.com/build-your-own-blues-harmonica-microphone/",
+    "note": "Follow Chicago microphone builder Dave Scudamore’s wiring notes and listen to amplified tests.",
+    "genres": [
+      "chicago-blues",
+      "blues"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "gear-stratus",
+    "title": "Stratus classic overdrive",
+    "source": "Aion FX",
+    "url": "https://aionfx.com/project/stratus-classic-overdrive/",
+    "note": "Study the TS-9 circuit behind the midrange boost associated with Stevie Ray Vaughan.",
+    "genres": [
+      "texas-blues"
+    ],
+    "topics": [
+      "diy"
+    ]
+  },
+  {
+    "id": "gear-ekoplazm",
+    "title": "Ekoplazm dub siren",
+    "source": "lonesoulsurfer · GitHub",
+    "url": "https://github.com/lonesoulsurfer/Ekoplazm_-_Little-Synths-With-BIG-Sounds-No3",
+    "note": "Explore the files for a hardware siren that combines synthesis, delay and reverb.",
+    "genres": [
+      "reggae-dub",
+      "dub"
+    ],
+    "topics": [
+      "diy",
+      "synths"
+    ]
+  },
+  {
+    "id": "gear-skank-bass",
+    "title": "Reggae and dub bass with BassTone X",
+    "source": "SoundFingers",
+    "url": "https://soundfingers.com/blog/reggae-dub-production/authentic-reggae-dub-bass-tutorial/",
+    "note": "Compare the plugin settings with live bass advice and the rhythmic notes on ska and rocksteady.",
+    "genres": [
+      "reggae-dub",
+      "reggae",
+      "ska",
+      "rocksteady",
+      "dub"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "gear-shaggydog",
+    "title": "Shaggydog guitar in Helix",
+    "source": "Rig Recipe",
+    "url": "https://rigrecipe.app/players/richard-bernado/",
+    "note": "Recreate Richard Bernado’s ska upstrokes with a compressed clean tone and a touch of spring reverb.",
+    "genres": [
+      "ska"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "gear-le-skank",
+    "title": "Le Skank reggae guitar",
+    "source": "SoundFingers",
+    "url": "https://soundfingers.com/plugins/le-skank-reggae-plugin/",
+    "note": "Hear how the virtual instrument voices short offbeat chords within a reggae arrangement.",
+    "genres": [
+      "reggae"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "gear-rubaddrum",
+    "title": "Rubaddrum V1",
+    "source": "Westfinga",
+    "url": "https://www.westfinga.com/rubaddrum1",
+    "note": "Explore a roots and dub drum instrument with a keyboard layout designed for live MIDI playing.",
+    "genres": [
+      "roots-reggae",
+      "dub"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "gear-dubmaster",
+    "title": "Dubmaster liquid delay",
+    "source": "G-Sonique",
+    "url": "https://www.g-sonique.com/dubmaster",
+    "note": "Follow the maker’s suggestion for pairing this dub delay with reverb on a separate effects channel.",
+    "genres": [
+      "dub"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "gear-dancehall-serum",
+    "title": "No Limit presets for Serum",
+    "source": "Beats24-7",
+    "url": "https://beats24-7.com/product/no-limit-serum-bank/",
+    "note": "Listen to the demo beats for this collection of dancehall, trap and hip-hop synth patches.",
+    "genres": [
+      "dancehall"
+    ],
+    "topics": [
+      "synths",
+      "vst"
+    ]
+  },
+  {
+    "id": "gear-lovers-kit",
+    "title": "Lovers Rock in Modern Reggae Drums Pro",
+    "source": "Reggae Beats",
+    "url": "https://reggaebeats.net/modern-reggae-drums-pro/",
+    "note": "Play the browser kit and compare the Lovers Rock example with the one-drop recordings.",
+    "genres": [
+      "lovers-rock"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "gear-mcghee-acoustic",
+    "title": "Brownie McGhee acoustic guitar in Helix",
+    "source": "Rig Recipe",
+    "url": "https://rigrecipe.app/acoustic/brownie-mcghee/",
+    "note": "Build a Helix Native preset for fingerpicked melodies over a steady Piedmont thumb bass.",
+    "genres": [
+      "piedmont-blues"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "gear-kimbrough-guitar",
+    "title": "Junior Kimbrough guitar in Helix",
+    "source": "Rig Recipe",
+    "url": "https://rigrecipe.app/players/junior-kimbrough/",
+    "note": "Explore a preset inspired by Kimbrough’s repeating guitar pulse on Feels So Good #1.",
+    "genres": [
+      "hill-country-blues"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "gear-taitt-rocksteady",
+    "title": "Lynn Taitt’s rocksteady guitar in Helix",
+    "source": "Rig Recipe",
+    "url": "https://rigrecipe.app/players/lynn-taitt/",
+    "note": "Approximate the crisp, percussive guitar sound of Taitt’s work with Keith & Tex.",
+    "genres": [
+      "rocksteady"
+    ],
+    "topics": [
+      "vst"
+    ]
+  },
+  {
+    "id": "gear-solaris-fuzz",
+    "title": "Solaris germanium fuzz",
+    "source": "Aion FX",
+    "url": "https://aionfx.com/project/solaris-germanium-fuzz/",
+    "note": "Compare the circuit options in a modified version of the Fuzz Face made famous by Hendrix.",
+    "genres": [
+      "psych-rock"
+    ],
+    "topics": [
+      "diy"
+    ]
+  }
+]

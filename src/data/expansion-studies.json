@@ -1,0 +1,783 @@
+[
+  {
+    "id": "study-new-detroit-techno",
+    "title": "Hearing the layers of 1990s Detroit techno",
+    "source": "Institute of Sonology",
+    "note": "A thesis investigates how the organisation of sounds in Detroit techno shapes a listener’s perception.",
+    "url": "https://sonology.org/wp-content/uploads/2019/10/Thesis-Ekkehard-Windrich.pdf#page=3",
+    "topics": [
+      "studies",
+      "composition",
+      "sound-design"
+    ],
+    "genres": [
+      "detroit-techno"
+    ]
+  },
+  {
+    "id": "study-new-chicago-house",
+    "title": "Do You Remember House?",
+    "source": "Oxford University Press",
+    "note": "A history of Chicago house centres the city’s queer communities of colour and the spaces where they danced.",
+    "url": "https://academic.oup.com/book/5894",
+    "topics": [
+      "studies",
+      "innovation"
+    ],
+    "genres": [
+      "chicago-house"
+    ]
+  },
+  {
+    "id": "study-new-progressive-house",
+    "title": "Progressive house in The Veldt",
+    "source": "Dancecult",
+    "note": "Jeremy Smith compares the original progressive house mix of The Veldt with a remix to show how gradual sound changes distinguish dance styles.",
+    "url": "https://doi.org/10.12801/1947-5403.2024.16.01.06",
+    "topics": [
+      "studies",
+      "production"
+    ],
+    "genres": [
+      "progressive-house"
+    ]
+  },
+  {
+    "id": "study-new-french-house",
+    "title": "French house and the French touch",
+    "source": "University of Hamburg",
+    "note": "A German-language article examines the ideas and publicity surrounding French electronic music in the 1990s.",
+    "url": "https://journals.sub.uni-hamburg.de/apropos/en/article/view/2208",
+    "topics": [
+      "studies",
+      "innovation"
+    ],
+    "genres": [
+      "french-house"
+    ]
+  },
+  {
+    "id": "study-new-acid-techno",
+    "title": "Honeysmack’s studio as an instrument",
+    "source": "Australasian Computer Music Association",
+    "note": "A practice-led research project examines how an acid techno musician composes in real time.",
+    "url": "https://computermusic.org.au/proceedings/ACMC2021-proceedings/haberfeld-studio-instrument-honeysmacks.html",
+    "topics": [
+      "studies",
+      "composition",
+      "innovation",
+      "performance"
+    ],
+    "genres": [
+      "acid-techno"
+    ]
+  },
+  {
+    "id": "study-new-melodic-techno",
+    "title": "Melodic techno through the work of Avis Vox",
+    "source": "Novia University of Applied Sciences",
+    "note": "A master’s thesis uses the sound of Avis Vox as a point of comparison for the author’s own work.",
+    "url": "https://www.theseus.fi/bitstream/10024/875558/2/Hansson_Joakim.pdf#page=54",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "melodic-techno"
+    ]
+  },
+  {
+    "id": "study-new-neurofunk",
+    "title": "The technology and aesthetics of neurofunk",
+    "source": "University of Vienna",
+    "note": "A German-language thesis considers the relationship between production methods, genre identity and scene culture.",
+    "url": "https://services.phaidra.univie.ac.at/api/object/o%3A1284962/get",
+    "topics": [
+      "studies",
+      "innovation"
+    ],
+    "genres": [
+      "neurofunk"
+    ]
+  },
+  {
+    "id": "study-new-gabber",
+    "title": "Gabber and Dutch technoculture",
+    "source": "Intellect",
+    "note": "A study of the social and musical identity of gabber within the wider dance scene.",
+    "url": "https://intellectdiscover.com/content/journals/10.1386/mms_00057_1",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "gabber"
+    ]
+  },
+  {
+    "id": "study-new-breakcore",
+    "title": "Communication in the breakcore scene",
+    "source": "Trinity College Dublin",
+    "note": "Andrew Whelan investigates musical references and the language shared by participants in breakcore culture.",
+    "url": "https://www.tara.tcd.ie/items/c79e36f0-0f79-484b-ad23-918959a54e1a",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "breakcore"
+    ]
+  },
+  {
+    "id": "study-new-synthwave",
+    "title": "Reconstructing nostalgia in synthwave",
+    "source": "University of California Press",
+    "note": "A study of the aesthetic choices that allow new electronic tracks to evoke an imagined past.",
+    "url": "https://online.ucpress.edu/jpms/article/33/1/70/116330/Reconstructed-NostalgiaAesthetic-Commonalities-and",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "synthwave"
+    ]
+  },
+  {
+    "id": "study-new-vaporwave",
+    "title": "Vaporwave and the abandoned mall",
+    "source": "Cambridge University Press",
+    "note": "The work of 18 Carat Affair provides a case study of the listening environments imagined by vaporwave.",
+    "url": "https://www.cambridge.org/core/journals/popular-music/article/abs/vaporwave-or-music-optimised-for-abandoned-malls/69219E5A39FAA81223864853F8912910",
+    "topics": [
+      "studies",
+      "innovation"
+    ],
+    "genres": [
+      "vaporwave"
+    ]
+  },
+  {
+    "id": "study-new-trip-hop",
+    "title": "Who called the Bristol sound trip-hop?",
+    "source": "Cambridge University Press",
+    "note": "A study of how writers, audiences and artists in Bristol negotiated a contested genre name.",
+    "url": "https://www.cambridge.org/core/journals/organised-sound/article/abs/just-dont-call-it-trip-hop-reconciling-the-bristol-sound-style-with-the-trip-hop-genre/B4944FEFB7C30977DA7CF0CB3AC07465",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "trip-hop"
+    ]
+  },
+  {
+    "id": "study-new-downtempo",
+    "title": "Trance states at slower tempos",
+    "source": "University of Huddersfield",
+    "note": "An investigation into the immersive experience of listening to low-tempo electronic dance music.",
+    "url": "https://pure.hud.ac.uk/en/publications/chill-out-seeking-ecstatic-trance-in-low-tempo-edm/",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "downtempo"
+    ]
+  },
+  {
+    "id": "study-new-experimental",
+    "title": "Writing for an experimental performer",
+    "source": "University of Huddersfield",
+    "note": "A doctoral project examines what a composer can leave open when writing a score for another musician.",
+    "url": "https://eprints.hud.ac.uk/id/eprint/17533/",
+    "topics": [
+      "studies",
+      "composition",
+      "innovation"
+    ],
+    "genres": [
+      "experimental"
+    ]
+  },
+  {
+    "id": "study-new-noise",
+    "title": "Narrative and aesthetics in noise composition",
+    "source": "Bard College",
+    "note": "A composer asks how a piece made from noise can tell a story and establish a musical form.",
+    "url": "https://digitalcommons.bard.edu/sr-theses/1022/",
+    "topics": [
+      "studies",
+      "composition",
+      "sound-design"
+    ],
+    "genres": [
+      "noise"
+    ]
+  },
+  {
+    "id": "study-new-drone",
+    "title": "Principles of composing drone music",
+    "source": "Research Catalogue",
+    "note": "Artistic research into the decisions a composer makes when working with sustained tones and small changes.",
+    "url": "https://www.researchcatalogue.net/researches/123774",
+    "topics": [
+      "studies",
+      "composition",
+      "innovation"
+    ],
+    "genres": [
+      "drone"
+    ]
+  },
+  {
+    "id": "study-new-musique-concrete",
+    "title": "Analysing electroacoustic sound",
+    "source": "Springer",
+    "note": "A study of computational approaches to electroacoustic music places the sound objects of musique concrète in a wider technical history.",
+    "url": "https://link.springer.com/chapter/10.1007/978-3-031-57892-2_15",
+    "topics": [
+      "studies",
+      "innovation",
+      "sound-design"
+    ],
+    "genres": [
+      "musique-concrete"
+    ]
+  },
+  {
+    "id": "study-new-industrial",
+    "title": "Assimilate",
+    "source": "Oxford University Press",
+    "note": "A critical history traces the distinctive use of noise, performance and technology in industrial music.",
+    "url": "https://academic.oup.com/book/12082",
+    "topics": [
+      "studies",
+      "innovation"
+    ],
+    "genres": [
+      "industrial"
+    ]
+  },
+  {
+    "id": "study-new-gangsta-rap",
+    "title": "Narrative devices in gangsta rap",
+    "source": "Portland State University",
+    "note": "A thesis studies the speakers, characters and narrative situations constructed in rap lyrics.",
+    "url": "https://pdxscholar.library.pdx.edu/open_access_etds/6217/",
+    "topics": [
+      "studies",
+      "composition"
+    ],
+    "genres": [
+      "gangsta-rap"
+    ]
+  },
+  {
+    "id": "study-new-cloud-rap",
+    "title": "Cloud rap and its relationship to trap",
+    "source": "University of Vienna",
+    "note": "A German-language master’s thesis considers the musical and lyrical features that distinguish cloud rap.",
+    "url": "https://services.phaidra.univie.ac.at/api/object/o%3A2106499/download#page=16",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "cloud-rap"
+    ]
+  },
+  {
+    "id": "study-new-cool-jazz",
+    "title": "Race and the meaning of cool jazz",
+    "source": "Kelsey A. K. Klotz",
+    "note": "The study examines how racial assumptions shaped critical accounts of cool jazz in the 1950s.",
+    "url": "https://doi.org/10.7936%2FK76971WX",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "cool-jazz"
+    ]
+  },
+  {
+    "id": "study-new-hard-bop",
+    "title": "Hard bop and Black music from 1955 to 1965",
+    "source": "Oxford University Press",
+    "note": "A historical study places hard bop in the context of other Black musical traditions of the period.",
+    "url": "https://academic.oup.com/book/3546",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "hard-bop"
+    ]
+  },
+  {
+    "id": "study-new-gypsy-jazz",
+    "title": "Gypsy jazz in Serbia",
+    "source": "DOI Serbia",
+    "note": "A case study of how musicians adopted and developed the Hot Club tradition in a different local scene.",
+    "url": "https://doiserbia.nb.rs/Article.aspx?id=1450-98142539303M",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "gypsy-jazz"
+    ]
+  },
+  {
+    "id": "study-new-rock-and-roll",
+    "title": "The origins of the big beat",
+    "source": "Philip Tagg · Research archive",
+    "note": "A musicological study of rhythm in rock and roll offers a framework for listening to the backbeat.",
+    "url": "https://tagg.org/xpdfs/TamlynPhD1.pdf#page=59",
+    "topics": [
+      "studies",
+      "composition"
+    ],
+    "genres": [
+      "rock-and-roll"
+    ]
+  },
+  {
+    "id": "study-new-blues-rock",
+    "title": "Reimagining the blues",
+    "source": "University of Derby",
+    "note": "A thesis on blues styles considers how changes in technology altered the sound of amplified guitar music.",
+    "url": "https://repository.derby.ac.uk/download/1692c9ac94dff7a5ffe754d873455090a61be09eddb93a2b4d7abe42cc74fca2/3038159/Reimagining%20the%20Blues%20Thesis%20V2b.pdf#page=165",
+    "topics": [
+      "studies",
+      "innovation"
+    ],
+    "genres": [
+      "blues-rock"
+    ]
+  },
+  {
+    "id": "study-new-hard-rock",
+    "title": "Harmony in 1980s hard rock and heavy metal",
+    "source": "OhioLINK",
+    "note": "A study of harmonic resources in two related guitar styles offers a point of comparison for riff writing.",
+    "url": "https://rave.ohiolink.edu/etdc/view?acc_num=kent1449012267",
+    "topics": [
+      "studies",
+      "composition"
+    ],
+    "genres": [
+      "hard-rock"
+    ]
+  },
+  {
+    "id": "study-new-alternative-rock",
+    "title": "Composing across electronic and alternative rock styles",
+    "source": "University of Huddersfield",
+    "note": "A composition project tests how different musical styles can be combined in new songs.",
+    "url": "https://eprints.hud.ac.uk/id/eprint/34427/",
+    "topics": [
+      "studies",
+      "composition",
+      "innovation"
+    ],
+    "genres": [
+      "alternative-rock"
+    ]
+  },
+  {
+    "id": "study-new-post-rock",
+    "title": "Technology and liveness in post-rock",
+    "source": "University for the Creative Arts",
+    "note": "Research into composition and performance asks how technology shapes the relationship between a band and its audience.",
+    "url": "https://research.uca.ac.uk/6237/",
+    "topics": [
+      "studies",
+      "composition",
+      "performance",
+      "innovation"
+    ],
+    "genres": [
+      "post-rock"
+    ]
+  },
+  {
+    "id": "study-new-math-rock",
+    "title": "Finding a pulse as the metre changes",
+    "source": "Gamut · ResearchGate",
+    "note": "An analysis of changing pulse levels uses transcriptions to explain how players can move between different rhythmic groupings.",
+    "url": "https://www.researchgate.net/publication/394681421_Beats_that_Commute_Algebraic_and_Kinesthetic_Models_for_Math-Rock_Grooves",
+    "topics": [
+      "studies",
+      "composition"
+    ],
+    "genres": [
+      "math-rock"
+    ]
+  },
+  {
+    "id": "study-new-indie-pop",
+    "title": "Taking Girly Music Seriously",
+    "source": "Jessica Wurster",
+    "note": "A thesis examines gender and the cultural value attached to indie pop.",
+    "url": "https://www.twee.net/misc/girlymusic.html",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "indie-pop"
+    ]
+  },
+  {
+    "id": "study-new-j-pop",
+    "title": "Learning by immersion in J-pop",
+    "source": "University of the Arts Helsinki",
+    "note": "A musician examines what changes when learning to work within another musical tradition.",
+    "url": "https://taju.uniarts.fi/items/4b677b1e-75af-4eb6-81c6-93ce0a4a2dac",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "j-pop"
+    ]
+  },
+  {
+    "id": "study-new-city-pop",
+    "title": "How city pop became a genre",
+    "source": "CiNii Research",
+    "note": "A study of the role of media and critical writing in defining Japanese city pop.",
+    "url": "https://cir.nii.ac.jp/crid/1390302315058761344?lang=en",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "city-pop"
+    ]
+  },
+  {
+    "id": "study-new-heavy-metal",
+    "title": "Heaviness in metal music production",
+    "source": "University of Huddersfield",
+    "note": "A research project examines how musicians and engineers make a recording feel heavy.",
+    "url": "https://research.hud.ac.uk/institutes-centres/centres/crmt/projects/himmp/",
+    "topics": [
+      "studies",
+      "production",
+      "sound-design"
+    ],
+    "genres": [
+      "heavy-metal"
+    ]
+  },
+  {
+    "id": "study-new-progressive-metal",
+    "title": "What makes progressive metal progressive?",
+    "source": "University of Bristol",
+    "note": "A music analysis chapter examines the musical features that support the genre label.",
+    "url": "https://research-information.bris.ac.uk/en/publications/analysing-the-progressive-in-progressive-metal/",
+    "topics": [
+      "studies",
+      "composition"
+    ],
+    "genres": [
+      "progressive-metal"
+    ]
+  },
+  {
+    "id": "study-new-power-metal",
+    "title": "How West German power metal took shape",
+    "source": "University of Huddersfield",
+    "note": "A study of scene formation in one of the earliest centres of European power metal.",
+    "url": "https://pure.hud.ac.uk/en/publications/the-formation-of-the-west-german-power-metal-scene-and-the-questi/",
+    "topics": [
+      "studies",
+      "innovation"
+    ],
+    "genres": [
+      "power-metal"
+    ]
+  },
+  {
+    "id": "study-new-nu-metal",
+    "title": "Gender and genre in nu metal",
+    "source": "Western University",
+    "note": "This study traces nu metal’s formation, peak in popularity and changing reception.",
+    "url": "https://ir.lib.uwo.ca/etd/10162/",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "nu-metal"
+    ]
+  },
+  {
+    "id": "study-new-metalcore",
+    "title": "Breaking down the breakdown",
+    "source": "Intellect",
+    "note": "A close analysis of the breakdown as a formal device in metalcore and related styles.",
+    "url": "https://intellectdiscover.com/content/journals/10.1386/mms.5.3.337_1",
+    "topics": [
+      "studies",
+      "composition"
+    ],
+    "genres": [
+      "metalcore"
+    ]
+  },
+  {
+    "id": "study-new-disco",
+    "title": "Gender and disco culture",
+    "source": "University of Michigan",
+    "note": "A study of gender in the music, culture and industry surrounding disco.",
+    "url": "https://deepblue.lib.umich.edu/bitstream/handle/2027.42/77806/dlmankow_1.pdf#page=37",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "disco"
+    ]
+  },
+  {
+    "id": "study-new-flamenco",
+    "title": "Pronunciation across generations of flamenco singers",
+    "source": "PubMed · Phonetica",
+    "note": "Researchers compare recordings across generations to trace which consonant sounds singers keep, soften or leave out in New Flamenco.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37528741/",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "flamenco"
+    ]
+  },
+  {
+    "id": "study-new-klezmer",
+    "title": "Naftule Brandwein’s clarinet ornaments",
+    "source": "University of Northern Colorado",
+    "note": "Performance research connects the details of historical klezmer recordings with contemporary clarinet technique.",
+    "url": "https://digscholarship.unco.edu/dissertations/461/",
+    "topics": [
+      "studies",
+      "performance"
+    ],
+    "genres": [
+      "klezmer"
+    ]
+  },
+  {
+    "id": "study-new-samba",
+    "title": "Rhythm across Brazilian music and dance",
+    "source": "University of Oslo",
+    "note": "A study of rhythm and movement considers how samba is organised across dancing bodies and instrumental parts.",
+    "url": "https://nva.sikt.no/registration/0198cc798c66-f83352c3-fec0-4c31-aa31-c5fb294775fb",
+    "topics": [
+      "studies",
+      "composition"
+    ],
+    "genres": [
+      "samba"
+    ]
+  },
+  {
+    "id": "study-new-bachata",
+    "title": "Gender and storytelling in bachata",
+    "source": "University of Oregon",
+    "note": "A thesis examines how a bachata singer challenges gender expectations through song.",
+    "url": "https://scholarsbank.uoregon.edu/items/1769b28b-3272-4f16-807c-c503fffa3e0e",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "bachata"
+    ]
+  },
+  {
+    "id": "study-new-merengue",
+    "title": "How merengue is classified",
+    "source": "Cambridge University Press",
+    "note": "An ethnomusicological study asks how musicians and listeners distinguish popular and traditional merengue.",
+    "url": "https://www.cambridge.org/core/journals/popular-music/article/abs/tipico-folklorico-or-popular-musical-categories-place-and-identity-in-a-transnational-listening-community/32190947998EA8D0F92A890769E313DC",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "merengue"
+    ]
+  },
+  {
+    "id": "study-new-afrobeats",
+    "title": "Clave as a technology for making Afrobeats",
+    "source": "Rhodes University",
+    "note": "An analysis of timelines shows how different instrumental parts can relate to the same repeating pattern.",
+    "url": "https://journal.ru.ac.za/index.php/africanmusic/article/view/3041",
+    "topics": [
+      "studies",
+      "composition",
+      "innovation"
+    ],
+    "genres": [
+      "afrobeats"
+    ]
+  },
+  {
+    "id": "study-new-gospel",
+    "title": "Richard Smallwood and the gospel vamp",
+    "source": "University of Chicago",
+    "note": "A study of the repeating section that allows a gospel arrangement to grow through changes of voice and harmony.",
+    "url": "https://knowledge.uchicago.edu/records/wfw3s-hpt34",
+    "topics": [
+      "studies",
+      "composition"
+    ],
+    "genres": [
+      "gospel"
+    ]
+  },
+  {
+    "id": "study-new-traditional-gospel",
+    "title": "Continuity in Black gospel music",
+    "source": "University of Georgia",
+    "note": "Research into traditional gospel practice and the ways church musicians respond to changes in style.",
+    "url": "https://getd.libs.uga.edu/pdfs/allen_carrie_a_200905_phd.pdf#page=159",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "traditional-gospel"
+    ]
+  },
+  {
+    "id": "study-new-contemporary-gospel",
+    "title": "Harmonic language in contemporary gospel",
+    "source": "Berklee College of Music",
+    "note": "A master’s thesis investigates the chord choices and compositional patterns heard in contemporary gospel songs.",
+    "url": "https://remix.berklee.edu/graduate-studies-contemporary-performance/71/",
+    "topics": [
+      "studies",
+      "composition"
+    ],
+    "genres": [
+      "contemporary-gospel"
+    ]
+  },
+  {
+    "id": "study-new-soundtrack",
+    "title": "How soundtracks connect the senses",
+    "source": "University of Hertfordshire",
+    "note": "This thesis looks beyond storytelling to examine how musical and visual information interact.",
+    "url": "https://uhra.herts.ac.uk/id/eprint/16266/",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "soundtrack"
+    ]
+  },
+  {
+    "id": "study-new-video-game-music",
+    "title": "Video game music and the possibilities of play",
+    "source": "University of Chicago",
+    "note": "A study of how players make sense of music while interacting with a game.",
+    "url": "https://knowledge.uchicago.edu/records/1n6r8-1c945",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "video-game-music"
+    ]
+  },
+  {
+    "id": "study-new-liquid-dnb",
+    "title": "Liquid funk in the drum and bass family",
+    "source": "Theses.cz",
+    "note": "Section 12.1.7 of this Czech thesis covers liquid funk, including its atmospheric arrangements.",
+    "url": "https://theses.cz/id/s7a1xz/Styly_ETH_v_rmci_esk_scny.pdf#page=79",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "liquid-dnb"
+    ]
+  },
+  {
+    "id": "study-new-film-score",
+    "title": "An introduction to film music",
+    "source": "Oxford University Press",
+    "note": "A short scholarly introduction examines the work music does in films and the industry around it.",
+    "url": "https://academic.oup.com/book/49430",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "film-score"
+    ]
+  },
+  {
+    "id": "study-new-dub-poetry",
+    "title": "Dub poetry as a performance tradition",
+    "source": "Persée",
+    "note": "A French-language article traces the emergence of dub poetry and its relationship with oral performance in Jamaica.",
+    "url": "https://www.persee.fr/doc/calib_1278-3331_2002_num_11_1_1457",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "dub-poetry"
+    ]
+  },
+  {
+    "id": "study-new-ballet",
+    "title": "Tchaikovsky’s writing for ballet",
+    "source": "Cambridge University Press",
+    "note": "A chapter from The Cambridge Companion to Ballet examines Tchaikovsky’s approach to musical storytelling for dancers.",
+    "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-ballet/opening-the-door-to-a-fairytale-world-tchaikovskys-ballet-music/955F6E643F99EE257CCD8F5FE6263E0F",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "ballet"
+    ]
+  },
+  {
+    "id": "study-new-electric-blues",
+    "title": "The electric sound of urban blues",
+    "source": "Oxford University Press",
+    "note": "An analysis of electric blues contrasts T-Bone Walker’s polished style with the rougher Chicago sound.",
+    "url": "https://doi.org/10.1093/oso/9780195118179.003.0004",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "electric-blues"
+    ]
+  },
+  {
+    "id": "study-new-post-hardcore",
+    "title": "Where post-hardcore meets hardcore",
+    "source": "Bowling Green State University",
+    "note": "The discussion on page 31 examines the contested boundaries of post-hardcore and how melodic singing changed the reception of bands.",
+    "url": "https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=bgsu1724663800588542&disposition=inline#page=31",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "post-hardcore"
+    ]
+  },
+  {
+    "id": "study-new-outlaw-country",
+    "title": "The stories of outlaw country",
+    "source": "University of Tennessee",
+    "note": "A thesis explores how songs about Willie Nelson and Waylon Jennings helped shape ideas of masculinity in outlaw country.",
+    "url": "https://trace.tennessee.edu/entities/publication/e54cd06e-b621-417d-9a32-7799c67901dc",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "outlaw-country"
+    ]
+  },
+  {
+    "id": "study-new-bhangra",
+    "title": "British bhangra in the Midlands",
+    "source": "Midland History",
+    "note": "A study of Punjabi music in the English Midlands examines local identity and the meeting of dance rhythms, languages and production styles.",
+    "url": "https://www.tandfonline.com/doi/abs/10.1179/004772911X13074595849239",
+    "topics": [
+      "studies"
+    ],
+    "genres": [
+      "bhangra"
+    ]
+  }
+]

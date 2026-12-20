@@ -1,0 +1,495 @@
+[
+  {
+    "id": "dance-rig-techno-live",
+    "title": "Richie Hawtin’s live routing",
+    "source": "Ableton",
+    "note": "See how Hawtin routes channels from Live through a custom Allen & Heath mixer.",
+    "url": "https://www.ableton.com/en/pages/artists/richie_hawtin/",
+    "genres": [
+      "techno",
+      "electronic"
+    ],
+    "topics": [
+      "diy",
+      "cables"
+    ]
+  },
+  {
+    "id": "dance-rig-dub-techno-live",
+    "title": "Choosing effects for a dub techno rig",
+    "source": "Elektronauts",
+    "note": "Players compare Benidub hardware with the Analog Heat +FX and discuss MIDI control.",
+    "url": "https://www.elektronauts.com/t/is-the-analog-heat-fx-great-for-dub-techno/220237",
+    "genres": [
+      "dub-techno"
+    ],
+    "topics": [
+      "diy",
+      "discussions"
+    ]
+  },
+  {
+    "id": "dance-rig-house-live",
+    "title": "Inside the Paradise Garage sound system",
+    "source": "Acoustilog",
+    "note": "Explore the acoustics and loudspeaker alignment of the New York club that helped shape house.",
+    "url": "https://www.acoustilog.com/mobile/garage.html",
+    "genres": [
+      "house"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "dance-rig-trance-live",
+    "title": "Armin van Buuren at Wembley",
+    "source": "Martin Audio",
+    "note": "See how the crew deployed MLA arrays for a five-hour trance set.",
+    "url": "https://martin-audio.com/news/press-release/armin-van-buurens-five-hour-wembley-dance-fest-through-mla",
+    "genres": [
+      "trance"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "dance-rig-drum-and-bass-live",
+    "title": "Dillinja and the Valve Sound System",
+    "source": "Dillinja",
+    "note": "Trace the influence of reggae valve amplifiers on the rig Dillinja built with Lemon D.",
+    "url": "https://dillinja.co.uk/bio",
+    "genres": [
+      "drum-and-bass"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "dance-rig-jungle-live",
+    "title": "Jungle and drum & bass sound systems",
+    "source": "Sound System Culture",
+    "note": "Meet the crews behind the stacks, including a rig developed with Welsh speaker builders Stable Audio.",
+    "url": "https://soundsystemculture.co.uk/genres/drum-and-bass-jungle/",
+    "genres": [
+      "jungle",
+      "drum-and-bass"
+    ],
+    "topics": [
+      "soundsystem",
+      "diy"
+    ]
+  },
+  {
+    "id": "dance-rig-idm-live",
+    "title": "Autechre’s live hardware",
+    "source": "Elektron",
+    "note": "Sean Booth describes moving away from laptops and how Machinedrum kicks cut through a live rig.",
+    "url": "https://www.elektron.se/kulture/autechre",
+    "genres": [
+      "idm"
+    ],
+    "topics": [
+      "diy"
+    ]
+  },
+  {
+    "id": "dance-rig-breakbeat-live",
+    "title": "Jon Burton on touring with The Prodigy",
+    "source": "The Prodigy Fanboy",
+    "note": "Burton discusses the loudspeakers needed for bass impact and his approach to live mixing.",
+    "url": "https://theprodigyfanboy.com/2011/08/03/jon-burton-mixing-recording-the-prodigy-live/",
+    "genres": [
+      "breakbeat"
+    ],
+    "topics": [
+      "soundsystem",
+      "mixing"
+    ]
+  },
+  {
+    "id": "dance-rig-electro-live",
+    "title": "Anthony Rother’s Berghain live rig",
+    "source": "Anthony Rother · Bandcamp",
+    "note": "Read Rother’s equipment notes alongside the recording of his 2019 Berlin electro set.",
+    "url": "https://anthonyrother.bandcamp.com/track/anthony-rother-live-2019-electro-at-berghain-berlin",
+    "genres": [
+      "electro"
+    ],
+    "topics": [
+      "diy"
+    ]
+  },
+  {
+    "id": "dance-rig-acid-house-live",
+    "title": "Syncing the TB-303 with a TR-606",
+    "source": "Roland",
+    "note": "Page 75 of the original manual shows the DIN sync connection for an acid house setup (PDF).",
+    "url": "https://cdn.roland.com/assets/media/pdf/TB-303_OM.pdf#page=75",
+    "genres": [
+      "acid-house"
+    ],
+    "topics": [
+      "cables",
+      "synths"
+    ]
+  },
+  {
+    "id": "dance-rig-afro-house-live",
+    "title": "Black Coffee at White Hall, Amman",
+    "source": "Triad AV",
+    "note": "Match the Pioneer DJ booth to the Funktion-One system deployed for Black Coffee.",
+    "url": "https://www.triad-av.com/events/black-coffee",
+    "genres": [
+      "afro-house"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "dance-rig-minimal-techno-live",
+    "title": "Two decks for live minimal techno",
+    "source": "Elektronauts",
+    "note": "Follow the discussion of a live rig built around an Analog Rytm, an Octatrack and an H9.",
+    "url": "https://www.elektronauts.com/t/techno-live-minimal-industrial/29932",
+    "genres": [
+      "minimal-techno"
+    ],
+    "topics": [
+      "diy",
+      "discussions"
+    ]
+  },
+  {
+    "id": "dance-rig-romanian-minimal-live",
+    "title": "The sound of Sunrise in Bucharest",
+    "source": "Google Arts & Culture",
+    "note": "Explore the role of the engineer and Funktion-One stacks at Romanian minimal parties.",
+    "url": "https://artsandculture.google.com/story/awUhhI-kfZOMZQ",
+    "genres": [
+      "romanian-minimal"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "dance-rig-hard-techno-live",
+    "title": "Verknipt at Amsterdam Dance Event",
+    "source": "EDM Identity",
+    "note": "Read a listener’s account of hard techno through the event’s line arrays in 2024.",
+    "url": "https://edmidentity.com/2024/10/30/verknipt-amsterdam-dance-event-2024/",
+    "genres": [
+      "hard-techno"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "dance-rig-psytrance-live",
+    "title": "Identifying the rigs at Ozora",
+    "source": "r/psytrance",
+    "note": "Festivalgoers compare stages and try to identify the sound systems they heard.",
+    "url": "https://www.reddit.com/r/psytrance/comments/y5lr6t",
+    "genres": [
+      "psytrance"
+    ],
+    "topics": [
+      "soundsystem",
+      "discussions"
+    ]
+  },
+  {
+    "id": "dance-rig-goa-trance-live",
+    "title": "Goa Gil and the first beach party rigs",
+    "source": "Graham St John",
+    "note": "Gil recalls an early generator-powered Fender PA on Anjuna Beach before Goa trance emerged.",
+    "url": "https://doi.org/10.12801/1947-5403.2011.03.01.05",
+    "genres": [
+      "goa-trance"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "dance-rig-hardstyle-live",
+    "title": "I Am Hardstyle 2019",
+    "source": "ProAudio Technology",
+    "note": "Explore the deployment of 244 loudspeakers for a hardstyle event.",
+    "url": "https://proaudio-technology.com/en/referenzen/i-am-hardstyle-2019/",
+    "genres": [
+      "hardstyle"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "dance-rig-hardtek-live",
+    "title": "Send Into Outer Bass",
+    "source": "Rabble",
+    "note": "Irish sound system crews including Mindscape discuss building rigs for music from hardtek to dub.",
+    "url": "https://www.rabble.ie/2017/10/17/send-into-outer-bass/",
+    "genres": [
+      "hardtek"
+    ],
+    "topics": [
+      "soundsystem",
+      "diy"
+    ]
+  },
+  {
+    "id": "dance-rig-footwork-live",
+    "title": "RP Boo’s first DJ equipment",
+    "source": "Red Bull Music Academy",
+    "note": "Hear how a Chicago footwork pioneer acquired his first turntables and built up his setup.",
+    "url": "https://www.redbullmusicacademy.com/lectures/rp-boo-lecture/",
+    "genres": [
+      "footwork"
+    ],
+    "topics": [
+      "diy"
+    ]
+  },
+  {
+    "id": "dance-rig-boom-bap-live",
+    "title": "DJ Premier’s sampling hardware",
+    "source": "RouteNote Create",
+    "note": "Trace the role of the Akai MPC60 in Premier’s boom bap production.",
+    "url": "https://create.routenote.com/blog/producer-profile-dj-premier/",
+    "genres": [
+      "boom-bap"
+    ],
+    "topics": [
+      "diy",
+      "production"
+    ]
+  },
+  {
+    "id": "dance-rig-trap-live",
+    "title": "Drake and Migos in the round",
+    "source": "Mix",
+    "note": "Explore the Adamson system used to cover the audience around the touring stage.",
+    "url": "https://www.mixonline.com/live-sound/drake-migos-adamson-systems-engineering-live-sound-eighth-day-sound-tour",
+    "genres": [
+      "trap"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "dance-rig-drill-live",
+    "title": "Chief Keef’s home studio",
+    "source": "XXL",
+    "note": "CBMix identifies the Apollo interface and Neumann microphone in Keef’s recording setup.",
+    "url": "https://www.xxlmag.com/chief-keef-cbmix-making-of-thot-breaker/",
+    "genres": [
+      "drill"
+    ],
+    "topics": [
+      "diy",
+      "recording"
+    ]
+  },
+  {
+    "id": "dance-rig-instrumental-hip-hop-live",
+    "title": "DJ Shadow’s home studio",
+    "source": "Tape Op",
+    "note": "Read how Shadow worked with turntables and a sampler to produce instrumental hip-hop.",
+    "url": "https://tapeop.com/interviews/11/dj-shadow",
+    "genres": [
+      "instrumental-hip-hop"
+    ],
+    "topics": [
+      "diy",
+      "production"
+    ]
+  },
+  {
+    "id": "dance-rig-lo-fi-hip-hop-live",
+    "title": "Connecting the SP-404MKII",
+    "source": "YouTube",
+    "note": "Identify the cables needed to get sound into and out of a lo-fi beatmaking setup.",
+    "url": "https://www.youtube.com/watch?v=zR6Udov71Dk",
+    "genres": [
+      "lo-fi-hip-hop"
+    ],
+    "topics": [
+      "cables",
+      "diy"
+    ]
+  },
+  {
+    "id": "dance-rig-jazz-rap-live",
+    "title": "A Tribe Called Quest’s sampling setup",
+    "source": "Gearnews",
+    "note": "Compare the SP-1200 and Akai S950 in the group’s production workflow.",
+    "url": "https://www.gearnews.com/barons-of-boom-bap-how-to-sound-like-a-tribe-called-quest/",
+    "genres": [
+      "jazz-rap"
+    ],
+    "topics": [
+      "diy",
+      "production"
+    ]
+  },
+  {
+    "id": "dance-rig-turntablism-live",
+    "title": "Wiring a scratch control setup",
+    "source": "Native Instruments",
+    "note": "Connect turntables, an audio interface and a mixer for timecode control in Traktor.",
+    "url": "https://docs.native-instruments.com/ni-tech-manuals/traktor-pro-manual/en/setting-up-traktor-for-scratch-control",
+    "genres": [
+      "turntablism"
+    ],
+    "topics": [
+      "cables"
+    ]
+  },
+  {
+    "id": "dance-rig-deep-house-studio",
+    "title": "Deep house hardware jam",
+    "source": "Miklo Music · YouTube",
+    "note": "Watch a Deluge, Shruthi-1 and MBase 11 working together on a collaboration with Future Self.",
+    "url": "https://www.youtube.com/watch?v=Zw9HUOAdnes",
+    "genres": [
+      "deep-house"
+    ],
+    "topics": [
+      "diy",
+      "performance"
+    ]
+  },
+  {
+    "id": "dance-rig-ambient-studio",
+    "title": "Routing dark ambient effects over USB",
+    "source": "Elektronauts",
+    "note": "See how a single USB cable lets a player route Elektron audio through external effects.",
+    "url": "https://www.elektronauts.com/t/advice-for-a-beginner-drone-dark-ambient-exp/198379/40",
+    "genres": [
+      "ambient"
+    ],
+    "topics": [
+      "cables",
+      "diy",
+      "discussions"
+    ]
+  },
+  {
+    "id": "dance-rig-uk-garage-studio",
+    "title": "Vintage hardware for UK garage",
+    "source": "MusicRadar",
+    "note": "Jump to the vintage gear section for MPC sample chopping and E-mu sound modules.",
+    "url": "https://www.musicradar.com/news/everything-you-need-to-know-about-uk-garage",
+    "genres": [
+      "uk-garage"
+    ],
+    "topics": [
+      "diy",
+      "production"
+    ]
+  },
+  {
+    "id": "dance-rig-dubstep-studio",
+    "title": "Designing a deep dubstep sound system",
+    "source": "diyAudio",
+    "note": "Builders weigh reflex and hybrid enclosures against venue size and low-frequency targets.",
+    "url": "https://www.diyaudio.com/community/threads/designing-a-deep-dubstep-riddim-sound-system-reflex-vs-hybrid-25hz-questions.440987/page-3",
+    "genres": [
+      "dubstep"
+    ],
+    "topics": [
+      "soundsystem",
+      "diy",
+      "discussions"
+    ]
+  },
+  {
+    "id": "dance-rig-grime-studio",
+    "title": "NGHT DRPS makes grime on hardware",
+    "source": "Fact Magazine",
+    "note": "Watch NGHT DRPS build a grime beat from chopped R&B and bass sounds in ten minutes.",
+    "url": "https://www.factmag.com/2015/06/23/nght-drps-against-the-clock/",
+    "genres": [
+      "grime"
+    ],
+    "topics": [
+      "diy",
+      "production"
+    ]
+  },
+  {
+    "id": "dance-rig-tech-house-studio",
+    "title": "Playing tech house without a computer",
+    "source": "CephalosMusic · YouTube",
+    "note": "Follow a live setup with a DrumBrute Impact, Circuit Tracks and dedicated effects for drums.",
+    "url": "https://www.youtube.com/watch?v=PUYaD9sADNI",
+    "genres": [
+      "tech-house"
+    ],
+    "topics": [
+      "diy",
+      "performance"
+    ]
+  },
+  {
+    "id": "dance-rig-hardgroove-studio",
+    "title": "Hardgroove on a single MC-101",
+    "source": "Ryan Waingo · YouTube",
+    "note": "Watch Waingo perform a hardgroove set using only a compact Roland groovebox.",
+    "url": "https://www.youtube.com/watch?v=TJhdlOY9gxU",
+    "genres": [
+      "hardgroove"
+    ],
+    "topics": [
+      "diy",
+      "performance"
+    ]
+  },
+  {
+    "id": "dance-rig-hip-hop-studio",
+    "title": "DJ Kool Herc’s original sound system",
+    "source": "The Vinyl Factory",
+    "note": "Identify the Technics decks, GLI mixer and McIntosh power amp in Herc’s auctioned rig.",
+    "url": "https://www.thevinylfactory.com/news/dj-kool-herc-soundsystem-auction-christies",
+    "genres": [
+      "hip-hop"
+    ],
+    "topics": [
+      "soundsystem"
+    ]
+  },
+  {
+    "id": "dance-rig-g-funk-studio",
+    "title": "Dr. Dre’s studio hardware",
+    "source": "Gearnews",
+    "note": "Explore Dre’s MPC workflow and choice of microphone for vocals.",
+    "url": "https://www.gearnews.com/straight-outta-compton-how-to-sound-like-dr-dre/",
+    "genres": [
+      "g-funk"
+    ],
+    "topics": [
+      "diy",
+      "production"
+    ]
+  },
+  {
+    "id": "dance-rig-electronic-studio",
+    "title": "DJ mixer and controller cables",
+    "source": "Digital DJ Tips",
+    "note": "Compare RCA and XLR connections and see why balanced stereo output needs two cables.",
+    "url": "https://www.digitaldjtips.com/masterguide-know-your-dj-cables/",
+    "genres": [
+      "electronic"
+    ],
+    "topics": [
+      "cables"
+    ]
+  }
+]

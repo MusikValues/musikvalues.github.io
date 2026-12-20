@@ -1,0 +1,439 @@
+---
+import Site from '../layouts/Site.astro'
+import SceneChoice from '../components/SceneChoice.astro'
+import Hero from '../components/Hero.astro'
+import Icon from '../components/Icon.astro'
+import Thumbnail from '../components/Thumbnail.astro'
+import {path,genrePath} from '../lib/path'
+import {recordings,scenes,cities,crews,teknoArtists,artists,checks,discographies,profiles} from '../lib/romania'
+import {platform} from '../lib/music'
+import {releaseReviews,otherReviews} from '../lib/romania-reviews'
+import {thumbnail} from '../lib/thumbnails'
+const styles=[...new Map(recordings.map(r=>[r.genre,r.style]))].sort((a,b)=>a[1].localeCompare(b[1],'en'))
+const byScene=Object.entries(scenes).map(([id,label])=>{
+  const rows=recordings.filter(r=>r.scene===id)
+  const credits=new Map<string,number>()
+  for(const row of rows)for(const person of row.people)credits.set(person,(credits.get(person)??0)+1)
+  return {id,label,count:rows.length,credits:[...credits].sort(([a],[b])=>a.localeCompare(b,'ro'))}
+})
+const roster=artists.map(name=>{
+  const credits=byScene.flatMap(s=>s.credits.filter(([artist])=>artist===name))
+  const across=credits.length>1?credits.reduce((sum,[,n])=>sum+n,0):0
+  return {name,across,links:profiles.filter(p=>p.artist===name),catalogs:discographies.filter(p=>p.artist===name)}
+}).filter(p=>p.links.length||p.catalogs.length||p.across)
+const tekno=byScene.find(s=>s.id==='tekno')!
+const day=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'})
+const dateLabel=(date:string)=>day.format(new Date(date))
+const pageSize=48
+function stamp(r:typeof recordings[number]){
+  if(!r.date)return ''
+  // These older releases are dated January 1 in the label catalog. Only
+  // the year is certain for the original releases.
+  if(r.artist==='Fanfare Ciocărlia'&&r.url.startsWith('https://piranha-records.bandcamp.com/')&&r.date.endsWith('-01-01')){
+    return 'Released '+r.date.slice(0,4)
+  }
+  const prefix=r.source==='https://pneumatix.bandcamp.com/album/download-free-tracks'
+    ?'Compilation released':r.dateType==='release'?'Released':'Uploaded'
+  return prefix+' '+dateLabel(r.date)
+}
+// Keep the full catalog searchable without constructing thousands of image
+// elements on every artist deep link. Only displayed cards need real nodes.
+const directory=JSON.stringify({
+  pageSize,scenes,
+  genres:Object.fromEntries(styles.map(([id,label])=>[id,{label,url:genrePath(id)+'?listen=underground#listen'}])),
+  rows:recordings.map(r=>({
+    artist:r.artist,title:r.title,url:r.url,scene:r.scene,genre:r.genre,city:r.city,format:r.format,
+    names:r.people.length===1&&r.people[0]===r.artist?undefined:r.people,
+    date:r.date,stamp:stamp(r),note:r.note,service:platform(r.url),...thumbnail(r),
+    alternates:r.alternates?.map(url=>({url,service:platform(url)})),
+    source:r.source!==r.url&&!r.alternates?.includes(r.source)?r.source:undefined
+  }))
+}).replaceAll('<','\\u003c')
+const artistPath=(name:string,scene='tekno')=>'?scene='+scene+'&artist='+encodeURIComponent(name)+'#recordings'
+---
+<Site active="scenes" title="Romania · Underground scenes" description="Meet Romania’s free tekno crews and independent artists through recordings from Bucharest, Timișoara, Cluj-Napoca and beyond.">
+  <Hero title="Romania" label="Underground scenes" scene="soundsystem" tint="#ff5939">
+    <p>Explore Romania’s independent scenes, from the free parties of Timișoara to the jazz clubs of Bucharest. Start with <a class="artist" href={artistPath('Solis')}>Solis</a> and <a class="artist" href={artistPath('TNTEK')}>TNTEK</a> in the tekno archive.</p>
+    <div class="jumps">
+      <a href="#recordings">Browse {recordings.length} recordings ↓</a>
+      <a href="#artists">Artists by scene ↓</a>
+      <a href="?scene=tekno#recordings">Tekno &amp; hardcore · {tekno.count} →</a>
+    </div>
+  </Hero>
+  <SceneChoice code="RO"/>
+  <section id="tekno">
+    <details>
+      <summary>
+        <span class="eyebrow">In focus</span>
+        <h2>Free tekno &amp; sound systems</h2>
+        <span class="read">{teknoArtists.length} artists &amp; collaborators · {crews.length} crew profiles</span>
+      </summary>
+      <div class="people">
+        <h3>Producers, DJs &amp; collaborators</h3>
+        <p>Choose a name to hear their tracks, remixes and sets. These credits include guests from outside Romania.</p>
+        <div>
+          {teknoArtists.map(({name,credits})=><a href={artistPath(name)}>
+            {name} <sup>{credits.length}</sup>
+          </a>)}
+        </div>
+      </div>
+      <div class="crews">
+        {crews.map(crew=><div>
+          <small>{crew.city}</small>
+          <h3>{crew.name}</h3>
+          <p>{crew.text}</p>
+          <div class="sources">
+            <a href={crew.source} target="_blank" rel="noopener noreferrer">{crew.label} ↗</a>
+            {crew.profile&&<a href={crew.profile} target="_blank" rel="noopener noreferrer">SoundCloud ↗</a>}
+          </div>
+        </div>)}
+      </div>
+    </details>
+  </section>
+  <section id="artists">
+    <details>
+      <summary>
+        <span class="eyebrow">Directory</span>
+        <h2>Artists by scene</h2>
+        <span class="read">{byScene.length} scenes · {styles.length} styles</span>
+      </summary>
+      {byScene.map(({id,label,count,credits})=><details class="people group">
+        <summary><h3>{label}</h3><span class="read">{credits.length} credits · {count} recordings</span></summary>
+        <div>
+          {credits.map(([name,total])=><a href={artistPath(name,id)}>{name} <sup>{total}</sup></a>)}
+        </div>
+      </details>)}
+    </details>
+  </section>
+  <section id="recordings" aria-label="Romanian recordings">
+    <div class="heading">
+      <h2>Recordings</h2>
+      <span id="results" aria-live="polite">{recordings.length} recordings</span>
+      <a href={path('listen/underground/?country=world')}>Worldwide →</a>
+    </div>
+    <div class="timeline">
+      <div>
+        <p>Sorted by release date. When only the upload date is known, it’s marked “Uploaded”.</p>
+        <details class="updates">
+          <summary>Source checks</summary>
+          <ul>{checks.map(({label,checked})=><li>{label} · <time datetime={checked}>{dateLabel(checked)} at {checked.slice(11,16)} UTC</time></li>)}</ul>
+          <p>Checks cover selected artist and label pages. Bandcamp checks rotate through the directory.</p>
+        </details>
+      </div>
+      <select id="order" aria-label="Sort recordings">
+        <option value="newest">Newest first</option>
+        <option value="oldest">Oldest first</option>
+      </select>
+    </div>
+    <form class="filters" action="#recordings">
+      <label class="typebox"><Icon name="search"/><input type="search" aria-label="Search artists, tracks and crews" name="q" placeholder="Artist or track" autocomplete="off"/></label>
+      <select name="scene" aria-label="Filter by scene">
+        <option value="">All scenes</option>
+        {byScene.map(({id,label,count})=><option value={id}>{label} ({count})</option>)}
+      </select>
+      <select name="genre" aria-label="Filter by genre">
+        <option value="">All genres</option>
+        {styles.map(([id,label])=><option value={id}>{label}</option>)}
+      </select>
+      <select name="city" aria-label="Filter by location">
+        <option value="">All locations</option>
+        {cities.map(city=><option>{city}</option>)}
+      </select>
+      <select name="format" aria-label="Filter by recording format">
+        <option value="">All formats</option>
+        {['Track','Live','DJ set'].map(format=><option>{format}</option>)}
+      </select>
+      <select name="artist" aria-label="Filter by artist or collaborator">
+        <option value="">All artists</option>
+        {artists.map(name=><option>{name}</option>)}
+      </select>
+      <button type="reset" hidden>Clear filters</button>
+    </form>
+    <div id="artist-info">
+      {roster.map(({name,links,catalogs,across})=><aside hidden data-artist={name}>
+        <h3>{name}</h3>
+        {links[0]&&<p>{links[0].note}</p>}
+        <div class="sources">
+          {across>0&&<a data-all-scenes href={'?artist='+encodeURIComponent(name)+'#recordings'}>All {across} recordings across scenes →</a>}
+          {links.filter(p=>p.profile.startsWith('https://soundcloud.com/')).map(p=>
+            <a href={p.profile} target="_blank" rel="noopener noreferrer">SoundCloud · {p.profile.split('/')[3]} ↗</a>)}
+          {catalogs.map(p=><a href={p.url} target="_blank" rel="noopener noreferrer">Bandcamp · {p.checked} of {p.total} releases checked ↗</a>)}
+          {links[0]&&links[0].source!==links[0].profile&&!catalogs.some(c=>c.url===links[0].source)&&
+            <a href={links[0].source} target="_blank" rel="noopener noreferrer">Scene reference ↗</a>}
+        </div>
+        {catalogs.some(p=>p.unlinked>0)&&<small>Some releases have tracks without a confirmed credit or public playback link.</small>}
+        {[...releaseReviews,...otherReviews].filter(r=>r.artist===name).map(r=><details class="updates review">
+          <summary>{r.title} · release notes</summary>
+          <p>{r.note}</p>
+          {r.missing?.map(title=><small>Unavailable · {title}</small>)}
+          <div class="sources">
+            <a href={r.url} target="_blank" rel="noopener noreferrer">Release ↗</a>
+            {r.evidence&&<a href={r.evidence} target="_blank" rel="noopener noreferrer">Credits ↗</a>}
+            {r.guest&&<a href={r.guest.url} target="_blank" rel="noopener noreferrer">{r.guest.credit} · Bandcamp ↗</a>}
+          </div>
+        </details>)}
+      </aside>)}
+    </div>
+    <div class="record-grid">
+      {recordings.slice(0,pageSize).map(r=><article data-date={r.date}>
+        {r.date&&<time datetime={r.date}>{stamp(r)}</time>}
+        <a href={r.url} class="title" target="_blank" rel="noopener noreferrer">
+          <Thumbnail item={r}/>
+          <span>
+            <small>{[r.city,r.format].filter(Boolean).join(' · ')}</small>
+            <strong>{r.artist}</strong>
+            <em>{r.title}</em>
+            <span class="service">{platform(r.url)} ↗</span>
+          </span>
+        </a>
+        <p>{r.note}</p>
+        <div class="credit">
+          <a href={genrePath(r.genre)+'?listen=underground#listen'}>{r.style} →</a>
+          {r.alternates?.map(url=><a href={url} target="_blank" rel="noopener noreferrer">{platform(url)} ↗</a>)}
+          {r.source!==r.url&&!r.alternates?.includes(r.source)&&<a href={r.source} target="_blank" rel="noopener noreferrer">Source ↗</a>}
+        </div>
+      </article>)}
+    </div>
+    <noscript>
+      {recordings.slice(pageSize).map(r=><article data-date={r.date}>
+        <time datetime={r.date}>{stamp(r)}</time>
+        <a href={r.url} target="_blank" rel="noopener noreferrer">{r.artist} — {r.title} ↗</a>
+        {r.alternates?.map(url=><a href={url} target="_blank" rel="noopener noreferrer">{platform(url)} ↗</a>)}
+      </article>)}
+    </noscript>
+    <template id="record-card">
+      <article>
+        <time></time>
+        <a class="title" target="_blank" rel="noopener noreferrer">
+          <span class="thumb" aria-hidden="true"></span>
+          <span><small></small><strong></strong><em></em><span class="service"></span></span>
+        </a>
+        <p></p>
+        <div class="credit"><a></a></div>
+      </article>
+    </template>
+    <script type="application/json" id="record-data" set:html={directory}></script>
+    <button id="more" hidden>Show more recordings</button>
+    <p id="empty" hidden>No recordings match these filters. Try another artist or clear the filters.</p>
+    <p class="about">Locations indicate a connection to a local scene. Credits include collaborators and guests. New tracks are grouped with the artist’s existing genre when the release has no specific style listed.</p>
+  </section>
+</Site>
+<style>
+  .jumps,.heading,summary,.title,.credit{display:flex;align-items:center}
+  .jumps,.heading,.credit{gap:10px 24px;flex-wrap:wrap}
+  .jumps{margin-top:24px;font-weight:bold}
+  .jumps a:first-child{background:var(--mint);color:var(--ink);padding:9px 16px;border-radius:4px}
+  .jumps a:first-child:hover{background:var(--paper)}
+  .artist{color:var(--mint);text-decoration:underline;text-underline-offset:3px}
+  .timeline{display:flex;align-items:flex-start;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;margin-bottom:15px}
+  .timeline p,.updates{font-size:15px;color:var(--fade)}
+  .updates summary{display:inline-flex;padding:5px 0;gap:8px;color:var(--mint)}
+  .updates summary:after{content:'+'}
+  .updates[open] summary:after{content:'−'}
+  .review{margin-top:8px}
+  .review summary{gap:10px}
+  .updates ul{list-style:none;padding:0;margin:2px 0 6px}
+  #order{flex-shrink:0}
+  #tekno{border-block:1px solid var(--rule)}
+  summary{list-style:none;gap:12px 30px;padding:20px 0;cursor:pointer}
+  summary::-webkit-details-marker{display:none}
+  .read,.heading a{margin-left:auto}
+  .read,.heading a,.crews a,.service,.filters button{color:var(--mint)}
+  .read:after{content:' +';margin-left:8px}
+  [open]>summary .read:after{content:' −'}
+  #artists{border-bottom:1px solid var(--rule)}
+  #artists .group{padding:0 12px}
+  #artists .group summary{padding:12px 0}
+  #artists .group div{padding:6px 0 22px}
+  #artists h3{font-size:19px}
+  .sources{display:flex;flex-wrap:wrap;gap:8px 26px;color:var(--mint);margin-top:8px;font-size:15px}
+  aside{padding:16px 0;border-bottom:1px solid var(--rule)}
+  aside p{max-width:76ch;margin-top:4px;color:#d4d1cb}
+  aside small{display:block;color:var(--fade);margin-top:6px}
+  #more{display:block;margin:24px auto 0;border:1px solid var(--mint);color:var(--mint);padding:10px 24px;border-radius:4px}
+  #more:hover{background:var(--mint);color:var(--ink)}
+  summary:hover h2{color:var(--mint)}
+  .people{padding:18px 0 25px;border-top:1px solid var(--rule)}
+  .people p{margin:5px 0 16px;color:var(--fade)}
+  .people div{display:flex;flex-wrap:wrap;gap:8px 20px}
+  .people sup{color:var(--mint);font-size:12px}
+  .record-grid,.crews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(20px,3vw,48px)}
+  .crews>div,article{padding:24px 0;display:flex;flex-direction:column;overflow-wrap:anywhere}
+  .crews>div{border-top:1px solid var(--rule)}
+  h3{margin:2px 0 0;font-size:23px}
+  .heading{padding:30px 0 18px}
+  #results,.about,.credit{color:var(--fade);font-size:15px}
+  .filters select{max-width:100%;flex:1 1 124px;min-width:0;text-overflow:ellipsis}
+  .filters select[name="scene"]{flex:1.6 1 190px}
+  article{border-bottom:1px solid var(--rule);content-visibility:auto;contain-intrinsic-size:auto 260px}
+  article time{color:var(--mint);font-size:15px;font-variant-numeric:tabular-nums;margin-bottom:10px}
+  .title{align-items:flex-start;gap:16px;line-height:1.22}
+  .title :global(.thumb){width:clamp(84px,7vw,104px);margin-top:3px}
+  strong,em,.service{display:block}
+  strong{font-size:22px;margin:4px 0 2px}
+  em{font-size:18px}
+  .service{font-size:15px;margin-top:6px}
+  article p,.crews p{margin:13px 0;color:#d4d1cb;line-height:1.42}
+  .credit,.crews .sources{margin-top:auto}
+  .credit{justify-content:space-between}
+  .credit a:first-child{color:var(--mint)}
+  #recordings a:hover,.crews a:hover,.filters button:hover{color:white}
+  .about,#empty{margin-top:24px}
+  @media(max-width:1020px){
+    .crews,.record-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .filters .typebox{flex-basis:100%;max-width:none}
+  }
+  @media(max-width:690px){
+    .record-grid,.crews{grid-template-columns:1fr}
+    summary{flex-wrap:wrap}
+    summary h2{order:1;width:100%}
+    .filters select,.filters select[name="scene"]{flex:1 1 43%}
+    .heading{gap:8px 14px}
+    .heading a{font-size:15px}
+    #results{order:1;width:100%}
+  }
+</style>
+<script>
+  function openDirectory(){
+    if(location.hash==='#artists')document.querySelector<HTMLDetailsElement>('#artists>details')!.open=true
+  }
+  openDirectory()
+  window.addEventListener('hashchange',openDirectory)
+  document.querySelector('.jumps a[href="#artists"]')?.addEventListener('click',openDirectory)
+  const form=document.querySelector<HTMLFormElement>('#recordings form')!
+  const reset=form.querySelector('button')!
+  const count=document.querySelector<HTMLElement>('#results')!
+  const empty=document.querySelector<HTMLElement>('#empty')!
+  const normalize=(text:string)=>text.normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[-!.,’']/g,' ')
+  type Recording={
+    artist:string;title:string;url:string;format:string;date?:string;stamp:string;city?:string;scene:string
+    names?:string[];genre:string;note:string;service:string;photo?:string;icon?:string
+    alternates?:{url:string;service:string}[];source?:string
+  }
+  const data=document.querySelector('#record-data')!
+  const {pageSize,scenes,genres,rows:catalog}=JSON.parse(data.textContent!) as {
+    pageSize:number;scenes:Record<string,string>;genres:Record<string,{label:string;url:string}>;rows:Recording[]
+  }
+  data.remove()
+  const initial=Array.from(document.querySelectorAll<HTMLElement>('.record-grid article'))
+  const rows=catalog.map((row,index)=>{
+    const names=row.names??[row.artist]
+    const text=normalize([row.artist,...names,row.title,row.note,row.stamp,row.format,row.city,scenes[row.scene],
+      genres[row.genre].label,row.service,...row.alternates?.map(a=>a.service)??[]].join(' '))
+    return {row,index,text,names}
+  })
+  const artist=form.querySelector<HTMLSelectElement>('[name=artist]')!
+  const scene=form.querySelector<HTMLSelectElement>('[name=scene]')!
+  const order=document.querySelector<HTMLSelectElement>('#order')!
+  const grid=document.querySelector<HTMLElement>('.record-grid')!
+  const more=document.querySelector<HTMLButtonElement>('#more')!
+  const info=document.querySelectorAll<HTMLElement>('#artist-info aside')
+  const template=document.querySelector<HTMLTemplateElement>('#record-card')!
+  function card({row:r,index}:typeof rows[number]){
+    if(index<initial.length)return initial[index]
+    const article=template.content.firstElementChild!.cloneNode(true) as HTMLElement
+    const time=article.querySelector('time')!
+    if(r.date){
+      article.dataset.date=time.dateTime=r.date
+      time.textContent=r.stamp
+    }else time.remove()
+    article.querySelector('a')!.href=r.url
+    if(r.photo||r.icon){
+      const img=document.createElement('img')
+      img.alt=''
+      img.width=108
+      img.height=80
+      img.loading='lazy'
+      img.decoding='async'
+      img.referrerPolicy='no-referrer'
+      if(r.photo&&r.icon)img.dataset.fallback=r.icon
+      if(!r.photo)img.className='site-icon'
+      article.querySelector('.thumb')!.append(img)
+      img.src=(r.photo??r.icon)!
+    }
+    article.querySelector('small')!.textContent=[r.city,r.format].filter(Boolean).join(' · ')
+    article.querySelector('strong')!.textContent=r.artist
+    article.querySelector('em')!.textContent=r.title
+    article.querySelector('.service')!.textContent=r.service+' ↗'
+    article.querySelector('p')!.textContent=r.note
+    const genre=article.querySelector<HTMLAnchorElement>('.credit a')!
+    genre.href=genres[r.genre].url
+    genre.textContent=genres[r.genre].label+' →'
+    function external(url:string,label:string){
+      const a=genre.cloneNode(false) as HTMLAnchorElement
+      a.href=url
+      a.target='_blank'
+      a.rel='noopener noreferrer'
+      a.textContent=label+' ↗'
+      genre.parentElement!.append(a)
+    }
+    for(const alt of r.alternates??[])external(alt.url,alt.service)
+    if(r.source)external(r.source,'Source')
+    return article
+  }
+  let visible:typeof rows=[]
+  let shown=0
+  function showNext(){
+    const chunk=visible.slice(shown,shown+pageSize).map(card)
+    if(!shown)grid.replaceChildren(...chunk)
+    else grid.append(...chunk)
+    shown+=chunk.length
+    more.hidden=shown===visible.length
+    more.textContent='Show more recordings ('+shown+' of '+visible.length+')'
+  }
+  more.onclick=showNext
+  const fields=Array.from(form.querySelectorAll<HTMLInputElement|HTMLSelectElement>('input,select'))
+  const url=new URL(location.href)
+  function sort(){
+    const oldest=order.value==='oldest'
+    if(oldest)url.searchParams.set('order','oldest')
+    else url.searchParams.delete('order')
+  }
+  function filter(){
+    const credits=new Set(rows.filter(({row})=>!scene.value||row.scene===scene.value).flatMap(r=>r.names))
+    for(const option of artist.options)option.hidden=!!option.value&&!credits.has(option.value)
+    if(artist.value&&!credits.has(artist.value))artist.value=''
+    for(const entry of info){
+      entry.hidden=entry.dataset.artist!==artist.value
+      if(!entry.hidden){
+        const all=entry.querySelector<HTMLElement>('[data-all-scenes]')
+        if(all)all.hidden=!scene.value
+      }
+    }
+    const active=fields.filter(field=>field.value)
+    const words=normalize(fields[0].value).trim().split(/\s+/)
+    visible=rows.filter(({row,text,names})=>words.every(word=>text.includes(word))&&active.every(f=>f.name==='artist'
+      ? names.includes(f.value) : f.name==='q'||row[f.name as keyof Recording]===f.value))
+    if(order.value==='oldest')visible.sort((a,b)=>(a.row.date??'z').localeCompare(b.row.date??'z'))
+    const total=visible.length
+    shown=0
+    showNext()
+    reset.hidden=!active.length
+    empty.hidden=total>0
+    count.textContent=total===rows.length?total+' recordings':total+' of '+rows.length+' recordings'
+    for(const {name,value} of fields){
+      if(value)url.searchParams.set(name,value)
+      else url.searchParams.delete(name)
+    }
+    url.hash=location.hash
+    history.replaceState(null,'',url)
+  }
+  for(const field of fields){
+    field.value=url.searchParams.get(field.name)??''
+    if(field instanceof HTMLSelectElement&&field.selectedIndex<0){
+      const requested=normalize(url.searchParams.get(field.name)??'')
+      field.value=Array.from(field.options).find(o=>normalize(o.value)===requested)?.value??''
+    }
+  }
+  if(url.searchParams.get('order')==='oldest'){order.value='oldest';sort()}
+  order.onchange=()=>{sort();filter()}
+  form.oninput=filter
+  form.onsubmit=e=>{e.preventDefault();filter()}
+  form.onreset=e=>{
+    e.preventDefault()
+    for(const field of fields)field.value=''
+    filter()
+    fields[0].focus()
+  }
+  filter()
+</script>

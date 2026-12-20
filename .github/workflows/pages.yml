@@ -1,0 +1,98 @@
+name: Refresh Musik Values and deploy to Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+
+concurrency:
+  group: musik-values-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: vars.ENABLE_PAGES == 'true' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+        id: pages
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24.24.0'
+          package-manager-cache: false
+
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - run: pnpm install --frozen-lockfile
+
+      # Restore the latest snapshot. Save a new one only after the build job succeeds.
+      - name: Cache news between successful builds
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: src/data/news.json
+          key: musik-values-news-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            musik-values-news-v1-
+
+      - name: Cache Romanian recordings between successful builds
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            src/data/romania-bandcamp.json
+            src/data/romania-discography.json
+            src/data/romania-soundcloud.json
+            src/data/romania-youtube.json
+          key: musik-values-romania-v2-${{ hashFiles('src/data/romania-*.json') }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            musik-values-romania-v2-${{ hashFiles('src/data/romania-*.json') }}-
+
+      - name: Retain the international recording queue
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            src/data/world-recordings.json
+            tmp/world-bandcamp.jsonl
+          key: musik-values-world-v1-${{ hashFiles('src/data/world-*.json') }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            musik-values-world-v1-${{ hashFiles('src/data/world-*.json') }}-
+
+      # Ship the verified snapshot on a push or manual run, even if a feed is down.
+      - run: pnpm refresh:romania --scheduled
+        if: github.event_name == 'schedule'
+      - run: pnpm refresh
+        if: github.event_name == 'schedule'
+      - run: pnpm test
+      - run: pnpm check
+      - run: pnpm build
+        env:
+          SITE_BASE: ${{ steps.pages.outputs.base_path || '/' }}
+          PUBLIC_DONATION_URL: ${{ vars.PUBLIC_DONATION_URL }}
+
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: dist
+
+  deploy:
+    if: vars.ENABLE_PAGES == 'true'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+        id: deployment

@@ -1,0 +1,181 @@
+---
+import Site from '../../layouts/Site.astro'
+import Hero from '../../components/Hero.astro'
+import Ribbon from '../../components/Ribbon.astro'
+import Sleeve from '../../components/Sleeve.astro'
+import Icon from '../../components/Icon.astro'
+import { families,subgenres,genres,newStyles } from '../../lib/catalog'
+import {fullIndex,groups} from '../../lib/genre-index'
+import {genrePath,path} from '../../lib/path'
+---
+<Site title="Genres" active="genres">
+  <Hero title="Genres" label="Music directory">
+    <p id="style-intro">Browse {fullIndex.length.toLocaleString('en')} musical styles, including {genres.length} full guides to playing, production, research and more.</p>
+    <label class="typebox"><Icon name="search"/><input id="style-search" type="search" aria-label="Find a genre or subgenre" placeholder="Find a genre or subgenre" autocomplete="off"/></label>
+  </Hero>
+  <Ribbon/>
+  <div class="viewbar">
+    <div class="tabs" aria-label="Browse styles">
+      <button data-view="families" aria-pressed="true">Genres <sup>{families.length}</sup></button>
+      <button data-view="styles" aria-pressed="false">Subgenres <sup>{subgenres.length}</sup></button>
+      <button data-view="all" aria-pressed="false">A–Z <sup>{fullIndex.length.toLocaleString('en')}</sup></button>
+      <button data-view="new" aria-pressed="false">New <sup>{newStyles.size}</sup></button>
+    </div>
+    <span id="total" class="mono" aria-live="polite"></span>
+  </div>
+  <section id="families" aria-label="Genre families">
+    {families.map(g=><article class="family" data-id={g.id}>
+      <a href={genrePath(g.id)} class="cover" aria-label={g.name}><Sleeve id={g.id}/></a>
+      <div>
+        <h2><a href={genrePath(g.id)}>{g.name}<Icon name="right"/></a></h2>
+        <div class="peek">{g.children.slice(0,3).map(child=><a href={genrePath(child.id)}>{child.name}</a>)}{g.children.length>3&&<a class="plus" href={genrePath(g.id)} aria-label={'More '+g.name+' subgenres'}>+{g.children.length-3}</a>}</div>
+      </div>
+    </article>)}
+    {Object.entries(groups).filter(([id])=>!families.some(f=>f.id===id)).map(([id,name],i)=>
+      <article class="family local-only" data-id={id}>
+        <a class="cover" href={path('genres/?view=all&family='+id)} aria-label={name}>
+          <svg class="sleeve" viewBox="0 0 100 100" aria-hidden="true">
+            <rect width="100" height="100" fill={['#9cb9db','#ff744e','#74cab8','#e5b755'][i%4]}/>
+            <g stroke="#131313" fill="none" stroke-width="1.5" transform={'rotate('+(i*29)+' 50 50)'}>
+              {Array.from({length:20},(_,j)=><ellipse cx={50+18*Math.sin(j/9)} cy="50" rx={8+j*3} ry={60-j*2}/>)}
+            </g>
+            <circle cx="50" cy="50" r="13" fill="#f3edda"/><circle cx="50" cy="50" r="3" fill="#111110"/>
+          </svg>
+        </a>
+        <div><h2><a href={path('genres/?view=all&family='+id)}>{name}<Icon name="right"/></a></h2><div class="peek"/></div>
+      </article>)}
+  </section>
+  <div id="browse-filter" hidden>
+    <div class="selects">
+      <select aria-label="Music family" id="family-select"><option value="">All families</option>
+        {Object.entries(groups).sort((a,b)=>a[1].localeCompare(b[1],'en')).map(([id,name])=><option value={id}>{name}</option>)}
+      </select>
+      <select aria-label="Coverage" id="scope-select">
+        <option value="">All entries</option><option value="guide">Full guides</option><option value="index">Index entries</option>
+      </select>
+    </div>
+    <small>Full guides cover 18 topics directly. Index entries pair style sources with examples from other guides.</small>
+  </div>
+  <section id="alphabet" hidden aria-label="All styles">
+    {fullIndex.map(g=><a href={genrePath(g.id)} data-id={g.id} data-family={g.family} data-kind={g.guide?'guide':'index'} data-subgenre={g.guide&&g.family!==g.id?'yes':undefined}
+      data-new={newStyles.has(g.id)?'true':'false'} data-search={[g.name,g.id,...g.aliases,groups[g.family]].join(' ')}>
+        <strong>{g.name}</strong><small>{g.id===g.family?'Genre':groups[g.family]}<span>{g.guide?'Full guide':'Index entry'}</span></small>
+      </a>)}
+  </section>
+  <p class="notice" id="no-results" hidden>No matching genres. <button>Clear search</button></p>
+</Site>
+<script>
+  import {code,region,place} from '../../lib/scope'
+  const find=document.querySelector<HTMLInputElement>('#style-search')!
+  const tabs=document.querySelectorAll<HTMLButtonElement>('[data-view]')
+  const grid=document.getElementById('families')!, list=document.getElementById('alphabet')!
+  const empty=document.getElementById('no-results')!
+  const params=new URLSearchParams(location.search)
+  const filters=document.getElementById('browse-filter')!
+  const family=document.querySelector<HTMLSelectElement>('#family-select')!
+  const scope=document.querySelector<HTMLSelectElement>('#scope-select')!
+  let mode=params.get('view')??'families'
+  family.value=params.get('family')??''
+  scope.value=params.get('coverage')??''
+  find.value=params.get('q')??''
+  const norm=(s:string)=>s.toLowerCase().normalize('NFKD').replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]/gu,'')
+  let rows=Array.from(list.querySelectorAll<HTMLAnchorElement>('a'),row=>({row,text:norm(row.dataset.search!)}))
+  function filter(){
+    const q=norm(find.value)
+    const showGrid=!q && mode==='families'&&!family.value&&!scope.value
+    const extended=!!q||mode==='all'||mode==='families'
+    filters.hidden=showGrid||!extended
+    grid.hidden=!showGrid
+    list.hidden=showGrid
+    let count=0
+    rows.forEach(({row,text})=>{
+      row.hidden=showGrid || (extended ? !text.includes(q)
+        || (!!family.value && row.dataset.family!==family.value)
+        || (!!scope.value && row.dataset.kind!==scope.value)
+        : (mode==='styles' && row.dataset.subgenre!=='yes')
+          || (mode==='new' && row.dataset.new!=='true'))
+      if(!row.hidden) count++
+    })
+    tabs.forEach(tab=>tab.setAttribute('aria-pressed',String(tab.dataset.view===(q?'all':mode))))
+    document.getElementById('total')!.textContent=!showGrid&&extended?count.toLocaleString('en')+(count===1?' match':' matches'):''
+    empty.hidden=showGrid||count!==0
+    const url=new URL(location.href)
+    if(mode==='families')url.searchParams.delete('view')
+    else url.searchParams.set('view',mode)
+    if(q)url.searchParams.set('q',find.value)
+    else url.searchParams.delete('q')
+    for (const [param,value] of [['family',family.value],['coverage',scope.value]]) {
+      if(value)url.searchParams.set(param,value)
+      else url.searchParams.delete(param)
+    }
+    history.replaceState(null,'',url)
+  }
+  function resetFields(){find.value='';family.value='';scope.value=''}
+  tabs.forEach(tab=>tab.onclick=()=>{mode=tab.dataset.view!;resetFields();filter()})
+  family.onchange=scope.onchange=()=>{mode='all';filter()}
+  find.oninput=filter
+  empty.querySelector('button')!.onclick=()=>{resetFields();filter();find.focus()}
+  if(code){
+    grid.hidden=true
+    for(const tab of tabs)tab.disabled=true
+    find.disabled=true
+    document.getElementById('style-intro')!.textContent='Loading styles for '+place+'…'
+    void region.then(local=>{
+      if(!local)return
+      for(const tab of tabs)tab.disabled=false
+      find.disabled=false
+      const ids=new Set(local.ids)
+      rows=rows.filter(({row})=>{
+        if(!ids.has(row.dataset.id!)){row.remove();return false}
+        if(row.dataset.id!==row.dataset.family)row.dataset.subgenre='yes'
+        return true
+      })
+      const available=new Set(local.families)
+      for(const option of [...family.options])if(option.value&&!available.has(option.value))option.remove()
+      for(const card of grid.querySelectorAll<HTMLElement>('.family')){
+        const key=card.dataset.id!
+        if(!available.has(key)){card.remove();continue}
+        const link='?view=all&family='+key
+        for(const a of card.querySelectorAll<HTMLAnchorElement>('.cover,h2 a'))a.href=link
+        const styles=rows.filter(({row})=>row.dataset.family===key)
+        const peek=card.querySelector('.peek')!
+        peek.replaceChildren()
+        for(const {row} of styles.slice(0,3)){
+          const a=document.createElement('a')
+          a.href=row.href
+          a.textContent=row.querySelector('strong')!.textContent
+          peek.append(a)
+        }
+        if(styles.length>3){
+          const a=document.createElement('a')
+          a.href=link
+          a.className='plus'
+          a.textContent='+'+(styles.length-3)
+          peek.append(a)
+        }
+      }
+      const totals=[grid.childElementCount,rows.filter(r=>r.row.dataset.subgenre).length,rows.length,rows.filter(r=>r.row.dataset.new==='true').length]
+      tabs.forEach((tab,i)=>{
+        tab.querySelector('sup')!.textContent=String(totals[i])
+        tab.hidden=!totals[i]&&i!==2
+      })
+      document.querySelector('.intro h1')!.textContent=place
+      document.getElementById('style-intro')!.textContent=rows.length?
+        'Explore '+rows.length+' musical styles connected to '+place+' through local recordings, regional sources or places of origin.':
+        'No styles have been documented here yet. Browse local sources above or choose another country.'
+      if(!rows.length)empty.textContent='No local styles yet.'
+      if(!grid.childElementCount||!totals[['families','styles','all','new'].indexOf(mode)])mode='all'
+      filter()
+    })
+  }else filter()
+</script>
+<style>
+  #browse-filter,.selects{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  #browse-filter{padding:18px 0;border-bottom:1px solid var(--rule);justify-content:space-between}
+  #browse-filter select{border:1px solid var(--rule);border-radius:4px;padding:8px 12px;color:var(--paper);background:var(--ink);max-width:100%}
+  #alphabet small{text-align:right;font-size:14px}
+  #alphabet small span{display:block;color:var(--fade);font-size:13px}
+  #alphabet [data-kind=guide] span{color:var(--mint)}
+  #alphabet strong{overflow-wrap:anywhere}
+  @media(max-width:500px){.viewbar .tabs{gap:0 12px}.viewbar .tabs button{font-size:15px}}
+</style>

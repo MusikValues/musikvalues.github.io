@@ -1,0 +1,118 @@
+[
+  {
+    "url": "https://megrov.bandcamp.com/track/lalala-intro-dirty",
+    "artist": "ADiss & Šorty",
+    "decision": "unresolved",
+    "note": "Lalala (Intro Dirty) is labelled as a DJ intro. No editor is named. Megrov’s Bucharest profile establishes the host’s location only.",
+    "evidence": [
+      "https://megrov.bandcamp.com/track/lalala-intro-dirty",
+      "https://megrov.bandcamp.com/track/butizzit"
+    ]
+  },
+  {
+    "url": "https://lilobeah.bandcamp.com/album/irreversible-damage",
+    "artist": "Algiers & Zach de la Rocha",
+    "decision": "confirmed",
+    "note": "The release credits Petru Bîrlădeanu with production, mixing and mastering and OBEAH with concept and artwork. The second track keeps its own performance credit. Only the Dub carries the duo’s confirmed remix credit.",
+    "evidence": [
+      "https://lilobeah.bandcamp.com/album/irreversible-damage",
+      "https://lilobeah.bandcamp.com/track/irreversible-damage-version",
+      "https://lilobeah.bandcamp.com/track/irreversible-damage-dub"
+    ]
+  },
+  {
+    "url": "https://adakaleh.bandcamp.com/track/blacktooney-03",
+    "artist": "Unknown Artist",
+    "decision": "unresolved",
+    "note": "Ada Kaleh’s page explicitly credits Unknown Artist. Playedby.wav lists Bender under the same catalog number. Neither source identifies Ada Kaleh as the performer or establishes that these are the same recording.",
+    "evidence": [
+      "https://adakaleh.bandcamp.com/track/blacktooney-03",
+      "https://adakaleh.bandcamp.com/music",
+      "https://playedbywav.bandcamp.com/track/bender-dream-on-blacktooney03"
+    ]
+  },
+  {
+    "url": "https://cosmintrg.bandcamp.com/album/narr-day-narr-day-remodulated",
+    "artist": "19.94",
+    "decision": "separate",
+    "note": "50 Weapons credits the original Narr Day to 19.94. Cosmin TRG’s contribution is Narr Day Remodulated, already in the directory.",
+    "evidence": [
+      "https://cosmintrg.bandcamp.com/album/narr-day-narr-day-remodulated",
+      "https://50weapons.bandcamp.com/album/50weapons-r-i-p"
+    ]
+  },
+  {
+    "url": "https://mrpanksament.bandcamp.com/album/demo-2024",
+    "artist": "Midi 2 Wave",
+    "decision": "confirmed",
+    "note": "The album names Attila Kárpáthy as writer and performer of all four demos. His Pansament credits also identify him as Attila Blága and document his work in Romania.",
+    "evidence": [
+      "https://mrpanksament.bandcamp.com/album/demo-2024",
+      "https://mrpanksament.bandcamp.com/track/punk-aint-dead-live-craiova-1990"
+    ]
+  },
+  {
+    "url": "https://nuzau.bandcamp.com/album/voices-of-giving-2-charity",
+    "artist": "Various artists",
+    "decision": "separate",
+    "note": "Nu Zau curated this compilation. The directory includes recordings by GAAP, Triptil, Mihai Pol and Nu Zau. The other 16 recordings carry separate artist credits. The two editions establish their place on the compilation, but no further Romanian artist connection was verified.",
+    "evidence": [
+      "https://nuzau.bandcamp.com/album/voices-of-giving-2-charity",
+      "https://playedbywav.bandcamp.com/album/voices-of-giving-2-half-bloom"
+    ]
+  },
+  {
+    "url": "https://deepsect.bandcamp.com/track/cernavoda",
+    "artist": "Dismal",
+    "decision": "unresolved",
+    "note": "Cernavoda is credited to Dismal. The place name and the host’s Constanța tag do not establish the producer’s identity.",
+    "evidence": [
+      "https://deepsect.bandcamp.com/track/cernavoda",
+      "https://deepsect.bandcamp.com/track/guillotine",
+      "https://soundcloud.com/deepsect"
+    ]
+  },
+  {
+    "url": "https://deepsect.bandcamp.com/track/still",
+    "artist": "Dismal",
+    "decision": "unresolved",
+    "note": "Still credits Dismal. Deepsect lists this single among its releases without identifying Dismal as an alias.",
+    "evidence": [
+      "https://deepsect.bandcamp.com/track/still",
+      "https://deepsect.bandcamp.com/track/guillotine",
+      "https://soundcloud.com/deepsect"
+    ]
+  },
+  {
+    "url": "https://deepsect.bandcamp.com/track/dive",
+    "artist": "Dismal",
+    "decision": "unresolved",
+    "note": "Dive credits Dismal and cites a separate mastering account. No performer link to Deepsect or Romania was confirmed.",
+    "evidence": [
+      "https://deepsect.bandcamp.com/track/dive",
+      "https://deepsect.bandcamp.com/track/guillotine",
+      "https://soundcloud.com/deepsect"
+    ]
+  },
+  {
+    "url": "https://deepsect.bandcamp.com/track/fractured",
+    "artist": "Dismal",
+    "decision": "unresolved",
+    "note": "Fractured credits Dismal. The publishing profile is based in Constanța, but the track page gives no further artist details.",
+    "evidence": [
+      "https://deepsect.bandcamp.com/track/fractured",
+      "https://deepsect.bandcamp.com/track/guillotine",
+      "https://soundcloud.com/deepsect"
+    ]
+  },
+  {
+    "url": "https://deepsect.bandcamp.com/track/shibari",
+    "artist": "Dismal",
+    "decision": "unresolved",
+    "note": "Shibari links to the old dismal1 SoundCloud handle, also cited by SUB garden. The profile returns HTTP 404. There is no confirmed connection to Deepsect.",
+    "evidence": [
+      "https://deepsect.bandcamp.com/track/shibari",
+      "https://subgarden.bandcamp.com/album/critical-beyond-time-sgdn007"
+    ]
+  }
+]

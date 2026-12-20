@@ -1,0 +1,144 @@
+---
+import {sceneFor} from '../lib/world'
+import {fullIndex,groups} from '../lib/genre-index'
+import {genrePath,path} from '../lib/path'
+import {platform} from '../lib/music'
+import Thumbnail from './Thumbnail.astro'
+interface Props {code:string;name:string;route:string}
+const {code,name,route}=Astro.props
+const {artists,tracks,genres}=sceneFor(code)
+const styles=fullIndex.filter(g=>genres.has(g.id))
+const familyIds=[...new Set(styles.map(g=>g.family))].sort((a,b)=>groups[a].localeCompare(groups[b]))
+const date=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'})
+const artistUrl=(artist:string)=>path(route)+'?artist='+encodeURIComponent(artist)+'#recordings'
+---
+{tracks.length>0&&<section id="recordings">
+  <div class="top">
+    <h2>{tracks.every(r=>r.repertoire)?'Community recordings':tracks.some(r=>r.repertoire)?'Underground and community recordings':'Underground recordings'}</h2>
+    <a href="#artists">{artists.length} {artists.length===1?'artist or project':'artists and projects'} ↓</a>
+  </div>
+  <p>Music connected with {name}. Open an artist’s notes for local ties, collaborations and catalog coverage.</p>
+  <form role="search" aria-label="Filter recordings">
+    <input type="search" name="q" placeholder="Artist, track or release" aria-label="Search recordings"/>
+    <select name="artist" aria-label="Filter by artist">
+      <option value="">All artists</option>
+      {artists.map(p=><option>{p.artist}</option>)}
+    </select>
+    <select name="family" aria-label="Filter by genre family">
+      <option value="">All families</option>
+      {familyIds.map(f=><option value={f}>{groups[f]}</option>)}
+    </select>
+    <select name="genre" aria-label="Filter by genre or subgenre">
+      <option value="">All genres and subgenres</option>
+      {styles.map(g=><option value={g.id} data-family={g.family}>{g.name}</option>)}
+    </select>
+    <select name="order" aria-label="Sort recordings">
+      <option value="">Newest first</option><option value="oldest">Oldest first</option>
+    </select>
+    <button type="reset">Clear filters</button>
+  </form>
+  <small role="status">{tracks.length} recordings</small>
+  <div class="music-list">
+    {tracks.map(t=>{
+      const tags=styles.filter(g=>t.genres.includes(g.id))
+      return <article data-artist={t.member} data-genre={t.genres.join(' ')} data-family={tags.map(g=>g.family).join(' ')} data-date={t.date??''}>
+        {t.date?<time datetime={t.date}>{t.dateType==='release'?'Released':'Uploaded'} {date.format(new Date(t.date))}</time>:<small>Date unconfirmed</small>}
+        <a class="play" href={t.url} target="_blank" rel="noopener noreferrer">
+          <Thumbnail item={t}/>
+          <span><strong>{t.artist}</strong> — {t.title}<small>{platform(t.url)} ↗</small></span>
+        </a>
+        <div class="related">
+          {tags.map(g=><a href={genrePath(g.id)+'?listen='+(t.repertoire?'repertoire':'underground')+'#listen'}>{g.name} →</a>)}
+          <a href={artistUrl(t.member)}>{t.member} · Recordings</a>
+          {t.album&&<a href={t.source} target="_blank" rel="noopener noreferrer">{t.album} ↗</a>}
+          {t.alternateEdition&&<small>Playback from another source</small>}
+          {t.creditSource&&<a href={t.creditSource} target="_blank" rel="noopener noreferrer">Credit source ↗</a>}
+          {t.alternates?.map((url,i)=><a href={url} target="_blank" rel="noopener noreferrer">Also on {platform(url)}{i?' '+(i+1):''} ↗</a>)}
+          {t.repertoire&&<small>Repertoire · community archive</small>}
+        </div>
+      </article>
+    })}
+  </div>
+  <button type="button" class="more" hidden>Show more recordings</button>
+  <h2 id="artists">Artists and projects</h2>
+  {artists.map(p=><div class="artist" data-member={p.artist}>
+    <h3><a href={artistUrl(p.artist)}>{p.artist} <sup>{p.count}</sup> →</a></h3>
+    <p>{p.note} <a href={p.source} target="_blank" rel="noopener noreferrer">Source ↗</a></p>
+    {p.profile?.listed?<small>{p.profile.checked} of {p.profile.listed} Bandcamp releases checked
+      {p.profile.held>0&&' · '+p.profile.held+' tracks held for review'}
+      {p.profile.unavailable>0&&' · '+p.profile.unavailable+' without a public stream'}
+      {p.profile.upcoming>0&&' · '+p.profile.upcoming+' upcoming releases'}
+    </small>:<small>Selected recordings</small>}
+  </div>)}
+</section>}
+<style>
+  section{border-top:1px solid var(--rule);padding:24px 0}
+  .top,form,.related{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+  .top{justify-content:space-between}
+  p{margin:8px 0;max-width:76ch;color:#d4d1cb}
+  form{margin:22px 0 14px;gap:10px}
+  select,input{font:inherit;color:var(--paper);background:var(--ink);border:1px solid var(--rule);min-width:0;padding:10px;flex:1 1 152px;max-width:100%;text-overflow:ellipsis}
+  input,select[name=genre]{flex-grow:1.6}
+  a,button,time,.play small{color:var(--mint)}
+  a:hover,button:hover{color:var(--paper);text-decoration:underline}
+  small{color:var(--fade);font-size:15px}
+  .music-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,345px),1fr));gap:0 32px;margin:12px 0 26px}
+  article,.artist{border-top:1px solid var(--rule);padding:18px 0;overflow-wrap:anywhere;min-width:0}
+  .play{display:flex;align-items:flex-start;gap:14px;font-size:21px;color:var(--paper);line-height:1.2;margin:10px 0}
+  .play :global(.thumb){width:86px}
+  .play small{display:block;margin-top:8px}
+  .related{gap:4px 16px;font-size:15px}
+  .more{border:1px solid var(--mint);padding:10px 18px;margin:0 auto 30px}
+  .more:not([hidden]){display:block}
+  #artists{margin-bottom:20px}
+  h3{font-size:22px}
+  sup{font-size:14px}
+</style>
+<script>
+  const section=document.querySelector<HTMLElement>('#recordings')
+  if(section){
+    const form=section.querySelector('form')!
+    const fields=Array.from(form.querySelectorAll<HTMLInputElement|HTMLSelectElement>('input,select'))
+    const grid=section.querySelector<HTMLElement>('.music-list')!
+    const norm=(s:string)=>s.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'')
+    const rows=Array.from(grid.querySelectorAll('article')).map(el=>({el,data:el.dataset,text:norm(el.textContent??'')}))
+    const status=section.querySelector<HTMLElement>('[role=status]')!
+    const more=section.querySelector<HTMLButtonElement>('.more')!
+    const source=new URL(location.href)
+    let visible=rows,shown=0
+    function next(){
+      for(const row of visible.slice(shown,shown+36))grid.append(row.el)
+      shown=grid.childElementCount
+      more.hidden=shown>=visible.length
+      status.textContent=!visible.length?'No matches. Try clearing a filter.':
+        visible.length===1?'1 recording':shown+' of '+visible.length+' recordings'
+    }
+    function filter(){
+      source.hash=location.hash
+      const get=(name:string)=>fields.find(f=>f.name===name)!.value
+      const family=get('family')
+      for(const o of form.querySelectorAll<HTMLOptionElement>('option[data-family]')){
+        o.disabled=!!family&&o.dataset.family!==family
+        if(o.disabled&&o.selected)(o.parentElement as HTMLSelectElement).value=''
+      }
+      for(const f of fields){
+        if(f.value)source.searchParams.set(f.name,f.value)
+        else source.searchParams.delete(f.name)
+      }
+      history.replaceState(null,'',source)
+      const artist=get('artist'),genre=get('genre'),text=norm(get('q').trim())
+      visible=rows.filter(({data:d,text:s})=>(!artist||artist===d.artist)&&(!genre||d.genre!.split(' ').includes(genre))
+        &&(!family||d.family!.split(' ').includes(family))&&s.includes(text))
+      if(get('order')==='oldest')visible.sort((a,b)=>(a.data.date||'z').localeCompare(b.data.date||'z'))
+      grid.replaceChildren()
+      shown=0
+      next()
+    }
+    for(const f of fields)f.value=source.searchParams.get(f.name)??''
+    more.onclick=next
+    form.oninput=filter
+    form.onsubmit=e=>{e.preventDefault();filter()}
+    form.onreset=e=>{e.preventDefault();for(const f of fields)f.value='';filter()}
+    filter()
+  }
+</script>

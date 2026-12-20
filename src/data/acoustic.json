@@ -1,0 +1,697 @@
+{
+  "genres": [
+    {
+      "id": "jazz",
+      "name": "Jazz",
+      "intro": "Born in Black communities in New Orleans, jazz puts the exchange between improvising musicians at the centre of the music.",
+      "aliases": [],
+      "children": [
+        {"id":"new-orleans-jazz","name":"New Orleans jazz","intro":"A clarinet weaves around the lead horn while the trombone fills the spaces below.","aliases":["Traditional jazz","Early jazz"]},
+        {"id":"swing","name":"Swing","intro":"Riffs pass between brass and reeds over a steady four-beat pulse.","aliases":["Big band swing","Swing jazz"]},
+        {"id":"bebop","name":"Bebop","intro":"A soloist threads quick, offbeat phrases through a fast-moving chord progression.","aliases":["Bop"]},
+        {"id":"modal-jazz","name":"Modal jazz","intro":"Long stretches on one mode let players build tension by changing the shape and timing of a phrase.","aliases":[]},
+        {"id":"free-jazz","name":"Free jazz","intro":"Players can set the pulse, harmony and shape of a piece together as they improvise.","aliases":[]},
+        {"id":"jazz-fusion","name":"Jazz fusion","intro":"Electric keyboards and bass bring rock and funk grooves into jazz improvisation.","aliases":["Jazz rock","Jazz-rock fusion"]}
+      ]
+    },
+    {
+      "id": "blues",
+      "name": "Blues",
+      "intro": "In this African American tradition, a bent guitar note can finish a line that a singer leaves hanging.",
+      "aliases": [],
+      "children": [
+        {"id":"delta-blues","name":"Delta blues","intro":"In the Mississippi Delta, singers used slides, open tunings and percussive guitar rhythms to answer the voice.","aliases":["Mississippi Delta blues"]},
+        {"id":"piedmont-blues","name":"Piedmont blues","intro":"The thumb keeps a bass pattern moving while the fingers pick a syncopated melody above it.","aliases":["East Coast blues"]},
+        {"id":"chicago-blues","name":"Chicago blues","intro":"Amplified harmonica and electric guitar trade short phrases over a full rhythm section.","aliases":["Electric Chicago blues"]},
+        {"id":"hill-country-blues","name":"Hill country blues","intro":"In northern Mississippi, a repeated guitar figure can carry an entire song as the accents shift.","aliases":["North Mississippi hill country blues"]},
+        {"id":"texas-blues","name":"Texas blues","intro":"Follow the guitar from Blind Lemon Jefferson’s acoustic runs to the electric solos of T-Bone Walker.","aliases":[]}
+      ]
+    },
+    {
+      "id": "classical",
+      "name": "Classical",
+      "intro": "Compare a composer’s score with the choices performers and recording engineers make in the room.",
+      "aliases": ["Western classical music"],
+      "children": [
+        {"id":"gregorian-chant","name":"Gregorian chant","intro":"A single unaccompanied melodic line follows the accents of a Latin liturgical text.","aliases":["Gregorian plainsong","Latin chant"]},
+        {"id":"renaissance-polyphony","name":"Renaissance polyphony","intro":"A melodic idea often enters in one voice and returns in another while the first keeps moving.","aliases":["Renaissance choral music"]},
+        {"id":"baroque","name":"Baroque","intro":"A repeating bass line or a fugue subject can hold together a web of independent parts.","aliases":["Baroque music"]},
+        {"id":"opera","name":"Opera","intro":"Singers and orchestra tell a story together, sometimes giving the audience different clues about a character.","aliases":[]},
+        {"id":"orchestral","name":"Orchestral music","intro":"Listen for the change in colour when a melody passes from strings to winds or brass.","aliases":["Symphonic music","Orchestra"]},
+        {"id":"classical-minimalism","name":"Minimalism","intro":"A small shift in a repeating pattern can change where you hear the beat.","aliases":["Minimalist music","Classical minimalism"]}
+      ]
+    },
+    {
+      "id": "folk",
+      "name": "Folk",
+      "intro": "Trace a tune through the singers, dancers and players who pass it on and change it along the way.",
+      "aliases": ["Traditional music"],
+      "children": [
+        {"id":"romanian-folk","name":"Romanian folk","intro":"Compare the free rhythm of a solo doina with the steady pulse of a hora dance.","aliases":["Muzică populară românească","Muzică tradițională românească","Doina","Hora"]},
+        {"id":"bulgarian-folk","name":"Bulgarian folk","intro":"In the Shoplouk region, women sing ornamented lines against sustained notes and dance in a circle.","aliases":["Bulgarian traditional music","Bistritsa Babi"]},
+        {"id":"irish-traditional","name":"Irish traditional","intro":"Players share reels and jigs by ear, adding their own ornaments to a familiar tune.","aliases":["Irish trad","Irish folk"]},
+        {"id":"old-time","name":"Appalachian old-time","intro":"Fiddle and banjo play close variations of the same melody to keep dancers moving.","aliases":["Old-time music","Old time","Appalachian folk"]},
+        {"id":"sea-shanties","name":"Sea shanties","intro":"A lead singer calls out a line and the crew answers in time with a shared task.","aliases":["Sea shanty","Chanteys","Shanties"]},
+        {"id":"fado","name":"Fado","intro":"In Lisbon’s fado houses, the Portuguese guitar answers a solo singer between lines of verse.","aliases":["Portuguese fado"]}
+      ]
+    },
+    {
+      "id": "country",
+      "name": "Country",
+      "intro": "Follow the same storytelling instinct from a bluegrass string band to a Nashville studio session.",
+      "aliases": ["Country music"],
+      "children": [
+        {"id":"bluegrass","name":"Bluegrass","intro":"Acoustic players take turns leading the tune between verses of close harmony singing.","aliases":[]},
+        {"id":"western-swing","name":"Western swing","intro":"Fiddle tunes meet jazz solos and blues phrasing on the dance floors of the American Southwest.","aliases":[]},
+        {"id":"honky-tonk","name":"Honky-tonk","intro":"A strong dance beat and an electric guitar carry stories of work, heartbreak and nights at the bar.","aliases":["Honky tonk country"]},
+        {"id":"nashville-sound","name":"Nashville sound","intro":"String arrangements and smooth backing vocals frame the lead singer in this studio style.","aliases":["The Nashville sound"]},
+        {"id":"bakersfield-sound","name":"Bakersfield sound","intro":"Bright electric guitar and a driving backbeat mark this strain of California country.","aliases":["Bakersfield country"]}
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "new-orleans-1895",
+      "title": "New Orleans jazz, 1895–1927",
+      "source": "National Park Service",
+      "url": "https://www.nps.gov/jazz/learn/historyculture/jazz_history.htm",
+      "note": "Trace the bands, dance halls and neighbourhoods behind the first generation of New Orleans jazz.",
+      "genres": [
+        "jazz",
+        "new-orleans-jazz"
+      ],
+      "topics": [
+        "studies",
+        "archives"
+      ]
+    },
+    {
+      "id": "ellington-blanton-webster",
+      "title": "Ellington’s Blanton–Webster recordings",
+      "source": "Library of Congress",
+      "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Blanton-Webster-Era-Recordings_Bower.pdf",
+      "note": "Steven Bower’s short PDF essay follows the players who shaped Ellington’s orchestra in 1940–42.",
+      "genres": [
+        "jazz",
+        "swing"
+      ],
+      "topics": [
+        "studies",
+        "composition"
+      ]
+    },
+    {
+      "id": "bebop-guitar",
+      "title": "50 bebop lines for guitar",
+      "source": "Jazz Guitar Online",
+      "url": "https://www.jazzguitar.be/blog/bebop-licks/",
+      "note": "Try a phrase from Charlie Parker and see how its notes fit the underlying chords.",
+      "genres": [
+        "jazz",
+        "bebop"
+      ],
+      "topics": [
+        "performance",
+        "composition"
+      ]
+    },
+    {
+      "id": "modal-harmony",
+      "title": "Tonal and modal harmony",
+      "source": "The Jazz Piano Site",
+      "url": "https://www.thejazzpianosite.com/jazz-piano-lessons/modern-jazz-theory/tonal-harmony-vs-modal-harmony/",
+      "note": "Compare the pull of a chord progression with the sound of staying in one mode.",
+      "genres": [
+        "jazz",
+        "modal-jazz"
+      ],
+      "topics": [
+        "composition",
+        "studies"
+      ]
+    },
+    {
+      "id": "coleman-improvisation",
+      "title": "Ornette Coleman and collective improvisation",
+      "source": "National Endowment for the Arts",
+      "url": "https://www.arts.gov/honors/jazz/ornette-coleman",
+      "note": "Read how Coleman brought two quartets together for the album Free Jazz.",
+      "genres": [
+        "jazz",
+        "free-jazz"
+      ],
+      "topics": [
+        "innovation",
+        "performance"
+      ]
+    },
+    {
+      "id": "white-bitches-brew",
+      "title": "Lenny White on Bitches Brew",
+      "source": "Miles Davis",
+      "url": "https://www.milesdavis.com/news/drummer-lenny-white-on-bitches-brew/",
+      "note": "The drummer recalls the recording sessions and the electric bands that influenced them.",
+      "genres": [
+        "jazz",
+        "jazz-fusion"
+      ],
+      "topics": [
+        "recording",
+        "performance"
+      ]
+    },
+    {
+      "id": "jazz-trio-mix",
+      "title": "Mixing a jazz trio",
+      "source": "Sound On Sound",
+      "url": "https://www.soundonsound.com/techniques/mix-rescue-jazz-trio",
+      "note": "Follow a home recording of piano, bass and drums from the room layout to the final mix.",
+      "genres": [
+        "jazz"
+      ],
+      "topics": [
+        "recording",
+        "mixing"
+      ]
+    },
+    {
+      "id": "blues-form",
+      "title": "How the blues progression works",
+      "source": "Open Music Theory",
+      "url": "https://openmusictheory.github.io/popRockHarmony-blues.html",
+      "note": "Map three sung phrases onto a twelve-bar form and compare common harmonic variations.",
+      "genres": [
+        "blues"
+      ],
+      "topics": [
+        "composition",
+        "studies"
+      ]
+    },
+    {
+      "id": "patton-delta",
+      "title": "Charley Patton in the Delta",
+      "source": "Mississippi Blues Trail",
+      "url": "https://msbluestrail.org/blues-trail-markers/charley-pattons-grave",
+      "note": "Trace the music and stagecraft of a guitarist who shaped early Delta blues.",
+      "genres": [
+        "blues",
+        "delta-blues"
+      ],
+      "topics": [
+        "studies",
+        "performance"
+      ]
+    },
+    {
+      "id": "cephas-fingerstyle",
+      "title": "John Cephas and the Piedmont guitar",
+      "source": "National Endowment for the Arts",
+      "url": "https://www.arts.gov/honors/heritage/john-cephas",
+      "note": "Follow the family connections through which Cephas learned to fingerpick.",
+      "genres": [
+        "blues",
+        "piedmont-blues"
+      ],
+      "topics": [
+        "performance",
+        "studies"
+      ]
+    },
+    {
+      "id": "wiggins-interview",
+      "title": "Phil Wiggins on playing for dancers",
+      "source": "National Endowment for the Arts",
+      "url": "https://www.arts.gov/stories/podcast/revisiting-phil-wiggins",
+      "note": "Hear Wiggins describe the interplay between harmonica, fingerpicked guitar and dance.",
+      "genres": [
+        "blues",
+        "piedmont-blues"
+      ],
+      "topics": [
+        "performance",
+        "discussions"
+      ]
+    },
+    {
+      "id": "mississippi-chicago",
+      "title": "From Mississippi to Chicago",
+      "source": "Mississippi Blues Trail",
+      "url": "https://msbluestrail.org/blues-trail-markers/mississippi-to-chicago",
+      "note": "Follow Muddy Waters and other musicians north along the Illinois Central railway.",
+      "genres": [
+        "blues",
+        "chicago-blues"
+      ],
+      "topics": [
+        "studies",
+        "archives"
+      ]
+    },
+    {
+      "id": "green-bullet",
+      "title": "The Green Bullet harmonica mic",
+      "source": "Shure",
+      "url": "https://www.shure.com/en-US/insights/how-the-green-bullet-became-the-definitive-blues-harp-mic",
+      "note": "Learn how players shaped the Chicago blues sound with a bullet microphone and a tube amp.",
+      "genres": [
+        "blues",
+        "chicago-blues"
+      ],
+      "topics": [
+        "sound-design",
+        "performance"
+      ]
+    },
+    {
+      "id": "hill-country-groove",
+      "title": "Hill country blues in Holly Springs",
+      "source": "Mississippi Blues Trail",
+      "url": "https://msbluestrail.org/blues-trail-markers/Hill-Country-Blues",
+      "note": "Meet R. L. Burnside and Junior Kimbrough through the local clubs and families behind the music.",
+      "genres": [
+        "blues",
+        "hill-country-blues"
+      ],
+      "topics": [
+        "studies",
+        "archives"
+      ]
+    },
+    {
+      "id": "texas-guitar",
+      "title": "A history of Texas blues",
+      "source": "Texas State Historical Association",
+      "url": "https://www.tshaonline.org/handbook/entries/blues",
+      "note": "Trace the shift from acoustic songsters to electric players across Texas.",
+      "genres": [
+        "blues",
+        "texas-blues"
+      ],
+      "topics": [
+        "studies"
+      ]
+    },
+    {
+      "id": "porter-blues",
+      "title": "Making blues records with John Porter",
+      "source": "Sound On Sound",
+      "url": "https://www.soundonsound.com/people/john-porter-smiths-blues",
+      "note": "Porter discusses his work with blues artists and the move from Los Angeles to New Orleans.",
+      "genres": [
+        "blues"
+      ],
+      "topics": [
+        "production",
+        "recording"
+      ]
+    },
+    {
+      "id": "cantus-archive",
+      "title": "Cantus Database",
+      "source": "Cantus Database",
+      "url": "https://cantusdatabase.org/",
+      "note": "Find a chant by its opening words and compare the manuscripts that preserve it.",
+      "genres": [
+        "classical",
+        "gregorian-chant"
+      ],
+      "topics": [
+        "archives",
+        "studies"
+      ]
+    },
+    {
+      "id": "josquin-repertoire",
+      "title": "Josquin Research Project",
+      "source": "Stanford University",
+      "url": "https://josquin.stanford.edu/",
+      "note": "Search Renaissance scores by composer or title and compare melodic patterns across works.",
+      "genres": [
+        "classical",
+        "renaissance-polyphony"
+      ],
+      "topics": [
+        "archives",
+        "studies",
+        "composition"
+      ]
+    },
+    {
+      "id": "bach-fugue",
+      "title": "Bach’s Art of Fugue",
+      "source": "Netherlands Bach Society",
+      "url": "https://www.bachvereniging.nl/en/bwv/bwv-1080",
+      "note": "Watch the ensemble pass one subject between different instruments across a series of fugues.",
+      "genres": [
+        "classical",
+        "baroque"
+      ],
+      "topics": [
+        "performance",
+        "composition"
+      ]
+    },
+    {
+      "id": "boheme-listening",
+      "title": "Listening to La Bohème",
+      "source": "Metropolitan Opera",
+      "url": "https://www.metopera.org/globalassets/discover/education/access-opera/educator-guides/boheme-aoguide.pdf",
+      "note": "Use the guided listening questions in this PDF to follow Puccini’s characters through the score.",
+      "genres": [
+        "classical",
+        "opera"
+      ],
+      "topics": [
+        "studies",
+        "composition"
+      ]
+    },
+    {
+      "id": "reich-ensemble",
+      "title": "Music for 18 Musicians",
+      "source": "Steve Reich · Boosey & Hawkes",
+      "url": "https://www.boosey.com/cr/music/548",
+      "note": "Reich explains how breath, pulse and a cycle of chords determine the length of each section.",
+      "genres": [
+        "classical",
+        "classical-minimalism"
+      ],
+      "topics": [
+        "composition",
+        "innovation"
+      ]
+    },
+    {
+      "id": "strings-mics",
+      "title": "Recording a string section",
+      "source": "Sound On Sound",
+      "url": "https://www.soundonsound.com/techniques/recording-string-section",
+      "note": "Compare microphone setups using recordings of the same string players.",
+      "genres": [
+        "classical",
+        "orchestral"
+      ],
+      "topics": [
+        "recording"
+      ]
+    },
+    {
+      "id": "philharmonia-samples",
+      "title": "Orchestral sample library",
+      "source": "Philharmonia Orchestra",
+      "url": "https://philharmonia.co.uk/resources/sound-samples/",
+      "note": "Download individual notes and articulations recorded by members of the orchestra.",
+      "genres": [
+        "classical",
+        "orchestral"
+      ],
+      "topics": [
+        "sound-design",
+        "production",
+        "archives"
+      ]
+    },
+    {
+      "id": "orchestra-dynamics",
+      "title": "Preserving dynamics across movements",
+      "source": "Sound On Sound",
+      "url": "https://www.soundonsound.com/sound-advice/q-how-do-compress-my-orchestral-recordings",
+      "note": "Compare manual level adjustments with compression when mastering an orchestral recording.",
+      "genres": [
+        "classical",
+        "orchestral"
+      ],
+      "topics": [
+        "mastering",
+        "mixing"
+      ]
+    },
+    {
+      "id": "bistritsa-singing",
+      "title": "The Bistritsa Babi of Shoplouk",
+      "source": "UNESCO",
+      "url": "https://ich.unesco.org/en/RL/bistritsa-babi-archaic-polyphony-dances-and-rituals-from-the-shoplouk-region-00095",
+      "note": "Explore the sustained drone, ornamented melodies and circle dances of this Bulgarian tradition.",
+      "genres": [
+        "folk",
+        "bulgarian-folk"
+      ],
+      "topics": [
+        "archives",
+        "performance"
+      ]
+    },
+    {
+      "id": "drowsy-maggie",
+      "title": "Drowsy Maggie in the session repertoire",
+      "source": "The Session",
+      "url": "https://thesession.org/tunes/27",
+      "note": "Compare settings of this reel and read what players change from one version to the next.",
+      "genres": [
+        "folk",
+        "irish-traditional"
+      ],
+      "topics": [
+        "performance",
+        "discussions"
+      ]
+    },
+    {
+      "id": "irish-session-talk",
+      "title": "Traditional Irish music discussions",
+      "source": "The Session",
+      "url": "https://thesession.org/discussions",
+      "note": "Read musicians’ questions about tunes, instruments and the etiquette of joining a session.",
+      "genres": [
+        "folk",
+        "irish-traditional"
+      ],
+      "topics": [
+        "forums",
+        "discussions"
+      ]
+    },
+    {
+      "id": "lullahush-trad",
+      "title": "Lullahush reworks Irish traditional music",
+      "source": "Ableton",
+      "url": "https://www.ableton.com/en/blog/lullahush-irish-trad-rewired/",
+      "note": "Daniel McIntyre explains how he brings Irish tunes into electronic productions.",
+      "genres": [
+        "folk",
+        "irish-traditional"
+      ],
+      "topics": [
+        "production",
+        "innovation"
+      ]
+    },
+    {
+      "id": "bond-old-time",
+      "title": "Eddie Bond on Appalachian string bands",
+      "source": "National Endowment for the Arts",
+      "url": "https://www.arts.gov/stories/podcast/eddie-bond-part-1",
+      "note": "Hear how a young banjo player became the fiddler his band needed in Virginia.",
+      "genres": [
+        "folk",
+        "old-time"
+      ],
+      "topics": [
+        "performance",
+        "discussions"
+      ]
+    },
+    {
+      "id": "shanty-work",
+      "title": "A deep dive into sea shanties",
+      "source": "Library of Congress",
+      "url": "https://blogs.loc.gov/folklife/2021/01/a-deep-dive-into-sea-shanties/",
+      "note": "Hear how the crew’s response helped sailors time their work aboard a ship.",
+      "genres": [
+        "folk",
+        "sea-shanties"
+      ],
+      "topics": [
+        "archives",
+        "studies",
+        "performance"
+      ]
+    },
+    {
+      "id": "lisbon-fado",
+      "title": "Fado in Lisbon",
+      "source": "UNESCO",
+      "url": "https://ich.unesco.org/en/RL/fado-urban-popular-song-of-portugal-00563",
+      "note": "Watch a performance and learn how singers pass on a repertoire of Portuguese poetry.",
+      "genres": [
+        "folk",
+        "fado"
+      ],
+      "topics": [
+        "archives",
+        "performance"
+      ]
+    },
+    {
+      "id": "folk-fieldwork",
+      "title": "Folklife and Fieldwork",
+      "source": "Library of Congress",
+      "url": "https://blogs.loc.gov/folklife/2017/04/folklife-and-fieldwork-fourth-edition/",
+      "note": "Find a fieldwork manual for planning interviews and documenting local traditions.",
+      "genres": [
+        "folk"
+      ],
+      "topics": [
+        "recording",
+        "studies"
+      ]
+    },
+    {
+      "id": "mudcat-forum",
+      "title": "The Mudcat Café",
+      "source": "Mudcat Café",
+      "url": "https://mudcat.org/threads.cfm",
+      "note": "Search community discussions for the origins of a song or alternate versions of a lyric.",
+      "genres": [
+        "folk"
+      ],
+      "topics": [
+        "forums",
+        "discussions"
+      ]
+    },
+    {
+      "id": "monroe-band",
+      "title": "Bill Monroe and the Blue Grass Boys",
+      "source": "Bluegrass Music Hall of Fame & Museum",
+      "url": "https://www.bluegrasshall.org/inductees/bill-monroe/",
+      "note": "Trace the changes in the band that gave bluegrass its name.",
+      "genres": [
+        "country",
+        "bluegrass"
+      ],
+      "topics": [
+        "studies",
+        "performance"
+      ]
+    },
+    {
+      "id": "scruggs-banjo",
+      "title": "Scruggs-style banjo discussions",
+      "source": "Banjo Hangout",
+      "url": "https://www.banjohangout.org/gotoforumarchive/2",
+      "note": "Browse archived player questions about rolls, backup parts and breaks.",
+      "genres": [
+        "country",
+        "bluegrass"
+      ],
+      "topics": [
+        "forums",
+        "performance",
+        "discussions"
+      ]
+    },
+    {
+      "id": "wills-swing",
+      "title": "Bob Wills and western swing",
+      "source": "Texas State Historical Association",
+      "url": "https://www.tshaonline.org/handbook/entries/wills-james-robert",
+      "note": "Follow the fiddle player from Texas dance bands to the Texas Playboys.",
+      "genres": [
+        "country",
+        "western-swing"
+      ],
+      "topics": [
+        "studies",
+        "performance"
+      ]
+    },
+    {
+      "id": "tubb-honky-tonk",
+      "title": "Ernest Tubb and honky-tonk",
+      "source": "Country Music Hall of Fame and Museum",
+      "url": "https://www.countrymusichalloffame.org/hall-of-fame/ernest-tubb",
+      "note": "Trace the recordings and touring career of the singer known as the Texas Troubadour.",
+      "genres": [
+        "country",
+        "honky-tonk"
+      ],
+      "topics": [
+        "studies",
+        "performance"
+      ]
+    },
+    {
+      "id": "rca-studio-b",
+      "title": "Inside historic RCA Studio B",
+      "source": "Country Music Hall of Fame and Museum",
+      "url": "https://www.countrymusichalloffame.org/experiences/studio-b/about-studio-b",
+      "note": "Learn how Nashville producers used strings and backing singers to shape a new studio sound.",
+      "genres": [
+        "country",
+        "nashville-sound"
+      ],
+      "topics": [
+        "recording",
+        "production"
+      ]
+    },
+    {
+      "id": "bakersfield-concert",
+      "title": "Under Your Spell Again",
+      "source": "Country Music Hall of Fame and Museum",
+      "url": "https://watch.countrymusichalloffame.org/videos/bakersfield-sound-california-country-special-concert",
+      "note": "Watch veterans of the Bakersfield scene revisit the songs of California country.",
+      "genres": [
+        "country",
+        "bakersfield-sound"
+      ],
+      "topics": [
+        "performance",
+        "archives"
+      ]
+    },
+    {
+      "id": "country-lyrics",
+      "title": "From first idea to finished lyric",
+      "source": "Country Music Hall of Fame and Museum",
+      "url": "https://www.countrymusichalloffame.org/learn/words-music-journey-of-a-song",
+      "note": "Use the museum’s step-by-step guide and video lessons to turn an idea into lyrics.",
+      "genres": [
+        "country"
+      ],
+      "topics": [
+        "composition"
+      ]
+    },
+    {
+      "id": "nashville-tracking",
+      "title": "Recording a Nashville session",
+      "source": "Sound On Sound",
+      "url": "https://www.soundonsound.com/techniques/nashville-recording",
+      "note": "Compare how session engineers capture acoustic guitar, pedal steel and other country instruments.",
+      "genres": [
+        "country"
+      ],
+      "topics": [
+        "recording",
+        "production"
+      ]
+    },
+    {
+      "id": "decker-mix",
+      "title": "Mixing Chris Young’s Losing Sleep",
+      "source": "Sound On Sound",
+      "url": "https://www.soundonsound.com/techniques/inside-track-chris-young-losing-sleep",
+      "note": "Billy Decker explains how he makes room for a lead vocal in a dense country arrangement.",
+      "genres": [
+        "country"
+      ],
+      "topics": [
+        "mixing",
+        "production"
+      ]
+    }
+  ]
+}

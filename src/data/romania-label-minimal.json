@@ -1,0 +1,1978 @@
+[
+  {
+    "artist": "Pîrvu",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://northsouthrecords.bandcamp.com/album/nsr009",
+    "hosts": [
+      "playedbywav",
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "note": "NorthSouth’s NSR009 notes identify the producer credited as Pirvu on Playedby as a Romanian artist."
+  },
+  {
+    "artist": "Gojnea76",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://trommelmusic.com/music/podcast/trommel-186-gojnea76/",
+    "hosts": [
+      "playedbywav",
+      "tzinahrecords",
+      "zebrarec",
+      "amphiarecords"
+    ],
+    "note": "The Romanian artist is also credited as G76 on Playedby releases."
+  },
+  {
+    "artist": "G76",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://trommelmusic.com/music/podcast/trommel-186-gojnea76/",
+    "hosts": [
+      "playedbywav",
+      "tzinahrecords",
+      "zebrarec",
+      "amphiarecords"
+    ],
+    "note": "G76 is a recording name used by Gojnea76."
+  },
+  {
+    "artist": "Cristi Klebleev",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ckckck.bandcamp.com/album/dirtylines",
+    "hosts": [
+      "playedbywav",
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "note": "His Romanian artist page explicitly pairs the name Cristi Klebleev with the initials ck."
+  },
+  {
+    "artist": "ck",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ckckck.bandcamp.com/album/dirtylines",
+    "hosts": [
+      "playedbywav"
+    ],
+    "note": "Playedby credits Cristi Klebleev as ck on singles and edits."
+  },
+  {
+    "artist": "Aloe Văru",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/news/27480",
+    "hosts": [
+      "playedbywav"
+    ],
+    "note": "Romanian producer Dan Andrei also signs tracks as Aloe Văru."
+  },
+  {
+    "artist": "Cosmjn",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://www.the-airhouse.com/hanok-1/cosmjn",
+    "hosts": [
+      "playedbywav",
+      "zebrarec",
+      "tzinahrecords",
+      "amphiarecords"
+    ],
+    "city": "Bucharest",
+    "note": "The Bucharest producer released the Soul Things series on Playedby."
+  },
+  {
+    "artist": "Crihan",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://www.outofthewoodsartists.com/crihan",
+    "hosts": [
+      "playedbywav",
+      "zebrarec",
+      "tzinahrecords",
+      "amphiarecords"
+    ],
+    "city": "Bucharest",
+    "note": "His booking agency identifies Crihan with Bucharest’s club scene."
+  },
+  {
+    "artist": "Vlad Arapașu",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/reviews/22768",
+    "hosts": [
+      "playedbywav",
+      "zebrarec",
+      "tzinahrecords",
+      "amphiarecords"
+    ],
+    "note": "The Romanian producer also records as part of Dubsons."
+  },
+  {
+    "artist": "Vlad Bretan",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://vbretan.bandcamp.com/",
+    "hosts": [
+      "playedbywav",
+      "zebrarec",
+      "tzinahrecords",
+      "amphiarecords"
+    ],
+    "city": "Cluj-Napoca",
+    "note": "The Cluj producer moved from hip-hop to house music and Romanian minimal."
+  },
+  {
+    "artist": "VincentIulian",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://vincentiulian.bandcamp.com/",
+    "hosts": [
+      "playedbywav",
+      "zebrarec",
+      "tzinahrecords",
+      "amphiarecords"
+    ],
+    "city": "Bucharest",
+    "note": "The artist’s page locates him in Bucharest."
+  },
+  {
+    "artist": "Vid",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://www.outofthewoodsartists.com/vid",
+    "hosts": [
+      "playedbywav",
+      "zebrarec",
+      "tzinahrecords",
+      "amphiarecords"
+    ],
+    "city": "Bucharest",
+    "note": "The agency lists Vid in Bucharest, Romania."
+  },
+  {
+    "artist": "BRYZ",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/bryzbryz/",
+    "hosts": [
+      "playedbywav",
+      "zebrarec",
+      "tzinahrecords",
+      "dragutesku"
+    ],
+    "city": "Bucharest",
+    "note": "Bucharest producer Emanuel Coman records as BRYZ."
+  },
+  {
+    "artist": "Sebastian Eric",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/sebastian-eric/",
+    "hosts": [
+      "playedbywav",
+      "zebrarec",
+      "tzinahrecords",
+      "dragutesku"
+    ],
+    "note": "Tzinah identifies Sebastian Eric as a Romanian producer based in the UK."
+  },
+  {
+    "artist": "Iorgu",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://zebrarec.bandcamp.com/track/artefact",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "note": "The label describes Iorgu as the recording name of an early Romanian electronic producer."
+  },
+  {
+    "artist": "Mera",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://mera11.bandcamp.com/",
+    "hosts": [
+      "playedbywav",
+      "zebrarec",
+      "tzinahrecords",
+      "dragutesku"
+    ],
+    "city": "Brașov",
+    "note": "The DJ describes his production and curatorial work with Unum in Brașov."
+  },
+  {
+    "artist": "Bucurie",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://oye-records.com/releases/bucurie-nostromo",
+    "hosts": [
+      "playedbywav",
+      "zebrarec",
+      "tzinahrecords",
+      "dragutesku"
+    ],
+    "note": "The Nostromo distributor identifies Bucurie as the Romanian lead artist and Viceversa as the guest remixer."
+  },
+  {
+    "artist": "Cojoc",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/cojoc/biography",
+    "hosts": [
+      "playedbywav",
+      "zebrarec",
+      "tzinahrecords",
+      "dragutesku"
+    ],
+    "note": "The Transylvanian artist developed his sound in Romania’s electronic scene."
+  },
+  {
+    "artist": "Metafore",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/metafore/biography",
+    "hosts": [
+      "playedbywav",
+      "zebrarec",
+      "tzinahrecords",
+      "dragutesku"
+    ],
+    "city": "Bucharest",
+    "note": "The Bucharest producer founded Louderground Musique."
+  },
+  {
+    "artist": "Octave",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/octave-interview-tzinah-podcast-february-2016/",
+    "hosts": [
+      "playedbywav",
+      "zebrarec",
+      "tzinahrecords",
+      "dragutesku"
+    ],
+    "city": "Iași",
+    "note": "Iași-born DJ and producer Octavian Rotaru records as Octave."
+  },
+  {
+    "artist": "Hrisq",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/hrisq",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "note": "Resident Advisor lists Hrisq as a Romanian DJ and producer."
+  },
+  {
+    "artist": "Cally",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://www.fabriclondon.com/posts/audio-cally-drops-his-version-of-the-romanian-sound",
+    "hosts": [
+      "playedbywav",
+      "zebrarec",
+      "tzinahrecords",
+      "amphiarecords"
+    ],
+    "city": "Craiova",
+    "note": "Craiova-born Dragos Gabriel Dumitru records as Cally."
+  },
+  {
+    "artist": "Iuly.B",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/tzinah-podcast-iuly-b/",
+    "hosts": [
+      "playedbywav",
+      "zebrarec",
+      "tzinahrecords",
+      "amphiarecords"
+    ],
+    "city": "Iași",
+    "note": "The Tzinah interview identifies Iuly.B as an Iași producer."
+  },
+  {
+    "artist": "libe",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/libe-ro",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords",
+      "dragutesku"
+    ],
+    "note": "The Romanian DJ appears with Alex Rusu on DRG Series."
+  },
+  {
+    "artist": "Gruia",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/gruia/biography",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords",
+      "dragutesku"
+    ],
+    "city": "Bucharest",
+    "note": "The DJ’s biography places the project in Bucharest’s electronic scene."
+  },
+  {
+    "artist": "Alex Crs",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://volumo.com/fr/album/4065328940366-crash-out",
+    "hosts": [
+      "dragutesku",
+      "tzinahrecords",
+      "zebrarec"
+    ],
+    "city": "Bucharest",
+    "note": "DRG Limited introduces Alex Crs as a Bucharest producer on Crash Out."
+  },
+  {
+    "artist": "Austin Ro",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://austinmuzik.bandcamp.com/community",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec"
+    ],
+    "note": "The artist identifies Romania as his base."
+  },
+  {
+    "artist": "Kondo",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://www.beatport.com/artist/kondo/709772",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec"
+    ],
+    "city": "Bucharest",
+    "note": "The producer works in Bucharest’s microhouse and minimal scene."
+  },
+  {
+    "artist": "Thudoor",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://zebrarec.bandcamp.com/album/illustratio-spiritualis-ep",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords",
+      "dragutesku"
+    ],
+    "city": "Bucharest",
+    "note": "Bucharest-born Robert Tudor records as Thudoor."
+  },
+  {
+    "artist": "MTPS",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://clique-studio.com/en/clique-mtps/",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "note": "The Romanian producer is based in the Netherlands."
+  },
+  {
+    "artist": "Yuda",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/yuda-interview-tzinah-podcast-october-2019/",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "city": "Bacău",
+    "note": "Yuda grew up in Bacău and discovered electronic music at Zebra Club."
+  },
+  {
+    "artist": "Paradoxal",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/tzh126-va-de-ziua-romaniei/",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec",
+      "dragutesku"
+    ],
+    "note": "Tzinah identifies Paradoxal among the Romanian contributors to the national day compilation TZH126."
+  },
+  {
+    "artist": "Dragusanu",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/tzh126-va-de-ziua-romaniei/",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec",
+      "dragutesku"
+    ],
+    "note": "Tzinah identifies Dragusanu among the Romanian contributors to the national day compilation TZH126."
+  },
+  {
+    "artist": "Crescent",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/tzh126-va-de-ziua-romaniei/",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec",
+      "dragutesku"
+    ],
+    "note": "Tzinah identifies Crescent among the Romanian contributors to the national day compilation TZH126."
+  },
+  {
+    "artist": "Anaid",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/tzh126-va-de-ziua-romaniei/",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec",
+      "dragutesku"
+    ],
+    "note": "Tzinah identifies Anaid among the Romanian contributors to the national day compilation TZH126."
+  },
+  {
+    "artist": "Fictiv",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/tzh126-va-de-ziua-romaniei/",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec",
+      "dragutesku"
+    ],
+    "note": "Tzinah identifies Fictiv among the Romanian contributors to the national day compilation TZH126."
+  },
+  {
+    "artist": "Kazimir",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/tzh126-va-de-ziua-romaniei/",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec",
+      "dragutesku"
+    ],
+    "note": "Tzinah identifies Kazimir among the Romanian contributors to the national day compilation TZH126."
+  },
+  {
+    "artist": "Sakdat",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/tzh126-va-de-ziua-romaniei/",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec",
+      "tangentro"
+    ],
+    "note": "Tzinah identifies Sakdat among the Romanian contributors to the national day compilation TZH126."
+  },
+  {
+    "artist": "Balaur",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/tzh126-va-de-ziua-romaniei/",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec",
+      "tangentro"
+    ],
+    "note": "Tzinah identifies Balaur among the Romanian contributors to the national day compilation TZH126."
+  },
+  {
+    "artist": "Brehi",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/tzh240-va-tzinah-15-years-part-2/",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "Tzinah includes Brehi in its retrospective of contributors to Romania’s minimal scene on TZH240."
+  },
+  {
+    "artist": "Carpu",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/tzh240-va-tzinah-15-years-part-2/",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "Tzinah includes Carpu in its retrospective of contributors to Romania’s minimal scene on TZH240."
+  },
+  {
+    "artist": "Krissz Krossz",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/tzh240-va-tzinah-15-years-part-2/",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "Tzinah includes Krissz Krossz in its retrospective of contributors to Romania’s minimal scene on TZH240."
+  },
+  {
+    "artist": "EL",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/tzh240-va-tzinah-15-years-part-2/",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "Tzinah includes EL in its retrospective of contributors to Romania’s minimal scene on TZH240."
+  },
+  {
+    "artist": "Vlad Dinu",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://vladdinu.bandcamp.com/album/perception-over-personality",
+    "hosts": [
+      "de-dormitor",
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "city": "Bucharest",
+    "note": "The Bucharest producer contributes two tracks to DDN-008."
+  },
+  {
+    "artist": "FloatingChord",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://floatingchord.bandcamp.com/album/deeplin-ep-including-rhadoo-remix",
+    "hosts": [
+      "de-dormitor",
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "city": "Bucharest",
+    "note": "The Bucharest project features on DDN-008."
+  },
+  {
+    "artist": "Mistor",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/mistor",
+    "hosts": [
+      "de-dormitor",
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "city": "Cluj-Napoca",
+    "note": "Cluj producer Mihai Nistor records house and techno as Mistor."
+  },
+  {
+    "artist": "Drt Pshrmn",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://www.dailymotion.com/video/x2muqg4",
+    "hosts": [
+      "de-dormitor",
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "city": "Ploiești",
+    "note": "RTS.FM’s artist biography identifies Drt Pshrmn as a Ploiești artist associated with De Dormitor."
+  },
+  {
+    "artist": "Ovidiu Andrei",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://euphorictickets.ro/ro/artisti/ovidiu-andrei",
+    "hosts": [
+      "de-dormitor",
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "note": "The Romanian DJ credits his own work on DDN-002 and a reconstruction for Dave on DDN-003."
+  },
+  {
+    "artist": "Lucide",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/lucide/",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "city": "Bucharest",
+    "note": "The label’s biography places the project in Bucharest."
+  },
+  {
+    "artist": "POPIQ",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://popiq.bandcamp.com/album/shadows-of-the-past",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "city": "Bucharest",
+    "note": "The Bucharest artist releases minimal and house tracks."
+  },
+  {
+    "artist": "Calinie",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://deforarecords.com/calinie/",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "city": "Bacău",
+    "note": "Andi Calin started producing in Bacău."
+  },
+  {
+    "artist": "Hysagi",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://hysagi.bandcamp.com/",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "city": "Bucharest",
+    "note": "Hysagi’s artist page lists Bucharest."
+  },
+  {
+    "artist": "Hari",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://harimusic.bandcamp.com/",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "note": "The Romanian artist’s catalogue documents his work in the underground electronic scene."
+  },
+  {
+    "artist": "Hostox",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://laminim.bandcamp.com/album/elisir-ep",
+    "hosts": [
+      "zebrarec",
+      "playedbywav",
+      "tzinahrecords"
+    ],
+    "note": "The label’s production credits identify Hostox as a Romanian minimal producer."
+  },
+  {
+    "artist": "Aruxia",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://urbanvault.co.uk/2025/12/10/aruxia-mademoiselle-music-video-itunes-spotify/",
+    "hosts": [
+      "zebrarec"
+    ],
+    "note": "The Romanian producer releases electronic music on Zebra Records."
+  },
+  {
+    "artist": "VLF",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://vlfmusic.bandcamp.com/",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "note": "The artist’s Romanian profile describes a blend of minimal techno and deep house."
+  },
+  {
+    "artist": "Hipp",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://hippnotik.bandcamp.com/album/la-noria-groove-ro016",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "city": "Iași",
+    "note": "The artist’s own page lists Iași and describes the project as microhouse and minimal techno."
+  },
+  {
+    "artist": "Avram",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/avram",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "note": "Resident Advisor places Avram in Romania."
+  },
+  {
+    "artist": "DubluD",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://dublud.bandcamp.com/music",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "city": "Bacău",
+    "note": "Dan Mihai releases house music from Bacău under the name DubluD."
+  },
+  {
+    "artist": "Romenn",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://romenn.bandcamp.com/album/rmnn002",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "city": "Bucharest",
+    "note": "The project lists Bucharest as its base on RMNN002."
+  },
+  {
+    "artist": "Pe Dant",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://pe-dant.bandcamp.com/",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "city": "Bucharest",
+    "note": "Bucharest-born Bogdan Burnescu records as Pe Dant."
+  },
+  {
+    "artist": "D:ZZY",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://linktr.ee/dizzyxdd",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "note": "The artist’s profile identifies D:ZZY as a producer and DJ based in Romania."
+  },
+  {
+    "artist": "BobCat",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://control-club.ro/events/ctrl-x-bar-ton-lauri-soini-fi-bobcat",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "city": "Bucharest",
+    "note": "Control Club identifies Matei Constantinescu as a Bucharest producer recording under the name BobCat."
+  },
+  {
+    "artist": "SZS",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://szsro.bandcamp.com/album/szs-hellkite-ep-incl-hari-remix",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "note": "The artist’s own release page identifies Romania as his base."
+  },
+  {
+    "artist": "Puxumos",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://puxumos.bandcamp.com/album/puxumos-2014-2018",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "city": "Iași",
+    "note": "The producer’s retrospective identifies the Romanian project with Iași."
+  },
+  {
+    "artist": "Mark.x",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/cimpian",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "city": "Cluj-Napoca",
+    "note": "Cluj producer Cîmpian Mark Alexandru also uses the name Cim Pian."
+  },
+  {
+    "artist": "Dot13",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://dot13.bandcamp.com/",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "note": "Cosmin Adrian’s profile identifies him as a producer originally from Romania."
+  },
+  {
+    "artist": "Vern",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://micronica.bandcamp.com/album/zenniv-chapters-ep-chpt008",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords",
+      "dragutesku"
+    ],
+    "note": "Micronica identifies Vern and Techu as the Romanian remixers on Chapters."
+  },
+  {
+    "artist": "Discret Popescu",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/events/2141156",
+    "hosts": [
+      "playedbywav"
+    ],
+    "note": "The promoter’s profile identifies Discret Popescu as a name used by Romanian producer Crihan."
+  },
+  {
+    "artist": "Atmann",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://cameleonrecords92.bandcamp.com/album/annunaki-groove-ep",
+    "hosts": [
+      "playedbywav",
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "city": "Cluj-Napoca",
+    "note": "The label introduces Atmann as a producer based in Cluj."
+  },
+  {
+    "artist": "Prichindel",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/prichindel",
+    "hosts": [
+      "playedbywav",
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "note": "The Romanian artist is associated with the Bucharest minimal scene."
+  },
+  {
+    "artist": "Funk E",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/events/2000699",
+    "hosts": [
+      "playedbywav",
+      "tzinahrecords",
+      "zebrarec"
+    ],
+    "note": "The promoter’s artist biography identifies Funk E as a Romanian producer."
+  },
+  {
+    "artist": "Ritmico",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://trommelmusic.com/music/podcast/trommel-197-suciu/",
+    "hosts": [
+      "playedbywav"
+    ],
+    "note": "The project brings together Suciu and Emi. Their individual releases retain separate credits."
+  },
+  {
+    "artist": "Emi",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/events/1745687",
+    "hosts": [
+      "playedbywav"
+    ],
+    "note": "The Platforma Wolff artist biography describes Emi’s collaborations with Suciu and Dan Andrei and his work with Contur."
+  },
+  {
+    "artist": "Roban",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://undergroundvinylsource.com/products/roban-inglourious-ep-eliptic-records-m",
+    "hosts": [
+      "playedbywav",
+      "de-dormitor",
+      "tzinahrecords"
+    ],
+    "note": "The notes to Inglourious introduce Roban as a Romanian producer."
+  },
+  {
+    "artist": "Marincu",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://darcoform.bandcamp.com/album/darc009-mermaid-ep",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec"
+    ],
+    "note": "Darcoform identifies Marincu as a Romanian artist working in the Netherlands."
+  },
+  {
+    "artist": "Andrei Voica",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/andum",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "note": "Resident Advisor pairs Andrei Voica with the Romanian project AnduM."
+  },
+  {
+    "artist": "Sfetan",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/tzh177-va-romanian-flow-session-one/",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec",
+      "playedbywav"
+    ],
+    "note": "The label identifies Sfetan among the Romanian producers of Romanian Flow Session One."
+  },
+  {
+    "artist": "Cata",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/tzh177-va-romanian-flow-session-one/",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec",
+      "playedbywav"
+    ],
+    "note": "The label identifies Cata among the Romanian producers of Romanian Flow Session One."
+  },
+  {
+    "artist": "Boncalo Denis",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/tzh177-va-romanian-flow-session-one/",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec",
+      "playedbywav"
+    ],
+    "note": "The label identifies Boncalo Denis among the Romanian producers of Romanian Flow Session One."
+  },
+  {
+    "artist": "Felix",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/tzh177-va-romanian-flow-session-one/",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec",
+      "playedbywav"
+    ],
+    "note": "The label identifies Felix among the Romanian producers of Romanian Flow Session One."
+  },
+  {
+    "artist": "CLGR",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/tzh177-va-romanian-flow-session-one/",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec",
+      "playedbywav"
+    ],
+    "note": "The label identifies CLGR among the Romanian producers of Romanian Flow Session One."
+  },
+  {
+    "artist": "Adrianho",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/adrianho",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "The artist biography identifies Adrianho as part of a new generation of Romanian producers."
+  },
+  {
+    "artist": "Arseniu",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://www.6amgroup.co/q-and-a-interview-and-premiere-arseniu-releases-just-me-ep-on-pool-house-black/",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "Romanian producer Marius Popa records as Arseniu."
+  },
+  {
+    "artist": "M-Phunk",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://m-phunk.bandcamp.com/",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec"
+    ],
+    "city": "Bacău",
+    "note": "His artist page places M-Phunk in Bacău."
+  },
+  {
+    "artist": "Mr.John",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/mr.john",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "Mantulescu Ionut was born in southern Romania and records as Mr.John."
+  },
+  {
+    "artist": "Guy From Downstairs",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/guyfromdownstairs",
+    "hosts": [
+      "playedbywav",
+      "tzinahrecords",
+      "zebrarec"
+    ],
+    "note": "The artist’s profile lists Romania. He collaborated with Nu Zau on Same Hood."
+  },
+  {
+    "artist": "Faster",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://xlr8r.com/news/faster-announces-new-ep-on-ruere/",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec",
+      "playedbywav"
+    ],
+    "note": "Romanian producer Laurentiu Suciu releases minimal house as Faster."
+  },
+  {
+    "artist": "Plusculaar",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://euphorictickets.ro/artists/plusculaar",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec"
+    ],
+    "city": "Bucharest",
+    "note": "The Bucharest producer works in minimal, house, techno and breaks."
+  },
+  {
+    "artist": "Herck",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://casadelaplanete.bandcamp.com/album/snake-eyes",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec",
+      "playedbywav",
+      "dragutesku"
+    ],
+    "note": "The label introduces Herck as a Romanian minimal producer."
+  },
+  {
+    "artist": "Catalin Cristian",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/catalincristian",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec"
+    ],
+    "city": "Bucharest",
+    "note": "The Bucharest artist produces minimal and microhouse."
+  },
+  {
+    "artist": "Diju",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/diju/",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec"
+    ],
+    "note": "Tzinah identifies Diju as a Romanian artist drawing on psytrance and microhouse."
+  },
+  {
+    "artist": "Viar",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://vidu.bandcamp.com/album/side-effects-ep",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "note": "Viar pairs Vid with Vlad Arapașu."
+  },
+  {
+    "artist": "Benchers",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://zebrarec.bandcamp.com/album/benchers-destiny-ep-zebra-rec-zbrep018-2021",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "city": "Iași",
+    "note": "The Iași duo Seesif and Etc.u recorded as Dark Syndicate before adopting the name Benchers."
+  },
+  {
+    "artist": "Dark Syndicate",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://zebrarec.bandcamp.com/album/benchers-destiny-ep-zebra-rec-zbrep018-2021",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "city": "Iași",
+    "note": "The Iași duo Seesif and Etc.u recorded as Dark Syndicate before adopting the name Benchers."
+  },
+  {
+    "artist": "Seesif",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://zebrarec.bandcamp.com/album/benchers-destiny-ep-zebra-rec-zbrep018-2021",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "city": "Iași",
+    "note": "The Iași duo Seesif and Etc.u recorded as Dark Syndicate before adopting the name Benchers."
+  },
+  {
+    "artist": "Etc.u",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://zebrarec.bandcamp.com/album/benchers-destiny-ep-zebra-rec-zbrep018-2021",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "city": "Iași",
+    "note": "The Iași duo Seesif and Etc.u recorded as Dark Syndicate before adopting the name Benchers."
+  },
+  {
+    "artist": "Colorhadoo",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/news/31155",
+    "hosts": [
+      "amphiarecords"
+    ],
+    "note": "Colorhadoo is the recording name Rhadoo used for Zanzibar on Amphia."
+  },
+  {
+    "artist": "Verico",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://amphiarecords.bandcamp.com/album/numiris-ep",
+    "hosts": [
+      "amphiarecords"
+    ],
+    "note": "Amphia credits Raresh, Vlad Caia and Cristi Cons together as Verico on these live studio recordings."
+  },
+  {
+    "artist": "Trik",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://gargaroche.bandcamp.com/album/break-vandals-ep-getsu-massud-matin-remixes",
+    "hosts": [
+      "dragutesku",
+      "tzinahrecords",
+      "zebrarec"
+    ],
+    "city": "Bucharest",
+    "note": "The Break Vandals label notes describe Trik’s production work in his Bucharest studio."
+  },
+  {
+    "artist": "Ander",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.bandcamp.com/album/va-romanian-flow-anniversary-session",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "Tzinah identifies all contributors to its anniversary session as Romanian, including Ander on I Don't Remember Growing Older."
+  },
+  {
+    "artist": "Da Chan",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.bandcamp.com/album/va-romanian-flow-anniversary-session",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec"
+    ],
+    "note": "Da Chan contributed Erotic Avenue to Tzinah’s all-Romanian anniversary session."
+  },
+  {
+    "artist": "Flavius",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.bandcamp.com/album/va-romanian-flow-anniversary-session",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec"
+    ],
+    "note": "Flavius contributed Superhuman to Tzinah’s all-Romanian anniversary session."
+  },
+  {
+    "artist": "Lynaa",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.bandcamp.com/album/va-romanian-flow-anniversary-session",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "The Romanian Flow anniversary collection credits Lynaa on Can’t Stop Me Now and identifies all its artists as Romanian."
+  },
+  {
+    "artist": "Maifaunu",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.bandcamp.com/album/va-romanian-flow-anniversary-session",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "Tzinah credits Maifaunu on Youknowwho in a collection dedicated to Romanian producers."
+  },
+  {
+    "artist": "Naarc",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.bandcamp.com/album/va-romanian-flow-anniversary-session",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "Tzinah credits Naarc on Inner Space Exploration in its all-Romanian anniversary collection."
+  },
+  {
+    "artist": "Statik",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.bandcamp.com/album/va-romanian-flow-anniversary-session",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "Statik shares the credit for The Circle on Tzinah’s all-Romanian anniversary release."
+  },
+  {
+    "artist": "Badinule",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.bandcamp.com/album/va-romanian-flow-anniversary-session",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "Badinule shares the credit for The Circle on Tzinah’s all-Romanian anniversary release."
+  },
+  {
+    "artist": "Two Metromaniac Guys",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.bandcamp.com/album/va-romanian-flow-anniversary-session",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "The project appears on Tzinah’s all-Romanian anniversary release with Phase 2."
+  },
+  {
+    "artist": "Vlad Radu",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/reviews/18603",
+    "hosts": [
+      "playedbywav"
+    ],
+    "note": "Resident Advisor’s review of Mesmerize identifies Vlad Radu as a Romanian producer."
+  },
+  {
+    "artist": "Tulbure",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/mateitulbure",
+    "hosts": [
+      "playedbywav",
+      "tzinahrecords"
+    ],
+    "city": "Bucharest",
+    "note": "Matei Tulbure is a member of the Romanian electronic duo TC Studio and appears on Playedby."
+  },
+  {
+    "artist": "Dragos Ilici",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tonomatrecords.com/",
+    "hosts": [
+      "playedbywav"
+    ],
+    "city": "Bucharest",
+    "note": "Dragos Ilici and Prichindel founded the Bucharest label Tonomat Records in 2022."
+  },
+  {
+    "artist": "Rares Romanov",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://raresromanov.bandcamp.com/",
+    "hosts": [
+      "zebrarec"
+    ],
+    "city": "Bucharest",
+    "note": "The producer lists Bucharest on his own artist profile."
+  },
+  {
+    "artist": "Victoria",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/victoria-ro",
+    "hosts": [
+      "playedbywav"
+    ],
+    "city": "Bucharest",
+    "note": "Victoria Robu was born in Moldova and grew up in Romania. She is active in Bucharest’s minimal scene."
+  },
+  {
+    "artist": "Oros",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://dragutesku.bandcamp.com/album/everything",
+    "hosts": [
+      "playedbywav"
+    ],
+    "city": "Bucharest",
+    "note": "The Everything EP release notes identify Oros as a producer from Bucharest."
+  },
+  {
+    "artist": "Dreurescu",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/dreurescu",
+    "hosts": [
+      "zebrarec"
+    ],
+    "note": "The artist’s Resident Advisor profile identifies Dreurescu as a Romanian DJ and producer."
+  },
+  {
+    "artist": "Cristian Dumitru",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://rocristiandumitru.bandcamp.com/",
+    "hosts": [
+      "zebrarec"
+    ],
+    "city": "Bucharest",
+    "note": "Cristian Dumitru’s artist profile locates the InSound Minimal founder in Bucharest."
+  },
+  {
+    "artist": "Iacob",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://edolabel.bandcamp.com/album/libre-de-r-ver-ep",
+    "hosts": [
+      "zebrarec"
+    ],
+    "note": "EDO Label identifies Iacob as a Romanian producer in the notes to Libre de rêver."
+  },
+  {
+    "artist": "Raoul Russu",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://insomniafm.com/podcast-010/",
+    "hosts": [
+      "zebrarec"
+    ],
+    "city": "Bucharest",
+    "note": "Insomnia FM traces the DJ’s career from Mehedinți to Bucharest."
+  },
+  {
+    "artist": "Mihai.i",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://electronicgroove.com/series/premieres/u-z-z-v-mihai-i-stay-deep-121-london/",
+    "hosts": [
+      "zebrarec"
+    ],
+    "note": "Electronic Groove identifies Mihai.i as born in Romania and raised in Italy."
+  },
+  {
+    "artist": "Zamfir",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://zebrarec.bandcamp.com/artists",
+    "hosts": [
+      "zebrarec"
+    ],
+    "city": "Bacău",
+    "note": "Zebra’s artist directory places Zamfir in Bacău."
+  },
+  {
+    "artist": "Priest",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://zebrarec.bandcamp.com/artists",
+    "hosts": [
+      "zebrarec"
+    ],
+    "note": "The label’s roster lists Priest in Romania."
+  },
+  {
+    "artist": "Los Bastoneros",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://zebrarec.bandcamp.com/artists",
+    "hosts": [
+      "zebrarec"
+    ],
+    "city": "Bucharest",
+    "note": "Zebra lists the project in Bucharest."
+  },
+  {
+    "artist": "Kubrick",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://zebrarec.bandcamp.com/artists",
+    "hosts": [
+      "zebrarec"
+    ],
+    "city": "Bucharest",
+    "note": "Zebra’s roster identifies Kubrick as a Bucharest artist."
+  },
+  {
+    "artist": "Bakov",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://zebrarec.bandcamp.com/artists",
+    "hosts": [
+      "zebrarec"
+    ],
+    "note": "The label’s artist directory places Bakov in Romania."
+  },
+  {
+    "artist": "Robert Istoc",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://xlr8r.com/podcasts/podcast-459-dubtil/",
+    "hosts": [
+      "playedbywav"
+    ],
+    "city": "Bucharest",
+    "note": "Robert Istoc also records as Dubtil. His artist interview traces his move from Bacău to Bucharest."
+  },
+  {
+    "artist": "Sahau",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/danandrei",
+    "hosts": [
+      "playedbywav"
+    ],
+    "note": "Dan Andrei formed Sahau with Kozo and Paul Agripa."
+  },
+  {
+    "artist": "Scenicroot",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://yoyaku.io/release/underplay01/",
+    "hosts": [
+      "playedbywav"
+    ],
+    "note": "Scenicroot is the studio collaboration between Stefan Nicu, also known as Sublee, and Murariu Ion Aurelian."
+  },
+  {
+    "artist": "Alsi",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://yoyaku.io/artist/alsi/",
+    "hosts": [
+      "playedbywav"
+    ],
+    "city": "Bucharest",
+    "note": "The Bucharest duo is made up of Alex Florea and Silviu Tanase."
+  },
+  {
+    "artist": "Zefzeed",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://yoyaku.io/release/nau008/",
+    "hosts": [
+      "playedbywav"
+    ],
+    "note": "The Naural release notes identify Romania as the producer’s home country."
+  },
+  {
+    "artist": "Visullucid",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://visullucid.bandcamp.com/",
+    "hosts": [
+      "playedbywav"
+    ],
+    "city": "Bucharest",
+    "note": "The artist lists Bucharest as the project’s base."
+  },
+  {
+    "artist": "Paul K",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://yoyaku.io/artist/paul-k/",
+    "hosts": [
+      "playedbywav"
+    ],
+    "city": "Cluj-Napoca",
+    "note": "Paul K is a minimal producer from Cluj-Napoca."
+  },
+  {
+    "artist": "Charlie",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://sunrise.ro/artists/charlie/",
+    "hosts": [
+      "playedbywav"
+    ],
+    "note": "Sunrise’s biography documents Charlie’s work in the Romanian underground."
+  },
+  {
+    "artist": "Olivian Nour",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.bandcamp.com/track/boracay-original-mix",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "city": "Bucharest",
+    "note": "The Boracay notes identify Olivian Nour as a producer from Bucharest."
+  },
+  {
+    "artist": "Robert David",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/robert-david-interview-tzinah-podcast-october-2019/",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "city": "Brașov",
+    "note": "Unfelde Records founder Robert David was born in Brașov and discusses the local scene in his Tzinah interview."
+  },
+  {
+    "artist": "Petrutt",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/petrutt-interview-tzinah-podcast-october-2020/",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "city": "Bucharest",
+    "note": "Tzinah’s interview introduces Petrutt as a Bucharest-based electronic producer."
+  },
+  {
+    "artist": "Sacke",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/sacke-interview-tzinah-podcast-october-2016/",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "city": "Bucharest",
+    "note": "The Tzinah interview identifies Sacke as a producer from Bucharest."
+  },
+  {
+    "artist": "Boggy",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/enakitohakamui",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec"
+    ],
+    "note": "The Resident Advisor profile for Enakito Hakamui lists Boggy as an alias and Romania as the artist’s base."
+  },
+  {
+    "artist": "Goras",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://www.beatport.com/release/sun-waves-ep/4507312",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec"
+    ],
+    "city": "Iași",
+    "note": "The Sun & Waves EP notes trace Goras’s career from Iași through Ibiza and London."
+  },
+  {
+    "artist": "Alex Kravitz",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.bandcamp.com/album/va-roman-tisme-session-one",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "Alex Kravitz opens Tzinah’s all-Romanian Roman Tisme Session One with Amfiteatru."
+  },
+  {
+    "artist": "Lixir",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.bandcamp.com/album/va-roman-tisme-session-one",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "Lixir contributed Sacadat to Tzinah’s all-Romanian Roman Tisme Session One."
+  },
+  {
+    "artist": "Mirel",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.bandcamp.com/album/va-roman-tisme-session-one",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "Mirel contributed Gnossienne Electrinique to Tzinah’s all-Romanian Roman Tisme Session One."
+  },
+  {
+    "artist": "Steve (RO)",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.bandcamp.com/album/va-roman-tisme-session-one",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "The label credits Steve (RO) on Uau in its all-Romanian Roman Tisme Session One."
+  },
+  {
+    "artist": "Hansel!",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/hansel/?lcp_page0=5",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "city": "Suceava",
+    "note": "Tzinah identifies Hansel! as a DJ and producer from Suceava."
+  },
+  {
+    "artist": "Macarie",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://meoko.net/news/romanian-dj-producers-to-watch-in-2019",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "city": "Cluj-Napoca",
+    "note": "MEOKO profiles Macarie in its survey of Romanian producers, tracing his work to Cluj-Napoca."
+  },
+  {
+    "artist": "Sonohat",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://meoko.net/news/romanian-dj-producers-to-watch-in-2019",
+    "hosts": [
+      "zebrarec",
+      "tzinahrecords"
+    ],
+    "note": "MEOKO profiles Sonohat and his work with Macarie in its survey of Romanian producers."
+  },
+  {
+    "artist": "iON",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/ion-interview-tzinah-podcast-june-2016/",
+    "hosts": [
+      "tzinahrecords",
+      "zebrarec"
+    ],
+    "city": "Târgu Mureș",
+    "note": "The Tzinah interview identifies iON as a DJ and producer from Târgu Mureș."
+  },
+  {
+    "artist": "Chrivu",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/chrivu",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "city": "Iași",
+    "note": "Chrivu lists Iași on his Resident Advisor profile."
+  },
+  {
+    "artist": "Vasiu",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/vasiu",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "The artist’s Resident Advisor profile links Vasiu to the Romanian scene and Tzinah Records."
+  },
+  {
+    "artist": "Nice 'N Trick",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://nicentrick.bandcamp.com/",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "city": "Bucharest",
+    "note": "The duo of Adrian Drăguţ and Leonard Constantin lists Bucharest as its base."
+  },
+  {
+    "artist": "Alex Simori",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/alex-simori-interview-tzinah-podcast-august-2018/",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "The artist’s Tzinah interview identifies Romania as his birthplace and childhood home."
+  },
+  {
+    "artist": "Bizar",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/bizar-interview-tzinah-podcast-may-2020/",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "city": "Bacău",
+    "note": "Bizar describes growing up around the Bacău music scene in a Tzinah interview."
+  },
+  {
+    "artist": "Gri",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://fr.ra.co/dj/gri",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "Resident Advisor identifies Gri as a London-based Romanian producer."
+  },
+  {
+    "artist": "Dubsons",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/vladarapasu",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "Vlad Arapașu’s artist biography documents his role as one half of Dubsons."
+  },
+  {
+    "artist": "Little Hado",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.bandcamp.com/album/va-underground-house-music-003",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "city": "Bucharest",
+    "note": "Tzinah identifies Little Hado and Arapu as Bucharest artists in its third Underground House Music collection."
+  },
+  {
+    "artist": "Nicholas Deca",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://nicholasdeca.bandcamp.com/",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "The producer describes himself as Romanian and based in London."
+  },
+  {
+    "artist": "diferiT",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.bandcamp.com/album/moods-ep",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "The Moods EP notes identify diferiT as a Romanian member of the Bucharest collective Trin."
+  },
+  {
+    "artist": "Egal 3",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://meoko.net/interviews/egal-3-talented-romanian-producer-interview-and-mix",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "city": "Bacău",
+    "note": "Sorin Rastoaca from Bacău releases music under both Egal 3 and Vid."
+  },
+  {
+    "artist": "Marcman",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.bandcamp.com/album/va-underground-house-music-001",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "The first Underground House Music compilation identifies Marcman as a Romanian producer."
+  },
+  {
+    "artist": "Fady",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.bandcamp.com/album/va-underground-house-music-001",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "city": "Bucharest",
+    "note": "Tzinah documents Fady’s place in the Bucharest DJ scene in its first Underground House Music compilation."
+  },
+  {
+    "artist": "Bayt",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.bandcamp.com/album/va-underground-house-music-001",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "Bayt contributed Memento to the inaugural Underground House Music collection of Romanian producers."
+  },
+  {
+    "artist": "Ecum",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.bandcamp.com/album/va-underground-house-music-001",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "Ecum is credited among the Romanian producers on the first Underground House Music release."
+  },
+  {
+    "artist": "Groove Soundsystem",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.bandcamp.com/album/va-underground-house-music-001",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "Tzinah identifies Groove Soundsystem as an early label act on its inaugural Romanian house collection."
+  },
+  {
+    "artist": "Anthony Rondelli",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.bandcamp.com/album/va-underground-house-music-001",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "Tzinah presents Rise of Volum on the first Underground House Music collection of Romanian producers."
+  },
+  {
+    "artist": "Matei Tulbure",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/mateitulbure",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "city": "Bucharest",
+    "note": "The TC Studio producer is credited under his full name on Tzinah and as Tulbure on Playedby."
+  },
+  {
+    "artist": "incolor",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/incolor/biography",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "city": "Cluj-Napoca",
+    "note": "The artist’s Resident Advisor biography places incolor in the Cluj underground."
+  },
+  {
+    "artist": "Puicea",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/puicea/",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "city": "Bucharest",
+    "note": "Tzinah documents Puicea’s path from Drobeta-Turnu Severin to the Bucharest club scene."
+  },
+  {
+    "artist": "Public Order",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.info/puicea/",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "The label’s biography of Puicea identifies him as part of the Public Order project."
+  },
+  {
+    "artist": "Iar",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://tzinahrecords.bandcamp.com/album/pasarele-sub-soare-ep",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "The label introduces Iar as a Romanian remixer on Puicea’s Pasarele Sub Soare EP."
+  },
+  {
+    "artist": "Kronstadt Impulse",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/kronstadtimpulse",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "Resident Advisor lists Romania for the project."
+  },
+  {
+    "artist": "Dirty Culture",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/dirtyculture",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "city": "Brașov",
+    "note": "The Amsterdam-based producer’s artist biography identifies Brașov as his birthplace."
+  },
+  {
+    "artist": "Ciupy",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/ciupy",
+    "hosts": [
+      "tzinahrecords"
+    ],
+    "note": "Ciupy’s Resident Advisor profile lists Romania. He appears with Mihai Bejenaru on Tzinah’s Slalom EP."
+  },
+  {
+    "artist": "Moldovan",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://www.transylvaniacalling.com/festival",
+    "hosts": [
+      "zebrarec"
+    ],
+    "city": "Târgu Mureș",
+    "note": "The Transylvania Calling biography identifies Moldovan as a DJ and producer born in Târgu Mureș."
+  },
+  {
+    "artist": "Asenn",
+    "genre": "romanian-minimal",
+    "scene": "minimal",
+    "source": "https://ra.co/dj/asenn",
+    "hosts": [
+      "zebrarec"
+    ],
+    "city": "Bucharest",
+    "note": "Resident Advisor locates the DJ and producer in Bucharest."
+  }
+]

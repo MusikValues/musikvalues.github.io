@@ -1,0 +1,634 @@
+[
+  {
+    "code": "US",
+    "artist": "SUSS",
+    "genre": "ambient-americana",
+    "host": "suss",
+    "source": "https://suss.bandcamp.com/",
+    "note": "SUSS are a New York City trio making ambient country music."
+  },
+  {
+    "code": "LT",
+    "artist": "Girių Dvasios",
+    "genre": "ambient-dub",
+    "host": "giriudvasios",
+    "source": "https://giriudvasios.bandcamp.com/",
+    "note": "The Lithuanian producer draws on Baltic culture and local forests in dub and dub techno recordings."
+  },
+  {
+    "code": "JP",
+    "artist": "Feryquitous",
+    "genre": "artcore",
+    "host": "feryquitous",
+    "source": "https://feryquitous.bandcamp.com/",
+    "note": "Feryquitous is a Japan-based electronic composer whose catalog includes ReAlt and Y."
+  },
+  {
+    "code": "US",
+    "artist": "DJ Technics",
+    "genre": "baltimore-club",
+    "host": "djtechnics",
+    "source": "https://djtechnics.bandcamp.com/",
+    "note": "The Baltimore DJ and producer helped develop Baltimore club music and influenced the Jersey club scene."
+  },
+  {
+    "code": "FR",
+    "artist": "King Doudou",
+    "genre": "bubbling",
+    "host": "kingdoudou",
+    "source": "https://kingdoudou.bandcamp.com/album/styndoudou-ep",
+    "note": "The France-based producer teamed up with styn on the five-track bubbling release STYNDOUDOU EP."
+  },
+  {
+    "code": "NL",
+    "artist": "DJ Hidden",
+    "genre": "crossbreed",
+    "host": "djhidden",
+    "source": "https://djhidden.bandcamp.com/track/scintillate",
+    "note": "Noël Wessels is based in Goes, where he produces drum and bass and hardcore as DJ Hidden."
+  },
+  {
+    "code": "NL",
+    "artist": "Ophidian",
+    "genre": "darkcore-edm",
+    "host": "ophidian",
+    "source": "https://ophidian.bandcamp.com/album/blackbox-kasamaan",
+    "note": "Ophidian lists the Netherlands on Blackbox: Kasamaan, a collection of industrial hardcore and dark ambient recordings."
+  },
+  {
+    "code": "BE",
+    "artist": "DBS",
+    "genre": "frapcore",
+    "host": "dbshc",
+    "source": "https://dbshc.bandcamp.com/",
+    "note": "The Belgian producer records frapcore, gabber and early hardcore."
+  },
+  {
+    "code": "FR",
+    "artist": "Striker",
+    "genre": "extratone",
+    "host": "striker-hardmusic",
+    "source": "https://striker-hardmusic.bandcamp.com/track/the-last-trauma",
+    "note": "The Paris-based producer tags The Last Trauma with extratone and splittercore."
+  },
+  {
+    "code": "NL",
+    "artist": "The Outside Agency",
+    "genre": "industrial-hardcore",
+    "host": "theoutsideagency",
+    "source": "https://theoutsideagency.bandcamp.com/",
+    "note": "The hardcore duo lists Goes, Netherlands, as its base and releases work with Ophidian and Sei2ure."
+  },
+  {
+    "code": "GB",
+    "artist": "Monk3ylogic",
+    "genre": "psybreaks",
+    "host": "monk3ylogic",
+    "source": "https://monk3ylogic.bandcamp.com/",
+    "note": "The Bristol project specializes in psychedelic breakbeats."
+  },
+  {
+    "code": "GB",
+    "artist": "Jamin Nimjah",
+    "genre": "raggacore",
+    "host": "jaminnimjah",
+    "source": "https://jaminnimjah.bandcamp.com/track/raggacore-mission",
+    "note": "The UK producer co-founded BBL Sound System and draws on the free party scene for a mix of jungle, tek and breakcore."
+  },
+  {
+    "code": "GB",
+    "artist": "Awakesy!",
+    "genre": "splittercore",
+    "host": "awakesy",
+    "source": "https://awakesy.bandcamp.com/album/the-abyss-of-false-loving-splittercore-arrangement",
+    "note": "The London musician, now known as Scarlet Rivers, released a splittercore arrangement of The Abyss of False Loving."
+  },
+  {
+    "code": "PT",
+    "artist": "DJ Ze MigL",
+    "genre": "wonky-techno",
+    "host": "djzemigl",
+    "source": "https://djzemigl.bandcamp.com/",
+    "note": "The Lisbon DJ produces techno that ranges from funky rhythms to harder material."
+  },
+  {
+    "code": "US",
+    "artist": "Yung Bae",
+    "genre": "future-funk",
+    "host": "yungbaebae",
+    "source": "https://yungbaebae.bandcamp.com/album/6ae",
+    "note": "Los Angeles producer Yung Bae tags 6AE with future funk, disco and vaporwave."
+  },
+  {
+    "code": "DE",
+    "artist": "VNV Nation",
+    "genre": "futurepop",
+    "host": "vnvnation",
+    "source": "https://vnvnation.bandcamp.com/",
+    "note": "Ronan Harris leads this alternative electronic project based in Hamburg."
+  },
+  {
+    "code": "GB",
+    "artist": "Featurecast",
+    "genre": "ghetto-funk",
+    "host": "featurecast",
+    "source": "https://featurecast.bandcamp.com/",
+    "note": "The Southampton DJ combines funk, hip-hop and breakbeats with drum and bass."
+  },
+  {
+    "code": "US",
+    "artist": "DJ Deeon",
+    "genre": "ghetto-house",
+    "host": "djdeeon1",
+    "source": "https://djdeeon1.bandcamp.com/",
+    "note": "The Chicago DJ’s catalog includes the Southside Basics and Trax 4 Daze series."
+  },
+  {
+    "code": "US",
+    "artist": "DJ Assault",
+    "genre": "ghettotech",
+    "host": "djassault",
+    "source": "https://djassault.bandcamp.com/",
+    "note": "The Detroit producer’s catalog includes Belle Isle Tech 2 and the Booty Trap Music EP."
+  },
+  {
+    "code": "GB",
+    "artist": "Ivy Lab",
+    "genre": "halftime",
+    "host": "ivylab",
+    "source": "https://ivylab.bandcamp.com/album/ourdogismissing",
+    "note": "The bass music project lists London as its home on the release OURDOGISMISSING."
+  },
+  {
+    "code": "IT",
+    "artist": "Alexander Robotnick",
+    "genre": "italo-disco",
+    "host": "alexanderrobotnick",
+    "source": "https://alexanderrobotnick.bandcamp.com/community",
+    "note": "The Italian DJ and producer first reached a wide audience with Problèmes d'amour in the early 1980s."
+  },
+  {
+    "code": "JP",
+    "artist": "Getty",
+    "genre": "j-core",
+    "host": "getty8getty",
+    "source": "https://getty8getty.bandcamp.com/",
+    "note": "The Tokyo producer and DJ is a member of the Japanese hardcore collective HARDCORE TANO*C."
+  },
+  {
+    "code": "US",
+    "artist": "UNIIQU3",
+    "genre": "jersey-club",
+    "host": "uniiqu3",
+    "source": "https://uniiqu3.bandcamp.com/album/phase-3",
+    "note": "The producer and DJ from Newark draws on Jersey club rhythms throughout PHASE 3."
+  },
+  {
+    "code": "DE",
+    "artist": "Arovane",
+    "genre": "leftfield",
+    "host": "arovane",
+    "source": "https://arovane.bandcamp.com/",
+    "note": "This German electronic music project releases soundscapes and electroacoustic sessions under the name Arovane."
+  },
+  {
+    "code": "RU",
+    "artist": "Bop",
+    "genre": "microfunk",
+    "host": "iambop",
+    "source": "https://iambop.bandcamp.com/album/neurotics-ep",
+    "note": "The Saint Petersburg producer tags Neurotics EP with microfunk, jungle and drum and bass."
+  },
+  {
+    "code": "GB",
+    "artist": "Bucky",
+    "genre": "neo-grime",
+    "host": "buckymusic",
+    "source": "https://buckymusic.bandcamp.com/album/mine",
+    "note": "The London artist’s album Mine draws on neo-grime and future garage."
+  },
+  {
+    "code": "CH",
+    "artist": "Ace Ventura",
+    "genre": "progressive-psytrance",
+    "host": "aceventura",
+    "source": "https://aceventura.bandcamp.com/",
+    "note": "The progressive psytrance DJ lists Switzerland as the project’s base."
+  },
+  {
+    "code": "GB",
+    "artist": "Coki",
+    "genre": "tearout",
+    "host": "cokidmz",
+    "source": "https://cokidmz.bandcamp.com/album/dhb",
+    "note": "The London dubstep producer is part of Digital Mystikz."
+  },
+  {
+    "code": "US",
+    "artist": "Glass Slipper",
+    "genre": "vocal-house",
+    "host": "glassslipperatx",
+    "source": "https://glassslipperatx.bandcamp.com/music",
+    "note": "Lisa Cork-Twiss and Brad Eller make vocal house together in Austin, Texas."
+  },
+  {
+    "code": "FR",
+    "artist": "Benou",
+    "genre": "frenchtek",
+    "host": "benou-macrocosme",
+    "source": "https://benou-macrocosme.bandcamp.com/album/protoprod-40-remastered",
+    "note": "The Tours producer came out of the French free party and metal scenes and tags Protoprod 40 with Frenchtek and hardtek."
+  },
+  {
+    "code": "DE",
+    "artist": "Oculus",
+    "genre": "psycore",
+    "host": "oculus-asd",
+    "source": "https://oculus-asd.bandcamp.com/",
+    "note": "The Krefeld live act and DJ produces psycore and hi-tech electronic music."
+  },
+  {
+    "code": "US",
+    "artist": "Santino Bontempo",
+    "genre": "acid-breaks",
+    "host": "santinobontempo",
+    "source": "https://santinobontempo.bandcamp.com/album/see-it-on-repeat",
+    "note": "The producer from St. Petersburg, Florida, combines house and acid breaks on See It On Repeat."
+  },
+  {
+    "code": "IT",
+    "artist": "Acid soniX",
+    "genre": "amigacore",
+    "host": "acidsonix",
+    "source": "https://acidsonix.bandcamp.com/music",
+    "note": "Enrico Sorbello, based in Acireale, began making music with an Amiga 500 and Aegis Sonix."
+  },
+  {
+    "code": "US",
+    "artist": "Qube Honey",
+    "genre": "breakbeat-hardcore",
+    "host": "qubehoney",
+    "source": "https://qubehoney.bandcamp.com/album/the-ooba-wawabass",
+    "note": "The Texas producer tags The Ooba / Wawabass with breakbeat hardcore and jungle."
+  },
+  {
+    "code": "GB",
+    "artist": "The New Netherwitton Boys (TN2B)",
+    "genre": "celtic-electronica",
+    "host": "thenewnetherwittonboys",
+    "source": "https://thenewnetherwittonboys.bandcamp.com/music",
+    "note": "The Edinburgh band combines Celtic music and electronica."
+  },
+  {
+    "code": "GB",
+    "artist": "Hugo Massien",
+    "genre": "deep-tech",
+    "host": "hugomassien",
+    "source": "https://hugomassien.bandcamp.com/",
+    "note": "The London producer draws on the history of UK dance music."
+  },
+  {
+    "code": "GB",
+    "artist": "Tom Carruthers",
+    "genre": "detroit-techno",
+    "host": "tomcarruthers",
+    "source": "https://tomcarruthers.bandcamp.com/album/programmed-world-3",
+    "note": "The UK producer wrote, mixed and produced Programmed World, tagging the release with Detroit techno and acid house."
+  },
+  {
+    "code": "GB",
+    "artist": "Blitz Lunar",
+    "genre": "digital-fusion",
+    "host": "blitzlunar",
+    "source": "https://blitzlunar.bandcamp.com/",
+    "note": "The Bristol musician makes digital fusion, chiptunes and game music."
+  },
+  {
+    "code": "JP",
+    "artist": "EmoCosine",
+    "genre": "future-core",
+    "host": "emocosine",
+    "source": "https://emocosine.bandcamp.com/music",
+    "note": "The Tokyo project’s releases include Find My Future and Shake The Future! EP."
+  },
+  {
+    "code": "HK",
+    "artist": "Ardolf",
+    "genre": "hard-renaissance",
+    "host": "ardolf",
+    "source": "https://ardolf.bandcamp.com/",
+    "note": "The Hong Kong producer writes hardcore electronic music featured in rhythm games."
+  },
+  {
+    "code": "AR",
+    "artist": "Cristian Bergagna",
+    "genre": "horror-synth",
+    "host": "cristianbergagna",
+    "source": "https://cristianbergagna.bandcamp.com/",
+    "note": "The Córdoba composer and producer works in horror synth and darkwave."
+  },
+  {
+    "code": "JP",
+    "artist": "Naotaka Anada",
+    "genre": "minimal-techno",
+    "host": "naotakaanada",
+    "source": "https://naotakaanada.bandcamp.com/music",
+    "note": "The electronic musician lists Sapporo, Japan, as home on the catalog that includes Machine Memory."
+  },
+  {
+    "code": "SE",
+    "artist": "DJ Seinfeld",
+    "genre": "lo-fi-house",
+    "host": "djseinfeld",
+    "source": "https://djseinfeld.com/about",
+    "note": "The Swedish producer emerged during the lo-fi house movement of the mid-2010s."
+  },
+  {
+    "code": "NL",
+    "artist": "猫 シ Corp.",
+    "genre": "mallsoft",
+    "host": "catsystemcorp",
+    "source": "https://en.wikipedia.org/wiki/Cat_System_Corp.",
+    "note": "Dutch musician Jornt Elzinga’s work under the name 猫 シ Corp. helped establish mallsoft."
+  },
+  {
+    "code": "CA",
+    "artist": "Blank Banshee",
+    "genre": "vaportrap",
+    "host": "blankbanshee",
+    "source": "https://www.paard.nl/en/event/blank-banshee-2/",
+    "note": "Canadian electronic artist Patrick Driscoll comes from Saint John, New Brunswick, and has worked in Vancouver."
+  },
+  {
+    "code": "BR",
+    "artist": "Machina Pensant",
+    "genre": "barber-beats",
+    "host": "machinapensant",
+    "source": "https://machinapensant.bandcamp.com/album/early-meditations",
+    "note": "The Brazilian electronic project combines barber beats with bossa nova and nu jazz on Early Meditations."
+  },
+  {
+    "code": "BR",
+    "artist": "DJ Alex BNH",
+    "genre": "brazilian-phonk",
+    "host": "djalexbnh",
+    "source": "https://djalexbnh.bandcamp.com/music",
+    "note": "The São Paulo DJ’s catalog includes Brazilian Phonk and a range of funk mandelão productions."
+  },
+  {
+    "code": "ID",
+    "artist": "ANIME-PROJECT",
+    "genre": "breakbeat-kota",
+    "host": "anime-project",
+    "source": "https://anime-project.bandcamp.com/",
+    "note": "The Bali producer has been making and remixing music since 2012, including the Breakbeat Archive series."
+  },
+  {
+    "code": "JP",
+    "artist": "lilmajime",
+    "genre": "broken-transmission",
+    "host": "lilmajime",
+    "source": "https://lilmajime.bandcamp.com/album/dawn-of-something-lovely",
+    "note": "The Japan-based producer tags Dawn of Something Lovely with broken transmission, signalwave and sound collage."
+  },
+  {
+    "code": "NG",
+    "artist": "DJ TOBZY IMOLE GIWA",
+    "genre": "cruise",
+    "host": "djtobzyimolegiwa",
+    "source": "https://djtobzyimolegiwa.bandcamp.com/album/7-in-1-cruise-beat",
+    "note": "Nigerian producer Oluwatobiloba Joshua works in the Lagos dance scene and released 7 in 1 Cruise Beat."
+  },
+  {
+    "code": "AU",
+    "artist": "nexketch",
+    "genre": "dariacore",
+    "host": "nexketch",
+    "source": "https://nexketch.bandcamp.com/track/u-know-i-love-you",
+    "note": "The Sydney producer’s releases combine dariacore with mashups and hyperpop."
+  },
+  {
+    "code": "JP",
+    "artist": "zensen",
+    "genre": "electro-swing",
+    "host": "zensen",
+    "source": "https://zensen.bandcamp.com/album/jive-round-1",
+    "note": "The Tokyo electro swing DJ released the Jive Round series."
+  },
+  {
+    "code": "RU",
+    "artist": "D.White",
+    "genre": "euro-disco",
+    "host": "dwhiteid",
+    "source": "https://dwhiteid.bandcamp.com/",
+    "note": "The Moscow artist records Eurodance and Italo disco as D.White."
+  },
+  {
+    "code": "ES",
+    "artist": "BZZHOUND",
+    "genre": "guaracha-edm",
+    "host": "bzzhound",
+    "source": "https://bzzhound.bandcamp.com/track/guaracha-del-johnny",
+    "note": "The Madrid producer draws on Colombia’s Atlantic coast traditions in Guaracha Del Johnny."
+  },
+  {
+    "code": "RU",
+    "artist": "amphetamine television",
+    "genre": "slushwave",
+    "host": "telepathtelepath",
+    "source": "https://telepathtelepath.bandcamp.com/album/--46",
+    "note": "The Mozhaysk producer describes signalwave and slushwave as the roots of this vaporwave project."
+  },
+  {
+    "code": "MX",
+    "artist": "Mappler",
+    "genre": "full-on",
+    "host": "mappler",
+    "source": "https://mappler.bandcamp.com/",
+    "note": "The Guadalajara producer specializes in night full-on psytrance."
+  },
+  {
+    "code": "ID",
+    "artist": "FAHMY FAY",
+    "genre": "jungle-dutch",
+    "host": "fahmyfay",
+    "source": "https://fahmyfay.bandcamp.com/track/ven-baila-fahmy-fay-edit",
+    "note": "The Indonesian producer’s edits include Ven Baila, tagged as dirty Dutch house."
+  },
+  {
+    "code": "JP",
+    "artist": "Yasuha.",
+    "genre": "kawaii-future-bass",
+    "host": "yasuha",
+    "source": "https://yasuha.bandcamp.com/",
+    "note": "The Tokyo producer includes kawaii future bass, electro pop and Vocaloid work in the project’s repertoire."
+  },
+  {
+    "code": "UA",
+    "artist": "ROZKVIT",
+    "genre": "krushclub",
+    "host": "rozkvit",
+    "source": "https://rozkvit.bandcamp.com/album/blue-sky",
+    "note": "The Ukrainian artist combines krushclub, phonk house and krushfunk on BLUE SKY."
+  },
+  {
+    "code": "IL",
+    "artist": "Trimix",
+    "genre": "nitzhonot",
+    "host": "trimix",
+    "source": "https://trimix.bandcamp.com/album/nitzho-journey",
+    "note": "The Israeli producer combines nitzhonot and Goa trance on nitzho journey."
+  },
+  {
+    "code": "BR",
+    "artist": "Uttara",
+    "genre": "progressive-trance",
+    "host": "uttara",
+    "source": "https://uttara.bandcamp.com/album/fiat-lux",
+    "note": "Brazilian producer Leonam Souza explores progressive and psychedelic trance as Uttara on Fiat Lux."
+  },
+  {
+    "code": "FR",
+    "artist": "KRB",
+    "genre": "rawphoric",
+    "host": "krbmusic",
+    "source": "https://krbmusic.bandcamp.com/",
+    "note": "The French producer records euphoric and rawphoric hardstyle under the initials of Keep Ravers Beats."
+  },
+  {
+    "code": "RU",
+    "artist": "Signore Serpente",
+    "genre": "ritual-ambient",
+    "host": "signoreserpente",
+    "source": "https://signoreserpente.bandcamp.com/album/arte-de-occulta",
+    "note": "The Moscow project describes its sound as ritual dark ambient and incorporates field recordings on Arte De Occulta."
+  },
+  {
+    "code": "BR",
+    "artist": "Joe S",
+    "genre": "sambass",
+    "host": "joesynth",
+    "source": "https://joesynth.bandcamp.com/track/in-project-santa-teresa-1997",
+    "note": "The Rio de Janeiro producer includes sambass and intelligent jungle among the styles of the 1997 recording Santa Teresa."
+  },
+  {
+    "code": "ZA",
+    "artist": "Fantasma",
+    "genre": "shangaan-electro",
+    "host": "fantasma",
+    "source": "https://fantasma.bandcamp.com/music",
+    "note": "Spoek Mathambo’s South African band weaves Shangaan electro and house into arrangements drawing on maskandi and punk."
+  },
+  {
+    "code": "NZ",
+    "artist": "stylah matrix",
+    "genre": "siren-jam",
+    "host": "matrixsaah",
+    "source": "https://matrixsaah.bandcamp.com/track/oh-pa-pa-matrix-saah-siren-jam",
+    "note": "The Auckland artist identifies OH PA PA as a siren jam in the track title."
+  },
+  {
+    "code": "PL",
+    "artist": "Future Synth",
+    "genre": "spacesynth",
+    "host": "future-synth",
+    "source": "https://future-synth.bandcamp.com/album/somewhere-in-the-galaxy",
+    "note": "The Krosno Odrzańskie project released the spacesynth album Somewhere In The Galaxy."
+  },
+  {
+    "code": "MX",
+    "artist": "Clap Freckles",
+    "genre": "tribal-guarachero",
+    "host": "clapfreckles",
+    "source": "https://clapfreckles.bandcamp.com/",
+    "note": "The Monterrey producer identifies with the tribal guaracha scene and releases music as Clap Freckles."
+  },
+  {
+    "code": "VN",
+    "artist": "LINH KU",
+    "genre": "vinahouse",
+    "host": "linhku",
+    "source": "https://linhku.bandcamp.com/album/alive-2",
+    "note": "The Vietnam-based artist tags Alive with Vinahouse, tech house and happy hardcore."
+  },
+  {
+    "code": "AU",
+    "artist": "Pspiralife",
+    "genre": "zenonesque",
+    "host": "pspiralife",
+    "source": "https://pspiralife.bandcamp.com/album/wabi-sabi",
+    "note": "The Melbourne producer places Wabi Sabi at the intersection of Zenonesque and dark progressive psytrance."
+  },
+  {
+    "code": "US",
+    "artist": "El Nomada",
+    "genre": "moombahcore",
+    "host": "elnomada",
+    "source": "https://elnomada.bandcamp.com/track/bounce",
+    "note": "The Kansas City producer pairs moombahcore and moombahton on Bounce."
+  },
+  {
+    "code": "IT",
+    "artist": "Amordex",
+    "genre": "melodic-house",
+    "host": "amordex",
+    "source": "https://amordex.bandcamp.com/track/amordex-you-know-original-mix-progressive-house",
+    "note": "The Italian producer blends melodic piano house with progressive house on You Know."
+  },
+  {
+    "code": "GB",
+    "artist": "arcade trauma",
+    "genre": "nerdcore-techno",
+    "host": "arcadetrauma",
+    "source": "https://arcadetrauma.bandcamp.com/",
+    "note": "The Liverpool producer behind Penta & Penko also makes breakcore and gabber."
+  },
+  {
+    "code": "GB",
+    "artist": "GIDEÖN",
+    "genre": "ballroom-house",
+    "host": "gideonuk",
+    "source": "https://gideonuk.bandcamp.com/album/the-afterparty-ep",
+    "note": "The London producer’s collaboration with Charles on The Afterparty EP draws on ballroom house and deep house."
+  },
+  {
+    "code": "FR",
+    "artist": "Le Dom",
+    "genre": "berite-club",
+    "host": "ledom",
+    "source": "https://ledom.bandcamp.com/album/castle-owner-ep",
+    "note": "The Paris producer’s Castle Owner EP is part of the Bérite Club scene alongside Sunareht, De Grandi and Teki Latex."
+  },
+  {
+    "code": "CA",
+    "artist": "Nightflyer",
+    "genre": "chillsynth",
+    "host": "nightflyer",
+    "source": "https://nightflyer.bandcamp.com/album/home",
+    "note": "Toronto artist Nightflyer blends chillsynth and synthwave on Imaginings and the collaboration Home with Eli X."
+  },
+  {
+    "code": "US",
+    "artist": "Aguila",
+    "genre": "progressive-house",
+    "host": "aguilamusic",
+    "source": "https://aguilamusic.bandcamp.com/album/the-club-on-27th-west",
+    "note": "The Chicago producer dedicates The Club On 27th West to early experiences mixing progressive house and trance."
+  },
+  {
+    "code": "JP",
+    "artist": "Zebar",
+    "genre": "tech-trance",
+    "host": "zebar-artist",
+    "source": "https://zebar-artist.bandcamp.com/album/trance-samurai",
+    "note": "The Tokyo artist tags Trance Samurai with tech trance, psytrance and uplifting trance."
+  },
+  {
+    "code": "JP",
+    "artist": "Nacre Repo",
+    "genre": "utopian-virtual",
+    "host": "nacrerepo",
+    "source": "https://nacrerepo.bandcamp.com/album/spaceworld-64",
+    "note": "The Toshima City project combines utopian virtual, broken transmission and vapornoise on SpaceWorld 64."
+  }
+]

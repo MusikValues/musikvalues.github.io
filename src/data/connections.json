@@ -1,0 +1,128 @@
+[
+  {
+    "id": "connections-piedmont-blues",
+    "title": "Kevin Coleman’s Imaginary Conversations",
+    "source": "Bandcamp",
+    "note": "The album notes trace Coleman’s fingerpicking to Piedmont blues and credit Trevor Nikrant with the synthesizer parts on this crossover recording.",
+    "url": "https://kevincolemancf.bandcamp.com/album/imaginary-conversations",
+    "topics": [
+      "synths"
+    ],
+    "genres": [
+      "piedmont-blues"
+    ]
+  },
+  {
+    "id": "connections-hill-country-blues",
+    "title": "Luther Dickinson on Prayer for Peace",
+    "source": "Tahoe Onstage",
+    "note": "Dickinson discusses the synths and arpeggiators that the North Mississippi Allstars brought to their hill country sound.",
+    "url": "https://tahoeonstage.com/genres/blues/luther-dickinson-qa/",
+    "topics": [
+      "synths",
+      "production"
+    ],
+    "genres": [
+      "hill-country-blues"
+    ]
+  },
+  {
+    "id": "connections-bulgarian-folk",
+    "title": "Oratnitza’s stage connections",
+    "source": "Oratnitza · Technical rider",
+    "note": "The Bulgarian folk fusion group specifies its Cat 5e link, XLR leads, main loudspeakers and monitor for the kaval player. The PDF also includes a channel list.",
+    "url": "https://gigmit-production.s3.amazonaws.com/uploads/media_item/894448/42139524.pdf",
+    "topics": [
+      "cables",
+      "soundsystem",
+      "diy"
+    ],
+    "genres": [
+      "bulgarian-folk"
+    ]
+  },
+  {
+    "id": "connections-hardstyle",
+    "title": "Defqon.1 audio feeds across multiple stages",
+    "source": "Mixlr",
+    "note": "Follow the stereo feeds from the hardstyle festival’s Dante network into the encoders for each live stream.",
+    "url": "https://mixlr.com/case-studies/defqon-1",
+    "topics": [
+      "cables",
+      "soundsystem"
+    ],
+    "genres": [
+      "hardstyle"
+    ]
+  },
+  {
+    "id": "connections-renaissance-polyphony",
+    "title": "Wiring a forty-part Renaissance motet",
+    "source": "Surrey Art Gallery · TechLab",
+    "note": "Page 89 shows the speaker positions and cable runs in Janet Cardiff’s installation of Thomas Tallis’ Spem in alium.",
+    "url": "https://sure.sunderland.ac.uk/id/eprint/16855/1/Graham_SurreyArtGallery_TechLab.pdf#page=89",
+    "topics": [
+      "cables",
+      "soundsystem"
+    ],
+    "genres": [
+      "renaissance-polyphony"
+    ]
+  },
+  {
+    "id": "connections-uk-garage",
+    "title": "A UK garage patch on a modular system",
+    "source": "Matrixsynth · Mars Machine",
+    "note": "The third performance, Shores, is a Burial-inspired UK garage piece. Compare the physical patch with the module routing described for other jams in the series.",
+    "url": "https://www.matrixsynth.com/2023/01/jamuary-2023-mars-machine.html",
+    "topics": [
+      "cables",
+      "synths",
+      "performance"
+    ],
+    "genres": [
+      "uk-garage"
+    ]
+  },
+  {
+    "id": "connections-amapiano",
+    "title": "Tracing the log drum signal path",
+    "source": "Music Production Wiki",
+    "note": "An interactive illustration follows the signal inside an amapiano log drum patch. The routing here is in software.",
+    "url": "https://musicproductionwiki.com/articles/how-to-recreate-the-amapiano-log-drum",
+    "topics": [
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "amapiano"
+    ]
+  },
+  {
+    "id": "connections-amapiano-midi",
+    "title": "An amapiano producer’s first MIDI controller",
+    "source": "Alliegator · YouTube",
+    "note": "A home studio demonstration with an Akai MPK keyboard provides a hardware reference for the MIDI side of an amapiano setup.",
+    "url": "https://www.youtube.com/watch?v=EIq1kX9j5Cw",
+    "topics": [
+      "diy"
+    ],
+    "genres": [
+      "amapiano"
+    ]
+  },
+  {
+    "id": "connections-amapiano-mixer",
+    "title": "Routing an amapiano beat in FL Studio",
+    "source": "Zos · YouTube",
+    "note": "Listen for how the loops are assigned at 03:08, then follow the mixer routing at 27:06 in this DJ Jaivane-style production.",
+    "url": "https://www.youtube.com/watch?v=KbncE-SVkjs",
+    "topics": [
+      "cables",
+      "mixing"
+    ],
+    "genres": [
+      "amapiano"
+    ]
+  }
+]

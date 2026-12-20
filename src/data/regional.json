@@ -1,0 +1,338 @@
+{
+  "genres": [
+    {
+      "id": "latin",
+      "name": "Latin music",
+      "intro": "Explore Caribbean, South American and diasporic sounds through dance rhythms and the musicians who play them.",
+      "aliases": [],
+      "children": [
+        {
+          "id": "reggaeton",
+          "name": "Reggaeton",
+          "intro": "Hear how producers vary the dembow pattern beneath a vocal.",
+          "aliases": [
+            "reggaetón"
+          ]
+        },
+        {
+          "id": "salsa",
+          "name": "Salsa",
+          "intro": "Follow the clave through a web of piano, bass and percussion.",
+          "aliases": []
+        },
+        {
+          "id": "cumbia",
+          "name": "Cumbia",
+          "intro": "Colombian gaita flutes and drums sit at the roots of a dance music that travelled across the Americas.",
+          "aliases": []
+        },
+        {
+          "id": "bossa-nova",
+          "name": "Bossa nova",
+          "intro": "A syncopated guitar pattern carries soft vocals and shifting chords.",
+          "aliases": []
+        },
+        {
+          "id": "tango",
+          "name": "Tango",
+          "intro": "Listen for the sharp accents, pauses and long melodic lines of the Río de la Plata.",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "id": "african",
+      "name": "African music",
+      "intro": "Explore distinct regional styles from Ghanaian guitar bands to South African club production.",
+      "aliases": [],
+      "children": [
+        {
+          "id": "amapiano",
+          "name": "Amapiano",
+          "intro": "A rolling log drum, spacious chords and a slow house pulse give dancers room to move.",
+          "aliases": []
+        },
+        {
+          "id": "afrobeat",
+          "name": "Afrobeat",
+          "intro": "Listen for long interlocking grooves, horns and call-and-response vocals.",
+          "aliases": []
+        },
+        {
+          "id": "highlife",
+          "name": "Highlife",
+          "intro": "Guitar figures and horn arrangements meet dance rhythms from Ghana and Nigeria.",
+          "aliases": []
+        },
+        {
+          "id": "gnawa",
+          "name": "Gnawa",
+          "intro": "A plucked guembri and metal castanets lock together beneath call and response in Morocco.",
+          "aliases": [
+            "gnaoua"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "south-asian",
+      "name": "South Asian music",
+      "intro": "Trace melodic improvisation, devotional singing and regional folk traditions across South Asia.",
+      "aliases": [],
+      "children": [
+        {
+          "id": "hindustani",
+          "name": "Hindustani classical",
+          "intro": "Follow the development of a raga through ornament, repetition and rhythmic variation.",
+          "aliases": []
+        },
+        {
+          "id": "carnatic",
+          "name": "Carnatic",
+          "intro": "Explore South Indian compositions and improvisation through melodic phrases and rhythmic cycles.",
+          "aliases": [
+            "karnatic"
+          ]
+        },
+        {
+          "id": "qawwali",
+          "name": "Qawwali",
+          "intro": "Lead and chorus trade devotional verses over a growing pulse of handclaps.",
+          "aliases": []
+        },
+        {
+          "id": "baul",
+          "name": "Baul song",
+          "intro": "Explore Bengal’s itinerant singers through voice, poetry and plucked strings.",
+          "aliases": []
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "field-reggaeton-building",
+      "title": "Building a reggaeton beat",
+      "source": "MusicRadar",
+      "url": "https://www.musicradar.com/news/beat-building-how-to-produce-a-reggaeton-beat",
+      "note": "Hear how kick and snare placement define a dembow groove.",
+      "genres": [
+        "reggaeton"
+      ],
+      "topics": [
+        "production",
+        "composition"
+      ]
+    },
+    {
+      "id": "field-reggaeton-producing",
+      "title": "Producing reggaeton",
+      "source": "MusicRadar",
+      "url": "https://www.musicradar.com/news/reggaeton-tips-bad-bunny",
+      "note": "A set of practical tips for drums, bass and the space around a vocal.",
+      "genres": [
+        "reggaeton"
+      ],
+      "topics": [
+        "production",
+        "mixing"
+      ]
+    },
+    {
+      "id": "field-salsa-danza",
+      "title": "Danza, salsa and reggaeton",
+      "source": "Smithsonian Folkways",
+      "url": "https://folkways.si.edu/lesson/fiesta-means-dancing/danza-salsa-and-reggaeton",
+      "note": "Compare dance forms by moving to recordings and identifying their rhythms.",
+      "genres": [
+        "salsa",
+        "reggaeton"
+      ],
+      "topics": [
+        "performance",
+        "archives"
+      ]
+    },
+    {
+      "id": "field-cumbia-los",
+      "title": "Los Gaiteros de San Jacinto",
+      "source": "Smithsonian Folkways",
+      "url": "https://folkways.si.edu/los-gaiteros-de-san-jacinto/latin-spoken-word-world/music/video/smithsonian",
+      "note": "Hear the ensemble discuss the gaita tradition behind Colombian cumbia.",
+      "genres": [
+        "cumbia"
+      ],
+      "topics": [
+        "performance",
+        "archives"
+      ]
+    },
+    {
+      "id": "field-bossa-nova-the",
+      "title": "The guitar of Luiz Bonfá",
+      "source": "Smithsonian Folkways",
+      "url": "https://folkways.si.edu/luiz-bonfa-brazilian-bossa-nova-guitarist/latin-world/music/article/smithsonian",
+      "note": "Discover the Brazilian guitarist through an account of his playing and recordings.",
+      "genres": [
+        "bossa-nova"
+      ],
+      "topics": [
+        "performance",
+        "archives"
+      ]
+    },
+    {
+      "id": "field-tango-argentine",
+      "title": "Argentine dance traditions",
+      "source": "Smithsonian Folkways",
+      "url": "https://folkways.si.edu/dance-traditions-argentina/chacarera-tango/music/tools-for-teaching/smithsonian",
+      "note": "Listening exercises contrast the steps and musical accents of tango and chacarera.",
+      "genres": [
+        "tango"
+      ],
+      "topics": [
+        "performance",
+        "composition"
+      ]
+    },
+    {
+      "id": "field-amapiano-inside",
+      "title": "Inside the amapiano sound",
+      "source": "Splice",
+      "url": "https://splice.com/blog/what-is-amapiano-music/",
+      "note": "Trace the South African scene through its artists, instruments and production choices.",
+      "genres": [
+        "amapiano"
+      ],
+      "topics": [
+        "production",
+        "sound-design"
+      ]
+    },
+    {
+      "id": "field-afrobeat-afrobeat",
+      "title": "Afrobeat rhythm library",
+      "source": "MusicRadar",
+      "url": "https://www.musicradar.com/news/tech/sampleradar-345-free-afrobeat-samples-365738",
+      "note": "Isolate parts of a groove with a collection of percussion and instrumental samples.",
+      "genres": [
+        "afrobeat"
+      ],
+      "topics": [
+        "production",
+        "archives"
+      ]
+    },
+    {
+      "id": "field-highlife-highlife",
+      "title": "Highlife in Ghana",
+      "source": "Smithsonian Folkways",
+      "url": "https://folkways.si.edu/yiadom-boakye-and-manhyia-tete-nwomkoro/highlife/world/music/track/smithsonian",
+      "note": "A Ghanaian recording by Yiadom Boakye and Manhyia Tete Nwomkoro. Full track sold separately.",
+      "genres": [
+        "highlife"
+      ],
+      "topics": [
+        "archives",
+        "performance"
+      ]
+    },
+    {
+      "id": "field-gnawa-gnawa",
+      "title": "Gnawa dancers in Marrakesh",
+      "source": "Smithsonian Folkways",
+      "url": "https://folkways.si.edu/gnawa-performers-in-marrakesh/gnawa-dancers/islamica-world/music/track/smithsonian",
+      "note": "Listen to a field recording excerpt from Music of Morocco. Full track sold separately.",
+      "genres": [
+        "gnawa"
+      ],
+      "topics": [
+        "archives",
+        "performance"
+      ]
+    },
+    {
+      "id": "field-african-songs",
+      "title": "Songs and chants from Ghana",
+      "source": "Smithsonian Folkways",
+      "url": "https://folkways.si.edu/west-african-song-chants-childrens-ghana/music/tools-for-teaching/smithsonian",
+      "note": "A teaching collection centered on group singing and rhythmic participation.",
+      "genres": [
+        "african"
+      ],
+      "topics": [
+        "performance",
+        "composition"
+      ]
+    },
+    {
+      "id": "field-hindustani-three",
+      "title": "Three ragas for sitar",
+      "source": "Smithsonian Folkways",
+      "url": "https://folkways.si.edu/shamim-ahmed/india-three-ragas/world/music/album/smithsonian",
+      "note": "Compare Shamim Ahmed’s interpretations through recordings and album notes.",
+      "genres": [
+        "hindustani"
+      ],
+      "topics": [
+        "performance",
+        "archives"
+      ]
+    },
+    {
+      "id": "field-carnatic-two",
+      "title": "Two vina masters",
+      "source": "Smithsonian Folkways",
+      "url": "https://folkways.si.edu/news-and-press/unesco-collection-week-5-india-two-vina-masters",
+      "note": "An introduction to two South Indian string traditions in the UNESCO collection.",
+      "genres": [
+        "carnatic"
+      ],
+      "topics": [
+        "performance",
+        "archives"
+      ]
+    },
+    {
+      "id": "field-qawwali-pakistan",
+      "title": "Pakistan • The Music of the Qawal",
+      "source": "Smithsonian Folkways",
+      "url": "https://folkways.si.edu/pakistan-the-music-of-the-qawal/world/music/album/smithsonian",
+      "note": "Listen to excerpts and read about devotional performance in Pakistan.",
+      "genres": [
+        "qawwali"
+      ],
+      "topics": [
+        "performance",
+        "archives"
+      ]
+    },
+    {
+      "id": "field-baul-baul",
+      "title": "Baul song in Bengal",
+      "source": "Smithsonian Folkways",
+      "url": "https://folkways.si.edu/purna-chandra-das-and-party/baul-song/music/track/smithsonian",
+      "note": "An archived performance by Purna Chandra Das and Party. Full track sold separately.",
+      "genres": [
+        "baul"
+      ],
+      "topics": [
+        "performance",
+        "archives"
+      ]
+    },
+    {
+      "id": "field-south-asian-classical",
+      "title": "Classical and folk traditions in India",
+      "source": "Smithsonian Folkways",
+      "url": "https://folkways.si.edu/news-and-press/unesco-collection-week-56-classical-and-folk-traditions-in-indian-music",
+      "note": "Read about the different Indian traditions documented in the UNESCO collection.",
+      "genres": [
+        "south-asian"
+      ],
+      "topics": [
+        "archives"
+      ]
+    }
+  ]
+}

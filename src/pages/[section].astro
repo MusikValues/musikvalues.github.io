@@ -1,0 +1,26 @@
+---
+import {path} from '../lib/path'
+import Site from '../layouts/Site.astro'
+import Hero from '../components/Hero.astro'
+import Directory from '../components/Directory.astro'
+import Ribbon from '../components/Ribbon.astro'
+import {sections,type Section} from '../lib/catalog'
+import {stories} from '../lib/news'
+import {sectionDesks} from '../lib/feeds'
+export function getStaticPaths() {
+  return Object.keys(sections).map(section=>({params:{section}}))
+}
+const key=Astro.params.section as Section
+const sectionsInfo={
+  studio:['Making music','From the first rehearsal to the final master. Browse recording sessions, interviews and production techniques.'],
+  research:['Music & science','Explore studies, instrument design, field recordings and music archives.'],
+  communities:['Conversations','Find specialist groups, forums and discussions with musicians and engineers.'],
+  diy:['Plans & guides','Find speaker plans, synth manuals, plugin tutorials and wiring guides at their original sources.']
+} as const
+const [label,text]=sectionsInfo[key]
+---
+<Site active={key} title={sections[key].name}>
+  <Hero title={sections[key].name} label={label} scene={key==='diy'?'soundsystem':key}><p>{text}</p>{key==='research'&&<a style="color:var(--mint)" href={path('research/styles/')}>Studies, discoveries &amp; innovations by style →</a>}</Hero>
+  <Ribbon feed={stories.filter(s=>sectionDesks[key].includes(s.desk))} section={key}/>
+  <Directory section={key}/>
+</Site>

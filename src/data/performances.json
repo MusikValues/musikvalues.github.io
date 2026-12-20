@@ -1,0 +1,1643 @@
+[
+  {
+    "id": "stage-new-orleans-jazz",
+    "title": "Preservation Hall Jazz Band at Tiny Desk",
+    "source": "NPR Music",
+    "url": "https://www.youtube.com/watch?v=iYqZg-YQWH0",
+    "note": "Pick out the lead horn, then follow how the other players answer it between phrases.",
+    "genres": [
+      "new-orleans-jazz"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-swing",
+    "title": "Count Basie Orchestra plays One O’Clock Jump",
+    "source": "Count Basie",
+    "url": "https://www.youtube.com/watch?v=AEjq69KG9i4",
+    "note": "Listen for the short riffs that pass between brass and reeds in this 1987 TV performance.",
+    "genres": [
+      "swing"
+    ],
+    "topics": [
+      "performance",
+      "archives"
+    ]
+  },
+  {
+    "id": "stage-bebop",
+    "title": "A Night in Tunisia at Massey Hall",
+    "source": "Jazz at Massey Hall · 1953",
+    "url": "https://www.youtube.com/watch?v=LT7-rLEIlKU",
+    "note": "Follow Charlie Parker and Dizzy Gillespie through the tune’s sudden shifts in feel.",
+    "genres": [
+      "bebop"
+    ],
+    "topics": [
+      "performance",
+      "archives"
+    ]
+  },
+  {
+    "id": "stage-modal-jazz",
+    "title": "Miles Davis plays So What",
+    "source": "Miles Davis",
+    "url": "https://www.youtube.com/watch?v=zqNTltOGh5c",
+    "note": "Follow the bass figure and the answering chords as the whole band moves up a semitone.",
+    "genres": [
+      "modal-jazz"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-free-jazz",
+    "title": "Brötzmann, Parker and Drake at Vision Festival",
+    "source": "Arts for Art",
+    "url": "https://www.youtube.com/watch?v=vABKgT6Np3A",
+    "note": "Track how bass and drums respond when Peter Brötzmann changes the intensity of a phrase.",
+    "genres": [
+      "free-jazz"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-jazz-fusion",
+    "title": "Snarky Puppy plays Lingus",
+    "source": "GroundUP Music NYC",
+    "url": "https://www.youtube.com/watch?v=L_XJ_s5IsQc",
+    "note": "Watch the rhythm section respond to Cory Henry’s keyboard solo in a session recorded without overdubs.",
+    "genres": [
+      "jazz-fusion"
+    ],
+    "topics": [
+      "performance",
+      "recording"
+    ]
+  },
+  {
+    "id": "stage-piedmont-blues",
+    "title": "John Cephas and Phil Wiggins play Dog Days of August",
+    "source": "Smithsonian Folkways",
+    "url": "https://www.youtube.com/watch?v=Mc2BWs8Ilzw",
+    "note": "Follow the alternating bass under the vocal and listen for the harmonica replies.",
+    "genres": [
+      "piedmont-blues"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-chicago-blues",
+    "title": "Muddy Waters performs Mannish Boy",
+    "source": "Muddy Waters",
+    "url": "https://www.youtube.com/watch?v=2QoBR-F3tp4",
+    "note": "Count the space between the vocal calls and the band’s repeated unison figure.",
+    "genres": [
+      "chicago-blues"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-hill-country-blues",
+    "title": "Cedric Burnside plays Hill Country Love",
+    "source": "Audiotree",
+    "url": "https://www.youtube.com/watch?v=YkmbWZ1U9cw",
+    "note": "Follow the guitar riff through the vocal phrases and listen for small changes in the accents.",
+    "genres": [
+      "hill-country-blues"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-texas-blues",
+    "title": "Stevie Ray Vaughan plays Pride and Joy",
+    "source": "Stevie Ray Vaughan & Double Trouble",
+    "url": "https://www.youtube.com/watch?v=kfjXp4KTTY8",
+    "note": "Watch the picking hand keep a shuffle moving between the bass notes at Montreux in 1982.",
+    "genres": [
+      "texas-blues"
+    ],
+    "topics": [
+      "performance",
+      "archives"
+    ]
+  },
+  {
+    "id": "stage-gregorian-chant",
+    "title": "Salve Regina in the solemn tone",
+    "source": "Harpa Dei",
+    "url": "https://www.youtube.com/watch?v=0ddLO5VT2jg",
+    "note": "Notice which syllables stretch over many notes and where the voices breathe together.",
+    "genres": [
+      "gregorian-chant"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-renaissance-polyphony",
+    "title": "The Sixteen sing Carver, Ramsey and Tallis",
+    "source": "AVROTROS Klassiek",
+    "url": "https://www.youtube.com/watch?v=3mHi_Jvuf2g",
+    "note": "Choose a single vocal line and follow it as the other parts enter around it.",
+    "genres": [
+      "renaissance-polyphony"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-baroque",
+    "title": "Bach’s first cello suite, BWV 1007",
+    "source": "Netherlands Bach Society",
+    "url": "https://www.youtube.com/watch?v=cGnZHIY_hoQ",
+    "note": "Hear how the solo cello suggests a bass line and a melody inside the Prelude’s broken chords.",
+    "genres": [
+      "baroque"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-opera",
+    "title": "Diana Damrau sings the Queen of the Night aria",
+    "source": "Royal Ballet and Opera",
+    "url": "https://www.youtube.com/watch?v=YuBeBjqKSGQ",
+    "note": "Compare the crisp repeated high notes with the longer phrases in Mozart’s The Magic Flute.",
+    "genres": [
+      "opera"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-orchestral",
+    "title": "Beethoven’s Fifth Symphony in Frankfurt",
+    "source": "Frankfurt Radio Symphony",
+    "url": "https://www.youtube.com/watch?v=fuPrcnpIRx8",
+    "note": "Watch Andrés Orozco-Estrada cue the pauses and restarts in the opening movement.",
+    "genres": [
+      "orchestral"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-classical-minimalism",
+    "title": "Steve Reich’s Clapping Music",
+    "source": "London Sinfonietta",
+    "url": "https://www.youtube.com/watch?v=liYkRarIDfo",
+    "note": "Keep one pattern going as the second player moves the same rhythm out of alignment.",
+    "genres": [
+      "classical-minimalism"
+    ],
+    "topics": [
+      "performance",
+      "composition"
+    ]
+  },
+  {
+    "id": "stage-romanian-folk",
+    "title": "Taraf de Haïdouks plays a hora",
+    "source": "Taraf de Haïdouks",
+    "url": "https://www.youtube.com/watch?v=LfN3JAUmOsY",
+    "note": "Listen for the flute melody above the hammered strings of the țambal in this 2012 performance.",
+    "genres": [
+      "romanian-folk"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-bulgarian-folk",
+    "title": "The Bulgarian Voices Angelite sing Kafal Sviri",
+    "source": "JARO Medien",
+    "url": "https://www.youtube.com/watch?v=levOES7XmEY",
+    "note": "Follow how the upper voices move against held notes in this live choir recording.",
+    "genres": [
+      "bulgarian-folk"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-irish-traditional",
+    "title": "Dervish at An Harp Tavern",
+    "source": "TG4 · Geantraí",
+    "url": "https://www.youtube.com/watch?v=zLX7P-HDPbo",
+    "note": "Watch the players phrase a tune together while adding individual ornaments.",
+    "genres": [
+      "irish-traditional"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-old-time",
+    "title": "Arkansas Traveler on fiddle and banjo",
+    "source": "Hillary Klug",
+    "url": "https://www.youtube.com/watch?v=SG6vXZUmSxM",
+    "note": "Watch Klug keep time with her feet as she plays alongside banjo player Jim Wood.",
+    "genres": [
+      "old-time"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-sea-shanties",
+    "title": "Fisherman’s Friends sing South Australia",
+    "source": "Fisherman’s Friends",
+    "url": "https://www.youtube.com/watch?v=ZdWyliE5Qt4",
+    "note": "Listen for the cue that brings the whole group back in after each solo line.",
+    "genres": [
+      "sea-shanties"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-fado",
+    "title": "Mariza sings Fado Curvo",
+    "source": "INA Music Live",
+    "url": "https://www.youtube.com/watch?v=Y2IT5dtERSk",
+    "note": "Follow the way Mariza delays a syllable and then catches up with the accompaniment.",
+    "genres": [
+      "fado"
+    ],
+    "topics": [
+      "performance",
+      "archives"
+    ]
+  },
+  {
+    "id": "stage-bluegrass",
+    "title": "Billy Strings plays Dust in a Baggie",
+    "source": "Grand Ole Opry",
+    "url": "https://www.youtube.com/watch?v=Y6CyQftidOw",
+    "note": "Watch how the guitar shifts between rhythmic backing and fast single-note runs.",
+    "genres": [
+      "bluegrass"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-western-swing",
+    "title": "Asleep at the Wheel plays Route 66",
+    "source": "Austin City Limits",
+    "url": "https://www.youtube.com/watch?v=x3AugGjNF0I",
+    "note": "Follow the swing pulse under the vocal and the short instrumental replies.",
+    "genres": [
+      "western-swing"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-honky-tonk",
+    "title": "Dwight Yoakam plays Guitars, Cadillacs",
+    "source": "Farm Aid",
+    "url": "https://www.youtube.com/watch?v=rtkeCC3Z27I",
+    "note": "Listen for the guitar fills between vocal lines in this 1990 festival performance.",
+    "genres": [
+      "honky-tonk"
+    ],
+    "topics": [
+      "performance",
+      "archives"
+    ]
+  },
+  {
+    "id": "stage-nashville-sound",
+    "title": "Patsy Cline sings Crazy live",
+    "source": "Patsy Cline",
+    "url": "https://www.youtube.com/watch?v=am93eKnCKSw",
+    "note": "Trace the slides into sustained notes and the way Cline releases the ends of words.",
+    "genres": [
+      "nashville-sound"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-bakersfield-sound",
+    "title": "Buck Owens performs Act Naturally",
+    "source": "Buck Owens",
+    "url": "https://www.youtube.com/watch?v=nkKxK2Z2QFs",
+    "note": "Listen for bright guitar accents in the gaps left by the vocal melody.",
+    "genres": [
+      "bakersfield-sound"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-delta-blues",
+    "title": "Son House plays Death Letter Blues",
+    "source": "Son House",
+    "url": "https://www.youtube.com/watch?v=y_BnN_C2SQA",
+    "note": "Compare the shape of the sung line with the slide guitar phrase that follows it.",
+    "genres": [
+      "delta-blues"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-psych-rock",
+    "title": "King Gizzard & The Lizard Wizard in session",
+    "source": "KEXP",
+    "url": "https://www.youtube.com/watch?v=Qxxz7Tgfsv4",
+    "note": "Follow the repeating guitar figures in Doom City and Sleep Drifter.",
+    "genres": [
+      "psych-rock"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-prog-rock",
+    "title": "Yes plays Roundabout at the Rainbow",
+    "source": "Yes",
+    "url": "https://www.youtube.com/watch?v=lHNy-Wlf_UA",
+    "note": "Follow the bass line through the changing sections of this 1972 London performance.",
+    "genres": [
+      "prog-rock"
+    ],
+    "topics": [
+      "performance",
+      "archives"
+    ]
+  },
+  {
+    "id": "stage-grunge",
+    "title": "Soundgarden plays Black Hole Sun in Seattle",
+    "source": "Soundgarden",
+    "url": "https://www.youtube.com/watch?v=c1hCg6_Zvns",
+    "note": "Listen to the switch from the shifting verse chords to the sustained chorus in this 1996 recording.",
+    "genres": [
+      "grunge"
+    ],
+    "topics": [
+      "performance",
+      "archives"
+    ]
+  },
+  {
+    "id": "stage-indie-rock",
+    "title": "Alvvays in the KEXP studio",
+    "source": "KEXP",
+    "url": "https://www.youtube.com/watch?v=VhYQbtNCAyU",
+    "note": "Compare the way the guitars frame Molly Rankin’s voice on Archie, Marry Me and Party Police.",
+    "genres": [
+      "indie-rock"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-shoegaze",
+    "title": "Slowdive plays Star Roving",
+    "source": "KEXP",
+    "url": "https://www.youtube.com/watch?v=Aw3qv0ltEmY",
+    "note": "Pick out the recurring guitar figure beneath the sustained layers of sound.",
+    "genres": [
+      "shoegaze"
+    ],
+    "topics": [
+      "performance",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "stage-garage-rock",
+    "title": "The Hives at KEXP",
+    "source": "KEXP",
+    "url": "https://www.youtube.com/watch?v=WewP6H3HomE",
+    "note": "Watch how the band signals stops and re-entries in a seven-song live set.",
+    "genres": [
+      "garage-rock"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-thrash-metal",
+    "title": "Metallica plays Battery in Nagoya",
+    "source": "Metallica",
+    "url": "https://www.youtube.com/watch?v=3-OCWSMNGfc",
+    "note": "Listen for the precise stops in the main riff during this 1986 concert.",
+    "genres": [
+      "thrash-metal"
+    ],
+    "topics": [
+      "performance",
+      "archives"
+    ]
+  },
+  {
+    "id": "stage-death-metal",
+    "title": "Cannibal Corpse plays Make Them Suffer",
+    "source": "Bloodstock Open Air",
+    "url": "https://www.youtube.com/watch?v=aF0yNmaG5zM",
+    "note": "Track where the drums double the guitar rhythm and where the two parts separate.",
+    "genres": [
+      "death-metal"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-black-metal",
+    "title": "Emperor at Wacken Open Air 2014",
+    "source": "WackenTV",
+    "url": "https://www.youtube.com/watch?v=BG-CjYes3os",
+    "note": "Follow the high guitar lines through two songs and listen for changes in drum density.",
+    "genres": [
+      "black-metal"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-doom-metal",
+    "title": "Candlemass at Wacken Open Air 2013",
+    "source": "WackenTV",
+    "url": "https://www.youtube.com/watch?v=NBuo0jm3RLI",
+    "note": "Choose a slow riff and count how long the band lets each chord ring before the next attack.",
+    "genres": [
+      "doom-metal"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-djent",
+    "title": "Periphery plays Marigold",
+    "source": "Periphery",
+    "url": "https://www.youtube.com/watch?v=zBWURleQuLc",
+    "note": "Watch the fretting and picking hands work together through the opening guitar figure.",
+    "genres": [
+      "djent"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-hardcore-punk",
+    "title": "Bad Brains plays Banned in D.C. at CBGB",
+    "source": "Bad Brains",
+    "url": "https://www.youtube.com/watch?v=RWpMbSdpPsE",
+    "note": "Follow the abrupt change in pace in this December 1982 New York performance.",
+    "genres": [
+      "hardcore-punk"
+    ],
+    "topics": [
+      "performance",
+      "archives"
+    ]
+  },
+  {
+    "id": "stage-post-punk",
+    "title": "IDLES in the KEXP studio",
+    "source": "KEXP",
+    "url": "https://www.youtube.com/watch?v=5Sbbiv5iSiQ",
+    "note": "Hear how the band builds tension in Colossus before changing pace.",
+    "genres": [
+      "post-punk"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-pop-punk",
+    "title": "Green Day plays Basket Case live",
+    "source": "Green Day",
+    "url": "https://www.youtube.com/watch?v=bIa8xMiFWvI",
+    "note": "Count the bars from the opening guitar and voice to the full band’s entrance.",
+    "genres": [
+      "pop-punk"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-riot-grrrl",
+    "title": "Kat Moss covers Bikini Kill’s Rebel Girl",
+    "source": "Event Santa Cruz",
+    "url": "https://www.youtube.com/watch?v=BVZP40eJV6Q",
+    "note": "Follow how the Scowl vocalist phrases the verses and invites a response in the chorus.",
+    "genres": [
+      "riot-grrrl"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-midwest-emo",
+    "title": "American Football plays Never Meant",
+    "source": "Polyvinyl Records",
+    "url": "https://www.youtube.com/watch?v=iGaWEQF2VPo",
+    "note": "Follow one guitar through the interlocking opening patterns at Webster Hall.",
+    "genres": [
+      "midwest-emo"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-synth-pop",
+    "title": "CHVRCHES at MusicfestNW",
+    "source": "KEXP",
+    "url": "https://www.youtube.com/watch?v=ipE-tnRh4fE",
+    "note": "Compare the live keyboard parts and vocal hooks in Recover and The Mother We Share.",
+    "genres": [
+      "synth-pop"
+    ],
+    "topics": [
+      "performance",
+      "synths"
+    ]
+  },
+  {
+    "id": "stage-dream-pop",
+    "title": "Beach House at Kings Theatre",
+    "source": "Pitchfork",
+    "url": "https://www.youtube.com/watch?v=j5Tt8bmeCBA",
+    "note": "Listen for the way a repeating guitar line leaves space for the vocal to stretch across bars.",
+    "genres": [
+      "dream-pop"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-k-pop",
+    "title": "BTS at Tiny Desk",
+    "source": "NPR Music",
+    "url": "https://www.youtube.com/watch?v=gFYAXsa7pe8",
+    "note": "Compare the handoffs between vocalists and rappers over the live band.",
+    "genres": [
+      "k-pop"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-hyperpop",
+    "title": "100 gecs in Los Angeles",
+    "source": "Boiler Room",
+    "url": "https://www.youtube.com/watch?v=8NWHnWbpxmc",
+    "note": "Follow the sudden changes in tempo and texture as the duo moves between tracks in a DJ set.",
+    "genres": [
+      "hyperpop"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-art-pop",
+    "title": "FKA twigs at Tiny Desk",
+    "source": "NPR Music",
+    "url": "https://www.youtube.com/watch?v=NNodeNnXWy0",
+    "note": "Notice how a change in vocal register can alter the mood of a sparse arrangement.",
+    "genres": [
+      "art-pop"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-funk",
+    "title": "George Clinton and the P-Funk All Stars at Tiny Desk",
+    "source": "NPR Music",
+    "url": "https://www.youtube.com/watch?v=IxAcW7zgAD4",
+    "note": "Choose one rhythm part and follow it as vocal and instrumental responses pile up.",
+    "genres": [
+      "funk"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-motown",
+    "title": "The Temptations’ 1967 television medley",
+    "source": "The Ed Sullivan Show",
+    "url": "https://www.youtube.com/watch?v=KLjryDAyn9Y",
+    "note": "Watch how the singers move between four songs, including My Girl, without losing the pulse.",
+    "genres": [
+      "motown"
+    ],
+    "topics": [
+      "performance",
+      "archives"
+    ]
+  },
+  {
+    "id": "stage-memphis-soul",
+    "title": "Otis Redding sings Try a Little Tenderness",
+    "source": "Reelin’ in the Years Archives",
+    "url": "https://www.youtube.com/watch?v=IQ9n2_5mbig",
+    "note": "Listen to Redding shorten his phrases as the band builds momentum in this 1967 performance.",
+    "genres": [
+      "memphis-soul"
+    ],
+    "topics": [
+      "performance",
+      "archives"
+    ]
+  },
+  {
+    "id": "stage-neo-soul",
+    "title": "Erykah Badu at Tiny Desk",
+    "source": "NPR Music",
+    "url": "https://www.youtube.com/watch?v=4cfmEgpOOZk",
+    "note": "Compare where Badu starts each phrase with where the drummer places the backbeat.",
+    "genres": [
+      "neo-soul"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-contemporary-rnb",
+    "title": "H.E.R. at Tiny Desk",
+    "source": "NPR Music",
+    "url": "https://www.youtube.com/watch?v=hxxcEzM8r-4",
+    "note": "Track the space between the lead vocal and the guitar responses in a live arrangement.",
+    "genres": [
+      "contemporary-rnb"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-boom-bap",
+    "title": "Mobb Deep performs Shook Ones",
+    "source": "KEXP",
+    "url": "https://www.youtube.com/watch?v=ifhrSc5Ke5g",
+    "note": "Follow the changes in cadence over the same repeating beat in this 2014 studio performance.",
+    "genres": [
+      "boom-bap"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-trap",
+    "title": "Future performs Puffin on Zootiez",
+    "source": "Vevo",
+    "url": "https://www.youtube.com/watch?v=UvifzytbHDY",
+    "note": "Compare the rhythm of the repeated hook with the denser syllables in the verses.",
+    "genres": [
+      "trap"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-drill",
+    "title": "Headie One freestyles with Kenny Allstar",
+    "source": "BBC Radio 1Xtra",
+    "url": "https://www.youtube.com/watch?v=QtmxoTXJNLA",
+    "note": "Listen for the rests Headie One leaves between lines and where he comes back against the drums.",
+    "genres": [
+      "drill"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-instrumental-hip-hop",
+    "title": "DJ Shadow in the KEXP studio",
+    "source": "KEXP",
+    "url": "https://www.youtube.com/watch?v=eK6bdim2Vuc",
+    "note": "Start with Ubu and follow how the drums and sampled layers change as the set unfolds.",
+    "genres": [
+      "instrumental-hip-hop"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-lo-fi-hip-hop",
+    "title": "Tajima Hal’s live SP-404 set",
+    "source": "Le Mellotron",
+    "url": "https://www.youtube.com/watch?v=c9ksTvWXrzU",
+    "note": "Watch how the sampler becomes a performance instrument as one beat gives way to the next.",
+    "genres": [
+      "lo-fi-hip-hop"
+    ],
+    "topics": [
+      "performance",
+      "production"
+    ]
+  },
+  {
+    "id": "stage-jazz-rap",
+    "title": "Digable Planets at THING Festival",
+    "source": "KEXP",
+    "url": "https://www.youtube.com/watch?v=EYXl6LOHvWU",
+    "note": "Follow the shift in vocal rhythm from one MC to the next on Where I’m From.",
+    "genres": [
+      "jazz-rap"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-g-funk",
+    "title": "Warren G and Brady Watt revisit Regulate",
+    "source": "Warren G",
+    "url": "https://www.youtube.com/watch?v=iDTgMhwBlKI",
+    "note": "Hear the relationship between bass and vocal phrasing in this stripped-down arrangement.",
+    "genres": [
+      "g-funk"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-turntablism",
+    "title": "DJ Craze performs a Traktor routine",
+    "source": "Native Instruments",
+    "url": "https://www.youtube.com/watch?v=aCA4yiPfFIg",
+    "note": "Watch how record movement and crossfader cuts divide a sample into rhythmic phrases.",
+    "genres": [
+      "turntablism"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-ska",
+    "title": "The Skatalites at Rototom Sunsplash 2022",
+    "source": "Rototom Sunsplash",
+    "url": "https://www.youtube.com/watch?v=f65cYOYD6Ao",
+    "note": "Count the offbeat chords beneath the horn lines and listen for the handoff to each soloist.",
+    "genres": [
+      "ska"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-rocksteady",
+    "title": "Alton Ellis and the Flames sing Rock Steady",
+    "source": "Trojan Records",
+    "url": "https://www.youtube.com/watch?v=PZgWYquCoIY",
+    "note": "Follow the bass melody against the short offbeat chords in Duke Reid’s 1967 production.",
+    "genres": [
+      "rocksteady"
+    ],
+    "topics": [
+      "performance",
+      "archives"
+    ]
+  },
+  {
+    "id": "stage-reggae",
+    "title": "Toots and the Maytals perform Pressure Drop",
+    "source": "Toots and the Maytals",
+    "url": "https://www.youtube.com/watch?v=YZ59ysc3E9s",
+    "note": "Listen to the backing voices answer Toots and then lock into the refrain.",
+    "genres": [
+      "reggae"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-roots-reggae",
+    "title": "Burning Spear at Rototom Sunsplash 2023",
+    "source": "Rototom Sunsplash",
+    "url": "https://www.youtube.com/watch?v=TVPBHaWPdsc",
+    "note": "Follow the bass underneath the vocal chants as the band stretches out the grooves.",
+    "genres": [
+      "roots-reggae"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-dub",
+    "title": "Mad Professor mixes live at Studio Um Dois",
+    "source": "Cidade Verde Sounds",
+    "url": "https://www.youtube.com/watch?v=YcbaHhAftLY",
+    "note": "Watch which parts disappear from the mix and which linger as echoes.",
+    "genres": [
+      "dub"
+    ],
+    "topics": [
+      "performance",
+      "mixing",
+      "production"
+    ]
+  },
+  {
+    "id": "stage-dancehall",
+    "title": "Sean Paul at Tiny Desk",
+    "source": "NPR Music",
+    "url": "https://www.youtube.com/watch?v=XyHkoKwPtaw",
+    "note": "Compare the delivery of the hooks with the tightly packed rhythmic verses.",
+    "genres": [
+      "dancehall"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-lovers-rock",
+    "title": "Janet Kay sings Silly Games",
+    "source": "Janet Kay",
+    "url": "https://www.youtube.com/watch?v=wAIKntHtS3o",
+    "note": "Follow Kay’s climb into the high register above a relaxed reggae rhythm.",
+    "genres": [
+      "lovers-rock"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-reggaeton",
+    "title": "J Balvin at Tiny Desk",
+    "source": "NPR Music",
+    "url": "https://www.youtube.com/watch?v=coMyNfnNBs4",
+    "note": "Listen for the way the band carries the dembow rhythm under a quieter vocal arrangement.",
+    "genres": [
+      "reggaeton"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-salsa",
+    "title": "Marc Anthony performs Vivir Mi Vida",
+    "source": "Marc Anthony",
+    "url": "https://www.youtube.com/watch?v=fM8GGdIgCwY",
+    "note": "Follow the call and response between Anthony and the chorus as the brass enters.",
+    "genres": [
+      "salsa"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-cumbia",
+    "title": "Los Gaiteros de San Jacinto in Vienna",
+    "source": "OM Producciones Music",
+    "url": "https://www.youtube.com/watch?v=AdrFcobZAkE",
+    "note": "Listen for the gaita flute lines above the repeating drum patterns in Fuego de Cumbia.",
+    "genres": [
+      "cumbia"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-bossa-nova",
+    "title": "Jobim and Sinatra perform The Girl from Ipanema",
+    "source": "Frank Sinatra",
+    "url": "https://www.youtube.com/watch?v=NldPFVKYmiw",
+    "note": "Compare the phrasing of the English and Portuguese lines in this 1967 television performance.",
+    "genres": [
+      "bossa-nova"
+    ],
+    "topics": [
+      "performance",
+      "archives"
+    ]
+  },
+  {
+    "id": "stage-tango",
+    "title": "Piazzolla’s Libertango in Buenos Aires",
+    "source": "EuroArts",
+    "url": "https://www.youtube.com/watch?v=Nkrv20RmlPw",
+    "note": "Follow the repeating rhythmic figure through Daniel Barenboim’s performance with the Buenos Aires Philharmonic.",
+    "genres": [
+      "tango"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-amapiano",
+    "title": "Major League DJz at Grand Beach Africa",
+    "source": "Major League DJz",
+    "url": "https://www.youtube.com/watch?v=l53ib3uFGts",
+    "note": "Track how the DJs bring a new bass pattern into the mix without interrupting the dance pulse.",
+    "genres": [
+      "amapiano"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-afrobeat",
+    "title": "Seun Kuti and Egypt 80 at KEXP",
+    "source": "KEXP",
+    "url": "https://www.youtube.com/watch?v=w5BRd7XPzzI",
+    "note": "Start with Stand Well Well and pick out the guitar patterns beneath the horn section.",
+    "genres": [
+      "afrobeat"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-highlife",
+    "title": "Ebo Taylor at Afrika Festival Hertme",
+    "source": "Afrika Festival Hertme",
+    "url": "https://www.youtube.com/watch?v=vO1AU3y5_DI",
+    "note": "Follow the guitar accents in the opening of Taylor’s 2010 festival set.",
+    "genres": [
+      "highlife"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-gnawa",
+    "title": "Hamid El Kasri at Studio Hiba",
+    "source": "Hamid El Kasri",
+    "url": "https://www.youtube.com/watch?v=K-xymUfJCgw",
+    "note": "Listen for the low guembri line under the voices in Moulay Ahmed and Lalla Aicha.",
+    "genres": [
+      "gnawa"
+    ],
+    "topics": [
+      "performance",
+      "recording"
+    ]
+  },
+  {
+    "id": "stage-hindustani",
+    "title": "Raag Bhairavi on sitar and tabla",
+    "source": "Darbar Festival",
+    "url": "https://www.youtube.com/watch?v=ZtOQ49_hO8s",
+    "note": "Follow the exchange of phrases between Niladri Kumar and Pandit Subhankar Banerjee.",
+    "genres": [
+      "hindustani"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-carnatic",
+    "title": "The Mysore Brothers play Raga Charukesi",
+    "source": "Darbar Festival",
+    "url": "https://www.youtube.com/watch?v=8akkfjZbiw4",
+    "note": "Compare the slides and ornaments as the two violinists trade phrases.",
+    "genres": [
+      "carnatic"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-qawwali",
+    "title": "Nusrat Fateh Ali Khan at WOMAD Yokohama",
+    "source": "Real World Records",
+    "url": "https://www.youtube.com/watch?v=-KhGnR5C-N4",
+    "note": "Listen for the chorus and handclaps beneath the solo lines in this 1992 performance of Haq Ali Ali Haq.",
+    "genres": [
+      "qawwali"
+    ],
+    "topics": [
+      "performance",
+      "archives"
+    ]
+  },
+  {
+    "id": "stage-baul",
+    "title": "Parvathy Baul at Bangla Sangskriti Utsab",
+    "source": "Bengal Foundation",
+    "url": "https://www.youtube.com/watch?v=ow_UwSDTeyw",
+    "note": "Watch how voice and movement mark the pulse of a Baul song in Sylhet.",
+    "genres": [
+      "baul"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-electronic",
+    "title": "Jean-Michel Jarre plays Oxygène in Poland",
+    "source": "Jean-Michel Jarre",
+    "url": "https://www.youtube.com/watch?v=ZSeZjU8LACA",
+    "note": "Trace a recurring synth melody across changes in texture and register in this concert arrangement.",
+    "genres": [
+      "electronic"
+    ],
+    "topics": [
+      "performance",
+      "synths"
+    ]
+  },
+  {
+    "id": "stage-techno",
+    "title": "Jeff Mills closes 909 Festival",
+    "source": "909 Festival",
+    "url": "https://www.youtube.com/watch?v=-eFVczwzoDQ",
+    "note": "Watch Mills change the beat in real time on a Roland TR-909 at the 2016 festival.",
+    "genres": [
+      "techno"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-dub-techno",
+    "title": "A live hardware set with Martin Stürtzer",
+    "source": "Martin Stürtzer",
+    "url": "https://www.youtube.com/watch?v=AF475abm1qw",
+    "note": "Follow how Stürtzer layers sustained chords and echoes over a sequenced beat.",
+    "genres": [
+      "dub-techno"
+    ],
+    "topics": [
+      "performance",
+      "synths",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "stage-house",
+    "title": "Kerri Chandler in London",
+    "source": "Boiler Room",
+    "url": "https://www.youtube.com/watch?v=K23EMICW8W8",
+    "note": "Pick a transition and listen for the moment the incoming record takes over the bass line.",
+    "genres": [
+      "house"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-deep-house",
+    "title": "Louie Vega in London",
+    "source": "Boiler Room",
+    "url": "https://www.youtube.com/watch?v=i-NYNfJxjz8",
+    "note": "Count how many bars Vega lets a chord or vocal phrase run across a transition.",
+    "genres": [
+      "deep-house"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-ambient",
+    "title": "An ambient set on three Moog instruments",
+    "source": "Benjamin Frauenstein",
+    "url": "https://www.youtube.com/watch?v=3Eqnd_nT44A",
+    "note": "Watch the Mother-32, DFAM and Subharmonicon build a slowly changing patch together.",
+    "genres": [
+      "ambient"
+    ],
+    "topics": [
+      "performance",
+      "synths",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "stage-trance",
+    "title": "Six hours of trance classics",
+    "source": "Armin van Buuren",
+    "url": "https://www.youtube.com/watch?v=Uht6xAGabCA",
+    "note": "Compare the length and placement of breakdowns across this A State of Trance classics set.",
+    "genres": [
+      "trance"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-drum-and-bass",
+    "title": "Andy C at Ultra Miami 2025",
+    "source": "Andy C",
+    "url": "https://www.youtube.com/watch?v=ykcmjm0Jgq4",
+    "note": "Listen for the short window when the drums of two tracks play together.",
+    "genres": [
+      "drum-and-bass"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-jungle",
+    "title": "Nia Archives in London",
+    "source": "Boiler Room",
+    "url": "https://www.youtube.com/watch?v=jO5JhZNSjUA",
+    "note": "Follow the chopped breaks across transitions and listen for how vocal samples mark a change.",
+    "genres": [
+      "jungle"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-uk-garage",
+    "title": "DJ EZ in London",
+    "source": "Boiler Room",
+    "url": "https://www.youtube.com/watch?v=OraL6lKoyXE",
+    "note": "Watch how quick fader cuts change the accents of a swinging garage beat.",
+    "genres": [
+      "uk-garage"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-dubstep",
+    "title": "Mala at DEEP MEDi in London",
+    "source": "Boiler Room",
+    "url": "https://www.youtube.com/watch?v=Hkgik4edDpY",
+    "note": "Listen for the space Mala leaves between low bass notes and the next snare hit.",
+    "genres": [
+      "dubstep"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-idm",
+    "title": "Aphex Twin at Field Day 2023",
+    "source": "NTS",
+    "url": "https://www.youtube.com/watch?v=fkmo-LseN0c",
+    "note": "Explore the 360° recording and follow the shifts between intricate drums and sustained textures.",
+    "genres": [
+      "idm"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-breakbeat",
+    "title": "Stanton Warriors at The Steel Yard",
+    "source": "Free From Sleep",
+    "url": "https://www.youtube.com/watch?v=mAiWySOYiS0",
+    "note": "Hear the change in swing when the duo moves between breaks and UK garage.",
+    "genres": [
+      "breakbeat"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-electro",
+    "title": "DJ Stingray 313 in Cologne",
+    "source": "Boiler Room",
+    "url": "https://www.youtube.com/watch?v=xFuSdO_-Esg",
+    "note": "Count the irregular kick accents against the snare as one electro track gives way to another.",
+    "genres": [
+      "electro"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-grime",
+    "title": "Dizzee Rascal and guests on Sixty Minutes Live",
+    "source": "BBC Radio 1Xtra",
+    "url": "https://www.youtube.com/watch?v=NOIF7iUn-Z8",
+    "note": "Compare the rhythmic placement of lines by Dizzee Rascal, Lethal Bizzle and other MCs.",
+    "genres": [
+      "grime"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-acid-house",
+    "title": "DJ Pierre in Los Angeles",
+    "source": "Boiler Room",
+    "url": "https://www.youtube.com/watch?v=-bicMOFbBMI",
+    "note": "Trace the changing tone of acid bass lines through a 75-minute set.",
+    "genres": [
+      "acid-house"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-tech-house",
+    "title": "Blackchild at Defected HQ",
+    "source": "Defected Records",
+    "url": "https://www.youtube.com/watch?v=HmTpQqD-HrA",
+    "note": "Follow the relationship between bass riffs and clipped percussion across each blend.",
+    "genres": [
+      "tech-house"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-afro-house",
+    "title": "Black Coffee and THEMBA at The Lab NYC",
+    "source": "Mixmag",
+    "url": "https://www.youtube.com/watch?v=1h2CZHNa3wE",
+    "note": "Listen for the percussion patterns that carry the pulse underneath long vocal passages.",
+    "genres": [
+      "afro-house"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-minimal-techno",
+    "title": "Plastikman at Detroit’s Packard Plant",
+    "source": "Richie Hawtin",
+    "url": "https://www.youtube.com/watch?v=loLocHuYqLs",
+    "note": "Listen for small variations in the repeating drum patterns in this 1994 live set.",
+    "genres": [
+      "minimal-techno"
+    ],
+    "topics": [
+      "performance",
+      "archives"
+    ]
+  },
+  {
+    "id": "stage-romanian-minimal",
+    "title": "Premiesku at Neversea 2018",
+    "source": "Mixmag",
+    "url": "https://www.youtube.com/watch?v=2EU97Tv7wLs",
+    "note": "Follow the Romanian trio as they add small rhythmic details to a steady bass groove.",
+    "genres": [
+      "romanian-minimal"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-hard-techno",
+    "title": "Sara Landry at Teletech Festival 2023",
+    "source": "Boiler Room",
+    "url": "https://www.youtube.com/watch?v=EIQlDpgAY5Y",
+    "note": "Track how Landry uses short breaks to change the weight of the returning kick.",
+    "genres": [
+      "hard-techno"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-hardgroove",
+    "title": "1Morning plays hardgroove at HÖR Berlin",
+    "source": "HÖR Berlin",
+    "url": "https://www.youtube.com/watch?v=5xQWy_DlBDE",
+    "note": "Loop this short excerpt to hear how overlapping drum patterns keep the groove moving.",
+    "genres": [
+      "hardgroove"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-psytrance",
+    "title": "Astrix at Boom Festival 2018",
+    "source": "Astrix",
+    "url": "https://www.youtube.com/watch?v=fBT0Gm6kYUE",
+    "note": "Compare the rolling bass before a breakdown with the pattern that returns after it.",
+    "genres": [
+      "psytrance"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-goa-trance",
+    "title": "Astral Projection live in Goa",
+    "source": "Astral Projection",
+    "url": "https://www.youtube.com/watch?v=DOb0s-Y0c1w",
+    "note": "Follow a single synth motif through the overlapping melodic lines in this 2024 set.",
+    "genres": [
+      "goa-trance"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-hardstyle",
+    "title": "Headhunterz at Defqon.1 in 2018",
+    "source": "Q-dance",
+    "url": "https://www.youtube.com/watch?v=LnFi1YmUAgU",
+    "note": "Listen for the changing pitch of the kick beneath the main synth melody.",
+    "genres": [
+      "hardstyle"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-hardtek",
+    "title": "Guigoo’s hardtek mix",
+    "source": "UndergroundTekno",
+    "url": "https://www.youtube.com/watch?v=l0xLP5ehFJ0",
+    "note": "Use the track list to compare the relationship between kick and bass across producers.",
+    "genres": [
+      "hardtek"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-footwork",
+    "title": "DJ Manny’s Footwork Therapy in Chicago",
+    "source": "Boiler Room",
+    "url": "https://www.youtube.com/watch?v=t8sl48gKh0s",
+    "note": "Tap the pulse underneath the fast vocal cuts and listen for changes in the kick pattern.",
+    "genres": [
+      "footwork"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-jazz",
+    "title": "Ron Carter at Tiny Desk",
+    "source": "NPR Music",
+    "url": "https://www.youtube.com/watch?v=9ix2DCAzDp0",
+    "note": "Follow Carter’s bass line and hear how its direction changes as he accompanies each phrase.",
+    "genres": [
+      "jazz"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-blues",
+    "title": "Buddy Guy plays Born to Play Guitar",
+    "source": "Austin City Limits",
+    "url": "https://www.youtube.com/watch?v=bz2UnydkfQM",
+    "note": "Compare the timing of Guy’s vocal calls with the bends in his guitar replies.",
+    "genres": [
+      "blues"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-classical",
+    "title": "Maria João Pires plays Mozart’s Piano Concerto No. 20",
+    "source": "Deutsche Grammophon",
+    "url": "https://www.youtube.com/watch?v=tMS-IHwU90s",
+    "note": "Hear how the pianist enters after the orchestral opening under Pierre Boulez.",
+    "genres": [
+      "classical"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-folk",
+    "title": "Shirley Collins at Tiny Desk",
+    "source": "NPR Music",
+    "url": "https://www.youtube.com/watch?v=n8SdsHsiZ7k",
+    "note": "Follow how Collins varies the length of a line to accommodate each verse.",
+    "genres": [
+      "folk"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-country",
+    "title": "Vince Gill and Benny G at the Grand Ole Opry",
+    "source": "Grand Ole Opry",
+    "url": "https://www.youtube.com/watch?v=N-KW_-4i0us",
+    "note": "Compare the two singers’ phrasing in Whenever You Come Around.",
+    "genres": [
+      "country"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-rock",
+    "title": "Foo Fighters play Everlong at Wembley",
+    "source": "Foo Fighters",
+    "url": "https://www.youtube.com/watch?v=NWU33fvPxd0",
+    "note": "Trace the shifts in dynamics through this 2008 stadium performance.",
+    "genres": [
+      "rock"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-metal",
+    "title": "Judas Priest plays The Hellion and Electric Eye",
+    "source": "Judas Priest",
+    "url": "https://www.youtube.com/watch?v=af1DAWB2mrw",
+    "note": "Follow the harmonised guitars into the main riff during the Fuel for Life tour.",
+    "genres": [
+      "metal"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-punk",
+    "title": "Ramones play Blitzkrieg Bop live",
+    "source": "Ramones",
+    "url": "https://www.youtube.com/watch?v=joaCop7n0KE",
+    "note": "Count how quickly the band moves from the opening riff into the shouted refrain.",
+    "genres": [
+      "punk"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-pop",
+    "title": "Dua Lipa at Tiny Desk",
+    "source": "NPR Music",
+    "url": "https://www.youtube.com/watch?v=F4neLJQC1_E",
+    "note": "Listen for the backing vocals and instrumental parts that carry the hooks in this live arrangement.",
+    "genres": [
+      "pop"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-rnb-soul",
+    "title": "Alicia Keys at Tiny Desk",
+    "source": "NPR Music",
+    "url": "https://www.youtube.com/watch?v=uwUt1fVLb3E",
+    "note": "Compare the accents Keys plays on the piano with the rhythm of her vocal phrases.",
+    "genres": [
+      "rnb-soul"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-hip-hop",
+    "title": "Kendrick Lamar performs i on Saturday Night Live",
+    "source": "Kendrick Lamar",
+    "url": "https://www.youtube.com/watch?v=sop2V_MREEI",
+    "note": "Hear how Lamar shifts his cadence over the band’s repeating groove.",
+    "genres": [
+      "hip-hop"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-reggae-dub",
+    "title": "Subatomic Sound System at KEXP",
+    "source": "KEXP",
+    "url": "https://www.youtube.com/watch?v=Y5hcn7HCk9Q",
+    "note": "Listen for live echoes in the group’s tribute to Lee “Scratch” Perry.",
+    "genres": [
+      "reggae-dub"
+    ],
+    "topics": [
+      "performance",
+      "mixing"
+    ]
+  },
+  {
+    "id": "stage-latin",
+    "title": "Natalia Lafourcade at Tiny Desk",
+    "source": "NPR Music",
+    "url": "https://www.youtube.com/watch?v=JODaYjDyjyQ",
+    "note": "Follow the interplay of guitar and voice through Lafourcade’s live arrangements.",
+    "genres": [
+      "latin"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-african",
+    "title": "Cheick Hamala Diabate at Tiny Desk",
+    "source": "NPR Music",
+    "url": "https://www.youtube.com/watch?v=ykEnSrhinvs",
+    "note": "Listen for the repeating plucked patterns in this performance of music from Mali.",
+    "genres": [
+      "african"
+    ],
+    "topics": [
+      "performance"
+    ]
+  },
+  {
+    "id": "stage-south-asian",
+    "title": "Anoushka Shankar in the KEXP studio",
+    "source": "KEXP",
+    "url": "https://www.youtube.com/watch?v=4d8Qey7xdkg",
+    "note": "Follow a sitar phrase as Shankar varies its shape and timing over the accompaniment.",
+    "genres": [
+      "south-asian"
+    ],
+    "topics": [
+      "performance"
+    ]
+  }
+]

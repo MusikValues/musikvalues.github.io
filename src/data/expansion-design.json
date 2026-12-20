@@ -1,0 +1,820 @@
+[
+  {
+    "id": "next-design-detroit-techno",
+    "title": "Detroit techno bass in Serum",
+    "source": "YouTube",
+    "note": "A bass patch shared by deep house and Detroit techno. Follow the envelope changes that leave space for the kick.",
+    "url": "https://www.youtube.com/watch?v=6FFM5ikCKjQ",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "detroit-techno"
+    ]
+  },
+  {
+    "id": "next-design-chicago-house",
+    "title": "Chicago house on the Korg M1",
+    "source": "YouTube",
+    "note": "Hear the M1 software instrument in a house arrangement, with the piano attack set against the drum machine.",
+    "url": "https://www.youtube.com/watch?v=39MxErSU09o",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "chicago-house"
+    ]
+  },
+  {
+    "id": "next-design-progressive-house",
+    "title": "Progressive house pluck in Serum",
+    "source": "YouTube",
+    "note": "Listen for the short filter sweep on each note and the longer tail behind the repeated figure.",
+    "url": "https://www.youtube.com/watch?v=Rm4yUORzkbo",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "progressive-house"
+    ]
+  },
+  {
+    "id": "next-design-french-house",
+    "title": "Daft Synths for Serum",
+    "source": "YouTube",
+    "note": "A French house preset demonstration. Compare the short chord stabs with the longer filtered tones.",
+    "url": "https://www.youtube.com/watch?v=qJnJR2cCz-s",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "french-house"
+    ]
+  },
+  {
+    "id": "next-design-acid-techno",
+    "title": "Acid techno in FL Studio",
+    "source": "YouTube",
+    "note": "Follow the producer’s Serum sounds in a running acid pattern and hear how the resonance changes its bite.",
+    "url": "https://www.youtube.com/watch?v=SE1lkdyJZwY",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "acid-techno"
+    ]
+  },
+  {
+    "id": "next-design-melodic-techno",
+    "title": "A melodic techno arpeggio in Vital",
+    "source": "YouTube",
+    "note": "Trace the movement of a repeating synthesizer figure through the patch settings in this walkthrough.",
+    "url": "https://www.youtube.com/watch?v=G9U9R26aYXc",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "melodic-techno"
+    ]
+  },
+  {
+    "id": "next-design-liquid-dnb",
+    "title": "Random Movement style bass in Serum",
+    "source": "DNB Academy",
+    "note": "A liquid drum and bass patch built around the sustained low notes of a Random Movement style bass line.",
+    "url": "https://www.youtube.com/watch?v=WQL3XuEppoM",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "liquid-dnb"
+    ]
+  },
+  {
+    "id": "next-design-neurofunk",
+    "title": "Modulated neurofunk bass",
+    "source": "DNB Academy",
+    "note": "A Serum walkthrough that puts the changing upper harmonics of a heavy bass sound under the microscope.",
+    "url": "https://www.youtube.com/watch?v=1XS1HGjvnos",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "neurofunk"
+    ]
+  },
+  {
+    "id": "next-design-gabber",
+    "title": "Gabber kicks in Vital",
+    "source": "YouTube",
+    "note": "A breakcore producer isolates the gabber kick. Listen to the point where its distorted tail becomes a pitched note.",
+    "url": "https://www.youtube.com/watch?v=EAS6N8Sjwi8",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "gabber"
+    ]
+  },
+  {
+    "id": "next-design-breakcore",
+    "title": "Snafu’s breakcore patches",
+    "source": "YouTube",
+    "note": "A Serum bank demonstration with lead and bass sounds designed to cut across fast, chopped breaks.",
+    "url": "https://www.youtube.com/watch?v=NeabBgoTUcg",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "breakcore"
+    ]
+  },
+  {
+    "id": "next-design-synthwave",
+    "title": "Synthwave bass in Vital",
+    "source": "Syntorial",
+    "note": "Compare the starting waveform with the finished bass patch in this illustrated synth lesson.",
+    "url": "https://www.syntorial.com/tutorials/synthwave-bass/",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "synthwave"
+    ]
+  },
+  {
+    "id": "next-design-vaporwave",
+    "title": "Vaporwave pad in Serum",
+    "source": "YouTube",
+    "note": "Follow the construction of a sustained chord sound, listening for the soft attack and pitch movement between voices.",
+    "url": "https://www.youtube.com/watch?v=qNSRLYDpy7g",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "vaporwave"
+    ]
+  },
+  {
+    "id": "next-design-trip-hop",
+    "title": "Joshua Casper’s trip hop bass",
+    "source": "YouTube",
+    "note": "A FabFilter One patch for a gritty trip hop bass part. Listen for the edge of the note against its low fundamental.",
+    "url": "https://www.youtube.com/watch?v=EJ96S2Arrmk",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "trip-hop"
+    ]
+  },
+  {
+    "id": "next-design-downtempo",
+    "title": "Downtempo presets for Serum",
+    "source": "ModeAudio",
+    "note": "A commercial sound bank with previews of slow-moving pads and bass tones for downtempo arrangements.",
+    "url": "https://modeaudio.com/product/desert-highway-serum-downtempo-presets",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "downtempo"
+    ]
+  },
+  {
+    "id": "next-design-experimental",
+    "title": "Linda Audio’s Digimorph",
+    "source": "KVR Audio",
+    "note": "A software synth for experiments with digital wave shapes. Compare the rough transitions between timbres with the filtered result.",
+    "url": "https://www.kvraudio.com/product/digimorph-by-linda-audio/details",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "experimental"
+    ]
+  },
+  {
+    "id": "next-design-noise",
+    "title": "NANDroid noise synthesizer",
+    "source": "KVR Audio",
+    "note": "A virtual noise instrument from Fugue State Audio. Listen for pitch-like patterns that emerge from its abrasive output.",
+    "url": "https://www.kvraudio.com/product/nandroid-by-fugue-state-audio",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "noise"
+    ]
+  },
+  {
+    "id": "next-design-drone",
+    "title": "SUPERDRIFT generative instrument",
+    "source": "KVR Audio",
+    "note": "A drone instrument that generates slow changes in held textures. Listen for layers moving at different rates.",
+    "url": "https://www.kvraudio.com/product/superdrift-by-superlover-music-labs/",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "drone"
+    ]
+  },
+  {
+    "id": "next-design-musique-concrete",
+    "title": "Konkrete and the recorded object",
+    "source": "Soniccouture",
+    "note": "A Kontakt percussion library inspired by musique concrète. Compare the attacks of found objects with conventional drum sounds.",
+    "url": "https://www.soniccouture.com/en/products/32-drums/g40-konkrete/",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "musique-concrete"
+    ]
+  },
+  {
+    "id": "next-design-industrial",
+    "title": "NOVAkILL’s iDkILLER",
+    "source": "KVR Audio",
+    "note": "An industrial band’s phase distortion instrument. The listing documents its original Windows plugin format and controls.",
+    "url": "https://www.kvraudio.com/product/idkiller_by_novakill",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "industrial"
+    ]
+  },
+  {
+    "id": "next-design-gangsta-rap",
+    "title": "West Coast lead synths",
+    "source": "Integraudio",
+    "note": "A selection of software instruments for the G-funk whine heard on West Coast gangsta rap records.",
+    "url": "https://integraudio.com/7-best-west-coast-plugins/",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "gangsta-rap"
+    ]
+  },
+  {
+    "id": "next-design-cloud-rap",
+    "title": "Urban Clouds",
+    "source": "Arturia",
+    "note": "A cloud rap and trap preset collection. Listen to the detuned layers that hang behind the vocal register.",
+    "url": "https://www.arturia.com/store/presets-sound-banks/urban/trap/urban_clouds",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ],
+    "genres": [
+      "cloud-rap"
+    ]
+  },
+  {
+    "id": "next-design-cool-jazz",
+    "title": "Muted cool jazz trumpet",
+    "source": "Big Fish Audio",
+    "note": "The Vintage Horns 2 manual identifies a dedicated cool jazz trumpet patch and lists the articulations available for phrasing.",
+    "url": "https://www3.bigfishaudio.com/downloads/VintageHorns2_Manual.pdf#page=4",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "cool-jazz"
+    ]
+  },
+  {
+    "id": "next-design-gypsy-jazz",
+    "title": "Django Gypsy Jazz Guitar",
+    "source": "Impact Soundworks",
+    "note": "Three sampled instruments for this guitar tradition. Compare the picked melody with the clipped rhythm accompaniment.",
+    "url": "https://impactsoundworks.com/product/django-gypsy-jazz-guitar/",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "gypsy-jazz"
+    ]
+  },
+  {
+    "id": "next-design-rock-and-roll",
+    "title": "The twang of Shreddage 3 Telos",
+    "source": "Impact Soundworks",
+    "note": "Listen for the sharp pick attack of a single-coil electric guitar in early rock and roll rhythm parts.",
+    "url": "https://impactsoundworks.com/product/shreddage-3-telos/",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "rock-and-roll"
+    ]
+  },
+  {
+    "id": "next-design-blues-rock",
+    "title": "Blues Rock for Elastik",
+    "source": "KVR Audio",
+    "note": "Ueberschall’s blues rock sound bank puts guitar phrases alongside a rhythm section. Listen to the contrast between bends and sustained notes.",
+    "url": "https://www.kvraudio.com/product/blues-rock-by-ueberschall/details",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "blues-rock"
+    ]
+  },
+  {
+    "id": "next-design-hard-rock",
+    "title": "Riffage Hard Rock",
+    "source": "Impact Soundworks",
+    "note": "A Kontakt collection of hard rock rhythm phrases. Compare palm-muted repetitions with open, ringing chords.",
+    "url": "https://impactsoundworks.com/product/riffage-hard-rock/",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "hard-rock"
+    ]
+  },
+  {
+    "id": "next-design-alternative-rock",
+    "title": "Alternative Rock EZmix Pack",
+    "source": "Toontrack",
+    "note": "A collection of alternative rock processing chains. Compare the guitar, vocal and drum treatments in the audio examples.",
+    "url": "https://www.toontrack.com/product/alternative-rock-ezmix-pack/",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "alternative-rock"
+    ]
+  },
+  {
+    "id": "next-design-post-rock",
+    "title": "Panorama Guitars",
+    "source": "KVR Audio",
+    "note": "Sonora Cinematic’s Kontakt instrument draws on post-rock guitar textures. Listen for softened attacks and overlapping tails.",
+    "url": "https://www.kvraudio.com/product/panorama-guitars-by-sonora-cinematic",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "post-rock"
+    ]
+  },
+  {
+    "id": "next-design-math-rock",
+    "title": "Midwest Amp’s math rock riff",
+    "source": "Dusty Audio",
+    "note": "Find the math rock riff in the amp simulator demos and listen for the separation between tapped and picked notes.",
+    "url": "https://dusty-audio.myshopify.com/products/midwestamp?variant=48277136048363",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "math-rock"
+    ]
+  },
+  {
+    "id": "next-design-indie-pop",
+    "title": "Indie Pop for Elastik",
+    "source": "Ueberschall",
+    "note": "An indie pop sound bank with guitar and keyboard parts. Follow how the brighter attacks fit around the sung melody.",
+    "url": "https://www.ueberschall.com/en/product/211/Indie-Pop",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "indie-pop"
+    ]
+  },
+  {
+    "id": "next-design-j-pop",
+    "title": "Digital J-POP for Serum 2",
+    "source": "z_Sound",
+    "note": "Zephyr’s commercial J-pop patch bank. The Japanese listing includes the programmer’s sound examples.",
+    "url": "https://booth.pm/en/items/6859303",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "j-pop"
+    ]
+  },
+  {
+    "id": "next-design-city-pop",
+    "title": "Ryuichiro Yamaki’s City Pop volumes",
+    "source": "Plugin Boutique",
+    "note": "The BA-1 collection includes two volumes made with Yamaki. Compare the short keyboard sounds with the wider backing chords.",
+    "url": "https://www.pluginboutique.com/products/12034-BA-1-Pack-Collection-V1",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "city-pop"
+    ]
+  },
+  {
+    "id": "next-design-heavy-metal",
+    "title": "Shreddage 3 Legacy",
+    "source": "Impact Soundworks",
+    "note": "A sampled electric guitar for heavy metal rhythm parts. Listen for changes in attack between repeated notes and chords.",
+    "url": "https://impactsoundworks.com/product/shreddage-3-legacy/",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "heavy-metal"
+    ]
+  },
+  {
+    "id": "next-design-progressive-metal",
+    "title": "Progressive Metal Guitar",
+    "source": "8Dio",
+    "note": "A phrase-based Kontakt instrument. Compare tightly grouped low notes with the longer accents that mark turns in the riff.",
+    "url": "https://8dio.com/products/progressive-metal",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "progressive-metal"
+    ]
+  },
+  {
+    "id": "next-design-power-metal",
+    "title": "Helloween Production Kit",
+    "source": "KVR Audio",
+    "note": "Klangmacht’s virtual kit is tied to Helloween. Listen for the separation between fast bass drums and the larger snare sound.",
+    "url": "https://www.kvraudio.com/product/helloween-production-kit-by-klangmacht/details",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "power-metal"
+    ]
+  },
+  {
+    "id": "next-design-nu-metal",
+    "title": "One Kit Wonder Nu Metal",
+    "source": "GetGood Drums",
+    "note": "This Kontakt Player kit puts the short attack of a nu metal kick against the body of the snare and toms.",
+    "url": "https://ggd.co/products/okw-nu-metal",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "nu-metal"
+    ]
+  },
+  {
+    "id": "next-design-metalcore",
+    "title": "Odin and Ari’s virtual eight-string",
+    "source": "Solemn Tones",
+    "note": "A low-register guitar plugin for modern metalcore breakdowns. Compare the muted chugs with the open notes.",
+    "url": "https://solemntones.com/products/odin-x-ari",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "metalcore"
+    ]
+  },
+  {
+    "id": "next-design-disco",
+    "title": "Disco Strings for Kontakt",
+    "source": "Keyboard Waves",
+    "note": "The patch includes the falling string figure heard at the ends of disco phrases. Compare its timing with the sustained section sound.",
+    "url": "https://www.keyboardwaves.com/product/disco-strings-kontakt/",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "disco"
+    ]
+  },
+  {
+    "id": "next-design-flamenco",
+    "title": "Handy Drums Flamenco Percussion",
+    "source": "Best Service",
+    "note": "GoranGrooves samples repeated percussion strokes at multiple dynamics. Listen to the changing attacks across a compás.",
+    "url": "https://www.bestservice.com/en/hd_flamenco_percussion.html",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "flamenco"
+    ]
+  },
+  {
+    "id": "next-design-klezmer",
+    "title": "Clarinetica’s klezmer voice",
+    "source": "KVR Audio",
+    "note": "Fanan’s virtual clarinet module includes a klezmer model. Listen for the reed sound as a note changes register.",
+    "url": "https://www.kvraudio.com/news/fanan-team-releases-clarinetica---ethnic-clarinet-module-for-windows-46755",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "klezmer"
+    ]
+  },
+  {
+    "id": "next-design-samba",
+    "title": "Samba Drums for Kontakt",
+    "source": "Wavesfactory",
+    "note": "Compare the percussion ensemble in isolation and in a full arrangement. The articulation mixer lets each drum stroke sit at a different level.",
+    "url": "https://www.wavesfactory.com/kontakt-libraries/samba-drums/",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "samba"
+    ]
+  },
+  {
+    "id": "next-design-bachata",
+    "title": "Bachata Guitar VSTi",
+    "source": "Producers Vault",
+    "note": "A sampled guitar instrument for bachata. Listen for the contrast between the bright lead line and the clipped accompaniment.",
+    "url": "https://www.producersvault.com/store/p86/Bachata_Guitar_VSTi_2.8.4_%28Windows_VST%29.html",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "bachata"
+    ]
+  },
+  {
+    "id": "next-design-merengue",
+    "title": "Merengue in Groovemate Latigo",
+    "source": "KVR Audio",
+    "note": "UJAM’s Latin percussion instrument includes merengue patterns. Follow the short percussion sounds within the full arrangement.",
+    "url": "https://www.kvraudio.com/product/groovemate-latigo-by-ujam",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "merengue"
+    ]
+  },
+  {
+    "id": "next-design-afrobeats",
+    "title": "Afrobeats for Kontakt Player",
+    "source": "KVR Audio",
+    "note": "Native Instruments’ Afrobeats collection brings syncopated drum parts and melodic sounds into one instrument.",
+    "url": "https://www.kvraudio.com/product/afrobeats-by-native-instruments",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "afrobeats"
+    ]
+  },
+  {
+    "id": "next-design-gospel",
+    "title": "Gospel Keys Bundle",
+    "source": "Panndora Audio",
+    "note": "A set of Kontakt keyboard sounds for gospel accompaniment. Compare the chord attacks with the notes that sustain under a choir.",
+    "url": "https://panndora-audio.com/products/gospel-keys-bundle",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "gospel"
+    ]
+  },
+  {
+    "id": "next-design-traditional-gospel",
+    "title": "Gospel Organ",
+    "source": "KVR Audio",
+    "note": "Gospel Musicians’ organ plugin models the drawbar instrument heard in traditional church accompaniment.",
+    "url": "https://www.kvraudio.com/product/gospel-organ-by-gospel-musicians",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "traditional-gospel"
+    ]
+  },
+  {
+    "id": "next-design-contemporary-gospel",
+    "title": "Legato gospel choir",
+    "source": "Musical Sampling",
+    "note": "A sampled vocal ensemble for contemporary gospel arrangements. Listen for the transitions between connected syllables and held harmony.",
+    "url": "https://musicalsampling.com/gospel-choir/",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "contemporary-gospel"
+    ]
+  },
+  {
+    "id": "next-design-soundtrack",
+    "title": "Evolve cinematic scoring toolkit",
+    "source": "Heavyocity",
+    "note": "A hybrid scoring instrument for soundtracks. Compare rhythmic loops with the longer textures that can continue under dialogue.",
+    "url": "https://heavyocity.com/products/evolve",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "soundtrack"
+    ]
+  },
+  {
+    "id": "next-design-film-score",
+    "title": "Collision FX for picture",
+    "source": "Sound Yeti",
+    "note": "A cinematic effects instrument for scoring scene changes. Listen to the approach, impact and decay as separate parts of a cue.",
+    "url": "https://soundyeti.com/product/collision-fx/",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "film-score"
+    ]
+  },
+  {
+    "id": "next-design-video-game-music",
+    "title": "chipsynth SFC",
+    "source": "KVR Audio",
+    "note": "Plogue’s software recreation of the Super Famicom sound system. Listen for the short sample loops and distinctive game-console ambience.",
+    "url": "https://www.kvraudio.com/product/chipsynth-sfc-by-plogue",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "video-game-music"
+    ]
+  },
+  {
+    "id": "next-design-ballet",
+    "title": "The Sugar Plum Fairy’s celesta",
+    "source": "Strezov Sampling",
+    "note": "The maker cites Tchaikovsky’s Nutcracker ballet for its bell-like celesta. Compare the sampled instrument with the dance’s short, high notes.",
+    "url": "https://www.strezov-sampling.com/products/view/celesta",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "ballet"
+    ]
+  },
+  {
+    "id": "next-design-post-hardcore",
+    "title": "Post-hardcore guitar in Guitar Rig 5",
+    "source": "YouTube",
+    "note": "A demonstration of an older Guitar Rig patch. Listen for the separation between consecutive chord attacks under high gain.",
+    "url": "https://www.youtube.com/watch?v=ZhzZ_WzkiPk",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "post-hardcore"
+    ]
+  },
+  {
+    "id": "next-design-outlaw-country",
+    "title": "Bandit Outlaw Country",
+    "source": "Best Service",
+    "note": "A collection for Big Fish Audio’s Momentum plugin. Compare baritone, electric and slide guitar layers in the outlaw country arrangements.",
+    "url": "https://www.bestservice.com/en/bandit_outlaw_country.html",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "outlaw-country"
+    ]
+  },
+  {
+    "id": "next-design-bhangra",
+    "title": "Punjabi tumbi in Kontakt",
+    "source": "GBR Loops",
+    "note": "The single-string instrument supplies a high repeating hook in bhangra. This sampled edition needs the full version of Kontakt.",
+    "url": "https://www.gbrloops.com/product-page/tumbi-instruments",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "bhangra"
+    ]
+  },
+  {
+    "id": "next-design-bhangra-dhol",
+    "title": "Acoustic Dhol 3",
+    "source": "RDGAudio",
+    "note": "A dhol instrument for VST3 hosts. Compare the bass and treble strokes that make up a bhangra rhythm.",
+    "url": "https://rdgaudio.com/product/acoustic-dhol-3/",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "bhangra"
+    ]
+  },
+  {
+    "id": "next-design-dub-poetry",
+    "title": "Catching the last word with OverDubber 2",
+    "source": "KVR Audio",
+    "note": "KlangLabs shows how to send the end of a reggae vocal line into delay. For dub poetry, compare this effect with Johnson’s account of riding the delay at the desk.",
+    "url": "https://www.kvraudio.com/product/overdubber-2-by-klanglabs",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "genres": [
+      "dub-poetry"
+    ]
+  },
+  {
+    "id": "next-voice-dub-poetry",
+    "title": "The missing voice on LKJ in Dub",
+    "source": "Ableton 12 Atlas",
+    "note": "The section on Linton Kwesi Johnson traces the band’s responses to a spoken line. It suggests ways to recreate those spaces with Live’s built-in effects.",
+    "url": "https://ableton.onefootstep.us/deconstructions/famous-dub-tracks.html",
+    "topics": [
+      "sound-design",
+      "mixing"
+    ],
+    "genres": [
+      "dub-poetry"
+    ]
+  }
+]

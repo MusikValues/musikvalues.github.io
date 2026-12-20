@@ -1,0 +1,371 @@
+{
+  "children": [
+    {
+      "id": "acid-house",
+      "name": "Acid house",
+      "intro": "Slides, accents and a moving filter turn a short TB-303 bass pattern into the lead voice.",
+      "aliases": []
+    },
+    {
+      "id": "tech-house",
+      "name": "Tech house",
+      "intro": "A short bass riff plays against shuffled hats, clipped snares and a steady kick.",
+      "aliases": [
+        "Tech-house"
+      ]
+    },
+    {
+      "id": "afro-house",
+      "name": "Afro house",
+      "intro": "Rooted in South African house, the style layers syncopated percussion around a steady pulse.",
+      "aliases": [
+        "Afrohouse"
+      ]
+    },
+    {
+      "id": "minimal-techno",
+      "name": "Minimal techno",
+      "intro": "Small changes in timing, tone and space stand out against a sparse repeating beat.",
+      "aliases": []
+    },
+    {
+      "id": "romanian-minimal",
+      "name": "Romanian minimal",
+      "intro": "Long DJ blends let tiny shifts in bass, swing and background texture emerge over many bars.",
+      "aliases": [
+        "Rominimal",
+        "Ro-minimal",
+        "Romanian minimal house"
+      ]
+    },
+    {
+      "id": "hard-techno",
+      "name": "Hard techno",
+      "intro": "A fast kick cuts through dense layers of distortion, noise and repeating synth figures.",
+      "aliases": [
+        "Hardtechno"
+      ]
+    },
+    {
+      "id": "hardgroove",
+      "name": "Hardgroove",
+      "intro": "Overlapping percussion loops push and pull against the kick in this funk-influenced strain of techno.",
+      "aliases": [
+        "Hard groove",
+        "Hardgroove techno"
+      ]
+    },
+    {
+      "id": "psytrance",
+      "name": "Psytrance",
+      "intro": "A tightly spaced kick and rolling bass leave room for sounds that dart across the stereo field.",
+      "aliases": [
+        "Psychedelic trance",
+        "Psy trance"
+      ]
+    },
+    {
+      "id": "goa-trance",
+      "name": "Goa trance",
+      "intro": "Long passages of interlocking synth melodies build over a fast dance pulse.",
+      "aliases": [
+        "Goa-trance",
+        "Goatrance"
+      ]
+    },
+    {
+      "id": "hardstyle",
+      "name": "Hardstyle",
+      "intro": "The pitched tail of a distorted kick often follows the melody beneath a bright synth lead.",
+      "aliases": []
+    },
+    {
+      "id": "hardtek",
+      "name": "Hardtek",
+      "intro": "A short kick and a heavy offbeat bass alternate at high speed.",
+      "aliases": [
+        "Hard tek"
+      ]
+    },
+    {
+      "id": "footwork",
+      "name": "Footwork",
+      "intro": "Chicago dancers answer rapid drum patterns, abrupt gaps and chopped vocal loops.",
+      "aliases": [
+        "Chicago footwork"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "phuture-pierre",
+      "title": "DJ Pierre on Acid Tracks",
+      "source": "Roland",
+      "url": "https://www.roland.com/uk/artists/keyboard_artists/dj-pierre/",
+      "note": "DJ Pierre recalls the experiments with Phuture that put the TB-303 at the heart of acid house.",
+      "genres": [
+        "acid-house"
+      ],
+      "topics": [
+        "synths",
+        "innovation"
+      ]
+    },
+    {
+      "id": "acid-sequencing",
+      "title": "Programming the TB-303",
+      "source": "MusicRadar",
+      "url": "https://www.musicradar.com/news/producers-guide-to-the-roland-tb-303-and-clones",
+      "note": "Compare the original sequencer with hardware clones and software versions.",
+      "genres": [
+        "acid-house"
+      ],
+      "topics": [
+        "synths",
+        "sound-design",
+        "production"
+      ]
+    },
+    {
+      "id": "armando-drums",
+      "title": "Chicago acid drums in the style of Armando",
+      "source": "Attack Magazine",
+      "url": "https://www.attackmagazine.com/technique/beat-dissected/armando-acid-house/",
+      "note": "Program a vintage drum groove inspired by Armando’s acid house track 151.",
+      "genres": [
+        "acid-house"
+      ],
+      "topics": [
+        "production",
+        "composition"
+      ]
+    },
+    {
+      "id": "tech-house-808",
+      "title": "Building a tech house groove",
+      "source": "Attack Magazine",
+      "url": "https://www.attackmagazine.com/technique/beat-dissected/chugging-tech-house/",
+      "note": "Hear how an early snare hit changes the feel of a pattern built from 808 and 909 sounds.",
+      "genres": [
+        "tech-house"
+      ],
+      "topics": [
+        "production",
+        "composition"
+      ]
+    },
+    {
+      "id": "afro-house-wav",
+      "title": "Afro house with The.Wav",
+      "source": "Splice",
+      "url": "https://splice.com/blog/what-is-afro-house/",
+      "note": "Explore the roots of the genre and watch GRCA. and Miss Mavy start an Angolan Afro house track.",
+      "genres": [
+        "afro-house"
+      ],
+      "topics": [
+        "production",
+        "studies"
+      ]
+    },
+    {
+      "id": "deep-afro-beat",
+      "title": "Deep Afro house percussion",
+      "source": "Attack Magazine",
+      "url": "https://www.attackmagazine.com/technique/beat-dissected/deep-afro-house/",
+      "note": "Follow a bongo part as it locks into the kick and snare pattern.",
+      "genres": [
+        "afro-house"
+      ],
+      "topics": [
+        "production",
+        "composition"
+      ]
+    },
+    {
+      "id": "subzero-minimal",
+      "title": "Processing a minimal techno beat",
+      "source": "Attack Magazine",
+      "url": "https://www.attackmagazine.com/technique/beat-dissected/sub-zero-minimal-techno/",
+      "note": "Follow a sparse pattern from the first gritty kick to the final layer of percussion.",
+      "genres": [
+        "minimal-techno"
+      ],
+      "topics": [
+        "production",
+        "sound-design"
+      ]
+    },
+    {
+      "id": "cezar-ro-minimal",
+      "title": "Cezar on Romanian minimal",
+      "source": "Mixmag",
+      "url": "https://mixmag.net/feature/cezar-dj-romania-minimal-techno-rominimal-untold-festival-interview",
+      "note": "Cezar Lazăr discusses the scene’s early influences and how he mentors younger artists.",
+      "genres": [
+        "romanian-minimal"
+      ],
+      "topics": [
+        "performance",
+        "discussions"
+      ]
+    },
+    {
+      "id": "rominimal-samplers",
+      "title": "MPC or Octatrack for Rominimal?",
+      "source": "Elektronauts",
+      "url": "https://www.elektronauts.com/t/mpc-vs-octatrack-for-romanian-rominimal/68608",
+      "note": "Producers weigh up two hardware samplers for building and performing minimal grooves.",
+      "genres": [
+        "romanian-minimal"
+      ],
+      "topics": [
+        "forums",
+        "discussions",
+        "production"
+      ]
+    },
+    {
+      "id": "go-hard-compilation",
+      "title": "Inside Go Hard or Go Hardcore Vol. 1",
+      "source": "Attack Magazine",
+      "url": "https://www.attackmagazine.com/features/track-by-track/how-it-was-made-go-hard-or-go-hardcore-vol-1/",
+      "note": "The producers on Rebekah’s compilation explain their tracks one by one.",
+      "genres": [
+        "hard-techno"
+      ],
+      "topics": [
+        "production",
+        "sound-design"
+      ]
+    },
+    {
+      "id": "modern-hardgroove",
+      "title": "Programming modern hardgroove",
+      "source": "MusicRadar",
+      "url": "https://www.musicradar.com/tutorials/music-production-tutorials/its-tougher-and-faster-than-ever-jump-aboard-the-modern-hardgroove-train-and-learn-to-build-a-club-ready-beat",
+      "note": "Build a fast techno pattern around the interplay of several percussion parts.",
+      "genres": [
+        "hardgroove"
+      ],
+      "topics": [
+        "production",
+        "composition"
+      ]
+    },
+    {
+      "id": "faustix-psy",
+      "title": "Faustix breaks down a psytrance drop",
+      "source": "MusicTech",
+      "url": "https://musictech.com/tutorials/point-blank-tutorial-creating-a-punchy-psytrance-drop/",
+      "note": "Watch how a chopped vocal helps set up the drop in The Brakeoff.",
+      "genres": [
+        "psytrance"
+      ],
+      "topics": [
+        "production",
+        "sound-design"
+      ]
+    },
+    {
+      "id": "maschine-psy",
+      "title": "Psytrance kick and bass on Maschine+",
+      "source": "Native Instruments Community",
+      "url": "https://community.native-instruments.com/discussion/28700/psytrance-style-kick-and-bass",
+      "note": "Read an archived discussion about shaping the low end with onboard sounds and effects.",
+      "genres": [
+        "psytrance"
+      ],
+      "topics": [
+        "forums",
+        "discussions",
+        "sound-design"
+      ]
+    },
+    {
+      "id": "psy-scene-history",
+      "title": "How psytrance travelled from Goa to Israel",
+      "source": "Red Bull Music Academy Daily",
+      "url": "https://daily.redbullmusicacademy.com/2016/09/psytrance-israel-feature/",
+      "note": "Follow the travellers and musicians who brought the sound home from parties in Goa.",
+      "genres": [
+        "psytrance",
+        "goa-trance"
+      ],
+      "topics": [
+        "archives",
+        "studies"
+      ]
+    },
+    {
+      "id": "suntrip-story",
+      "title": "The story of Suntrip Records",
+      "source": "Suntrip Records",
+      "url": "https://www.suntriprecords.com/our-story/",
+      "note": "The founders recall how a forum conversation grew into a label devoted to melodic Goa trance.",
+      "genres": [
+        "goa-trance"
+      ],
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "denshi-goa",
+      "title": "Denshi Danshi across two eras",
+      "source": "Suntrip Records",
+      "url": "https://www.suntriprecords.com/artist/denshi-danshi/",
+      "note": "Compare the French duo’s early recordings on Fluid Dynamics with their later work on Brain Chemistry.",
+      "genres": [
+        "goa-trance"
+      ],
+      "topics": [
+        "archives"
+      ]
+    },
+    {
+      "id": "massive-hardstyle",
+      "title": "Building a hardstyle drop",
+      "source": "Native Instruments",
+      "url": "https://www.native-instruments.com/blogs/blog/hardstyle-music",
+      "note": "Follow a production walkthrough using Massive X, sampled drums and effects.",
+      "genres": [
+        "hardstyle"
+      ],
+      "topics": [
+        "production",
+        "synths",
+        "sound-design"
+      ]
+    },
+    {
+      "id": "hardtek-mandidextrous",
+      "title": "Mandidextrous on hardtek bass",
+      "source": "MusicRadar",
+      "url": "https://www.musicradar.com/news/the-breakdown-mandidextrous-2",
+      "note": "Hear why a short drum and bass kick leaves more room for sub-bass in a hardtek track.",
+      "genres": [
+        "hardtek"
+      ],
+      "topics": [
+        "production",
+        "sound-design",
+        "mixing"
+      ]
+    },
+    {
+      "id": "heavee-footwork",
+      "title": "Heavee on Chicago footwork",
+      "source": "Ableton",
+      "url": "https://www.ableton.com/en/blog/heavee-note-to-self/",
+      "note": "Heavee recalls learning from DJ Rashad and developing a personal production style in Chicago.",
+      "genres": [
+        "footwork"
+      ],
+      "topics": [
+        "production",
+        "discussions"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1067 @@
+[
+  {
+    "id": "patch-electronic",
+    "genres": [
+      "electronic"
+    ],
+    "title": "A first signal path in VCV Rack",
+    "source": "Studio Brootle",
+    "note": "A virtual modular patch introduces the connections between oscillators, filters and sequencers.",
+    "url": "https://www.studiobrootle.com/vcv-rack-tutorial/",
+    "topics": [
+      "synths",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-techno",
+    "genres": [
+      "techno"
+    ],
+    "title": "A kick and its rumble inside Serum",
+    "source": "Teknovault",
+    "note": "Follow the patch from the first transient through the pitched tail and the space beneath it.",
+    "url": "https://teknovault.com/blogs/tutorials/serum-noise-kick-rumble",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-dub-techno",
+    "genres": [
+      "dub-techno"
+    ],
+    "title": "Dub techno chords in Serum 2",
+    "source": "Studio Brootle",
+    "note": "A walkthrough and downloadable patch for studying the attack and decay of a short chord stab.",
+    "url": "https://www.studiobrootle.com/serum-2-dub-techno-tutorial/",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-house",
+    "genres": [
+      "house",
+      "deep-house"
+    ],
+    "title": "House music on the Korg M1 plugin",
+    "source": "YouTube",
+    "note": "A keyboard demonstration connects classic M1 sounds with house voicings and rhythm.",
+    "url": "https://www.youtube.com/watch?v=Vg5ssybyrGY",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-deep-house",
+    "genres": [
+      "deep-house"
+    ],
+    "title": "Deep house bass in Serum",
+    "source": "YouTube",
+    "note": "A sound design video models the low end of Hot Since 82 and Tchami records.",
+    "url": "https://www.youtube.com/watch?v=nbWzXEBcH3U",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-ambient",
+    "genres": [
+      "ambient"
+    ],
+    "title": "An evolving ambient pad in Vital",
+    "source": "YouTube",
+    "note": "A walkthrough starts with an empty patch and builds the sustained sound of an ambient pad.",
+    "url": "https://www.youtube.com/watch?v=bAovHufTsc8",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-trance",
+    "genres": [
+      "trance"
+    ],
+    "title": "A supersaw for uplifting trance",
+    "source": "YouTube",
+    "note": "A Vital demonstration of the layered saw waves behind a wide lead sound.",
+    "url": "https://www.youtube.com/watch?v=e2c6UF60oXQ",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-drum-and-bass",
+    "genres": [
+      "drum-and-bass"
+    ],
+    "title": "Building a Reese in Serum",
+    "source": "Noise Masters",
+    "note": "Follow how small differences between oscillators become audible movement in the bass.",
+    "url": "https://noisemasters.eu/blogs/dnb-guides/how-to-make-reese-basses-for-drum-and-bass-a-step-by-step-guide",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-jungle",
+    "genres": [
+      "jungle"
+    ],
+    "title": "Slicing jungle breaks in Amigo",
+    "source": "Ross Fader · YouTube",
+    "note": "A sampler demonstration follows the break from its original recording into a new groove.",
+    "url": "https://www.youtube.com/watch?v=ILR0RbmPOIk",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-jungle-reese",
+    "genres": [
+      "jungle"
+    ],
+    "title": "Jungle Reese patch in Serum",
+    "source": "YouTube",
+    "note": "A separate look at the sustained bass sound beneath the chopped drums.",
+    "url": "https://www.youtube.com/watch?v=qEiqN5rD6MU",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-uk-garage",
+    "genres": [
+      "uk-garage"
+    ],
+    "title": "Kepler on garage basslines",
+    "source": "Kepler · YouTube",
+    "note": "Compare sampled bass, designed sounds and presets across several UK garage rhythms.",
+    "url": "https://www.youtube.com/watch?v=5SoHFqy8Lzc",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-dubstep",
+    "genres": [
+      "dubstep"
+    ],
+    "title": "A dubstep growl in Serum",
+    "source": "YouTube",
+    "note": "An isolated synth demonstration reveals the changing tone inside a single bass note.",
+    "url": "https://www.youtube.com/watch?v=yBBLtmsdqv4",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-idm",
+    "genres": [
+      "idm"
+    ],
+    "title": "Rebuilding Aphex Twin’s On in VCV Rack",
+    "source": "YouTube",
+    "note": "A modular performance separates the musical layers and brings them back in real time.",
+    "url": "https://www.youtube.com/watch?v=9frszl3ExfE",
+    "topics": [
+      "synths",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-breakbeat",
+    "genres": [
+      "breakbeat"
+    ],
+    "title": "Ahee’s rave breakbeat presets",
+    "source": "Splice · Commercial presets",
+    "note": "The preview bank pairs Serum leads and basses with old-school breakbeat sounds.",
+    "url": "https://splice.com/sounds/packs/black-octopus/black-octopus-sound-rave-reimagined-by-ahee/presets",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-electro",
+    "genres": [
+      "electro"
+    ],
+    "title": "Electro patches for Repro-5",
+    "source": "Oblivion Sound Lab · Commercial presets",
+    "note": "A listening bank drawing on Cybotron, Kraftwerk, Newcleus and later electro producers.",
+    "url": "https://oblivionsoundlab.com/product/robotica/",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-grime",
+    "genres": [
+      "grime"
+    ],
+    "title": "A grime patch in Serum and Live",
+    "source": "YouTube",
+    "note": "A tutorial on designing a flexible grime sound inside a wavetable synth.",
+    "url": "https://www.youtube.com/watch?v=kLVJhTbZcMo",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-acid-house",
+    "genres": [
+      "acid-house"
+    ],
+    "title": "Emulating a 303 line in Serum",
+    "source": "YouTube",
+    "note": "Compare a software patch with the resonant bass voice of an acid house record.",
+    "url": "https://www.youtube.com/watch?v=V7I6GLGU5sY",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-tech-house",
+    "genres": [
+      "tech-house"
+    ],
+    "title": "A tech house bass patch",
+    "source": "YouTube",
+    "note": "A focused Serum tutorial on the shape and weight of the bass sound.",
+    "url": "https://www.youtube.com/watch?v=6koLzVjcX1I",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-afro-house",
+    "genres": [
+      "afro-house"
+    ],
+    "title": "Afro house plucks in Serum",
+    "source": "YouTube",
+    "note": "A short melodic patch modelled on the sound of &ME and Keinemusik.",
+    "url": "https://www.youtube.com/watch?v=NgPX5wJnWzg",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-minimal-techno",
+    "genres": [
+      "minimal-techno"
+    ],
+    "title": "Atmospheric minimal techno in Pigments",
+    "source": "YouTube",
+    "note": "This patch demonstration develops a repeating figure in Arturia’s software synthesizer.",
+    "url": "https://www.youtube.com/watch?v=yBxwc6VUuF4",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-romanian-minimal",
+    "genres": [
+      "romanian-minimal"
+    ],
+    "title": "Rominimal drum processing in Live",
+    "source": "Ruffin Studio · Commercial presets",
+    "note": "Live device examples range from a dry, short clap to a version with moving echoes.",
+    "url": "https://ruffin-studio.mykajabi.com/Onetoolpresetpack",
+    "topics": [
+      "sound-design",
+      "production"
+    ]
+  },
+  {
+    "id": "patch-hard-techno",
+    "genres": [
+      "hard-techno"
+    ],
+    "title": "SNTS-inspired hard techno in Serum and Live",
+    "source": "YouTube",
+    "note": "A tutorial covers kick weight, rumble and the noise layer around the beat.",
+    "url": "https://www.youtube.com/watch?v=CpOrlH3-Wmo",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-hardgroove",
+    "genres": [
+      "hardgroove"
+    ],
+    "title": "Hardgroove patches for Serum",
+    "source": "Vacier Music · Commercial presets",
+    "note": "A patch bank with examples of synth timbres made to sit over busy percussion loops.",
+    "url": "https://vaciermusic.com/products/hardgroove-serum-presets",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-psytrance",
+    "genres": [
+      "psytrance"
+    ],
+    "title": "Psytrance bass in Vital",
+    "source": "YouTube",
+    "note": "A sound design tutorial follows the short, repeating bass note in isolation.",
+    "url": "https://www.youtube.com/watch?v=Mguad25u_H8",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-goa-trance",
+    "genres": [
+      "goa-trance"
+    ],
+    "title": "Goa sounds in T-Force Alpha Plus",
+    "source": "YouTube",
+    "note": "A demonstration of Goa trance patches on a free software synthesizer.",
+    "url": "https://www.youtube.com/watch?v=_vOVlQobtG0",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-hardstyle",
+    "genres": [
+      "hardstyle"
+    ],
+    "title": "A hardstyle kick synthesised from scratch",
+    "source": "YouTube",
+    "note": "A Serum patch builds the initial impact and the pitched body without a source sample.",
+    "url": "https://www.youtube.com/watch?v=5SLVyEGPWpw",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-hardtek",
+    "genres": [
+      "hardtek"
+    ],
+    "title": "A hardtek kick with Serum",
+    "source": "YouTube",
+    "note": "Hear how a source sample can be transformed into a hardtek kick within a synth.",
+    "url": "https://www.youtube.com/watch?v=FF2l9HB0-Jg",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-footwork",
+    "genres": [
+      "footwork"
+    ],
+    "title": "Juke and footwork drum programming",
+    "source": "Side Brain · Workshop",
+    "note": "A session on the rapid drum figures and chopped vocal parts of Chicago footwork.",
+    "url": "https://sidebrain.net/product/juke-footwork/",
+    "topics": [
+      "production",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-hip-hop",
+    "genres": [
+      "hip-hop",
+      "instrumental-hip-hop"
+    ],
+    "title": "Inside the VMPC2000XL sampler",
+    "source": "izzyreal · GitHub",
+    "note": "Source for an emulation of the MPC2000XL. Compare its sequencing and sampling design with instrumental beat production.",
+    "url": "https://github.com/izzyreal/mpc",
+    "topics": [
+      "vst",
+      "innovation"
+    ]
+  },
+  {
+    "id": "patch-boom-bap",
+    "genres": [
+      "boom-bap"
+    ],
+    "title": "Boom bap drums, sampling and bass plugins",
+    "source": "Output",
+    "note": "A guide to choosing software for the different layers of a sample-based boom bap beat.",
+    "url": "https://output.com/blog/best-boom-bap-vst-plugins",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-trap",
+    "genres": [
+      "trap"
+    ],
+    "title": "808 synthesis for trap",
+    "source": "Steinberg",
+    "note": "Venus Theory demonstrates the sound design behind a sustained trap bass drum.",
+    "url": "https://www.steinberg.net/tutorials/how-to-create-808s/",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-drill",
+    "genres": [
+      "drill",
+      "trap"
+    ],
+    "title": "Glides and pitch bends in Serum",
+    "source": "YouTube",
+    "note": "A patch walkthrough for the moving 808 bass heard in drill and trap beats.",
+    "url": "https://www.youtube.com/watch?v=S1PkHMA0cYo",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-instrumental-hip-hop",
+    "genres": [
+      "instrumental-hip-hop"
+    ],
+    "title": "J Dilla phrasing on the SP-404",
+    "source": "Maschine Masters · YouTube",
+    "note": "An external demonstration of the sampler workflow behind a Dilla-inspired instrumental.",
+    "url": "https://www.youtube.com/watch?v=dtPI_4r8MAg",
+    "topics": [
+      "production",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-lo-fi-hip-hop",
+    "genres": [
+      "lo-fi-hip-hop"
+    ],
+    "title": "Serum and RC-20 for lo-fi hip-hop",
+    "source": "Cubase Templates · Commercial presets",
+    "note": "A project preview demonstrates the synth patches and colour effects together.",
+    "url": "https://www.cubasetemplates.com/cbten/lo-fi-hip-hop-trap-serum-rc-20",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-jazz-rap",
+    "genres": [
+      "jazz-rap"
+    ],
+    "title": "Jazz rap with Karriem Riggins Drums",
+    "source": "Native Instruments",
+    "note": "A production walkthrough follows the sampled kit into a complete beat.",
+    "url": "https://blog.native-instruments.com/how-to-make-a-jazz-rap-beat/",
+    "topics": [
+      "vst",
+      "sound-design",
+      "production"
+    ]
+  },
+  {
+    "id": "patch-g-funk",
+    "genres": [
+      "g-funk"
+    ],
+    "title": "West Coast leads in Serum",
+    "source": "Synth Ctrl · Commercial presets",
+    "note": "Listen to the bank’s G-funk lead sounds alongside the bass and keys.",
+    "url": "https://synthctrl.com/products/g-funk-pack",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-turntablism",
+    "genres": [
+      "turntablism"
+    ],
+    "title": "Scratch articulation on an analogue synth",
+    "source": "YouTube",
+    "note": "A performance demonstration translates the hand movement of a scratch into a synth gesture.",
+    "url": "https://www.youtube.com/watch?v=dZal0ykv6eU",
+    "topics": [
+      "synths",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-amapiano",
+    "genres": [
+      "amapiano"
+    ],
+    "title": "Amapiano log drum in Serum",
+    "source": "YouTube",
+    "note": "The sound designer demonstrates the pitched attack and low body of a log drum patch.",
+    "url": "https://www.youtube.com/watch?v=TZR-FrbGoUM",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-reggaeton",
+    "genres": [
+      "reggaeton",
+      "dancehall"
+    ],
+    "title": "Afro Keyz for reggaeton and dancehall",
+    "source": "YouTube",
+    "note": "A demonstration of a free synth plugin with sounds for Latin and Caribbean rhythms.",
+    "url": "https://www.youtube.com/watch?v=az6rcXJu8_E",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-synth-pop",
+    "genres": [
+      "synth-pop"
+    ],
+    "title": "The sounds of People Are People",
+    "source": "Matrixsynth",
+    "note": "A reconstruction of the Depeche Mode production includes a detailed FM bass patch.",
+    "url": "https://www.matrixsynth.com/2021/07/how-to-synthesize-depeche-mode-people.html",
+    "topics": [
+      "synths",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-dream-pop",
+    "genres": [
+      "dream-pop"
+    ],
+    "title": "Beach House keyboard patches",
+    "source": "Reverb Machine",
+    "note": "Compare the keyboard layers of Beach House tracks with software recreations.",
+    "url": "https://reverbmachine.com/blog/beach-house-synth-sounds/",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-k-pop",
+    "genres": [
+      "k-pop"
+    ],
+    "title": "K-pop synth programming in Serum",
+    "source": "Space One · Commercial presets",
+    "note": "A bank of K-pop patches with links to demonstrations and subtitled tutorials.",
+    "url": "https://prodspaceone.gumroad.com/l/dgnvo",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "patch-hyperpop",
+    "genres": [
+      "hyperpop"
+    ],
+    "title": "Hyperpop chords and leads in Vital",
+    "source": "YouTube",
+    "note": "A walkthrough compares the design of chord layers with a lead that cuts through them.",
+    "url": "https://www.youtube.com/watch?v=23h62gC79Dg",
+    "topics": [
+      "synths",
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-country",
+    "genres": [
+      "country",
+      "bluegrass"
+    ],
+    "title": "Nashville Banjo for Kontakt Player",
+    "source": "Impact Soundworks",
+    "note": "An instrument demonstration of sampled banjo parts for country and bluegrass arrangements.",
+    "url": "https://impactsoundworks.com/product/special-reserves-nashville-banjo/",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-bluegrass",
+    "genres": [
+      "bluegrass"
+    ],
+    "title": "Bluegrass banjo articulations",
+    "source": "Orange Tree Samples",
+    "note": "The Evolution library demonstrates the changing attack of a picked five-string banjo.",
+    "url": "https://www.orangetreesamples.com/products/evolution-bluegrass-banjo",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-western-swing",
+    "genres": [
+      "western-swing"
+    ],
+    "title": "Roots Upright Bass in Kontakt",
+    "source": "Rekkerd",
+    "note": "This upright library was designed with western swing among its intended playing styles.",
+    "url": "https://rekkerd.org/bolder-sounds-releases-roots-upright-bass-for-kontakt/",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-honky-tonk",
+    "genres": [
+      "honky-tonk"
+    ],
+    "title": "An upright piano for honky-tonk",
+    "source": "KVR Audio",
+    "note": "A plugin profile for Adam Monroe’s sampled honky-tonk piano with details of its tuning and tone.",
+    "url": "https://www.kvraudio.com/product/adam-monroes-honky-tonk-piano-by-adam-monroe-music",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-bakersfield-sound",
+    "genres": [
+      "bakersfield-sound"
+    ],
+    "title": "A Bakersfield Telecaster tone",
+    "source": "Line 6 · CustomTone",
+    "note": "A shared amp model preset for studying the bright electric guitar sound associated with Bakersfield.",
+    "url": "https://line6.com/customtone/tone/5234353/",
+    "topics": [
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-folk",
+    "genres": [
+      "folk"
+    ],
+    "title": "Folk accordion voices",
+    "source": "Auditory Lab",
+    "note": "A virtual instrument reference with examples of different reed sounds and playing registers.",
+    "url": "https://www.auditory-lab.com/accordion.html",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-irish-traditional",
+    "genres": [
+      "irish-traditional"
+    ],
+    "title": "Irish tin whistle articulations",
+    "source": "Efimov Audio",
+    "note": "Compare the ornaments of a live whistle player with the articulations offered in a sampled instrument.",
+    "url": "https://efimovaudio.com/products/irish-tin-whistle",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-bulgarian-folk",
+    "genres": [
+      "bulgarian-folk"
+    ],
+    "title": "The Rhodope 2 Bulgarian choir",
+    "source": "Native Instruments",
+    "note": "A Bulgarian folk choir sampled for Kontakt. The demonstrations let you hear the ensemble separately from an arrangement.",
+    "url": "https://www.native-instruments.com/products/rhodope-2-ethnic-bulgarian-choir",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-romanian-folk",
+    "genres": [
+      "romanian-folk"
+    ],
+    "title": "Grand cimbalom in software",
+    "source": "Jambalom",
+    "note": "A virtual counterpart to the țambal heard in Romanian ensembles. Listen for the quick attack of the hammered strings.",
+    "url": "https://www.jambalom.com/",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-fado",
+    "genres": [
+      "fado"
+    ],
+    "title": "Alfama and the Portuguese guitar",
+    "source": "KVR Audio",
+    "note": "Adamastor’s fado instrument models the guitar parts that answer the singer in a traditional performance.",
+    "url": "https://www.kvraudio.com/product/alfama---fado-virtual-instrument-by-adamastor-virtual-instruments",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-latin",
+    "genres": [
+      "latin"
+    ],
+    "title": "Latin percussion in Groovemate Latigo",
+    "source": "UJAM",
+    "note": "A plugin demonstration separates the roles played by individual percussion sounds in a larger groove.",
+    "url": "https://www.ujam.com/blog/blog-template/",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-salsa",
+    "genres": [
+      "salsa"
+    ],
+    "title": "Timbales for salsa arrangements",
+    "source": "KVR Audio",
+    "note": "The D’Pinga Timbal instrument offers a close listen to the individual drum sounds in an Afro-Cuban percussion section.",
+    "url": "https://www.kvraudio.com/product/dpinga-timbal-by-pulpoaudio",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-cumbia",
+    "genres": [
+      "cumbia",
+      "salsa"
+    ],
+    "title": "Alex Rivas’ cumbia and salsa percussion kit",
+    "source": "Salsa Loops",
+    "note": "The kit’s demos put the same family of hand percussion sounds into different Latin rhythms.",
+    "url": "https://salsaloops.com/percussion-kit-english/",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-bossa-nova",
+    "genres": [
+      "bossa-nova"
+    ],
+    "title": "Bossa Guitar in Kontakt",
+    "source": "Gsamples",
+    "note": "Compare Brazilian guitar articulation with the sampled instrument’s demos. The library requires the full version of Kontakt.",
+    "url": "https://www.gsamples.com/product-page/bossaguitar",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-tango",
+    "genres": [
+      "tango"
+    ],
+    "title": "A 1930s bandoneon in software",
+    "source": "Best Service · Producer Sources",
+    "note": "Eduardo Tarilonte’s sampled bandoneon offers a way to isolate the reed timbre at the centre of a tango ensemble.",
+    "url": "https://producersources.com/product/accordions-2-single-bandoneon/",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-african",
+    "genres": [
+      "african"
+    ],
+    "title": "African percussion ensemble",
+    "source": "Auditory Lab · YouTube",
+    "note": "A plugin demonstration with individual percussion voices presented in an ensemble setting.",
+    "url": "https://www.youtube.com/watch?v=YBe2leyTKmY",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-highlife",
+    "genres": [
+      "highlife",
+      "amapiano",
+      "afro-house"
+    ],
+    "title": "AFROLABS keyboard and percussion sounds",
+    "source": "ManiFXT Audio",
+    "note": "A virtual instrument with examples intended for highlife, amapiano and Afro house productions.",
+    "url": "https://shop.manifxtaudio.com/products/afrolabs-afrobeat-vst-plugin",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-gnawa",
+    "genres": [
+      "gnawa"
+    ],
+    "title": "A virtual guembri",
+    "source": "KVR Audio",
+    "note": "StephanVsto’s instrument offers an isolated reference for the low plucked sound of Gnawa music.",
+    "url": "https://www.kvraudio.com/product/gnawa---guembri-by-stephanvsto",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-south-asian",
+    "genres": [
+      "south-asian"
+    ],
+    "title": "SwarPlug instrument catalogue",
+    "source": "Swar Systems",
+    "note": "An index of playable South Asian instruments with individual examples and plugin documentation.",
+    "url": "https://www.swarvst.com/SwarPlug/",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-hindustani",
+    "genres": [
+      "hindustani"
+    ],
+    "title": "The sitar in SwarPlug",
+    "source": "Swar Systems",
+    "note": "Compare a sampled sitar with the changing pitch and resonance of a live Hindustani performance.",
+    "url": "https://www.swarvst.com/Instruments/sitar-vst/",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-carnatic",
+    "genres": [
+      "carnatic"
+    ],
+    "title": "Mridangam samples in SwarPlug",
+    "source": "Swar Systems",
+    "note": "An isolated reference for the two-headed drum central to Carnatic rhythm sections.",
+    "url": "https://www.swarvst.com/Instruments/mridangam-vst/",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-qawwali",
+    "genres": [
+      "qawwali"
+    ],
+    "title": "Harmonium for a qawwali arrangement",
+    "source": "Swar Systems",
+    "note": "A virtual harmonium example to compare with the sustained reed sound supporting the lead singer and chorus.",
+    "url": "https://www.swarvst.com/Instruments/harmonium-vst/",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-baul",
+    "genres": [
+      "baul"
+    ],
+    "title": "Two ways to play a sampled ektara",
+    "source": "Rajobrata Das",
+    "note": "A Decent Sampler library separates the unbent single-string sound from its characteristic pitch bend.",
+    "url": "https://danielrdehaan.notion.site/The-Ektara-by-Rajobrata-Das-FREE-decent-SAMPLES-93230666d2b741a1b66749e1d938b275",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-classical",
+    "genres": [
+      "classical"
+    ],
+    "title": "The acoustic piano as a physical model",
+    "source": "Sound On Sound",
+    "note": "A review of Pianoteq explores how a playable piano can be synthesised from a physical description of the instrument.",
+    "url": "https://www.soundonsound.com/reviews/modartt-pianoteq?page=1",
+    "topics": [
+      "vst",
+      "synths",
+      "sound-design",
+      "innovation"
+    ]
+  },
+  {
+    "id": "instrument-gregorian-chant",
+    "genres": [
+      "gregorian-chant"
+    ],
+    "title": "Anonym Gregorian Choir",
+    "source": "Native Instruments",
+    "note": "A sampled chant ensemble with phrase examples for comparing connected vowels and the sound of the room.",
+    "url": "https://www.native-instruments.com/products/the-performers-anonym-gregorian-choir",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-renaissance-polyphony",
+    "genres": [
+      "renaissance-polyphony"
+    ],
+    "title": "Eight choirs in a virtual performance",
+    "source": "YouTube",
+    "note": "A demonstration of the Magnus Choir plugin renders a Renaissance motet scored for forty separate voices.",
+    "url": "https://www.youtube.com/watch?v=FP9WOtXjbbo",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-baroque",
+    "genres": [
+      "baroque"
+    ],
+    "title": "A sampled Baroque harpsichord",
+    "source": "Soundiron",
+    "note": "An instrument library with examples of the brief attack and resonance of plucked keyboard strings.",
+    "url": "https://soundiron.com/products/harpsichord",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-opera",
+    "genres": [
+      "opera"
+    ],
+    "title": "Soprano and tenor in Voices of Opera",
+    "source": "EastWest",
+    "note": "Separate virtual voices and recorded phrases make it possible to compare sustained notes with connected operatic lines.",
+    "url": "https://www.soundsonline.com/vocals/voices-of-opera",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-orchestral",
+    "genres": [
+      "orchestral"
+    ],
+    "title": "The Free Orchestra",
+    "source": "ProjectSAM · KVR Audio",
+    "note": "A selection of orchestral colours and section combinations for the Kontakt player.",
+    "url": "https://www.kvraudio.com/product/the-free-orchestra-by-projectsam/details",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  },
+  {
+    "id": "instrument-classical-minimalism",
+    "genres": [
+      "classical-minimalism"
+    ],
+    "title": "MINImalism instrument collection",
+    "source": "Strezov Sampling",
+    "note": "Recorded patterns and instruments inspired by the work of Steve Reich, Terry Riley and John Cage.",
+    "url": "https://www.strezov-sampling.com/products/view/minimalism",
+    "topics": [
+      "vst",
+      "sound-design"
+    ]
+  }
+]

@@ -1,0 +1,1450 @@
+[
+  {
+    "genre": "jazz",
+    "topic": "studies",
+    "title": "Jazz solos against the rhythm section",
+    "url": "https://doi.org/10.1038/s42005-022-00995-z",
+    "source": "Nelias et al. · Communications Physics, 2022",
+    "note": "The researchers varied the alignment of solo notes with the backing instruments to test which timing choices make a performance swing."
+  },
+  {
+    "genre": "hip-hop",
+    "topic": "studies",
+    "title": "The MCFlow transcription corpus",
+    "url": "https://github.com/Computational-Cognitive-Musicology-Lab/MCFlow",
+    "source": "Computational Cognitive Musicology Lab",
+    "note": "The lab’s 124 transcribed performances let researchers compare where rappers place syllables, accents and phrase endings within a bar."
+  },
+  {
+    "genre": "black-metal",
+    "topic": "studies",
+    "title": "Composing black metal from animal calls",
+    "url": "https://eprints.hud.ac.uk/id/eprint/34736/1/Millington%20THESIS.pdf",
+    "source": "Richard Millington · University of Huddersfield",
+    "note": "Richard Millington tests a way of translating the pitch contours and rhythms of animal sounds into motifs for a black metal composition."
+  },
+  {
+    "genre": "funk",
+    "topic": "studies",
+    "title": "Testing the influence of timing on funk groove",
+    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01487/full",
+    "source": "Senn et al. · Frontiers in Psychology, 2016",
+    "note": "Listeners rated performances after the researchers changed the spacing of individual notes, isolating the effect of small timing shifts on groove."
+  },
+  {
+    "genre": "swing",
+    "topic": "studies",
+    "title": "Testing the feel of altered swing timing",
+    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01487/full",
+    "source": "Senn et al. · Frontiers in Psychology, 2016",
+    "note": "The experiment uses several versions of a performance to separate listeners’ responses to timing from their responses to the players and the tune."
+  },
+  {
+    "genre": "classical",
+    "topic": "studies",
+    "title": "How a string quartet signals an entrance",
+    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2014.00645/full",
+    "source": "Timmers et al. · Frontiers in Psychology, 2014",
+    "note": "This case study compares the information available in bow movements with the audible onset of each note as players coordinate their timing."
+  },
+  {
+    "genre": "hip-hop",
+    "topic": "studies",
+    "title": "Measuring swing in sampled drum breaks",
+    "url": "https://doi.org/10.1525/mp.2017.34.3.291",
+    "source": "Music Perception · 2017",
+    "note": "Plotting individual hits against an even pulse gives a way to compare the rhythmic feel of drum breaks used in hip-hop."
+  },
+  {
+    "genre": "instrumental-hip-hop",
+    "topic": "studies",
+    "title": "Hearing the producer’s reading of a sample",
+    "url": "https://doi.org/10.31751/1221",
+    "source": "ZGMTH · 2025",
+    "note": "The analysis treats the boundaries of a cut as evidence of which rhythmic or melodic features a producer heard in the source."
+  },
+  {
+    "genre": "lo-fi-hip-hop",
+    "topic": "studies",
+    "title": "What happens when a beat becomes background music?",
+    "url": "https://doi.org/10.5429/2079-3871(2019)v9i2.4en",
+    "source": "IASPM Journal · 2019",
+    "note": "The article examines the competing demands of drawing a listener into the beat and sustaining attention on work outside the music."
+  },
+  {
+    "genre": "turntablism",
+    "topic": "studies",
+    "title": "When a record becomes a playing surface",
+    "url": "https://doi.org/10.1017/s0261143008001499",
+    "source": "Popular Music · 2007",
+    "note": "The article examines how a DJ’s movements change the musical role of sound that was fixed on a recording."
+  },
+  {
+    "genre": "swing",
+    "topic": "studies",
+    "title": "Placing the beat inside a rhythm section",
+    "url": "https://doi.org/10.2307/852199",
+    "source": "Ethnomusicology · 1995",
+    "note": "Timing differences among the players reveal where each instrument places its attacks relative to the others."
+  },
+  {
+    "genre": "orchestral",
+    "topic": "studies",
+    "title": "Comparing microphone arrays for orchestral recording",
+    "url": "https://doi.org/10.17743/jaes.2022.0091",
+    "source": "Journal of the Audio Engineering Society · 2023",
+    "note": "A study of multichannel setups examines how microphone placement changes the sound captured from a classical ensemble."
+  },
+  {
+    "genre": "gregorian-chant",
+    "topic": "studies",
+    "title": "What does unison mean in chant?",
+    "url": "https://doi.org/10.1093/mq/xxx.2.205",
+    "source": "The Musical Quarterly · 1944",
+    "note": "This historical paper examines the performance problem of many singers sustaining a single melodic line together."
+  },
+  {
+    "genre": "renaissance-polyphony",
+    "topic": "studies",
+    "title": "Following movement between independent parts",
+    "url": "https://doi.org/10.1093/earlyj/xxviii.2.316",
+    "source": "Early Music · 2000",
+    "note": "The article compares ways of analysing simultaneous melodic motion in a polyphonic score."
+  },
+  {
+    "genre": "pop",
+    "topic": "studies",
+    "title": "Constructing a sense of space in pop recordings",
+    "url": "https://doi.org/10.1121/1.4743399",
+    "source": "The Journal of the Acoustical Society of America · 2000",
+    "note": "The paper examines how producers create the impression of depth and distance in a recorded arrangement."
+  },
+  {
+    "genre": "death-metal",
+    "topic": "studies",
+    "title": "How intelligible are growled words?",
+    "url": "https://doi.org/10.1525/mp.2018.35.5.527",
+    "source": "Music Perception · 2018",
+    "note": "The listening experiment tests whether experience with death metal affects a listener’s ability to identify words in extreme vocal performances."
+  },
+  {
+    "genre": "doom-metal",
+    "topic": "studies",
+    "title": "Why listeners seek out death-doom",
+    "url": "https://doi.org/10.1386/mms.3.2.201_1",
+    "source": "Metal Music Studies · 2017",
+    "note": "The study investigates the appeal of a deliberately bleak sound through fans’ accounts of their emotional responses."
+  },
+  {
+    "genre": "djent",
+    "topic": "studies",
+    "title": "Production technology and the emergence of djent",
+    "url": "https://doi.org/10.1386/mms.3.2.251_1",
+    "source": "Metal Music Studies · 2017",
+    "note": "The authors place djent within a longer investigation of the tools metal musicians have adopted since the 1980s."
+  },
+  {
+    "genre": "blues",
+    "topic": "studies",
+    "title": "The relationship between steps and blues phrasing",
+    "url": "https://doi.org/10.2307/779534",
+    "source": "Black Music Research Journal · 1990",
+    "note": "This paper examines how the movements of dancers relate to the rhythms that blues musicians play."
+  },
+  {
+    "genre": "hardcore-punk",
+    "topic": "studies",
+    "title": "Transcribing extreme hardcore at speed",
+    "url": "https://doi.org/10.30535/mto.25.1.5",
+    "source": "Music Theory Online · 2019",
+    "note": "Fast attacks and dense timbres make separate events difficult to identify. The paper examines the consequences for transcribing riffs and rhythm."
+  },
+  {
+    "genre": "post-punk",
+    "topic": "studies",
+    "title": "Noise and form in Sonic Youth’s “Total Trash”",
+    "url": "https://doi.org/10.1111/j.1533-1598.1993.tb00081.x",
+    "source": "Journal of Popular Music Studies · 1993",
+    "note": "A close reading asks how instrumental texture and noise mark divisions in the song."
+  },
+  {
+    "genre": "pop-punk",
+    "topic": "studies",
+    "title": "Performing rebellion in pop punk",
+    "url": "https://doi.org/10.1386/punk_00032_1",
+    "source": "Punk & Post-Punk · 2021",
+    "note": "The authors examine how musicians combine sound and stage behaviour to project an image of defiance."
+  },
+  {
+    "genre": "rock",
+    "topic": "discovery",
+    "title": "Why IV so often ends a rock chorus",
+    "url": "https://mtosmt.org/issues/mto.11.17.1/mto.11.17.1.temperley.html",
+    "source": "David Temperley · Music Theory Online",
+    "note": "In rock, choruses often end with a move from IV to I. Temperley also identifies a recurring variant of that progression that he calls the plagal stop cadence."
+  },
+  {
+    "genre": "pop",
+    "topic": "discovery",
+    "title": "When a section resists a single label",
+    "url": "https://mtosmt.org/issues/mto.17.23.3/mto.17.23.3.de_clercq.html",
+    "source": "Trevor de Clercq · Music Theory Online",
+    "note": "Songs from 1982 to 1991 show recurring ambiguities around each of three roles, the verse, chorus and bridge. A passage can share traits with more than one."
+  },
+  {
+    "genre": "hardcore-punk",
+    "topic": "discovery",
+    "title": "Four ways to organise a hardcore riff",
+    "url": "https://mtosmt.org/issues/mto.15.21.1/mto.15.21.1.easley.html",
+    "source": "David B. Easley · Music Theory Online, 2015",
+    "note": "Recordings by four early US bands reveal four recurring fretboard patterns. The patterns differ in where a gesture repeats and how much the guitarist changes it."
+  },
+  {
+    "genre": "bluegrass",
+    "topic": "discovery",
+    "title": "How the Blue Grass Boys followed a moving beat",
+    "url": "https://mtosmt.org/issues/mto.24.30.3/mto.24.30.3.mitchell.php",
+    "source": "Nathaniel Mitchell · Music Theory Online, 2024",
+    "note": "Across 165 performances of “Muleskinner Blues,” Bill Monroe varied the metre considerably. Musical cues helped the players anticipate moments when they had to act together."
+  },
+  {
+    "genre": "blues",
+    "topic": "discovery",
+    "title": "Five ways to expand a blues verse",
+    "url": "https://mtosmt.org/issues/mto.25.31.1/mto.25.31.1.carter.php",
+    "source": "David S. Carter · Music Theory Online, 2025",
+    "note": "Carter identified five recurring forms in 113 songs with long refrains, bridges or choruses. Expanding a four-bar opening to eight bars can make the contrast with a refrain more pronounced."
+  },
+  {
+    "genre": "metal",
+    "topic": "discovery",
+    "title": "A common shape beneath contrasting riffs",
+    "url": "https://mtosmt.org/issues/mto.21.27.1/mto.21.27.1.hudson.html",
+    "source": "Stephen S. Hudson · Music Theory Online, 2021",
+    "note": "Hudson’s sample of mainstream metal revealed a recurring combination of a gradual introduction and an AABA design built from riffs. Bands vary how each section unfolds."
+  },
+  {
+    "genre": "rnb-soul",
+    "topic": "discovery",
+    "title": "What predicts a soul dominant’s resolution?",
+    "url": "https://www.mtosmt.org/issues/mto.26.32.2/mto.26.32.2.fink.html",
+    "source": "Music Theory Online · 2026",
+    "note": "Among 2,033 chords in 153 popular songs, conventional resolutions were more likely after bass motion by a fourth or fifth, or when the change landed on a stronger beat."
+  },
+  {
+    "genre": "hip-hop",
+    "topic": "studies",
+    "title": "How flow organises a rap verse",
+    "url": "https://mtosmt.org/issues/mto.09.15.5/mto.09.15.5.adams.php",
+    "source": "Kyle Adams · Music Theory Online, 2009",
+    "note": "Examples from Blackalicious, MF DOOM and N.W.A. show how placing rhymes and accents relative to the beat shapes a verse across several bars."
+  },
+  {
+    "genre": "rnb-soul",
+    "topic": "studies",
+    "title": "Describing Aretha Franklin’s vocal colour",
+    "url": "https://mtosmt.org/issues/mto.16.22.1/mto.16.22.1.heidemann.html",
+    "source": "Kate Heidemann · Music Theory Online",
+    "note": "Heidemann compares the openings of two Franklin recordings using a method that relates perceived timbre to four areas of bodily sensation."
+  },
+  {
+    "genre": "bebop",
+    "topic": "studies",
+    "title": "Charlie Parker’s improvisational vocabulary",
+    "url": "https://academic.oup.com/book/2103/chapter-abstract/142033598",
+    "source": "Oxford Academic",
+    "note": "A close study of Parker’s lines examines how the saxophonist organises melodic material in improvised passages."
+  },
+  {
+    "genre": "jazz-fusion",
+    "topic": "studies",
+    "title": "Musical idioms in “Spanish Key”",
+    "url": "https://newman.repository.guildhe.ac.uk/id/eprint/17351/",
+    "source": "Birmingham Newman University",
+    "note": "A close reading of this track from Bitches Brew traces the interplay of distinct styles inside Miles Davis’s arrangement."
+  },
+  {
+    "genre": "free-jazz",
+    "topic": "studies",
+    "title": "Improvisation across two quartets",
+    "url": "https://academic.oup.com/book/49378/chapter-abstract/422052639",
+    "source": "Oxford Academic",
+    "note": "The analysis follows Ornette Coleman’s double quartet on Free Jazz and asks how the musicians sustain a collective improvisation."
+  },
+  {
+    "genre": "shoegaze",
+    "topic": "studies",
+    "title": "Hearing the boundaries of shoegaze on Loveless",
+    "url": "https://uu.diva-portal.org/smash/get/diva2%3A1672772/FULLTEXT01.pdf#page=2",
+    "source": "Uppsala University",
+    "note": "This Swedish thesis compares My Bloody Valentine’s approach to sound with the aesthetic priorities of related guitar styles."
+  },
+  {
+    "genre": "prog-rock",
+    "topic": "studies",
+    "title": "How Yes organise extended compositions",
+    "url": "https://mtosmt.org/issues/mto.15.21.1/mto.15.21.1.clement.pdf",
+    "source": "Music Theory Online",
+    "note": "Brett Clement maps changes of mode against sectional boundaries in four long works by Yes."
+  },
+  {
+    "genre": "classical-minimalism",
+    "topic": "studies",
+    "title": "Playing and perceiving a gradual phase shift",
+    "url": "https://backoffice.biblio.ugent.be/download/2914451/2915664",
+    "source": "Ghent University",
+    "note": "The research abstract connects tiny changes in a player’s timing with the displacement listeners hear between repeating patterns."
+  },
+  {
+    "genre": "baroque",
+    "topic": "studies",
+    "title": "Ornamentation in recorded Bach performances",
+    "url": "https://min-ad.org.il/min-ad/article/view/198",
+    "source": "Min-Ad",
+    "note": "Recordings of Bach’s solo violin works give a basis for comparing how performers embellish the same written passages."
+  },
+  {
+    "genre": "dream-pop",
+    "topic": "studies",
+    "title": "What makes a recording sound immersive?",
+    "url": "https://salford-repository.worktribe.com/preview/1497897/Shoegaze.pdf#page=23",
+    "source": "University of Salford",
+    "note": "A chapter on shoegaze examines the influence of Cocteau Twins and relates their use of sound to the listener’s sense of immersion."
+  },
+  {
+    "genre": "art-pop",
+    "topic": "studies",
+    "title": "Voice and image on Hounds of Love",
+    "url": "https://www.cambridge.org/core/journals/popular-music/article/abs/dont-let-me-go-hold-me-down-inspiration-voice-and-image-in-kate-bushs-hounds-of-love/7F6F58F0E77542722E9FE2A51EFFDD02",
+    "source": "Popular Music",
+    "note": "The author analyses how the relationship between Kate Bush’s singing and visual imagery shapes an interpretation of her songs."
+  },
+  {
+    "genre": "memphis-soul",
+    "topic": "studies",
+    "title": "Identifying the Stax sound",
+    "url": "https://www.cambridge.org/core/journals/popular-music/article/abs/stax-sound-a-musicological-analysis/3AA29EF163169CFD95ECC8D8D6D30106",
+    "source": "Popular Music",
+    "note": "This analysis looks for musical features shared by Memphis recordings associated with Stax."
+  },
+  {
+    "genre": "thrash-metal",
+    "topic": "studies",
+    "title": "Hearing earlier metal in Metallica’s work",
+    "url": "https://academic.oup.com/book/62310/chapter/552774328",
+    "source": "Oxford Academic",
+    "note": "The chapter examines how Metallica’s interpretations of other bands’ recordings informed their own approach to playing."
+  },
+  {
+    "genre": "motown",
+    "topic": "studies",
+    "title": "Reconstructing the bass credits at Motown",
+    "url": "https://www.cambridge.org/core/journals/journal-of-the-society-for-american-music/article/reconstructing-the-history-of-motown-session-musicians-the-carol-kayejames-jamerson-controversy/57ACC9F2F2411AF36EB905769E1E53C3",
+    "source": "Journal of the Society for American Music",
+    "note": "The dispute between Carol Kaye and James Jamerson gives the author a case for testing what evidence can identify a session musician."
+  },
+  {
+    "genre": "contemporary-rnb",
+    "topic": "studies",
+    "title": "Putting older grooves into new R&B arrangements",
+    "url": "https://scholarworks.sfasu.edu/etds/702/",
+    "source": "Stephen F. Austin State University",
+    "note": "The author analyses bass and drum parts from earlier R&B and applies the patterns to original compositions."
+  },
+  {
+    "genre": "neo-soul",
+    "topic": "studies",
+    "title": "How wide is a beat?",
+    "url": "https://academic.oup.com/mts/article/45/2/181/7234305",
+    "source": "Music Theory Spectrum",
+    "note": "Three accounts of rhythmic placement offer ways to hear small discrepancies in neo-soul, including hearing a beat as a span of time."
+  },
+  {
+    "genre": "bakersfield-sound",
+    "topic": "studies",
+    "title": "The pedal steel replies on “Together Again”",
+    "url": "https://mtosmt.org/issues/mto.19.25.2/mto.19.25.2.burns.pdf#page=4",
+    "source": "Music Theory Online",
+    "note": "This analysis of Buck Owens and the Buckaroos connects Tom Brumley’s steel guitar responses to the phrasing of the words and the form of the song."
+  },
+  {
+    "genre": "bluegrass",
+    "topic": "studies",
+    "title": "Modelling the five-string banjo",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14650029/",
+    "source": "PubMed",
+    "note": "The researchers model how changing bridge mass and head tension affects the brightness of a plucked note and how quickly it fades."
+  },
+  {
+    "genre": "bedroom-pop",
+    "topic": "studies",
+    "title": "The quiet mixed voice of bedroom pop",
+    "url": "https://mtosmt.org/issues/mto.24.30.4/mto.24.30.4.barnamclaughlin.html",
+    "source": "Music Theory Online",
+    "note": "The authors relate breathy vocal production to the stories singers tell, comparing performances by dodie, Lizzy McAlpine and other artists."
+  },
+  {
+    "genre": "indie-rock",
+    "topic": "studies",
+    "title": "How instrumental colour distinguishes indie recordings",
+    "url": "https://mtosmt.org/issues/mto.12.18.2/mto.12.18.2.blake.html",
+    "source": "Music Theory Online",
+    "note": "Three case studies compare the timbres of My Bloody Valentine, Neutral Milk Hotel and the Shins using pairs of contrasting descriptions."
+  },
+  {
+    "genre": "progressive-metal",
+    "topic": "studies",
+    "title": "Vocal expression in three Jinjer videos",
+    "url": "https://mtosmt.org/issues/mto.23.29.4/mto.23.29.4.burns.html",
+    "source": "Music Theory Online",
+    "note": "The study examines how Tatiana Shmayluk combines vocal gestures, words and imagery to challenge expectations of women in progressive metal."
+  },
+  {
+    "genre": "jazz",
+    "topic": "discovery",
+    "title": "Building intensity inside a steady pulse",
+    "url": "https://www.mtosmt.org/issues/mto.10.16.4/mto.10.16.4.butterfield.html",
+    "source": "Music Theory Online",
+    "note": "In this case study a jazz drummer alters familiar timekeeping figures to create brief clashes with the underlying metre, increasing tension during a solo."
+  },
+  {
+    "genre": "pop",
+    "topic": "innovation",
+    "title": "Mapping a recorded voice in stereo",
+    "url": "https://mtosmt.org/issues/mto.22.28.4/mto.22.28.4.duguay.html",
+    "source": "Music Theory Online",
+    "note": "A method using digital signal processing plots where the singer seems to stand in a virtual room. The measurements include apparent width, pitch range and level relative to the backing."
+  },
+  {
+    "genre": "heavy-metal",
+    "topic": "studies",
+    "title": "When the cymbals disagree with the snare",
+    "url": "https://mtosmt.org/issues/mto.21.27.1/mto.21.27.1.garza.html",
+    "source": "Music Theory Online",
+    "note": "The analysis compares guitar, bass and cymbal patterns to show how each can support or contradict the rhythmic feel set by the kick and snare."
+  },
+  {
+    "genre": "pop",
+    "topic": "studies",
+    "title": "Hearing the structure of a song through its drums",
+    "url": "https://mtosmt.org/issues/mto.24.30.2/mto.24.30.2.geary.html",
+    "source": "Music Theory Online",
+    "note": "Using ten years of airplay charts, this study tracks changes in the number of drum layers, their rhythms and their instruments across song sections."
+  },
+  {
+    "genre": "classic-ragtime",
+    "topic": "studies",
+    "title": "Multiple pulses in Scott Joplin’s music",
+    "url": "https://mtosmt.org/issues/mto.21.27.2/mto.21.27.2.hahn.html",
+    "source": "Music Theory Online",
+    "note": "A mathematical model of rhythmic patterns helps explain how Joplin can suggest several streams of beats moving at once."
+  },
+  {
+    "genre": "technical-death-metal",
+    "topic": "discovery",
+    "title": "From a dense opening to a clear ending",
+    "url": "https://mtosmt.org/issues/mto.22.28.1/mto.22.28.1.hannan.html",
+    "source": "Music Theory Online",
+    "note": "An analysis of “Ohmnivalent” by Anomalous identifies a shift in how easily listeners can divide the music into sections as the track unfolds."
+  },
+  {
+    "genre": "video-game-music",
+    "topic": "discovery",
+    "title": "What makes a game score sound wintry?",
+    "url": "https://www.mtosmt.org/issues/mto.23.29.1/mto.23.29.1.lavengoodwilliams.html",
+    "source": "Music Theory Online",
+    "note": "Across more than 160 examples, winter scenes often featured strong reverb, arpeggios, metallic percussion and plucked strings, with little use of drums with skins."
+  },
+  {
+    "genre": "verismo",
+    "topic": "discovery",
+    "title": "Four stages of an operatic climax",
+    "url": "https://mtosmt.org/issues/mto.20.26.2/mto.20.26.2.lee.html",
+    "source": "Music Theory Online",
+    "note": "The analysis identifies a progression from an opening gesture through intensification to a peak and release. Some passages merge stages or withhold the expected peak."
+  },
+  {
+    "genre": "bebop",
+    "topic": "discovery",
+    "title": "Five ways Charlie Parker phrases a blues",
+    "url": "https://mtosmt.org/issues/mto.12.18.3/mto.12.18.3.love.html",
+    "source": "Music Theory Online",
+    "note": "Parker used five recurring plans to divide a twelve-bar chorus into phrases. The analysis distinguishes those plans from the melodic routes he used through the chords."
+  },
+  {
+    "genre": "djent",
+    "topic": "innovation",
+    "title": "Meshuggah’s lighting as a guide to rhythm",
+    "url": "https://mtosmt.org/issues/mto.21.27.4/mto.21.27.4.lucas.html",
+    "source": "Music Theory Online",
+    "note": "This concert study examines how Edvard Hansson’s lighting cues give spectators visual markers for structural changes in Meshuggah’s music."
+  },
+  {
+    "genre": "prog-rock",
+    "topic": "studies",
+    "title": "Fugue and imitation in progressive rock",
+    "url": "https://www.mtosmt.org/issues/mto.14.20.3/mto.14.20.3.lundberg.html",
+    "source": "Music Theory Online",
+    "note": "The study follows how progressive rock musicians adapted canons and fugal entries to the demands of band performance between 1968 and 1979."
+  },
+  {
+    "genre": "hip-hop",
+    "topic": "innovation",
+    "title": "Flow across signed and vocal rap",
+    "url": "https://mtosmt.org/issues/mto.21.27.1/mto.21.27.1.maler.html",
+    "source": "Music Theory Online",
+    "note": "Sean Forbes, Wawa and Signmark use hand movements and vocal delivery to convey rhythm and rhyme. The authors compare the timing of both parts against the backing beat."
+  },
+  {
+    "genre": "progressive-metal",
+    "topic": "discovery",
+    "title": "Dream Theater’s expanding rhythmic patterns",
+    "url": "https://mtosmt.org/issues/mto.13.19.2/mto.13.19.2.mccandless.html",
+    "source": "Music Theory Online",
+    "note": "The analysis identifies a recurring ABAC plan in Dream Theater’s changing metres and compares how the band adds time with procedures used in early minimalism."
+  },
+  {
+    "genre": "video-game-music",
+    "topic": "innovation",
+    "title": "Analysing transitions in adaptive scores",
+    "url": "https://www.mtosmt.org/issues/mto.19.25.3/mto.19.25.3.medina.gray.html",
+    "source": "Music Theory Online",
+    "note": "The method assesses how smoothly two musical passages fit when a player triggers a change. It also accounts for the deliberate effect of an audible break."
+  },
+  {
+    "genre": "jazz",
+    "topic": "innovation",
+    "title": "Improvising with a computer",
+    "url": "https://mtosmt.org/issues/mto.20.26.3/mto.20.26.3.miller.html",
+    "source": "Music Theory Online",
+    "note": "A study of human and machine performances asks what an algorithm must imitate to sound like a responsive partner in a jazz ensemble."
+  },
+  {
+    "genre": "film-score",
+    "topic": "discovery",
+    "title": "Two major chords for outer space",
+    "url": "https://www.mtosmt.org/issues/mto.06.12.2/mto.06.12.2.murphy.html",
+    "source": "Music Theory Online",
+    "note": "The study identifies several science fiction scenes that pair space imagery with major chords a tritone apart and examines how the voices move between them."
+  },
+  {
+    "genre": "pop",
+    "topic": "innovation",
+    "title": "Constructing a solo cover in real time",
+    "url": "https://mtosmt.org/issues/mto.22.28.3/mto.22.28.3.ohara.html",
+    "source": "Music Theory Online",
+    "note": "Video performances show how players combine triggered loops, samples and unconventional playing techniques to assemble a layered arrangement in front of an audience."
+  },
+  {
+    "genre": "post-rock",
+    "topic": "discovery",
+    "title": "Four alternatives to a returning chorus",
+    "url": "https://www.mtosmt.org/issues/mto.11.17.3/mto.11.17.3.osborn.html",
+    "source": "Music Theory Online",
+    "note": "The author distinguishes four designs in post-rock and related styles according to how sections group together and whether they share recurring themes."
+  },
+  {
+    "genre": "film-score",
+    "topic": "discovery",
+    "title": "Changes in the shape of film themes",
+    "url": "https://www.mtosmt.org/issues/mto.16.22.1/mto.16.22.1.richards.html",
+    "source": "Music Theory Online",
+    "note": "A comparison of 482 themes from Oscar-nominated scores found two marked shifts around 1960 and 1990 in the way composers organised phrases."
+  },
+  {
+    "genre": "country",
+    "topic": "discovery",
+    "title": "Blues formulas in early country lyrics",
+    "url": "https://mtosmt.org/issues/mto.20.26.4/mto.20.26.4.stoia.html",
+    "source": "Music Theory Online",
+    "note": "The study finds that prewar country and blues writers favoured some of the same recurring lines. Those formulas became less prominent in later rhythm and blues and rock and roll."
+  },
+  {
+    "genre": "pop",
+    "topic": "discovery",
+    "title": "How often does a song have a postchorus?",
+    "url": "https://www.mtosmt.org/issues/mto.22.28.2/mto.22.28.2.stroud.html",
+    "source": "Music Theory Online",
+    "note": "In a sample of 1,335 Top 40 songs from 2010 to 2015, 13.3% had a separate postchorus. Some supplied an ending while others delivered the song’s climax."
+  },
+  {
+    "genre": "hip-hop",
+    "topic": "discovery",
+    "title": "A vocal ad-lib can mark the form of a verse",
+    "url": "https://www.mtosmt.org/issues/mto.22.28.2/mto.22.28.2.wallmark.html",
+    "source": "Music Theory Online",
+    "note": "The author counted 699 instances of Megan Thee Stallion’s signature vowel across 101 songs and identified uses as a percussion sound and as a marker of musical structure."
+  },
+  {
+    "genre": "lo-fi-hip-hop",
+    "topic": "studies",
+    "title": "The craft of deliberate imperfection",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/73B4DDB240C2B2DC0A0E64249AB44325/S1355771822000188a.pdf/lofi_today.pdf#page=2",
+    "source": "Organised Sound",
+    "note": "The study compares how Glimlip and Amulets make signs of recording wear and imperfection part of the music."
+  },
+  {
+    "genre": "experimental",
+    "topic": "studies",
+    "title": "How much should a score leave open?",
+    "url": "https://eprints.hud.ac.uk/id/eprint/17533/",
+    "source": "University of Huddersfield",
+    "note": "A composer’s doctoral project examines which decisions a score can pass to the musician performing it."
+  },
+  {
+    "genre": "noise",
+    "topic": "studies",
+    "title": "Can noise sustain a narrative?",
+    "url": "https://digitalcommons.bard.edu/sr-theses/1022/",
+    "source": "Bard College",
+    "note": "A composition project tests how changes in noise can establish structure and suggest a sequence of events to a listener."
+  },
+  {
+    "genre": "drone",
+    "topic": "studies",
+    "title": "Composing with sustained sound",
+    "url": "https://www.researchcatalogue.net/researches/123774",
+    "source": "Research Catalogue",
+    "note": "The research examines which small changes a composer can introduce while allowing a long tone to remain perceptually continuous."
+  },
+  {
+    "genre": "musique-concrete",
+    "topic": "studies",
+    "title": "The sound object in computational analysis",
+    "url": "https://link.springer.com/chapter/10.1007/978-3-031-57892-2_15",
+    "source": "Springer",
+    "note": "The chapter traces the role of the sound object in the development of methods for analysing electroacoustic works."
+  },
+  {
+    "genre": "gangsta-rap",
+    "topic": "studies",
+    "title": "Who is speaking in a rap narrative?",
+    "url": "https://pdxscholar.library.pdx.edu/open_access_etds/6217/",
+    "source": "Portland State University",
+    "note": "The thesis distinguishes the speaker, other characters and narrative situations in gangsta rap lyrics."
+  },
+  {
+    "genre": "cloud-rap",
+    "topic": "studies",
+    "title": "Where cloud rap diverges from trap",
+    "url": "https://services.phaidra.univie.ac.at/api/object/o%3A2106499/download#page=16",
+    "source": "University of Vienna",
+    "note": "This German-language thesis compares the musical and lyrical traits associated with the two styles."
+  },
+  {
+    "genre": "gypsy-jazz",
+    "topic": "studies",
+    "title": "The Hot Club sound in Serbia",
+    "url": "https://doiserbia.nb.rs/Article.aspx?id=1450-98142539303M",
+    "source": "DOI Serbia",
+    "note": "A case study examines which aspects of the Hot Club tradition Serbian musicians adopted and how they developed their own approach."
+  },
+  {
+    "genre": "rock-and-roll",
+    "topic": "studies",
+    "title": "Tracing the rock and roll backbeat",
+    "url": "https://tagg.org/xpdfs/TamlynPhD1.pdf#page=59",
+    "source": "Philip Tagg · Research archive",
+    "note": "The dissertation examines the placement of rhythmic accents and the role of the backbeat in early rock and roll."
+  },
+  {
+    "genre": "blues-rock",
+    "topic": "studies",
+    "title": "How amplification reshaped blues guitar",
+    "url": "https://repository.derby.ac.uk/download/1692c9ac94dff7a5ffe754d873455090a61be09eddb93a2b4d7abe42cc74fca2/3038159/Reimagining%20the%20Blues%20Thesis%20V2b.pdf#page=165",
+    "source": "University of Derby",
+    "note": "The thesis examines how changing equipment affected the electric guitar sounds available to blues and blues-rock players."
+  },
+  {
+    "genre": "hard-rock",
+    "topic": "studies",
+    "title": "Comparing harmony in 1980s guitar riffs",
+    "url": "https://rave.ohiolink.edu/etdc/view?acc_num=kent1449012267",
+    "source": "OhioLINK",
+    "note": "A comparison of hard rock and heavy metal examines the harmonic choices behind guitar writing in both styles."
+  },
+  {
+    "genre": "alternative-rock",
+    "topic": "studies",
+    "title": "Composing across the rock and electronic divide",
+    "url": "https://eprints.hud.ac.uk/id/eprint/34427/",
+    "source": "University of Huddersfield",
+    "note": "The researcher uses original songs to test how electronic production and alternative rock writing can work together."
+  },
+  {
+    "genre": "post-rock",
+    "topic": "studies",
+    "title": "What makes a performance feel live?",
+    "url": "https://research.uca.ac.uk/6237/",
+    "source": "University for the Creative Arts",
+    "note": "This practice-based study asks how technology mediates the relationship between performers and their audience."
+  },
+  {
+    "genre": "math-rock",
+    "topic": "studies",
+    "title": "Following a pulse across shifting metres",
+    "url": "https://www.researchgate.net/publication/394681421_Beats_that_Commute_Algebraic_and_Kinesthetic_Models_for_Math-Rock_Grooves",
+    "source": "Gamut · ResearchGate",
+    "note": "The author uses transcriptions and models of bodily movement to analyse how performers move between different ways of grouping beats."
+  },
+  {
+    "genre": "heavy-metal",
+    "topic": "studies",
+    "title": "What makes a metal recording sound heavy?",
+    "url": "https://research.hud.ac.uk/institutes-centres/centres/crmt/projects/himmp/",
+    "source": "University of Huddersfield",
+    "note": "This research project investigates the contribution of both performance and engineering decisions to perceived heaviness in metal recordings."
+  },
+  {
+    "genre": "progressive-metal",
+    "topic": "studies",
+    "title": "Defining the progressive element in metal",
+    "url": "https://research-information.bris.ac.uk/en/publications/analysing-the-progressive-in-progressive-metal/",
+    "source": "University of Bristol",
+    "note": "The chapter tests which musical features justify grouping a piece of metal with progressive repertoire."
+  },
+  {
+    "genre": "metalcore",
+    "topic": "studies",
+    "title": "What does a breakdown do to the form?",
+    "url": "https://intellectdiscover.com/content/journals/10.1386/mms.5.3.337_1",
+    "source": "Intellect",
+    "note": "A close analysis examines how breakdowns divide and organise the surrounding material in metalcore songs."
+  },
+  {
+    "genre": "gospel",
+    "topic": "studies",
+    "title": "Harmonic motion inside a gospel vamp",
+    "url": "https://knowledge.uchicago.edu/records/wfw3s-hpt34",
+    "source": "University of Chicago",
+    "note": "The study follows changes of vocal texture and harmony as Richard Smallwood develops a repeating passage."
+  },
+  {
+    "genre": "contemporary-gospel",
+    "topic": "studies",
+    "title": "Chord choices in contemporary gospel",
+    "url": "https://remix.berklee.edu/graduate-studies-contemporary-performance/71/",
+    "source": "Berklee College of Music",
+    "note": "The thesis compares recurring harmonic patterns in a selection of contemporary gospel compositions."
+  },
+  {
+    "genre": "soundtrack",
+    "topic": "studies",
+    "title": "How images and sound shape one another",
+    "url": "https://uhra.herts.ac.uk/id/eprint/16266/",
+    "source": "University of Hertfordshire",
+    "note": "The research investigates the interaction of musical and visual information in the experience of watching a film."
+  },
+  {
+    "genre": "video-game-music",
+    "topic": "studies",
+    "title": "Listening while playing",
+    "url": "https://knowledge.uchicago.edu/records/1n6r8-1c945",
+    "source": "University of Chicago",
+    "note": "The study asks how taking action inside a game affects a player’s interpretation of the music."
+  },
+  {
+    "genre": "ballet",
+    "topic": "studies",
+    "title": "How Tchaikovsky tells a story for dancers",
+    "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-ballet/opening-the-door-to-a-fairytale-world-tchaikovskys-ballet-music/955F6E643F99EE257CCD8F5FE6263E0F",
+    "source": "Cambridge University Press",
+    "note": "This chapter considers how Tchaikovsky’s musical storytelling works with the demands of ballet performance."
+  },
+  {
+    "genre": "electric-blues",
+    "topic": "studies",
+    "title": "Comparing electric blues guitar sounds",
+    "url": "https://doi.org/10.1093/oso/9780195118179.003.0004",
+    "source": "Oxford University Press",
+    "note": "The author contrasts T-Bone Walker’s polished delivery with the rougher electric textures associated with Chicago players."
+  },
+  {
+    "genre": "post-hardcore",
+    "topic": "studies",
+    "title": "Melody and the boundaries of hardcore",
+    "url": "https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=bgsu1724663800588542&disposition=inline#page=31",
+    "source": "Bowling Green State University",
+    "note": "The discussion on page 31 examines how the introduction of melodic singing affected the way audiences classified bands."
+  },
+  {
+    "genre": "abstract-hip-hop",
+    "topic": "studies",
+    "title": "The sampled layers of “Midnight in a Perfect World”",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002681273",
+    "source": "Korea Citation Index",
+    "note": "The English abstract describes a study of how DJ Shadow arranged fragments from existing recordings into a track on Endtroducing."
+  },
+  {
+    "genre": "acid-jazz",
+    "topic": "studies",
+    "title": "The DJ’s role in acid jazz",
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003331045",
+    "source": "Korea Citation Index",
+    "note": "The paper compares dance styles to examine how DJ technology influenced the creation of jazz and the ways audiences heard it."
+  },
+  {
+    "genre": "acoustic-rock",
+    "topic": "studies",
+    "title": "What television makes an acoustic performance signify",
+    "url": "https://cinergie.unibo.it/article/view/13886",
+    "source": "Cinergie · University of Bologna",
+    "note": "The article examines how televised unplugged sets by grunge musicians influenced perceptions of authenticity and memories of the performers."
+  },
+  {
+    "genre": "hip-hop",
+    "topic": "innovation",
+    "title": "Making beats from public sound archives",
+    "url": "https://citizen-dj.labs.loc.gov/",
+    "source": "Library of Congress",
+    "note": "Citizen DJ connects Library of Congress recordings to a browser sequencer so that a user can cut samples and hear them against a rhythm."
+  },
+  {
+    "genre": "classical-minimalism",
+    "topic": "innovation",
+    "title": "Breath as a compositional clock",
+    "url": "https://www.boosey.com/cr/music/548",
+    "source": "Steve Reich · Boosey & Hawkes",
+    "note": "Steve Reich explains how breathing, a steady pulse and a cycle of chords work together to determine the duration of sections in Music for 18 Musicians."
+  },
+  {
+    "genre": "hip-hop",
+    "topic": "innovation",
+    "title": "How the Bomb Squad stretched sampling time",
+    "url": "https://reverb.com/news/the-production-of-public-enemy-gear-sampling-and-embracing-distortion",
+    "source": "Reverb",
+    "note": "Public Enemy’s producers changed playback speed to fit more audio into the SP-1200 and made the resulting distortion part of the arrangement."
+  },
+  {
+    "genre": "swing",
+    "topic": "innovation",
+    "title": "Moving the electric guitar into the horn section’s role",
+    "url": "https://www.smithsonianmag.com/smithsonian-institution/electric-guitars-long-and-louder-strange-trip-180954193/",
+    "source": "Smithsonian Magazine",
+    "note": "Amplification on the Gibson ES-150 gave Charlie Christian enough projection to play single-note solos alongside Benny Goodman’s band."
+  },
+  {
+    "genre": "prog-rock",
+    "topic": "innovation",
+    "title": "An orchestra stored on strips of tape",
+    "url": "https://www.musicradar.com/news/tech/blast-from-the-past-mellotron-612542",
+    "source": "MusicRadar",
+    "note": "The Mellotron gave keyboard players access to recorded instrumental sounds by setting individual strips of magnetic tape in motion."
+  },
+  {
+    "genre": "classical-minimalism",
+    "topic": "innovation",
+    "title": "Turning tape drift into a piano technique",
+    "url": "https://www.theguardian.com/music/2016/oct/03/steve-reich-80-birthday-best-works-pieces/",
+    "source": "The Guardian",
+    "note": "Reich used the gradual separation of loops running at different speeds as the basis for patterns that two pianists could perform."
+  },
+  {
+    "genre": "pop",
+    "topic": "innovation",
+    "title": "Pitch correction as a vocal effect",
+    "url": "https://www.theguardian.com/music/musicblog/2008/jun/16/howtheautotuneconqueredthe",
+    "source": "The Guardian",
+    "note": "Recordings by Cher and Lil Wayne show how audible pitch correction became a deliberate change in vocal colour."
+  },
+  {
+    "genre": "djent",
+    "topic": "innovation",
+    "title": "Writing intricate drum parts at home",
+    "url": "https://www.musicradar.com/news/guitars/what-is-djent-432405",
+    "source": "MusicRadar",
+    "note": "Members of Periphery, Monuments and TesseracT explain how sampled drum libraries let them develop arrangements before recording with a band."
+  },
+  {
+    "genre": "funk",
+    "topic": "innovation",
+    "title": "Stevie Wonder’s layered synthesizer arrangements",
+    "url": "https://reverb.com/news/stevie-wonder-and-tonto-the-synth-orchestra-and-production-duo-behind-his-pivotal-albums",
+    "source": "Reverb",
+    "note": "Malcolm Cecil and Robert Margouleff used the TONTO system to build multiple electronic parts around Wonder’s performances."
+  },
+  {
+    "genre": "post-punk",
+    "topic": "innovation",
+    "title": "Martin Hannett’s experiments with digital delay",
+    "url": "https://blog.scienceandindustrymuseum.org.uk/factory-records-cutting-edge-technology/",
+    "source": "Science and Industry Museum",
+    "note": "The museum documents how Hannett combined an AMS delay and a time modulator in the studio to shape Joy Division’s sound."
+  },
+  {
+    "genre": "honky-tonk",
+    "topic": "innovation",
+    "title": "The pedal steel sound on “Slowly”",
+    "url": "https://countrymusichalloffame.org/about/collections/oral-history/bud-isaacs",
+    "source": "Country Music Hall of Fame and Museum",
+    "note": "The museum’s oral history profiles Bud Isaacs and the use of pedal steel on Webb Pierce’s 1954 recording of “Slowly.”"
+  },
+  {
+    "genre": "instrumental-hip-hop",
+    "topic": "innovation",
+    "title": "Rethinking drum timing on the MPC",
+    "url": "https://www.musicradar.com/artists/djs-producers/every-producer-bows-down-to-dilla-whether-they-like-it-or-not-how-j-dilla-and-his-mpc-changed-beatmaking-forever",
+    "source": "MusicRadar",
+    "note": "The account examines J Dilla’s approach to programming the timing of individual drum parts and its influence on other musicians."
+  },
+  {
+    "genre": "jazz-rap",
+    "topic": "innovation",
+    "title": "Making space for bass beneath layered samples",
+    "url": "https://reverb.com/news/when-hip-hop-went-hi-fi",
+    "source": "Reverb",
+    "note": "Q-Tip and Bob Power’s approach to The Low End Theory shows how a dense collage of samples can coexist with a distinct bass part."
+  },
+  {
+    "genre": "turntablism",
+    "topic": "innovation",
+    "title": "Coordinating the record and the fader",
+    "url": "https://daily.redbullmusicacademy.com/2019/01/qbert-interview/",
+    "source": "Red Bull Music Academy",
+    "note": "DJ QBert explains how the motion of the disc and the opening and closing of the fader combine to articulate new sounds."
+  },
+  {
+    "genre": "drill",
+    "topic": "innovation",
+    "title": "Sliding bass against a displaced kick",
+    "url": "https://djmag.asia/longreads/these-are-most-exciting-uk-drill-producers-right-now",
+    "source": "DJ Mag",
+    "note": "Producers from the UK drill scene describe contrasting ways to place offbeat kicks under moving 808 bass notes."
+  },
+  {
+    "genre": "bebop",
+    "topic": "innovation",
+    "title": "What a bent trumpet bell changed",
+    "url": "https://www.smithsonianmag.com/smithsonian-institution/dizzy-gillespie-and-his-bent-trumpet-114626062/",
+    "source": "Smithsonian Magazine",
+    "note": "The Smithsonian recounts how the angle of Dizzy Gillespie’s trumpet bell changed the way he heard his own playing."
+  },
+  {
+    "genre": "modal-jazz",
+    "topic": "innovation",
+    "title": "Starting an improvisation from a voicing",
+    "url": "https://www.mosaicrecords.com/miles-davis-kind-of-blue-mosaic-records/",
+    "source": "Mosaic Records",
+    "note": "An account of Kind of Blue traces how Miles Davis used Bill Evans’s piano voicings to give players a starting point for modal improvisation."
+  },
+  {
+    "genre": "jazz-fusion",
+    "topic": "innovation",
+    "title": "Composing in the edit with Teo Macero",
+    "url": "https://www.theguardian.com/music/musicblog/2008/feb/25/teomacero",
+    "source": "The Guardian",
+    "note": "Macero used recorded passages from Miles Davis’s electric sessions as material for constructing longer studio pieces."
+  },
+  {
+    "genre": "piedmont-blues",
+    "topic": "innovation",
+    "title": "Elizabeth Cotten’s reversed string order",
+    "url": "https://www.guitarworld.com/lessons/artist-lessons/sue-foley-teaches-elizabeth-cotten-piedmont-fingerstyle-blues",
+    "source": "Guitar World",
+    "note": "The lesson breaks down how Cotten’s way of holding the instrument redistributed the bass and melody between the picking fingers."
+  },
+  {
+    "genre": "western-swing",
+    "topic": "innovation",
+    "title": "Moving jazz voicings into country rhythm guitar",
+    "url": "https://acousticguitar.com/cowboy-chords-an-introduction-to-western-swing-and-its-illustrious-guitarists/",
+    "source": "Acoustic Guitar",
+    "note": "The lesson traces how western swing players used movable chord shapes to introduce jazz harmony into a country accompaniment."
+  },
+  {
+    "genre": "bakersfield-sound",
+    "topic": "innovation",
+    "title": "The Telecaster as a defining band sound",
+    "url": "https://www.musicradar.com/news/how-the-fender-telecaster-conquered-country",
+    "source": "MusicRadar",
+    "note": "The bright attack of the Telecaster helped Bakersfield players distinguish their electric arrangements from contemporary Nashville productions."
+  },
+  {
+    "genre": "psych-rock",
+    "topic": "innovation",
+    "title": "Looping the arrangement of “Tomorrow Never Knows”",
+    "url": "https://www.musicradar.com/artists/we-could-see-john-begin-smiling-at-the-end-of-the-first-verse-he-gave-an-exuberant-thumbs-up-and-mccartney-and-harrison-began-slapping-each-other-on-the-back-how-one-beatles-track-spawned-a-recording-technique-revolution",
+    "source": "MusicRadar",
+    "note": "The recording account follows how a repeating drum figure and tape experiments shaped the Beatles’ psychedelic arrangement."
+  },
+  {
+    "genre": "shoegaze",
+    "topic": "innovation",
+    "title": "A fuzz pedal that responds like an amplifier",
+    "url": "https://www.guitarworld.com/features/kevin-shields-my-bloody-valentine-fender-shields-bender",
+    "source": "Guitar World",
+    "note": "Kevin Shields describes the design problem of recreating an amplifier’s response to his guitar playing inside a pedal."
+  },
+  {
+    "genre": "garage-rock",
+    "topic": "innovation",
+    "title": "Turning speaker damage into distortion",
+    "url": "https://www.guitarworld.com/artists/guitarists/dave-davies-on-how-to-slash-an-amp",
+    "source": "Guitar World",
+    "note": "Dave Davies describes how he altered a speaker to give the riff on “You Really Got Me” its abrasive edge."
+  },
+  {
+    "genre": "death-metal",
+    "topic": "innovation",
+    "title": "How the HM-2 became a Swedish guitar sound",
+    "url": "https://www.musicradar.com/news/interview-boss-hm2-anders-nystrom",
+    "source": "MusicRadar",
+    "note": "Anders Nyström recounts how the distortion produced by a Boss pedal became a recognisable part of Swedish death metal."
+  },
+  {
+    "genre": "midwest-emo",
+    "topic": "innovation",
+    "title": "Finding new chord shapes in alternate tunings",
+    "url": "https://www.guitarworld.com/features/mike-kinsella-american-football-owen",
+    "source": "Guitar World",
+    "note": "Mike Kinsella describes how changing the tuning of his guitar disrupted familiar fingering patterns and influenced American Football’s writing."
+  },
+  {
+    "genre": "synth-pop",
+    "topic": "innovation",
+    "title": "Turning a bass idea into “Cars”",
+    "url": "https://www.musicradar.com/artists/gary-numan-cars-sound-of-repub",
+    "source": "MusicRadar",
+    "note": "The production account follows a bass figure as Gary Numan builds a synthesizer arrangement around it."
+  },
+  {
+    "genre": "art-pop",
+    "topic": "innovation",
+    "title": "Giving listeners control over the parts of a song",
+    "url": "https://www.theguardian.com/music/musicblog/2011/jul/20/bjork-biophilia-app",
+    "source": "The Guardian",
+    "note": "Björk’s Biophilia paired individual songs with interactive applications that let listeners alter and explore their musical material."
+  },
+  {
+    "genre": "neo-soul",
+    "topic": "innovation",
+    "title": "Placing bass on D’Angelo’s Voodoo",
+    "url": "https://reverb.com/news/the-low-end-legacy-of-dangelos-voodoo",
+    "source": "Reverb",
+    "note": "The production analysis follows how the tone of the bass, the texture of tape and the placement of notes work together on the album."
+  },
+  {
+    "genre": "renaissance-polyphony",
+    "topic": "innovation",
+    "title": "One loudspeaker for each voice in Tallis",
+    "url": "https://www.tinguely.ch/en/exhibitions/exhibitions/2023/cardiff-miller/40-part-motet.html",
+    "source": "Museum Tinguely",
+    "note": "Janet Cardiff’s installation assigns each part of the forty-voice motet to a separate speaker, letting listeners choose which lines to follow by moving through the room."
+  },
+  {
+    "genre": "orchestral",
+    "topic": "innovation",
+    "title": "A musical idea that follows a character",
+    "url": "https://philharmonia.co.uk/products/berlioz-symphonie-fantastique/",
+    "source": "Philharmonia Orchestra",
+    "note": "In Symphonie fantastique, Berlioz uses the repeated appearance of a melody to evoke the person at the centre of the poet’s thoughts."
+  },
+  {
+    "genre": "baroque",
+    "topic": "innovation",
+    "title": "Recording Bach one synthesizer part at a time",
+    "url": "https://reverb.com/news/wendy-carlos-pioneering-moog-synthesis-switched-on-bach",
+    "source": "Reverb",
+    "note": "Wendy Carlos used multitracking to assemble the independent lines of Bach’s music from Moog performances."
+  },
+  {
+    "genre": "trap",
+    "topic": "innovation",
+    "title": "Turning a kick drum into a pitched bass line",
+    "url": "https://www.musicradar.com/tutorials/the-tr-808s-bass-drum-is-undoubtedly-the-most-recognisable-electronic-kick-sound-of-all-time-how-to-get-the-perfect-808s",
+    "source": "MusicRadar",
+    "note": "The technical guide demonstrates how tuning an 808 kick sample lets producers assign both low notes and rhythmic attacks to a single sound."
+  },
+  {
+    "genre": "delta-blues",
+    "topic": "innovation",
+    "title": "Making the guitar sing with a bottleneck",
+    "url": "https://acousticguitar.com/slide-masters-6-guitarists-who-play-bottleneck-style-in-fresh-and-unexpected-ways/",
+    "source": "Acoustic Guitar",
+    "note": "The lesson traces how early Mississippi players used a slide to connect notes and compares the different forms the technique took."
+  },
+  {
+    "genre": "dream-pop",
+    "topic": "innovation",
+    "title": "Drum machines in Cocteau Twins arrangements",
+    "url": "https://reverb.com/news/the-drum-machines-of-the-cocteau-twins",
+    "source": "Reverb",
+    "note": "The account identifies the machines behind the band’s rhythms and follows how programmed beats became part of its layered sound."
+  },
+  {
+    "genre": "opera",
+    "topic": "innovation",
+    "title": "Electronic instruments for the opera stage",
+    "url": "https://opera.media.mit.edu/publications/machover_2006_opera_electronica.pdf#page=1",
+    "source": "MIT Media Lab",
+    "note": "Composer Tod Machover describes how digital technology and newly designed instruments can expand the roles of the performers in an opera."
+  },
+  {
+    "genre": "g-funk",
+    "topic": "innovation",
+    "title": "Reworking funk recordings for The Chronic",
+    "url": "https://www.grammy.com/news/dr-dres-chronic-25-years-later/",
+    "source": "Recording Academy",
+    "note": "The account examines how Dr. Dre adapted existing funk material to develop a distinctive approach to West Coast production."
+  },
+  {
+    "genre": "instrumental-hip-hop",
+    "topic": "innovation",
+    "title": "Recreating the MPC2000XL in software",
+    "url": "https://github.com/izzyreal/mpc",
+    "source": "izzyreal · GitHub",
+    "note": "The VMPC2000XL source code documents the interaction between a sampler and its sequencer in a software version of the beatmaking instrument."
+  },
+  {
+    "genre": "classical",
+    "topic": "innovation",
+    "title": "Synthesising a piano from a physical model",
+    "url": "https://www.soundonsound.com/reviews/modartt-pianoteq?page=1",
+    "source": "Sound On Sound",
+    "note": "The review examines how Pianoteq turns a model of an acoustic piano into an instrument a keyboard player can control."
+  },
+  {
+    "genre": "hill-country-blues",
+    "topic": "innovation",
+    "title": "Reassembling R. L. Burnside’s blues with loops",
+    "url": "https://musicrising.tulane.edu/discover/people/r-l-burnside/",
+    "source": "Music Rising · Tulane University",
+    "note": "Tulane’s profile describes the use of loops, remixes and electronic processing on Come On In and the mixed reception those choices received."
+  },
+  {
+    "genre": "nu-metal",
+    "topic": "innovation",
+    "title": "Korn’s two-guitar approach to rhythm",
+    "url": "https://www.premierguitar.com/artists/korn-got-the-life?page=3",
+    "source": "Premier Guitar",
+    "note": "James Shaffer and Brian Welch explain how they combined lowered tunings with the accents of funk and the phrasing of rap."
+  },
+  {
+    "genre": "metalcore",
+    "topic": "innovation",
+    "title": "Writing melody into twin guitar riffs",
+    "url": "https://www.premierguitar.com/features/artist-features/killswitch-engage-on-this-consequence",
+    "source": "Premier Guitar",
+    "note": "The guitarists of Killswitch Engage discuss how they distribute melodic lines and tightly coordinated riffs across two parts."
+  },
+  {
+    "genre": "soundtrack",
+    "topic": "innovation",
+    "title": "Connecting scenes through recurring orchestral themes",
+    "url": "https://ressources.ircam.fr/en/composer/john-williams/workcourse",
+    "source": "IRCAM",
+    "note": "IRCAM’s analysis of John Williams examines how returning themes carry dramatic information across scenes in a film."
+  },
+  {
+    "genre": "video-game-music",
+    "topic": "innovation",
+    "title": "Revisiting an interactive score after thirty years",
+    "url": "https://gdcvault.com/free/gdc-23/play/1029371/Thirty-Years-Later-Scoring-Return",
+    "source": "Game Developers Conference",
+    "note": "Three composers explain the musical challenges of scoring Return to Monkey Island after their earlier work on the adventure series."
+  },
+  {
+    "genre": "ballet",
+    "topic": "innovation",
+    "title": "Reinventing rhythm in The Rite of Spring",
+    "url": "https://chicagosymphony.org/inside-the-music/article/27772/how-stravinsky-changed-the-course-of-20th-cen",
+    "source": "Chicago Symphony Orchestra",
+    "note": "The Chicago Symphony Orchestra examines Stravinsky’s treatment of rhythm and the influence of The Rite of Spring on later composers."
+  },
+  {
+    "genre": "post-hardcore",
+    "topic": "innovation",
+    "title": "How adding a second guitar changed Fugazi",
+    "url": "https://www.diskant.net/features/fugazi-guy-picciotto/",
+    "source": "diskant",
+    "note": "Guy Picciotto describes how taking up guitar changed the group’s writing process and gave all four players a hand in shaping each song."
+  },
+  {
+    "genre": "outlaw-country",
+    "topic": "innovation",
+    "title": "Assembling the narrative of Red Headed Stranger",
+    "url": "https://davidbreskin.com/magazines/1-interviews/willie-nelson/",
+    "source": "David Breskin",
+    "note": "Willie Nelson recounts how he ordered existing songs into a continuous story and used a tape recorder to sing through the sequence."
+  },
+  {
+    "genre": "noise",
+    "topic": "innovation",
+    "title": "Tape as a source of layered distortion",
+    "url": "https://thequietus.com/interviews/merzbow-interview",
+    "source": "The Quietus",
+    "note": "Masami Akita describes the role of repeated tape passages and accumulated distortion in his work as Merzbow."
+  },
+  {
+    "genre": "cloud-rap",
+    "topic": "innovation",
+    "title": "Building atmosphere from sampled fragments",
+    "url": "https://www.redbullmusicacademy.com/lectures/clams-casino/",
+    "source": "Red Bull Music Academy",
+    "note": "Clams Casino explains how his experiments with sampled passages contributed to the hazy sound of his early beats."
+  },
+  {
+    "genre": "gypsy-jazz",
+    "topic": "innovation",
+    "title": "Picking and phrasing in Django Reinhardt’s guitar style",
+    "url": "https://www.premierguitar.com/lessons/djangos-gypsy-jazz-secrets",
+    "source": "Premier Guitar",
+    "note": "Michael Horowitz breaks down the picking movements and phrasing behind a school of jazz guitar that grew around Reinhardt’s playing."
+  },
+  {
+    "genre": "renaissance-polyphony",
+    "topic": "innovation",
+    "title": "Rendering a forty-part motet on synthesizers",
+    "url": "https://jonathangazeley.com/2016/11/13/spem-in-alium-a-motet-for-40-synthesizers/",
+    "source": "Jonathan Gazeley",
+    "note": "This project log documents how the maker translated a digital score of Spem in alium into forty synthesizer parts."
+  },
+  {
+    "genre": "country",
+    "topic": "studies",
+    "title": "Tracing swing in country recordings over 75 years",
+    "url": "https://emusicology.org/article/id/6602/",
+    "source": "Empirical Musicology Review",
+    "note": "A corpus study tracks the use of swing from 1949 to 2023, allowing comparisons between successive periods of country recording."
+  },
+  {
+    "genre": "classical-period",
+    "topic": "studies",
+    "title": "Hearing expression unfold in Beethoven’s Pathétique",
+    "url": "https://mtosmt.org/issues/mto.18.24.3/mto.18.24.3.albrecht.html",
+    "source": "Music Theory Online",
+    "note": "A group of 110 music students heard the second movement in short segments. An interactive display shows how their interpretations of its emotional character evolved."
+  },
+  {
+    "genre": "indeterminacy",
+    "topic": "studies",
+    "title": "How far can two performances of Four² diverge?",
+    "url": "https://mtosmt.org/issues/mto.17.23.4/mto.17.23.4.andersen.html",
+    "source": "Music Theory Online",
+    "note": "John Cage fixed pitches and overall duration but left the lengths of individual sounds flexible. The study compares recorded performances with alternatives generated by hand and by computer."
+  },
+  {
+    "genre": "concerto",
+    "topic": "discovery",
+    "title": "Instrumental colour as a signal of form in Ravel",
+    "url": "https://www.mtosmt.org/issues/mto.19.25.4/mto.19.25.4.beavers.html",
+    "source": "Music Theory Online",
+    "note": "An analysis of the G major piano concerto identifies changes in instrumental colour that mark the return or transformation of a theme."
+  },
+  {
+    "genre": "vocal-jazz",
+    "topic": "studies",
+    "title": "Billie Holiday’s sense of style and feeling",
+    "url": "https://www.mtosmt.org/issues/mto.05.11.3/mto.05.11.3.burns.html",
+    "source": "Music Theory Online",
+    "note": "The study compares Holiday’s vocal gestures with those of Louis Armstrong and Bessie Smith to examine how musical structure contributes to expression."
+  },
+  {
+    "genre": "requiem",
+    "topic": "innovation",
+    "title": "Mapping harmony across Duruflé’s Requiem",
+    "url": "https://mtosmt.org/issues/mto.21.27.3/mto.21.27.3.chiu.html",
+    "source": "Music Theory Online",
+    "note": "The author applies a discrete Fourier transform to pitch data from “Domine Jesu” and compares how different time windows and weighting choices affect the analysis."
+  },
+  {
+    "genre": "baroque",
+    "topic": "discovery",
+    "title": "What a different violin tuning does to the score",
+    "url": "https://mtosmt.org/issues/mto.20.26.4/mto.20.26.4.desouza.html",
+    "source": "Music Theory Online",
+    "note": "In Biber’s Mystery Sonatas, strings tuned a fifth apart preserve some written intervals in performance. Tuning the strings to a triad produces larger shifts between notation and sound."
+  },
+  {
+    "genre": "ars-antiqua",
+    "topic": "studies",
+    "title": "Sampling the harmonies of French motets",
+    "url": "https://mtosmt.org/issues/mto.20.26.4/mto.20.26.4.desmond.html",
+    "source": "Music Theory Online",
+    "note": "The researchers sample the sounding voices at regular intervals to compare three- and four-part combinations in ars antiqua and ars nova motets."
+  },
+  {
+    "genre": "spectralism",
+    "topic": "studies",
+    "title": "When a melody moves out of focus",
+    "url": "https://mtosmt.org/issues/mto.21.27.2/mto.21.27.2.donaldson.html",
+    "source": "Music Theory Online",
+    "note": "The author examines passages in which melodic lines become difficult to separate from other features of sound in spectral and post-spectral music."
+  },
+  {
+    "genre": "madrigal",
+    "topic": "studies",
+    "title": "Tracking changes in madrigal harmony",
+    "url": "https://mtosmt.org/issues/mto.18.24.4/mto.18.24.4.guillotel-nothmann.html",
+    "source": "Music Theory Online",
+    "note": "The study tests a model of voice leading and root movement against about 50,000 chord changes in madrigal cycles published between approximately 1530 and 1638."
+  },
+  {
+    "genre": "art-rock",
+    "topic": "discovery",
+    "title": "The many ways of counting “Pyramid Song”",
+    "url": "https://mtosmt.org/issues/mto.13.19.1/mto.13.19.1.hesselink.html",
+    "source": "Music Theory Online",
+    "note": "Listeners offered several different accounts of the metre in Radiohead’s recording. The study shows how those accounts informed what listeners believed the band intended."
+  },
+  {
+    "genre": "spectralism",
+    "topic": "discovery",
+    "title": "A pulse that comes into focus in Grisey",
+    "url": "https://mtosmt.org/issues/mto.18.24.2/mto.18.24.2.jakubowski.html",
+    "source": "Music Theory Online",
+    "note": "The analysis of Vortex Temporum I traces a shift in the opening section from an implicit sense of timing to conscious attention to metre."
+  },
+  {
+    "genre": "art-song",
+    "topic": "studies",
+    "title": "Two settings of Langston Hughes’s “Dream Variation”",
+    "url": "https://www.mtosmt.org/issues/mto.25.31.1/mto.25.31.1.marlowe_lofthouse.html",
+    "source": "Music Theory Online",
+    "note": "The study places Florence Price’s and Margaret Bonds’s songs side by side to examine how two composers interpret the same poem."
+  },
+  {
+    "genre": "avant-garde-jazz",
+    "topic": "studies",
+    "title": "Tracing movement through Cecil Taylor’s piano solos",
+    "url": "https://mtosmt.org/issues/mto.22.28.3/mto.22.28.3.micchelli.html",
+    "source": "Music Theory Online",
+    "note": "Transcriptions of Taylor’s playing support an analysis of how recurring groups of physical gestures organise his improvisations."
+  },
+  {
+    "genre": "serialism",
+    "topic": "discovery",
+    "title": "Compositional sketches reveal how serial designs changed",
+    "url": "https://mtosmt.org/issues/mto.24.30.2/mto.24.30.2.neidhofer.html",
+    "source": "Music Theory Online",
+    "note": "Camillo Togni’s sketches show a two-way exchange between his serial plans and his ideas for expressive gestures as the music developed."
+  },
+  {
+    "genre": "classical",
+    "topic": "discovery",
+    "title": "How a percussionist’s gesture changes what we hear",
+    "url": "https://mtosmt.org/issues/mto.12.18.1/mto.12.18.1.schutz_manning.html",
+    "source": "Music Theory Online",
+    "note": "Experiments reviewed here show that seeing a player’s movement can affect how long a note seems to last. The paper includes the stimuli used in the tests."
+  },
+  {
+    "genre": "renaissance-polyphony",
+    "topic": "innovation",
+    "title": "A flexible model of vocal tuning",
+    "url": "https://www.mtosmt.org/issues/mto.96.2.6/mto.96.2.6.walker.html",
+    "source": "Music Theory Online",
+    "note": "The author proposes a system of just intonation that allows singers to adjust pitches in response to the changing harmonies of a Renaissance score."
+  },
+  {
+    "genre": "motet",
+    "topic": "studies",
+    "title": "Can listeners follow several texts at once?",
+    "url": "https://mtosmt.org/issues/mto.17.23.2/mto.17.23.2.zayaruznaya.html",
+    "source": "Music Theory Online",
+    "note": "The study connects the intelligibility of simultaneous words in medieval motets to performance choices and the way modern recordings present the voices."
+  },
+  {
+    "genre": "dub",
+    "topic": "studies",
+    "title": "Studio tools and the culture of dub",
+    "url": "https://digitalcommons.wayne.edu/oa_dissertations/2198/",
+    "source": "Wayne State University",
+    "note": "Eric J. Abbey’s dissertation examines the relationship between Jamaican studio technology and the practices that grew around dub recordings."
+  },
+  {
+    "genre": "reggae-dub",
+    "topic": "studies",
+    "title": "How the riddim became independent of the vocal",
+    "url": "https://academicworks.cuny.edu/jj_pubs/311/",
+    "source": "Peter Manuel and Wayne Marshall · Popular Music",
+    "note": "The study examines how the sound system tradition supported the use of one instrumental track for multiple vocal performances."
+  },
+  {
+    "genre": "roots-reggae",
+    "topic": "studies",
+    "title": "Reworking the language of the Psalms",
+    "url": "https://doi.org/10.1163/156852912x651054",
+    "source": "Religion and the Arts · 2012",
+    "note": "The article examines the choices Jamaican songwriters make when adapting biblical language to reggae lyrics."
+  },
+  {
+    "genre": "lovers-rock",
+    "topic": "studies",
+    "title": "The politics of intimacy on the dance floor",
+    "url": "https://warwick.ac.uk/fac/arts/history/research/centres/blackstudies/ladies_a_your_time_now_erotic_politics_lovers_rock_and_resistance_in_the_uk.pdf#page=2",
+    "source": "University of Warwick",
+    "note": "The study examines how dancing and intimate expression shaped the social significance of lovers rock in Britain."
+  },
+  {
+    "genre": "ska",
+    "topic": "studies",
+    "title": "Locating the origins of the ska offbeat",
+    "url": "https://scholarworks.sjsu.edu/lib_pub/53/",
+    "source": "San José State University",
+    "note": "The article investigates how the characteristic offbeat accent developed in Jamaican popular music."
+  },
+  {
+    "genre": "dancehall",
+    "topic": "studies",
+    "title": "How engineers listen to a working sound system",
+    "url": "https://www.researchcatalogue.net/view/223120/223121/2724/421",
+    "source": "Research Catalogue",
+    "note": "Julian Henriques documents how engineers respond to what they hear and adjust a system during a dancehall session."
+  },
+  {
+    "genre": "dub-poetry",
+    "topic": "studies",
+    "title": "The spoken tradition behind dub poetry",
+    "url": "https://www.persee.fr/doc/calib_1278-3331_2002_num_11_1_1457",
+    "source": "Persée",
+    "note": "This French-language article examines the role of oral performance in the emergence of Jamaican dub poetry."
+  },
+  {
+    "genre": "dub",
+    "topic": "innovation",
+    "title": "Making a performance out of a mix",
+    "url": "https://dj.dancecult.net/index.php/dancecult/article/download/678/692/2690",
+    "source": "Thomas Vendryes · Dancecult, 2015",
+    "note": "The article traces how engineers in Jamaica used the mixing process to create distinct performances from existing recorded parts."
+  },
+  {
+    "genre": "dancehall",
+    "topic": "innovation",
+    "title": "The keyboard rhythm behind “Sleng Teng”",
+    "url": "https://www.nippon.com/en/articles/-/16123",
+    "source": "Nippon.com",
+    "note": "Casio engineer Okuda Hiroko recounts the origins of the MT-40 rhythm pattern that producers adapted for digital dancehall."
+  },
+  {
+    "genre": "rocksteady",
+    "topic": "innovation",
+    "title": "A slower beat changes the role of the instruments",
+    "url": "https://escholarship.org/content/qt7h8449q6/qt7h8449q6.pdf#page=71",
+    "source": "UC Berkeley · eScholarship",
+    "note": "The discussion on page 71 examines how a change of pace redistributed instrumental emphasis as rocksteady emerged in Jamaica."
+  },
+  {
+    "genre": "ska",
+    "topic": "innovation",
+    "title": "Transforming R&B accents on Jamaican guitar",
+    "url": "https://www.musicradar.com/news/guitars/a-z-of-ska-243089",
+    "source": "MusicRadar",
+    "note": "Ernest Ranglin demonstrates how guitar patterns associated with American rhythm and blues informed the offbeat accompaniment of ska."
+  },
+  {
+    "genre": "reggae",
+    "topic": "innovation",
+    "title": "Aston Barrett’s approach to bass tone and timing",
+    "url": "https://www.guitarworld.com/features/aston-family-man-barrett-interview",
+    "source": "Guitar World",
+    "note": "Barrett compares the feel of reggae and rocksteady and explains how he developed his recorded bass sound."
+  },
+  {
+    "genre": "2-tone",
+    "topic": "innovation",
+    "title": "Building “Ghost Town” from a sparse backing",
+    "url": "https://www.soundonsound.com/techniques/classic-tracks-specials-ghost-town",
+    "source": "Sound On Sound",
+    "note": "The recording account traces how Jerry Dammers and the Specials layered parts in the studio to build the arrangement of the single."
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "code": "BR",
+    "artist": "Grupo Mandicuera feat. Breno Oberdan",
+    "genre": "fandango-caicara",
+    "source": "https://www.youtube.com/watch?v=EdtvwqxfwOE",
+    "note": "Mestre Aorelio Domingues sings and plays rabeca on his composition at the National Fandango Caiçara Festival in Paranaguá, Brazil.",
+    "url": "https://www.youtube.com/watch?v=EdtvwqxfwOE",
+    "title": "Medo da onça (Live in Paranaguá, 2024)",
+    "date": "2024-09-27",
+    "dateType": "upload"
+  },
+  {
+    "code": "BR",
+    "artist": "Orquestra Henrique Dias",
+    "genre": "frevo-de-rua",
+    "source": "https://www.youtube.com/watch?v=hEQ-y_gv3y8",
+    "note": "Orquestra Henrique Dias performs a frevo de rua by Baltazar de Carvalho at a carnival rehearsal in Olinda, Pernambuco.",
+    "url": "https://www.youtube.com/watch?v=hEQ-y_gv3y8",
+    "title": "Contemporâneo (Live in Olinda)",
+    "date": "2022-12-03",
+    "dateType": "upload"
+  },
+  {
+    "code": "CU",
+    "artist": "Changüí de Guantánamo",
+    "genre": "changui",
+    "source": "https://www.youtube.com/watch?v=lboz0Tkz0gc",
+    "note": "The Cuban ensemble performed after a seminar at the National Changüí Festival. Musicologist José Cuenca Sosa introduced the group.",
+    "url": "https://www.youtube.com/watch?v=lboz0Tkz0gc",
+    "title": "National Changüí Festival (Guantánamo, December 2007)",
+    "date": "2008-12-04",
+    "dateType": "upload"
+  },
+  {
+    "code": "DE",
+    "artist": "Trio SonMex",
+    "genre": "son-istmeno",
+    "source": "https://www.youtube.com/watch?v=jElEdvsJku4",
+    "note": "The Berlin trio performs a wedding son from the Isthmus of Tehuantepec in Oaxaca, Mexico, on two guitars and guitarrón.",
+    "url": "https://www.youtube.com/watch?v=jElEdvsJku4",
+    "title": "Mediu Xhiga",
+    "date": "2021-10-20",
+    "dateType": "upload"
+  },
+  {
+    "code": "MX",
+    "artist": "Los Cardencheros de Sapioriz & Juan Pablo Villa",
+    "genre": "canto-cardenche",
+    "source": "https://www.youtube.com/watch?v=KAEWKShMEQI",
+    "note": "Ofelia and Fidel Elizalde, Guadalupe Salazar and Higinio Chavarría sing canto cardenche from Durango with Juan Pablo Villa on vocals and loop station.",
+    "url": "https://www.youtube.com/watch?v=KAEWKShMEQI",
+    "title": "Ojitos negros / Yo ya me voy a morir a los desiertos",
+    "date": "2020-07-17",
+    "dateType": "upload"
+  },
+  {
+    "code": "PA",
+    "artist": "Melissa y su Conjunto Repique de lo Nuestro",
+    "genre": "tamborito",
+    "source": "https://www.youtube.com/watch?v=ZK5rwymrIfA",
+    "note": "Tino Castro recorded the ensemble’s performance of Panamanian tamborito at El Carbón Rojo in Panama.",
+    "url": "https://www.youtube.com/watch?v=ZK5rwymrIfA",
+    "title": "Mi Moreno se va",
+    "date": "2017-11-11",
+    "dateType": "upload"
+  },
+  {
+    "code": "PE",
+    "artist": "Banda de Músicos de la 32ª División de Infantería de Trujillo",
+    "genre": "marinera-nortena",
+    "source": "https://www.youtube.com/watch?v=-uZy1SwN6cg",
+    "note": "The ensemble from Trujillo, Peru performs a marinera norteña by Lucy de Mantilla.",
+    "url": "https://www.youtube.com/watch?v=-uZy1SwN6cg",
+    "title": "Dulce y Bonita",
+    "date": "2013-08-29",
+    "dateType": "upload"
+  },
+  {
+    "code": "PE",
+    "artist": "Banda de Músicos de la 32ª División de Infantería de Trujillo",
+    "genre": "marinera-nortena",
+    "source": "https://www.youtube.com/watch?v=H4bqTjK2gAc",
+    "note": "Lucy de Mantilla composed this marinera norteña played by the Trujillo band.",
+    "url": "https://www.youtube.com/watch?v=H4bqTjK2gAc",
+    "title": "Marinera de Corazón",
+    "date": "2013-04-26",
+    "dateType": "upload"
+  },
+  {
+    "code": "PY",
+    "artist": "Miguel Aquino & Ricardo Orero",
+    "genre": "polka-paraguaya",
+    "source": "https://www.youtube.com/watch?v=owZrmNRr8zU",
+    "note": "Paraguayan musician Miguel Aquino joins Ricardo Orero from Valencia for a harp and guitar performance presented by LiterNauta.",
+    "url": "https://www.youtube.com/watch?v=owZrmNRr8zU",
+    "title": "Polka Paraguaya con Arpa y Guitarra",
+    "date": "2013-11-19",
+    "dateType": "upload"
+  },
+  {
+    "code": "SV",
+    "artist": "Banda El Salvador",
+    "genre": "xuc",
+    "source": "https://www.youtube.com/watch?v=uhZa5AFY0ZI",
+    "note": "Memorias Musicales SV503 presents this band performance of xuc, a dance rhythm from Cojutepeque in El Salvador.",
+    "url": "https://www.youtube.com/watch?v=uhZa5AFY0ZI",
+    "title": "El baile del Xuc salvadoreño (Mix)",
+    "date": "2018-03-17",
+    "dateType": "upload"
+  }
+]
