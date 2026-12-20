@@ -29,6 +29,7 @@ function check(target:string, file:string) {
 for (const file of pages) {
   const html = readFileSync(join('dist',file),'utf8')
   const footer=html.match(/<footer\b[\s\S]*?<\/footer>/)?.[0]
+  if(!footer?.includes('#software-license-and-content-rights">Source code · MPL 2.0</a>'))throw Error('Missing source code link on '+file)
   for(const page of ['contact','donations']){
     if(!footer?.includes('href="'+base+page+'/"'))throw Error('Missing '+page+' footer link on '+file)
   }

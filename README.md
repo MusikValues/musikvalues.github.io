@@ -1,8 +1,30 @@
 # Musik Values
 
-An English-language music directory and news reader built with Astro and TypeScript. Start on the home page to explore the world catalog or select a country.
+[Explore Musik Values](https://musikvalues.github.io/), an English-language music directory and news reader built with Astro and TypeScript. Start on the home page to explore the world catalog or select a country.
+
+## Software license and content rights
+
+Musik Values releases its original software under the [Mozilla Public License 2.0](LICENSE) (`MPL-2.0`). This notice applies to the original source code in the paths listed below.
+
+> This Source Code Form is subject to the terms of the Mozilla Public
+> License, v. 2.0. If a copy of the MPL was not distributed with this
+> file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+- Application code, templates and styles in `src/components/`, `src/layouts/`, `src/lib/`, `src/pages/` and `src/styles/`.
+- Original programs in `functions/`, `scripts/` and `tests/` with extensions `.ts`, `.mjs` or `.py`, and the code in `beta/scorecard.html`.
+- Project configuration in `astro.config.ts`, `tsconfig.json`, `package.json` and `.github/workflows/`.
+
+The software license covers the rendering code. It grants no trademark rights to the Musik Values name or logo. It does not license separate works such as `public/mv.svg`, editorial writing, images, recordings, the catalog in `src/data/`, `scripts/genre-baseline.json` or generated reports. This distinction also applies to editorial text and third-party records embedded in software files. Existing permissions for public-domain material and separately licensed works remain in place.
+
+### Source acknowledgments
+
+- [MusicBrainz](https://musicbrainz.org/doc/About/Data_License) releases core data under CC0 and supplementary data under CC BY-NC-SA 3.0. Check the source field before reuse. [Wikidata structured data](https://www.wikidata.org/wiki/Wikidata:Licensing) is CC0.
+- [LAION-DISCO-12M](https://huggingface.co/datasets/laion/LAION-DISCO-12M) supplied candidate metadata under [Apache 2.0](third-party/Apache-2.0.txt). Musik Values selected and checked matches, added style and category information and reformatted the results for `src/data/linked-credits.json`.
+- Publishers, artists and platforms retain their respective rights to feeds, artwork and linked works. See the [publisher list](https://musikvalues.github.io/latest/#sources) and individual source links. Dependencies keep their own licenses.
 
 ## Contact and voluntary support
+
+[Contact the editor](https://musikvalues.github.io/contact/) or [support Musik Values](https://musikvalues.github.io/donations/) through Teofil Barbu’s Ko-fi page. Contributions help pay for link checks and credit research. They never influence selection or ranking.
 
 The public inbox is set in `src/lib/support.ts`. Contact links open the visitor's email app with an optional subject. The site stores no messages. The Donations page links to an email enquiry unless the owner has configured a public support profile.
 
@@ -12,7 +34,7 @@ To enable contributions, confirm the owner and destination, then set the reposit
 
 [Pilot scorecard](beta/scorecard.html) · [Editorial coverage](COVERAGE.md) · [Genre review](GENRE-GAPS.md)
 
-Use [Research by style](http://127.0.0.1:4386/research/styles/) to browse studies, findings and innovations. Run `pnpm coverage:science` to update the [review queue](SCIENCE.md).
+Use [Research by style](https://musikvalues.github.io/research/styles/) to browse studies, findings and innovations. Run `pnpm coverage:science` to update the [review queue](SCIENCE.md).
 
 ## Run locally
 
