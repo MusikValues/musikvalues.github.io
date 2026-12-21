@@ -7,8 +7,8 @@ import {gzipSync} from 'node:zlib'
 import {setTimeout as delay} from 'node:timers/promises'
 
 const marker='tmp/world-share-ready.json'
-const types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml'}
-const allowed=/^\/(?:(?:[a-z0-9_-]+\/)*index\.html|_astro\/[\w.-]+\.(?:js|css)|(?:country|library)\.json|local\/[A-Z]{2}\.json|mv\.svg)$/
+const types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.jpg':'image/jpeg','.xml':'application/xml','.txt':'text/plain'}
+const allowed=/^\/(?:(?:[a-z0-9_-]+\/)*index\.html|_astro\/[\w.-]+\.(?:js|css)|(?:country|library)\.json|local\/[A-Z]{2}\.json|mv\.svg|social\/[a-z-]+\.jpg|robots\.txt|sitemap\.xml)$/
 async function snapshot(){
   const pages=new Map()
   const digest=createHash('sha256')
@@ -21,7 +21,10 @@ async function snapshot(){
       if(entry.isDirectory()){await load(file,url+'/');continue}
       if(!entry.isFile()||!allowed.test(url))throw Error('Unexpected public file '+url)
       const body=await readFile(file)
-      if(/\b[a-z]:\\+[^\\\s]|Artwork stuff|-----BEGIN PRIVATE KEY-----|file:\/\/\//i.test(body.toString()))throw Error('Private reference '+url)
+      const jpeg=url.endsWith('.jpg')
+      if(jpeg&&(!body.subarray(0,3).equals(Buffer.from([255,216,255]))||body.includes('Exif\0\0')||body.includes('http://ns.adobe.com/xap/')))throw Error('Unexpected image metadata '+url)
+      const content=body.toString()
+      if((!jpeg&&/\b[a-z]:\\+[^\\\s]/i.test(content))||/Artwork stuff|-----BEGIN PRIVATE KEY-----|file:\/\/\//i.test(content))throw Error('Private reference '+url)
       digest.update(url+'\0'+body.length+'\0').update(body)
       pages.set(url,{type:types[extname(url)],body})
     }
@@ -65,10 +68,10 @@ async function serve(){
     if(path.endsWith('/'))path+='index.html'
     const page=current.pages.get(path)
     if(!page){res.writeHead(404);res.end();return}
-    const compress=/\bgzip\b/.test(req.headers['accept-encoding']??'')&&page.body.length>1024
+    const compress=page.type!=='image/jpeg'&&/\bgzip\b/.test(req.headers['accept-encoding']??'')&&page.body.length>1024
     const data=compress?(page.gz??=gzipSync(page.body,{level:4})):page.body
     if(compress)res.setHeader('Content-Encoding','gzip')
-    res.writeHead(200,{'Content-Type':page.type+'; charset=utf-8','Content-Length':data.length,'Vary':'Accept-Encoding'})
+    res.writeHead(200,{'Content-Type':page.type+(page.type==='image/jpeg'?'':'; charset=utf-8'),'Content-Length':data.length,'Vary':'Accept-Encoding'})
     res.end(req.method==='HEAD'?undefined:data)
   })
   // Allow the previous origin to release its port after the replacement is ready.

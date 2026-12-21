@@ -12,6 +12,7 @@ dist/
 /concept/
 /beta/results/
 # Internal planning and unpublished review notes
+/promotion/
 /BETA.md
 /PLAN.md
 /WORLD-REVIEW.md

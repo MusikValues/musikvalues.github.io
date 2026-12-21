@@ -8,10 +8,13 @@ import { countries } from '../src/lib/countries.ts'
 import {scienceFor} from '../src/lib/science.ts'
 import {sceneFor} from '../src/lib/world.ts'
 import {market} from '../src/lib/market.ts'
+import {writeFileSync} from 'node:fs'
+import {publicSite} from '../src/lib/seo.ts'
 
 const base = (process.env.SITE_BASE || '/').replace(/\/$/, '') + '/'
 const pages = readdirSync('dist', { recursive: true, encoding: 'utf8' }).filter(file => file.endsWith('.html'))
 const seen = new Set<string>()
+const urls=new Set<string>()
 const profile=donationProfile(process.env.PUBLIC_DONATION_URL)
 const contact=readFileSync('dist/contact/index.html','utf8')
 const donations=readFileSync('dist/donations/index.html','utf8')
@@ -29,6 +32,20 @@ function check(target:string, file:string) {
 }
 for (const file of pages) {
   const html = readFileSync(join('dist',file),'utf8')
+  const route=file.replaceAll('\\','/').replace(/index\.html$/,'')
+  const expectedURL=new URL(base+route,publicSite).href
+  const canonical=html.match(/<link rel="canonical" href="([^"]+)"/)?.[1]
+  if(canonical!==expectedURL||!html.includes('property="og:url" content="'+canonical+'"'))throw Error('Incorrect canonical on '+file)
+  const card=html.match(/property="og:image" content="([^"]+)"/)?.[1]
+  if(!card?.startsWith(new URL(base+'social/',publicSite).href)||!html.includes('name="twitter:image" content="'+card+'"'))throw Error('Invalid sharing card on '+file)
+  check(new URL(card).pathname,file)
+  const hidden=html.includes('name="robots" content="noindex')
+  if(hidden!==(route==='saved/'))throw Error('Unexpected index policy on '+file)
+  if(!hidden){
+    const ld=html.match(/<script type="application\/ld\+json"[^>]*>(.*?)<\/script>/s)?.[1]
+    if(!ld||JSON.parse(ld)['@graph'][1].url!==canonical||urls.has(canonical))throw Error('Invalid structured data or duplicate on '+file)
+    urls.add(canonical)
+  }
   const footer=html.match(/<footer\b[\s\S]*?<\/footer>/)?.[0]
   if(!footer?.includes('#software-license-and-content-rights">Source code · MPL 2.0</a>'))throw Error('Missing source code link on '+file)
   for(const page of ['contact','donations']){
@@ -111,4 +128,9 @@ for(const style of fullIndex) {
   }
   check(path, 'library.json')
 }
+// Use the checked HTML, including new genre and country routes, as the source of truth.
+const locations=[...urls].sort().map(url=>'  <url><loc>'+url.replaceAll('&','&amp;').replaceAll("'",'&apos;')+'</loc></url>')
+writeFileSync('dist/sitemap.xml',['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',...locations,'</urlset>',''].join('\n'))
+writeFileSync('dist/robots.txt','User-agent: *\nAllow: /\nSitemap: '+new URL(base+'sitemap.xml',publicSite).href+'\n')
+console.log(urls.size+' canonical pages listed in sitemap.xml')
 console.log(pages.length + ' English pages, ' + seen.size + ' internal targets and ' + library.length + ' search entries checked.')

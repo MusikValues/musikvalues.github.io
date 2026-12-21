@@ -175,6 +175,7 @@ select{max-width:100%;border:1px solid #52524c;background:var(--ink);padding:9px
 .channels small.warn{color:var(--red)}
 footer.wrap{margin-top:55px;gap:24px;color:var(--fade);font-size:15px;padding:26px 0 40px;border-top:1px solid var(--rule)}
 footer a:first-child{margin-right:auto;font-weight:bold}
+#share-page{color:var(--mint);text-decoration:underline;text-underline-offset:3px}
 dialog{background:#191917;border:1px solid #4d4d45;border-radius:5px;color:inherit;width:min(92%,660px);padding:0;max-height:84dvh}
 dialog::backdrop{background:#000c}
 html:has(dialog[open]){overflow:hidden}

@@ -2,12 +2,20 @@
 import '../styles/site.css'
 import Icon from '../components/Icon.astro'
 import {path} from '../lib/path'
-import {sections} from '../lib/catalog'
+import {byId,sections} from '../lib/catalog'
+import {featuredRecording} from '../lib/music'
+import {pageMeta} from '../lib/seo'
+import {socialImages} from '../lib/social-images'
 const revision = process.env.GITHUB_SHA
 const source = 'https://github.com/MusikValues/musikvalues.github.io' +
   (revision && /^[a-f0-9]{40}$/.test(revision) ? '/tree/' + revision : '')
 interface Props { active?: string; title: string; description?: string }
-const {active='genres',title,description='Explore music genres, studio techniques, research, community discussions and DIY guides.'}=Astro.props
+const {active='genres',title,description}=Astro.props
+const style=active==='genres'?Astro.params.id:undefined
+const seo=pageMeta({
+  title,description,site:Astro.site,base:path(),pathname:Astro.url.pathname,images:socialImages,
+  recording:style&&!byId.has(style)?featuredRecording(style):undefined
+})
 const nav = {genres:'Genres',listen:'Listen',latest:'Latest',soundnews:'SoundNews',...Object.fromEntries(Object.entries(sections).map(([id,s])=>[id,s.name])),market:'Market'}
 ---
 <!doctype html>
@@ -15,10 +23,28 @@ const nav = {genres:'Genres',listen:'Listen',latest:'Latest',soundnews:'SoundNew
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content={description} />
+  <title>{seo.pageTitle}</title>
+  <meta name="description" content={seo.summary} />
+  <link rel="canonical" href={seo.canonical} />
+  <meta name="robots" content={seo.indexable?'max-image-preview:large':'noindex,follow'} />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Musik Values" />
+  <meta property="og:title" content={seo.pageTitle} />
+  <meta property="og:description" content={seo.summary} />
+  <meta property="og:url" content={seo.canonical} />
+  <meta property="og:image" content={seo.image} />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content={seo.alt} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={seo.pageTitle} />
+  <meta name="twitter:description" content={seo.summary} />
+  <meta name="twitter:image" content={seo.image} />
+  <meta name="twitter:image:alt" content={seo.alt} />
+  {seo.jsonLd&&<script is:inline type="application/ld+json" set:html={seo.jsonLd}/>}
   <meta name="theme-color" content="#111110" />
   <link rel="icon" href={path('mv.svg')} />
-  <title>{title} — Musik Values</title>
   <script is:inline>
     // Install before any previews can fail, including those served from cache.
     document.addEventListener('error', event=>{
@@ -57,6 +83,7 @@ const nav = {genres:'Genres',listen:'Listen',latest:'Latest',soundnews:'SoundNew
   <main class="wrap" id="main"><slot/></main>
   <footer class="wrap">
     <a href={path()}>Musik Values</a>
+    {seo.indexable&&<button type="button" id="share-page" hidden aria-live="polite">Share this page</button>}
     <a href={path('latest/#sources')}>News sources</a>
     <a href={path('contact/')} aria-current={active==='contact'?'page':undefined}>Contact</a>
     <a href={path('donations/')} aria-current={active==='donations'?'page':undefined}>Donations</a>
@@ -71,6 +98,30 @@ const nav = {genres:'Genres',listen:'Listen',latest:'Latest',soundnews:'SoundNew
     import '../lib/client'
     import '../lib/country-menu'
     import {drawArtwork} from '../lib/artwork'
+    const share=document.querySelector<HTMLButtonElement>('#share-page')
+    if(share){
+      const nativeShare=typeof navigator.share==='function'
+      const label=nativeShare?'Share this page':'Copy page link'
+      share.hidden=false
+      share.textContent=label
+      let reset:number
+      share.onclick=async()=>{
+        const url=new URL(location.href)
+        // Keep the selected scene, category and recording when sharing.
+        for(const key of [...url.searchParams.keys()]){
+          if(/^utm_|^(gclid|fbclid)$/i.test(key))url.searchParams.delete(key)
+        }
+        try{
+          if(nativeShare){await navigator.share({title:document.title,url:url.href});return}
+          await navigator.clipboard.writeText(url.href)
+          share.textContent='Link copied'
+          window.clearTimeout(reset)
+          reset=window.setTimeout(()=>{share.textContent=label},2400)
+        }catch(error){
+          if(!(error instanceof DOMException&&error.name==='AbortError'))window.prompt('Copy this link',url.href)
+        }
+      }
+    }
     const art = document.querySelector<HTMLCanvasElement>('#art')
     if (art) drawArtwork(art.dataset.scene || 'genres',art.dataset.tint)
   </script>

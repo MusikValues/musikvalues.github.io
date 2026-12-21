@@ -1,9 +1,11 @@
 import { defineConfig } from 'astro/config'
+import { publicSite } from './src/lib/seo.ts'
 import { refresh } from './scripts/refresh.ts'
 import { refreshRomania } from './scripts/refresh-romania.ts'
 let timer: ReturnType<typeof setInterval> | undefined
 
 export default defineConfig({
+  site: publicSite,
   base: process.env.SITE_BASE || '/',
   output: 'static',
   trailingSlash: 'always',
