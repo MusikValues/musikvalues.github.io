@@ -1,0 +1,641 @@
+[
+  {
+    "genre": "free-tekno",
+    "topics": [
+      "mixing",
+      "mastering",
+      "forums",
+      "discussions"
+    ],
+    "title": "any advice for mixing/mastering ?",
+    "url": "https://www.reddit.com/r/Tekno/comments/1prucs8/any_advice_for_mixingmastering/",
+    "source": "r/Tekno",
+    "note": "Tekno and tribecore producers compare distortion, loudness and the risks of chasing a single target level."
+  },
+  {
+    "genre": "free-tekno",
+    "topics": [
+      "performance",
+      "forums",
+      "discussions"
+    ],
+    "title": "DJing for pump/tribe/freetekno, what are some tips?",
+    "url": "https://www.reddit.com/r/Tekno/comments/1ligjg8",
+    "source": "r/Tekno",
+    "note": "DJs compare bringing the next record in during a drop, after it or over a break."
+  },
+  {
+    "genre": "free-tekno",
+    "topics": [
+      "mixing",
+      "mastering",
+      "discussions"
+    ],
+    "title": "Tekno mastering",
+    "url": "https://www.reddit.com/r/Tekno/comments/w9v4uu",
+    "source": "r/Tekno",
+    "note": "A producer asks why tekno is difficult to master. Replies trace problems back to kick and bass levels in the mix."
+  },
+  {
+    "genre": "free-tekno",
+    "topics": [
+      "soundsystem",
+      "diy",
+      "forums",
+      "discussions"
+    ],
+    "title": "My first build :) - 4way Mono Tekno Soundsystem - Roughly 4kW",
+    "url": "https://www.reddit.com/r/SoundSystem/comments/1ohacsy",
+    "source": "r/SoundSystem",
+    "note": "The builder lists Cubo subs, kick boxes and an MT121 top, then breaks down materials and costs."
+  },
+  {
+    "genre": "hardtekk",
+    "topics": [
+      "sound-design",
+      "production",
+      "forums",
+      "discussions"
+    ],
+    "title": "Hardtekk kicks",
+    "url": "https://www.reddit.com/r/Tekno/comments/1u0jh29/hardtekk_kicks/",
+    "source": "r/Tekno",
+    "note": "A Syntakt user asks how to shape a hardtekk kick. Replies explore a 909 source and filter processing."
+  },
+  {
+    "genre": "schranz",
+    "topics": [
+      "production",
+      "sound-design",
+      "forums",
+      "discussions"
+    ],
+    "title": "How do I make Schranz kick top loops",
+    "url": "https://www.reddit.com/r/TechnoProduction/comments/1k94qfl",
+    "source": "r/TechnoProduction",
+    "note": "Producers describe shaping noise into sixteenth-note hi-hat and percussion layers above the kick."
+  },
+  {
+    "genre": "schranz",
+    "topics": [
+      "mixing",
+      "forums",
+      "discussions"
+    ],
+    "title": "Schranz Mixing Advice",
+    "url": "https://www.reddit.com/r/TechnoProduction/comments/1j3ca9z",
+    "source": "r/TechnoProduction",
+    "note": "A discussion of how to layer dense percussion without losing the attack and dynamics of the drums."
+  },
+  {
+    "genre": "industrial-techno",
+    "topics": [
+      "sound-design",
+      "forums",
+      "discussions"
+    ],
+    "title": "Atmosphere for industrial techno like öspiel",
+    "url": "https://www.reddit.com/r/TechnoProduction/comments/smoonb",
+    "source": "r/TechnoProduction",
+    "note": "Producers explain how to turn a kick into a background texture by isolating the reverb tail."
+  },
+  {
+    "genre": "chiptune",
+    "topics": [
+      "mixing",
+      "recording",
+      "forums",
+      "discussions"
+    ],
+    "title": "Mixing",
+    "url": "https://chipmusic.org/forums/topic/8555/mixing/",
+    "source": "ChipMusic.org",
+    "note": "Game Boy musicians weigh balancing parts inside LSDJ against recording the channels for a separate mix."
+  },
+  {
+    "genre": "chiptune",
+    "topics": [
+      "mastering",
+      "mixing",
+      "recording",
+      "discussions"
+    ],
+    "title": "Mastering Software...",
+    "url": "https://chipmusic.org/forums/topic/7435/mastering-software/page/2/",
+    "source": "ChipMusic.org",
+    "note": "The second page covers level matching across releases and tracking individual Game Boy channels into a DAW."
+  },
+  {
+    "genre": "algorave",
+    "topics": [
+      "composition",
+      "performance",
+      "production"
+    ],
+    "title": "Introduction to Live-Coding Music in Strudel",
+    "url": "https://algorave.in/workshops/Introduction-to-Live-Coding-Music-Strudel-May-2024.html",
+    "source": "Algorave India",
+    "note": "A workshop on changing patterns while they play and composing with code in the browser."
+  },
+  {
+    "genre": "fm-synthesis",
+    "topics": [
+      "synths",
+      "diy"
+    ],
+    "title": "MiniDexed",
+    "url": "https://github.com/probonopd/MiniDexed",
+    "source": "MiniDexed on GitHub",
+    "note": "The project documents how to run eight DX7-style FM engines on a Raspberry Pi and edit voices over MIDI."
+  },
+  {
+    "genre": "industrial-techno",
+    "topics": [
+      "production",
+      "composition",
+      "synths",
+      "sound-design",
+      "mixing"
+    ],
+    "title": "Industrial Techno",
+    "url": "https://www.attackmagazine.com/technique/beat-dissected/industrial-techno/",
+    "source": "Attack Magazine",
+    "note": "Follow a drum grid, shape a synth noise burst with overdrive and EQ, then compare drum bus compression settings."
+  },
+  {
+    "genre": "eurodance",
+    "topics": [
+      "production",
+      "composition",
+      "mixing"
+    ],
+    "title": "High-Octane Eurodisco Inspired By Captain Hollywood Project",
+    "url": "https://www.attackmagazine.com/technique/beat-dissected/high-octane-eurodisco-inspired-by-captain-hollywood-project/",
+    "source": "Attack Magazine",
+    "note": "A breakdown of the drum arrangement and compression behind a Eurodance beat inspired by “More and More”."
+  },
+  {
+    "genre": "italo-disco",
+    "topics": [
+      "composition",
+      "production",
+      "sound-design"
+    ],
+    "title": "Alexander Robotnick - Problèmes d’Amour",
+    "url": "https://www.attackmagazine.com/technique/deconstructed/alexander-robotnick-problemes-damour/",
+    "source": "Attack Magazine",
+    "note": "Listen for the electro rimshot pattern and the unusual slapback echo on the vocal."
+  },
+  {
+    "genre": "italo-disco",
+    "topics": [
+      "composition",
+      "production"
+    ],
+    "title": "Make An Italo Bassline With Chance Engine",
+    "url": "https://www.attackmagazine.com/technique/tutorials/make-an-italo-bassline-with-chance-engine/",
+    "source": "Attack Magazine",
+    "note": "The tutorial uses a Max for Live device to shift the start of a bass pattern and vary the rhythm."
+  },
+  {
+    "genre": "batida",
+    "topics": [
+      "production",
+      "composition"
+    ],
+    "title": "Henrique J. Paris & RS Produções: Mapping Batida’s Heritage",
+    "url": "https://www.ableton.com/en/blog/henrique-j-paris-rs-producoes-mapping-batidas-heritage/",
+    "source": "Ableton",
+    "note": "Henrique J. Paris and RS Produções explore Lisbon’s batida scene and the overlapping rhythms of its hand drums."
+  },
+  {
+    "genre": "lo-fi-house",
+    "topics": [
+      "production",
+      "synths",
+      "vst"
+    ],
+    "title": "\"Winona was made 100% in-the-box, but I don't know how I could even do that today\": DJ Boring on the making of his breakout lo-fi house hit",
+    "url": "https://www.musicradar.com/news/dj-boring-interview",
+    "source": "MusicRadar",
+    "note": "DJ Boring revisits the all-software production of “Winona” and shows how his studio has changed since."
+  },
+  {
+    "genre": "jersey-club",
+    "topics": [
+      "production",
+      "performance"
+    ],
+    "title": "From DJ to producer: Siobhan Bell’s creative journey",
+    "url": "https://blog.native-instruments.com/siobhan-bell/",
+    "source": "Native Instruments",
+    "note": "Siobhan Bell connects her experience behind the decks with Jersey club’s sped-up R&B flips and her Maschine workflow."
+  },
+  {
+    "genre": "future-bass",
+    "topics": [
+      "composition",
+      "production",
+      "sound-design",
+      "mixing"
+    ],
+    "title": "How to Make Future Bass like Flume in 5 Easy Steps",
+    "url": "https://www.edmprod.com/how-to-make-future-bass-like-flume/",
+    "source": "EDMProd",
+    "note": "A walkthrough from the drum pattern to layered sounds, group EQ and sidechain compression in a Flume-inspired track."
+  },
+  {
+    "genre": "future-house",
+    "topics": [
+      "production",
+      "mixing",
+      "sound-design"
+    ],
+    "title": "36 Production Tips from Future House Artists",
+    "url": "https://www.edmprod.com/36-tips-from-future-house-artists/",
+    "source": "EDMProd",
+    "note": "Artists explain how to layer leads, make room for a sub bass and place parts in the stereo field."
+  },
+  {
+    "genre": "chiptune",
+    "topics": [
+      "diy",
+      "synths"
+    ],
+    "title": "Arduino Chiptunes",
+    "url": "https://www.instructables.com/Arduino-Chiptunes/",
+    "source": "Instructables",
+    "note": "An illustrated build based on the Arduino port of Linus Åkesson’s Hardware Chiptune Project."
+  },
+  {
+    "genre": "chiptune",
+    "topics": [
+      "diy",
+      "cables",
+      "synths"
+    ],
+    "title": "Build an ArduinoBoy",
+    "url": "https://www.instructables.com/Build-an-ArduinoBoy/",
+    "source": "Instructables",
+    "note": "The build connects a Game Boy to MIDI and explains how to address its different sound channels."
+  },
+  {
+    "genre": "dungeon-synth",
+    "topics": [
+      "recording",
+      "production",
+      "mixing",
+      "forums",
+      "discussions"
+    ],
+    "title": "Recording / Production / Mixing Tips",
+    "url": "https://www.reddit.com/r/DungeonSynth/comments/1v4uvea/recording_production_mixing_tips/",
+    "source": "r/DungeonSynth",
+    "note": "Artists compare their recording routines and share ways to reuse EQ settings across synth pads."
+  },
+  {
+    "genre": "dungeon-synth",
+    "topics": [
+      "mixing",
+      "mastering",
+      "vst",
+      "discussions"
+    ],
+    "title": "Mixing process for Dungeon Synth & it's subgenres",
+    "url": "https://www.reddit.com/r/DungeonSynth/comments/1i0w0lr",
+    "source": "r/DungeonSynth",
+    "note": "Musicians compare stock FL Studio effects, Ozone and Tokyo Dawn Labs tools for finishing dungeon synth tracks."
+  },
+  {
+    "genre": "fm-synthesis",
+    "topics": [
+      "diy",
+      "synths",
+      "cables",
+      "sound-design"
+    ],
+    "title": "Arduino Synthesizer With FM",
+    "url": "https://www.instructables.com/Arduino-Synthesizer-With-FM/",
+    "source": "Instructables",
+    "note": "Wiring diagrams and code show how a changing modulation depth affects the sound of the keyboard."
+  },
+  {
+    "genre": "fm-synthesis",
+    "topics": [
+      "diy",
+      "synths",
+      "sound-design"
+    ],
+    "title": "Arduino Soundlab",
+    "url": "https://www.instructables.com/Arduino-Soundlab/",
+    "source": "Instructables",
+    "note": "An Arduino Nano project for exploring FM timbres through headphones or a small amplifier."
+  },
+  {
+    "genre": "chiptune",
+    "topics": [
+      "diy",
+      "cables",
+      "forums",
+      "discussions"
+    ],
+    "title": "gameboy micro link cable and nl 2.3 sync tests",
+    "url": "https://chipmusic.org/forums/topic/1361/gameboy-micro-link-cable-and-nl-23-sync-tests/",
+    "source": "ChipMusic.org",
+    "note": "A hardware thread on Game Boy Micro link cables and the results of Nanoloop synchronization tests."
+  },
+  {
+    "genre": "eurobeat",
+    "topics": [
+      "production",
+      "synths",
+      "forums",
+      "discussions"
+    ],
+    "title": "How to produce?",
+    "url": "https://www.reddit.com/r/eurobeat/comments/1kyquxu",
+    "source": "r/eurobeat",
+    "note": "Eurobeat musicians outline how layers of lead synths, orchestral hits and stacked backing vocals fit together."
+  },
+  {
+    "genre": "dungeon-synth",
+    "topics": [
+      "synths",
+      "cables",
+      "forums",
+      "discussions"
+    ],
+    "title": "Anybody make Dawless Dungeon Synth?",
+    "url": "https://www.reddit.com/r/DungeonSynth/comments/1t3ozq4/anybody_make_dawless_dungeon_synth/",
+    "source": "r/DungeonSynth",
+    "note": "Players compare hardware rigs, including a Casio keyboard, Volca FM2, looper and effects routed through a small mixer."
+  },
+  {
+    "genre": "ghetto-house",
+    "topics": [
+      "composition",
+      "production",
+      "sound-design"
+    ],
+    "title": "Maniac Ghetto House",
+    "url": "https://www.attackmagazine.com/technique/beat-dissected/maniac-ghetto-house/",
+    "source": "Attack Magazine",
+    "note": "Rebuild the deliberately rough sound of mid-1990s Chicago ghetto house with a drum grid inspired by Dance Mania."
+  },
+  {
+    "genre": "future-funk",
+    "topics": [
+      "mixing",
+      "forums",
+      "discussions"
+    ],
+    "title": "How do I mix my samples/master my tracks like yung bae/macross/moe shop etc",
+    "url": "https://www.reddit.com/r/futurefunk/comments/1ku3kvc",
+    "source": "r/futurefunk",
+    "note": "The thread explores the bright top end of future funk samples and the use of noise to fill out a drop."
+  },
+  {
+    "genre": "frenchcore",
+    "topics": [
+      "production",
+      "sound-design",
+      "synths",
+      "vst",
+      "mixing",
+      "mastering"
+    ],
+    "title": "How to make a FRENCHCORE kick with Serum and MASTER it",
+    "url": "https://www.youtube.com/watch?v=Bcz2yyJ7KiU",
+    "source": "Sköne on YouTube",
+    "note": "Sköne separates the attack from the bass tail, then demonstrates stereo imaging, EQ and limiting on the kick."
+  },
+  {
+    "genre": "frenchcore",
+    "topics": [
+      "production",
+      "sound-design",
+      "synths",
+      "vst"
+    ],
+    "title": "How To Make Frenchcore Kick In Vital 2022",
+    "url": "https://www.youtube.com/watch?v=73CdLt8Ah6Q",
+    "source": "HCONTUNES on YouTube",
+    "note": "An FL Studio walkthrough shows how to turn a single Vital patch into several variations of a Frenchcore kick."
+  },
+  {
+    "genre": "ragga-jungle",
+    "topics": [
+      "production",
+      "synths",
+      "sound-design",
+      "discussions"
+    ],
+    "title": "Get Down - ragga jungle made with Akai s1000",
+    "url": "https://www.reddit.com/r/jungle/comments/lie9dj",
+    "source": "r/jungle",
+    "note": "The producer describes sequencing breaks, pads and bass on an S1000 and resampling a Kawai K4r hoover."
+  },
+  {
+    "genre": "darksynth",
+    "topics": [
+      "production",
+      "sound-design",
+      "composition"
+    ],
+    "title": "How To Make DARKSYNTH!! - FL Studio Tutorial (+FREE FLP)",
+    "url": "https://www.youtube.com/watch?v=0BsWREaYvd4",
+    "source": "D34N on YouTube",
+    "note": "Follow a darksynth production in FL Studio or jump to 5:02 for the main lead."
+  },
+  {
+    "genre": "drift-phonk",
+    "topics": [
+      "production",
+      "mixing",
+      "sound-design",
+      "forums",
+      "discussions"
+    ],
+    "title": "Tips for making PHONK music in FL Studio??",
+    "url": "https://www.reddit.com/r/FL_Studio/comments/1g4vh5h",
+    "source": "r/FL_Studio",
+    "note": "A drift phonk producer explains how detuned cowbell voices compete with melodies and how to sidechain the kick."
+  },
+  {
+    "genre": "nu-disco",
+    "topics": [
+      "composition",
+      "production",
+      "mixing"
+    ],
+    "title": "Programming A Nu-Disco Beat",
+    "url": "https://www.attackmagazine.com/technique/beat-dissected/programming-a-nu-disco-beat/",
+    "source": "Attack Magazine",
+    "note": "The guide builds a syncopated drum groove and sets a sidechain compressor so the shaker ducks on each kick."
+  },
+  {
+    "genre": "dark-ambient",
+    "topics": [
+      "production",
+      "sound-design",
+      "composition",
+      "mixing",
+      "synths"
+    ],
+    "title": "How To Make Dark Ambient (Comprehensive Reaper tutorial)",
+    "url": "https://www.youtube.com/watch?v=Ije5Zz9JLQs",
+    "source": "Francis on YouTube",
+    "note": "Watch an unscripted REAPER session. MIDI synths enter at 11:15, mixing starts at 27:40 and arrangement follows at 32:20."
+  },
+  {
+    "genre": "dark-ambient",
+    "topics": [
+      "composition",
+      "production",
+      "sound-design"
+    ],
+    "title": "Dark Ambient Production From Start to Finish | Sync Ready Tracks",
+    "url": "https://www.youtube.com/watch?v=E4eghKjWH1o",
+    "source": "LANDR on YouTube",
+    "note": "A producer builds tension with sound selection, effects and a sparse arrangement under spoken dialogue."
+  },
+  {
+    "genre": "speedcore",
+    "topics": [
+      "production",
+      "composition"
+    ],
+    "title": "How To Make SPEEDCORE!! - FL Studio Tutorial (+FREE FLP)",
+    "url": "https://www.youtube.com/watch?v=iUMspcbbcLI",
+    "source": "D34N on YouTube",
+    "note": "D34N builds a speedcore track in A-sharp minor and shares the FL Studio project for comparison."
+  },
+  {
+    "genre": "drill-and-bass",
+    "topics": [
+      "forums",
+      "discussions"
+    ],
+    "title": "what’s the main distinction between drill n bass and breakcore?",
+    "url": "https://www.reddit.com/r/breakcore/comments/1cuichh",
+    "source": "r/breakcore",
+    "note": "Listeners compare tempo, hardcore influences and examples from the Venetian Snares catalogue."
+  },
+  {
+    "genre": "jump-up",
+    "topics": [
+      "sound-design",
+      "synths",
+      "vst"
+    ],
+    "title": "Gritty D&B Bass With U-he Zebra",
+    "url": "https://www.attackmagazine.com/technique/synth-secrets/gritty-db-bass-with-u-he-zebra/",
+    "source": "Attack Magazine",
+    "note": "A sponsored patch tutorial for jump-up bass demonstrates how the envelope softens the front of a buzzing sound."
+  },
+  {
+    "genre": "singeli",
+    "topics": [
+      "innovation",
+      "production"
+    ],
+    "title": "History of singeli",
+    "url": "https://musicinafrica.net/magazine/history-singeli/",
+    "source": "Music In Africa",
+    "note": "A history of the Dar es Salaam sound traces the contributions of producers Sisso, Bamba Pana and Jay Mitta."
+  },
+  {
+    "genre": "jump-up",
+    "topics": [
+      "production",
+      "composition",
+      "mixing",
+      "mastering"
+    ],
+    "title": "How to make JUMP UP DNB like AMPLIFY & GINO | FULL GUIDE",
+    "url": "https://www.youtube.com/watch?v=Qoh0I1ECbYM",
+    "source": "Arc Nade on YouTube",
+    "note": "Follow the drums, sub and two drops. The mixdown starts at 46:23 and mastering at 1:06:54."
+  },
+  {
+    "genre": "rawstyle",
+    "topics": [
+      "production",
+      "sound-design",
+      "synths",
+      "vst",
+      "mixing"
+    ],
+    "title": "How To Make RAWSTYLE KICKS",
+    "url": "https://www.youtube.com/watch?v=nQv7iyGnJBY",
+    "source": "On Point Samples on YouTube",
+    "note": "The producer creates the punch and distorted crunch in Serum, blends them at 3:20 and processes the result."
+  },
+  {
+    "genre": "juke",
+    "topics": [
+      "composition",
+      "production",
+      "sound-design"
+    ],
+    "title": "How to make a Juke-style pitched 808 kick pattern",
+    "url": "https://www.musicradar.com/tuition/tech/how-to-make-a-juke-style-pitched-808-kick-pattern-554083",
+    "source": "Computer Music on MusicRadar",
+    "note": "An Ableton Live guide to turning the pitch of an 808 kick into part of a fast juke rhythm."
+  },
+  {
+    "genre": "future-funk",
+    "topics": [
+      "production"
+    ],
+    "title": "COMO HACER FUTURE FUNK",
+    "url": "https://www.youtube.com/watch?v=MlD3J2uM38A",
+    "source": "GRGE on YouTube",
+    "note": "A Spanish-language introduction to producing future funk in FL Studio."
+  },
+  {
+    "genre": "forest-psytrance",
+    "topics": [
+      "production",
+      "composition"
+    ],
+    "title": "Bateria de Forest Psytrance do Zero | Passo a Passo para Iniciantes",
+    "url": "https://www.youtube.com/watch?v=tfeGAj2AJoE",
+    "source": "PME-Experts on YouTube",
+    "note": "Lucas DARKSIDE walks through building a forest psytrance drum part from scratch in Portuguese."
+  },
+  {
+    "genre": "uk-funky",
+    "topics": [
+      "production",
+      "composition"
+    ],
+    "title": "UK Funky | Ableton Live Tutorial - Drum Programming Basics",
+    "url": "https://www.youtube.com/watch?v=bWI4_XRiQh0",
+    "source": "Dubspot on YouTube",
+    "note": "Michael Hatsis demonstrates a starting tempo, kick and snare placement, then swaps sounds to vary the groove."
+  },
+  {
+    "genre": "colour-bass",
+    "topics": [
+      "production",
+      "sound-design",
+      "composition"
+    ],
+    "title": "Colour Bass Tutorial - Harmonic Sound Design",
+    "url": "https://www.youtube.com/watch?v=rHn4nw4hv2I",
+    "source": "Kermode on YouTube",
+    "note": "Kermode opens the “Gold Walls” project and explains how chords and vocoders add harmonics to the bass."
+  },
+  {
+    "genre": "progressive-psytrance",
+    "topics": [
+      "mixing",
+      "mastering"
+    ],
+    "title": "Mixdown & Mastering Dark Progressive Psytrance – Full Guide [2025]",
+    "url": "https://www.youtube.com/watch?v=Op9nsuSuYNQ",
+    "source": "ETN on YouTube",
+    "note": "ETN balances kick, bass, drums, atmospheres and leads in a dark progressive psytrance session before mastering at 8:03."
+  }
+]

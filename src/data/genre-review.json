@@ -1361,7 +1361,7 @@
   {"label":"oriental ballad","id":"oriental-ballad","family":"east-asian","mbid":"1a3dabe1-d734-424d-8537-f9373c57087b","mel":"oriental-ballad","wdId":"Q112066384","parents":["korean ballad"]},
   {"label":"orkes gambus","id":"orkes-gambus","family":"southeast-asian","mbid":"87e72c45-40c7-45ec-bbf2-a5719ff92ec9","mel":"orkes-gambus","wdId":"Q118395684"},
   {"label":"orthodox pop","id":"orthodox-pop","family":"sacred","mbid":"ba81d364-2b3d-4606-9d47-06edd1fdb33a","mel":"orthodox-pop","wdId":"Q110555065","wiki":"Orthodox_pop","parents":["pop"]},
-  {"label":"osare kei","id":"osare-kei","family":"rock","mbid":"621122b0-515a-4916-a81f-aa8e78c4cbd3","mel":"osare-kei"},
+  {"label":"osare kei","id":"osare-kei","family":"rock","mbid":"621122b0-515a-4916-a81f-aa8e78c4cbd3","mel":"oshare-kei"},
   {"label":"outsider house","id":"outsider-house","family":"electronic","mbid":"09a7573a-1bf2-4f8e-aadb-b582780746a0","mel":"outsider-house","wdId":"Q18358879","wiki":"Outsider_house","parents":["house"],"region":["United States"],"act":"77947772-db1a-43dd-82a6-aa1902886f23","album":"5fcdd183-6c4d-42b0-bb50-eaed42297220","albumName":"FabricLive.59"},
   {"label":"overture","id":"overture","family":"classical","mbid":"0a7624fd-25b3-4153-b804-e99f49d8bf15","mel":"overture","wdId":"Q202287","wiki":"Overture","parents":["western classical","instrumental"],"work":"29e5945c-a27b-49aa-9513-bcb98164d406","book":"978-80-88180-07-4"},
   {"label":"özgün müzik","id":"ozgun-muzik","family":"west-asian","mbid":"66a9166e-2807-4e75-acb1-660913d8360b","mel":"ozgun-muzik","wdId":"Q89099707","parents":["pop","turkish folk"],"region":["Turkey"],"album":"e0bc8e96-4a31-4b6d-b336-d4f4aae8d0b3","albumName":"Bu Vatan Kimin?"},

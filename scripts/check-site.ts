@@ -10,6 +10,7 @@ import {sceneFor} from '../src/lib/world.ts'
 import {market} from '../src/lib/market.ts'
 import {toolLibrary} from '../src/lib/free-tools.ts'
 import {collectionLibrary} from '../src/lib/collections.ts'
+import {evidenceLibrary} from '../src/lib/style-sources.ts'
 import {directorySections} from '../src/lib/directory-sections.ts'
 import {writeFileSync} from 'node:fs'
 import {publicSite} from '../src/lib/seo.ts'
@@ -105,8 +106,20 @@ if(!home.includes('id="welcome"')||!home.includes('href="'+base+'genres/"'))thro
 check(base+'genres/','home')
 check(base+'soundnews/','home')
 const library: {url:string, id:string, title:string}[] = JSON.parse(readFileSync('dist/library.json', 'utf8'))
-if (library.length !== fullIndex.length + links.length + countries.length + market.length + 2 + toolLibrary.length + collectionLibrary.length + directorySections.length) throw Error('Incomplete library index')
+if (library.length !== fullIndex.length + links.length + countries.length + market.length + 2 + toolLibrary.length + collectionLibrary.length + directorySections.length + evidenceLibrary.length) throw Error('Incomplete library index')
 for(const section of directorySections)check(base+section.id+'/','Directory')
+for(const name of ['manifest.webmanifest','sw.js','icon-192.png','icon-512.png'])check(base+name,'Installable site')
+const app=JSON.parse(readFileSync('dist/manifest.webmanifest','utf8'))
+if(app.start_url!==base||app.scope!==base||app.name!=='Musik Values')throw Error('Incorrect app manifest')
+const shelves=readFileSync('dist/collections/index.html','utf8')
+for(const c of collectionLibrary){
+  if(!shelves.includes('data-bookmark="'+c.id+'"')||!library.some(r=>r.id===c.id&&r.url===c.url))throw Error('Missing collection '+c.title)
+}
+for(const e of evidenceLibrary){
+  if(!library.some(r=>r.id===e.id&&r.url===e.url))throw Error('Missing editorial source '+e.title)
+  const page=readFileSync('dist/genres/'+e.styles[0]+'/index.html','utf8')
+  if(!page.includes('data-bookmark="'+e.id+'"'))throw Error('Missing genre source '+e.title)
+}
 const toolsHTML=readFileSync('dist/free-tools/index.html','utf8')
 for(const t of toolLibrary){
   if(!library.some(r=>r.id===t.id&&r.url===t.url)||!toolsHTML.includes('data-bookmark="'+t.id+'"'))throw Error('Missing tool '+t.title)

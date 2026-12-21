@@ -1,8 +1,20 @@
 [
   {
+    "url": "https://120years.net/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:22.403Z",
+    "reached": "2026-12-21T02:42:22.403Z"
+  },
+  {
     "url": "https://2nzenastudio.fr/a-propos/",
     "code": 0,
     "checked": "2026-12-21T02:01:14.775Z"
+  },
+  {
+    "url": "https://99sounds.org/percussion-samples/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:20.446Z",
+    "reached": "2026-12-21T02:42:20.446Z"
   },
   {
     "url": "https://academiamusica.edu.tl/",
@@ -98,6 +110,12 @@
     "reached": "2026-12-21T02:05:41.139Z"
   },
   {
+    "url": "https://algorave.in/workshops/Introduction-to-Live-Coding-Music-Strudel-May-2024.html",
+    "code": 200,
+    "checked": "2026-12-21T02:42:19.203Z",
+    "reached": "2026-12-21T02:42:19.203Z"
+  },
+  {
     "url": "https://allayali.com/productions/services/",
     "code": 200,
     "checked": "2026-12-21T02:01:26.183Z",
@@ -191,6 +209,12 @@
     "reached": "2026-12-21T02:01:27.675Z"
   },
   {
+    "url": "https://artsandculture.google.com/story/detroit-techno-the-sound-house-of-mirrors/HgXhYTvfI8DPyw",
+    "code": 200,
+    "checked": "2026-12-21T02:42:24.413Z",
+    "reached": "2026-12-21T02:42:24.413Z"
+  },
+  {
     "url": "https://asahi.com.gt/showroom.php",
     "code": 200,
     "checked": "2026-12-21T02:01:32.192Z",
@@ -214,10 +238,28 @@
     "reached": "2026-12-21T02:01:17.148Z"
   },
   {
+    "url": "https://atb.bf/atb-v2/contact/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:28.592Z",
+    "reached": "2026-12-21T02:42:28.592Z"
+  },
+  {
     "url": "https://ateambandtt.com/bandroom/",
     "code": 200,
     "checked": "2026-12-21T02:01:17.914Z",
     "reached": "2026-12-21T02:01:17.914Z"
+  },
+  {
+    "url": "https://atlanticmusicshop.gl/brands/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:26.558Z",
+    "reached": "2026-12-21T02:42:26.558Z"
+  },
+  {
+    "url": "https://audio-evodie.com/fr/studios/c70bc4c0-d2e3-4bb2-86bf-acf7e96b0aac",
+    "code": 200,
+    "checked": "2026-12-21T02:42:29.439Z",
+    "reached": "2026-12-21T02:42:29.439Z"
   },
   {
     "url": "https://backoffice.biblio.ugent.be/download/2914451/2915664",
@@ -226,10 +268,74 @@
     "reached": "2026-12-21T02:01:23.463Z"
   },
   {
+    "url": "https://blackrhinoradio.com/radio/shows/safensound",
+    "code": 200,
+    "checked": "2026-12-21T02:42:24.324Z",
+    "reached": "2026-12-21T02:42:24.324Z"
+  },
+  {
+    "url": "https://blog.native-instruments.com/siobhan-bell/",
+    "code": 301,
+    "checked": "2026-12-21T02:42:19.663Z"
+  },
+  {
+    "url": "https://chipmusic.org/forums/topic/8555/mixing/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:19.509Z",
+    "reached": "2026-12-21T02:42:19.509Z"
+  },
+  {
+    "url": "https://chuck.stanford.edu/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:21.185Z",
+    "reached": "2026-12-21T02:42:21.185Z"
+  },
+  {
+    "url": "https://cinergie.unibo.it/article/view/13886",
+    "code": 200,
+    "checked": "2026-12-21T02:42:29.552Z",
+    "reached": "2026-12-21T02:42:29.552Z"
+  },
+  {
+    "url": "https://citiesandmemory.com/sound-map/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:18.838Z",
+    "reached": "2026-12-21T02:42:18.838Z"
+  },
+  {
+    "url": "https://csound.com/download.html",
+    "code": 200,
+    "checked": "2026-12-21T02:42:20.883Z",
+    "reached": "2026-12-21T02:42:20.883Z"
+  },
+  {
+    "url": "https://culture.ec.europa.eu/culture-moves-europe",
+    "code": 200,
+    "checked": "2026-12-21T02:42:25.397Z",
+    "reached": "2026-12-21T02:42:25.397Z"
+  },
+  {
+    "url": "https://curriculum.teachrock.org/lessons/the-fine-line-between-creation-and-theft-an-exploration-of-originality-in-digitally-manipulated-music",
+    "code": 429,
+    "checked": "2026-12-21T02:42:23.950Z"
+  },
+  {
+    "url": "https://daily.redbullmusicacademy.com/2013/11/rock-steady-beginnings/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:28.852Z",
+    "reached": "2026-12-21T02:42:28.852Z"
+  },
+  {
     "url": "https://daily.redbullmusicacademy.com/2016/02/dilla-life-is-a-donut-feature/",
     "code": 200,
     "checked": "2026-12-21T02:01:32.921Z",
     "reached": "2026-12-21T02:01:32.921Z"
+  },
+  {
+    "url": "https://derivative.ca/UserGuide/TouchDesigner_Non-Commercial",
+    "code": 200,
+    "checked": "2026-12-21T02:42:24.323Z",
+    "reached": "2026-12-21T02:42:24.323Z"
   },
   {
     "url": "https://digitalcommons.bard.edu/sr-theses/1022/",
@@ -244,9 +350,20 @@
     "reached": "2026-12-21T02:01:33.133Z"
   },
   {
+    "url": "https://djtechtools.com/2017/04/14/5-powerful-lessons-rob-swifts-turntablism-classes/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:26.264Z",
+    "reached": "2026-12-21T02:42:26.264Z"
+  },
+  {
     "url": "https://doi.org/10.1038/s42005-022-00995-z",
     "code": 302,
     "checked": "2026-12-21T02:01:14.800Z"
+  },
+  {
+    "url": "https://doi.org/10.1525/mp.2017.34.3.291",
+    "code": 302,
+    "checked": "2026-12-21T02:42:18.696Z"
   },
   {
     "url": "https://doiserbia.nb.rs/Article.aspx?id=1450-98142539303M",
@@ -255,10 +372,28 @@
     "reached": "2026-12-21T02:01:32.449Z"
   },
   {
+    "url": "https://eprints.hud.ac.uk/id/eprint/17533/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:25.747Z",
+    "reached": "2026-12-21T02:42:25.747Z"
+  },
+  {
     "url": "https://eprints.hud.ac.uk/id/eprint/34736/1/Millington%20THESIS.pdf",
     "code": 200,
     "checked": "2026-12-21T02:01:15.070Z",
     "reached": "2026-12-21T02:01:15.070Z"
+  },
+  {
+    "url": "https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=bgsu1724663800588542&disposition=inline",
+    "code": 200,
+    "checked": "2026-12-21T02:42:28.562Z",
+    "reached": "2026-12-21T02:42:28.562Z"
+  },
+  {
+    "url": "https://exploreguyana.org/wedding/wedding-directory/audio-vibes-sound-and-lighting/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:31.472Z",
+    "reached": "2026-12-21T02:42:31.472Z"
   },
   {
     "url": "https://faustide.grame.fr/",
@@ -267,9 +402,20 @@
     "reached": "2026-12-21T02:01:17.322Z"
   },
   {
+    "url": "https://fohonline.com/articles/production-profile/the-lumineers-automatic-2025-world-tour/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:27.026Z",
+    "reached": "2026-12-21T02:42:27.026Z"
+  },
+  {
     "url": "https://folkways.si.edu/rumanian-songs-and-dances/world/music/album/smithsonian",
     "code": 403,
     "checked": "2026-12-21T02:01:17.688Z"
+  },
+  {
+    "url": "https://forum.pedalpcb.com/threads/biohazard-ultra-stoner-mk-ii-grind-custom-fx.14462/",
+    "code": 403,
+    "checked": "2026-12-21T02:42:24.489Z"
   },
   {
     "url": "https://freesound.org/",
@@ -278,10 +424,28 @@
     "reached": "2026-12-21T02:01:17.083Z"
   },
   {
+    "url": "https://freespeakerplans.com/?catid=14&id=6%3Acubo-sub&view=article",
+    "code": 200,
+    "checked": "2026-12-21T02:42:21.416Z",
+    "reached": "2026-12-21T02:42:21.416Z"
+  },
+  {
     "url": "https://freespeakerplans.com/plans?id=31:hog-scoop&view=article",
     "code": 200,
     "checked": "2026-12-21T02:01:22.376Z",
     "reached": "2026-12-21T02:01:22.376Z"
+  },
+  {
+    "url": "https://friture.org/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:22.194Z",
+    "reached": "2026-12-21T02:42:22.194Z"
+  },
+  {
+    "url": "https://github.com/Computational-Cognitive-Musicology-Lab/MCFlow",
+    "code": 200,
+    "checked": "2026-12-21T02:42:19.025Z",
+    "reached": "2026-12-21T02:42:19.025Z"
   },
   {
     "url": "https://github.com/LMMS/lmms",
@@ -290,10 +454,21 @@
     "reached": "2026-12-21T02:01:15.168Z"
   },
   {
+    "url": "https://help.shure.com/en-US/insights/recording-drums-part-1-setting-up-and-microphone-technique",
+    "code": 301,
+    "checked": "2026-12-21T02:42:23.567Z"
+  },
+  {
     "url": "https://hydra.ojack.xyz/docs/",
     "code": 200,
     "checked": "2026-12-21T02:01:21.247Z",
     "reached": "2026-12-21T02:01:21.247Z"
+  },
+  {
+    "url": "https://hyperdub.net/collections/releases",
+    "code": 200,
+    "checked": "2026-12-21T02:42:24.860Z",
+    "reached": "2026-12-21T02:42:24.860Z"
   },
   {
     "url": "https://ich.unesco.org/en/video/872",
@@ -331,10 +506,28 @@
     "reached": "2026-12-21T02:01:17.446Z"
   },
   {
+    "url": "https://izotope.com/community/blog/what-is-mastering",
+    "code": 200,
+    "checked": "2026-12-21T02:42:20.292Z",
+    "reached": "2026-12-21T02:42:20.292Z"
+  },
+  {
+    "url": "https://jahtroopersmusic.com/audio_archives/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:29.065Z",
+    "reached": "2026-12-21T02:42:29.065Z"
+  },
+  {
     "url": "https://jazzomat.hfm-weimar.de/dbformat/dboverview.html",
     "code": 200,
     "checked": "2026-12-21T02:01:16.781Z",
     "reached": "2026-12-21T02:01:16.781Z"
+  },
+  {
+    "url": "https://knowledge.uchicago.edu/records/1n6r8-1c945",
+    "code": 200,
+    "checked": "2026-12-21T02:42:27.195Z",
+    "reached": "2026-12-21T02:42:27.195Z"
   },
   {
     "url": "https://knowledge.uchicago.edu/records/wfw3s-hpt34",
@@ -360,6 +553,12 @@
     "checked": "2026-12-21T02:01:30.406Z"
   },
   {
+    "url": "https://magenta.withgoogle.com/datasets/nsynth",
+    "code": 200,
+    "checked": "2026-12-21T02:42:19.692Z",
+    "reached": "2026-12-21T02:42:19.692Z"
+  },
+  {
     "url": "https://millreeffund.org/ab-youth-symphony/",
     "code": 200,
     "checked": "2026-12-21T02:01:29.143Z",
@@ -370,6 +569,12 @@
     "code": 200,
     "checked": "2026-12-21T02:01:23.654Z",
     "reached": "2026-12-21T02:01:23.654Z"
+  },
+  {
+    "url": "https://mixkit.co/free-sound-effects/transition/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:21.650Z",
+    "reached": "2026-12-21T02:42:21.650Z"
   },
   {
     "url": "https://mixxx.org/download/",
@@ -384,10 +589,33 @@
     "reached": "2026-12-21T02:01:20.939Z"
   },
   {
+    "url": "https://mtosmt.org/issues/mto.17.23.3/mto.17.23.3.de_clercq.html",
+    "code": 200,
+    "checked": "2026-12-21T02:42:20.995Z",
+    "reached": "2026-12-21T02:42:20.995Z"
+  },
+  {
     "url": "https://musescore.org/en/download",
     "code": 200,
     "checked": "2026-12-21T02:01:19.623Z",
     "reached": "2026-12-21T02:01:19.623Z"
+  },
+  {
+    "url": "https://musiclab.chromeexperiments.com/",
+    "code": 405,
+    "checked": "2026-12-21T02:42:24.225Z"
+  },
+  {
+    "url": "https://musicmap.info/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:22.415Z",
+    "reached": "2026-12-21T02:42:22.415Z"
+  },
+  {
+    "url": "https://mutek.org/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:25.726Z",
+    "reached": "2026-12-21T02:42:25.726Z"
   },
   {
     "url": "https://netlabelarchive.org/2013/02/26/netdj032/",
@@ -401,10 +629,22 @@
     "reached": "2026-12-21T02:01:22.947Z"
   },
   {
+    "url": "https://newmusicusa.org/programs/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:26.335Z",
+    "reached": "2026-12-21T02:42:26.335Z"
+  },
+  {
     "url": "https://obsproject.com/",
     "code": 200,
     "checked": "2026-12-21T02:01:21.184Z",
     "reached": "2026-12-21T02:01:21.184Z"
+  },
+  {
+    "url": "https://on-the-move.org/news",
+    "code": 200,
+    "checked": "2026-12-21T02:42:25.520Z",
+    "reached": "2026-12-21T02:42:25.520Z"
   },
   {
     "url": "https://online.ucpress.edu/jpms/article/38/1/66/217707/Analyzing-DJ-Performance-in-the-Dub-DiasporaCase",
@@ -418,10 +658,22 @@
     "reached": "2026-12-21T02:01:19.192Z"
   },
   {
+    "url": "https://p5js.org/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:23.934Z",
+    "reached": "2026-12-21T02:42:23.934Z"
+  },
+  {
     "url": "https://pdxscholar.library.pdx.edu/open_access_etds/6217/",
     "code": 200,
     "checked": "2026-12-21T02:01:30.959Z",
     "reached": "2026-12-21T02:01:30.959Z"
+  },
+  {
+    "url": "https://philharmonia.co.uk/resources/instruments/oboe/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:22.851Z",
+    "reached": "2026-12-21T02:42:22.851Z"
   },
   {
     "url": "https://philharmonia.co.uk/resources/sound-samples/",
@@ -430,10 +682,21 @@
     "reached": "2026-12-21T02:01:16.871Z"
   },
   {
+    "url": "https://planet.mu/releases/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:24.845Z",
+    "reached": "2026-12-21T02:42:24.845Z"
+  },
+  {
     "url": "https://polen.itu.edu.tr/entities/publication/2205c9a9-6bbd-48d9-a382-afc55fa26803",
     "code": 200,
     "checked": "2026-12-21T02:01:16.589Z",
     "reached": "2026-12-21T02:01:16.589Z"
+  },
+  {
+    "url": "https://processing.org/download",
+    "code": 307,
+    "checked": "2026-12-21T02:42:23.870Z"
   },
   {
     "url": "https://pubmed.ncbi.nlm.nih.gov/14650029/",
@@ -469,6 +732,11 @@
     "reached": "2026-12-21T02:01:32.556Z"
   },
   {
+    "url": "https://reverb.com/news/the-production-of-public-enemy-gear-sampling-and-embracing-distortion",
+    "code": 403,
+    "checked": "2026-12-21T02:42:29.642Z"
+  },
+  {
     "url": "https://roomforsound.com/studios/31-west-studios-nashville",
     "code": 301,
     "checked": "2026-12-21T02:01:15.261Z"
@@ -483,6 +751,12 @@
     "code": 200,
     "checked": "2026-12-21T02:01:25.336Z",
     "reached": "2026-12-21T02:01:25.336Z"
+  },
+  {
+    "url": "https://semisilent.ro/bucharest-sketches/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:18.472Z",
+    "reached": "2026-12-21T02:42:18.472Z"
   },
   {
     "url": "https://serato.com/dj/lite",
@@ -506,6 +780,12 @@
     "code": 200,
     "checked": "2026-12-21T02:01:20.285Z",
     "reached": "2026-12-21T02:01:20.285Z"
+  },
+  {
+    "url": "https://sound-effects.bbcrewind.co.uk/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:18.349Z",
+    "reached": "2026-12-21T02:42:18.349Z"
   },
   {
     "url": "https://soundagency.fr/docs/projet-mini-sound-system-dub/",
@@ -532,6 +812,12 @@
     "reached": "2026-12-21T02:01:32.628Z"
   },
   {
+    "url": "https://splice.com/blog/what-is-memphis-rap/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:25.188Z",
+    "reached": "2026-12-21T02:42:25.188Z"
+  },
+  {
     "url": "https://strudel.cc/workshop/getting-started/",
     "code": 200,
     "checked": "2026-12-21T02:01:20.518Z",
@@ -556,6 +842,34 @@
     "reached": "2026-12-21T02:01:31.718Z"
   },
   {
+    "url": "https://tech.ebu.ch/publications/r128/",
+    "code": 403,
+    "checked": "2026-12-21T02:42:23.784Z"
+  },
+  {
+    "url": "https://tenacityaudio.org/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:18.583Z",
+    "reached": "2026-12-21T02:42:18.583Z"
+  },
+  {
+    "url": "https://theremin.music.uiowa.edu/mis.html",
+    "code": 200,
+    "checked": "2026-12-21T02:42:22.898Z",
+    "reached": "2026-12-21T02:42:22.898Z"
+  },
+  {
+    "url": "https://thewavewarden.com/odin2",
+    "code": 301,
+    "checked": "2026-12-21T02:42:18.782Z"
+  },
+  {
+    "url": "https://tonejs.github.io/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:21.236Z",
+    "reached": "2026-12-21T02:42:21.236Z"
+  },
+  {
     "url": "https://turkmenistan.gov.tm/index.php/en/post/65212/opening-park-doskent-song-turkmen-and-uzbek",
     "code": 301,
     "checked": "2026-12-21T02:01:32.956Z"
@@ -567,16 +881,46 @@
     "reached": "2026-12-21T02:01:15.459Z"
   },
   {
+    "url": "https://uhra.herts.ac.uk/id/eprint/16266/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:26.296Z",
+    "reached": "2026-12-21T02:42:26.296Z"
+  },
+  {
     "url": "https://uu.diva-portal.org/smash/get/diva2%3A1672772/FULLTEXT01.pdf",
     "code": 200,
     "checked": "2026-12-21T02:01:23.174Z",
     "reached": "2026-12-21T02:01:23.174Z"
   },
   {
+    "url": "https://vcvrack.com/Rack",
+    "code": 200,
+    "checked": "2026-12-21T02:42:19.024Z",
+    "reached": "2026-12-21T02:42:19.024Z"
+  },
+  {
+    "url": "https://versilian-studios.com/vsco-community/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:20.151Z",
+    "reached": "2026-12-21T02:42:20.151Z"
+  },
+  {
     "url": "https://wanderlog.com/place/details/12456908/arnia-bookstore-house-of-flags",
     "code": 200,
     "checked": "2026-12-21T02:01:30.288Z",
     "reached": "2026-12-21T02:01:30.288Z"
+  },
+  {
+    "url": "https://wavacity.com/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:18.578Z",
+    "reached": "2026-12-21T02:42:18.578Z"
+  },
+  {
+    "url": "https://worldmusic.net/blogs/guide-to-world-music/the-music-of-jamaica-from-roots-to-ragga",
+    "code": 200,
+    "checked": "2026-12-21T02:42:28.140Z",
+    "reached": "2026-12-21T02:42:28.140Z"
   },
   {
     "url": "https://www.7thsenseiq.com/en/studio",
@@ -597,10 +941,22 @@
     "reached": "2026-12-21T02:01:18.197Z"
   },
   {
+    "url": "https://www.abcjs.net/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:23.734Z",
+    "reached": "2026-12-21T02:42:23.734Z"
+  },
+  {
     "url": "https://www.ableton.com/en/blog/designing-dub-chords-in-ableton-live-with-el-chooppizza-hotline/",
     "code": 200,
     "checked": "2026-12-21T02:01:14.927Z",
     "reached": "2026-12-21T02:01:14.927Z"
+  },
+  {
+    "url": "https://www.ableton.com/en/certified-training/343-labs-berlin/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:18.649Z",
+    "reached": "2026-12-21T02:42:18.649Z"
   },
   {
     "url": "https://www.academierainier3.mc/informations-fr/conditions-dadmission",
@@ -681,6 +1037,12 @@
     "reached": "2026-12-21T02:01:24.180Z"
   },
   {
+    "url": "https://www.amsterdam-dance-event.nl/en/program/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:25.240Z",
+    "reached": "2026-12-21T02:42:25.240Z"
+  },
+  {
     "url": "https://www.anamliberia.org/contact-us/",
     "code": 200,
     "checked": "2026-12-21T02:01:25.103Z",
@@ -711,6 +1073,12 @@
     "reached": "2026-12-21T02:01:30.095Z"
   },
   {
+    "url": "https://www.artalabs.hr/download.htm",
+    "code": 200,
+    "checked": "2026-12-21T02:42:22.301Z",
+    "reached": "2026-12-21T02:42:22.301Z"
+  },
+  {
     "url": "https://www.artdom.sk/artdom/studio/?artdom_lang=en",
     "code": 200,
     "checked": "2026-12-21T02:01:31.857Z",
@@ -729,10 +1097,28 @@
     "reached": "2026-12-21T02:01:32.578Z"
   },
   {
+    "url": "https://www.athensconservatoire.gr/en-venuehire/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:29.299Z",
+    "reached": "2026-12-21T02:42:29.299Z"
+  },
+  {
+    "url": "https://www.atlantisstudio.nl/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:27.465Z",
+    "reached": "2026-12-21T02:42:27.465Z"
+  },
+  {
     "url": "https://www.atproaudio.com.br/cabos-",
     "code": 200,
     "checked": "2026-12-21T02:01:34.639Z",
     "reached": "2026-12-21T02:01:34.639Z"
+  },
+  {
+    "url": "https://www.aucklandlive.co.nz/venue-hire/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:29.422Z",
+    "reached": "2026-12-21T02:42:29.422Z"
   },
   {
     "url": "https://www.audacityteam.org/",
@@ -741,15 +1127,68 @@
     "reached": "2026-12-21T02:01:14.824Z"
   },
   {
+    "url": "https://www.audacityteam.org/manual/effects/noise-removal-and-repair/noise-reduction/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:23.685Z",
+    "reached": "2026-12-21T02:42:23.685Z"
+  },
+  {
+    "url": "https://www.audio-markt.de/en/market/transparent-audio-transparent-reference-mm2-9216241940",
+    "code": 200,
+    "checked": "2026-12-21T02:42:29.794Z",
+    "reached": "2026-12-21T02:42:29.794Z"
+  },
+  {
+    "url": "https://www.audio-wave.com/products/klotz-klinke-3-5-stereo-xlr-male-1-5-m",
+    "code": 200,
+    "checked": "2026-12-21T02:42:29.980Z",
+    "reached": "2026-12-21T02:42:29.980Z"
+  },
+  {
+    "url": "https://www.audioartrec.com/prices.php",
+    "code": 200,
+    "checked": "2026-12-21T02:42:29.674Z",
+    "reached": "2026-12-21T02:42:29.674Z"
+  },
+  {
+    "url": "https://www.bespokesynth.com/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:24.234Z",
+    "reached": "2026-12-21T02:42:24.234Z"
+  },
+  {
     "url": "https://www.bizmideast.com/YE/armadost-for-arts-%D8%A7%D8%B1%D9%85%D8%A7%D8%AF%D9%88%D8%B3%D8%AA-%D9%84%D9%84%D9%81%D9%86%D9%88%D9%86-0734-059-656",
     "code": 403,
     "checked": "2026-12-21T02:01:29.677Z"
+  },
+  {
+    "url": "https://www.bl.uk/stories/blogs/posts/from-shakespeare-to-rock-music-the-history-of-the-word-punk",
+    "code": 200,
+    "checked": "2026-12-21T02:42:22.196Z",
+    "reached": "2026-12-21T02:42:22.196Z"
+  },
+  {
+    "url": "https://www.boosey.com/cr/music/548",
+    "code": 200,
+    "checked": "2026-12-21T02:42:29.888Z",
+    "reached": "2026-12-21T02:42:29.888Z"
   },
   {
     "url": "https://www.cambridge.org/core/journals/popular-music/article/abs/dont-let-me-go-hold-me-down-inspiration-voice-and-image-in-kate-bushs-hounds-of-love/7F6F58F0E77542722E9FE2A51EFFDD02",
     "code": 200,
     "checked": "2026-12-21T02:01:23.986Z",
     "reached": "2026-12-21T02:01:23.986Z"
+  },
+  {
+    "url": "https://www.cambridge.org/core/journals/popular-music/article/abs/stax-sound-a-musicological-analysis/3AA29EF163169CFD95ECC8D8D6D30106",
+    "code": 200,
+    "checked": "2026-12-21T02:42:22.945Z",
+    "reached": "2026-12-21T02:42:22.945Z"
+  },
+  {
+    "url": "https://www.carnegiehall.org/Education/Programs/Music-Educators-Toolbox",
+    "code": 403,
+    "checked": "2026-12-21T02:42:24.667Z"
   },
   {
     "url": "https://www.christmas.net.au/radio",
@@ -764,16 +1203,52 @@
     "reached": "2026-12-21T02:01:15.587Z"
   },
   {
+    "url": "https://www.conservethesound.de/category/sound",
+    "code": 200,
+    "checked": "2026-12-21T02:42:19.438Z",
+    "reached": "2026-12-21T02:42:19.438Z"
+  },
+  {
     "url": "https://www.daddario.com/en-eu/pages/international-distributors",
     "code": 200,
     "checked": "2026-12-21T02:01:27.812Z",
     "reached": "2026-12-21T02:01:27.812Z"
   },
   {
+    "url": "https://www.denemo.org/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:23.470Z",
+    "reached": "2026-12-21T02:42:23.470Z"
+  },
+  {
+    "url": "https://www.detroithistorical.org/learn/online-research/encyclopedia-of-detroit/atkins-juan",
+    "code": 200,
+    "checked": "2026-12-21T02:42:22.941Z",
+    "reached": "2026-12-21T02:42:22.941Z"
+  },
+  {
+    "url": "https://www.discrepant.net/catalogue/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:26.208Z",
+    "reached": "2026-12-21T02:42:26.208Z"
+  },
+  {
+    "url": "https://www.djuced.com/downloaddjuced/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:22.948Z",
+    "reached": "2026-12-21T02:42:22.948Z"
+  },
+  {
     "url": "https://www.dom767.com/dompages/arden-sounds-inc/",
     "code": 200,
     "checked": "2026-12-21T02:01:29.575Z",
     "reached": "2026-12-21T02:01:29.575Z"
+  },
+  {
+    "url": "https://www.dpamicrophones.com/mic-university/audio-production/stereo-recording-techniques-and-setups/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:23.461Z",
+    "reached": "2026-12-21T02:42:23.461Z"
   },
   {
     "url": "https://www.ds.mpg.de/swing",
@@ -788,10 +1263,28 @@
     "reached": "2026-12-21T02:01:29.704Z"
   },
   {
+    "url": "https://www.earmaster.com/products/free-tools/interval-song-chart-generator.html",
+    "code": 200,
+    "checked": "2026-12-21T02:42:24.594Z",
+    "reached": "2026-12-21T02:42:24.594Z"
+  },
+  {
+    "url": "https://www.edmprod.com/how-to-make-future-bass-like-flume/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:21.590Z",
+    "reached": "2026-12-21T02:42:21.590Z"
+  },
+  {
     "url": "https://www.edmprod.com/how-to-make-trance/",
     "code": 200,
     "checked": "2026-12-21T02:01:31.387Z",
     "reached": "2026-12-21T02:01:31.387Z"
+  },
+  {
+    "url": "https://www.eighteensound.it/media/W1siZiIsIjIwMjQvMDkvMjMvMTBfMTRfNDNfMTcxXzEyMUJQX3YyLnBkZiJdXQ",
+    "code": 200,
+    "checked": "2026-12-21T02:42:21.839Z",
+    "reached": "2026-12-21T02:42:21.839Z"
   },
   {
     "url": "https://www.eighteensound.it/media/W1siZiIsIjIwMTgvMTAvMjMvMTFfNDVfMzJfOTg1XzE4SF92MS5wZGYiXV0",
@@ -800,10 +1293,22 @@
     "reached": "2026-12-21T02:01:22.357Z"
   },
   {
+    "url": "https://www.electronics.bm/products/pearstone-pm-series-xlr-male-to-xlr-female-professional-microphone-cable",
+    "code": 200,
+    "checked": "2026-12-21T02:42:29.788Z",
+    "reached": "2026-12-21T02:42:29.788Z"
+  },
+  {
     "url": "https://www.ericasynths.lv/mki-x-esedu-diy-system/",
     "code": 200,
     "checked": "2026-12-21T02:01:19.777Z",
     "reached": "2026-12-21T02:01:19.777Z"
+  },
+  {
+    "url": "https://www.europeana.eu/en/themes/music",
+    "code": 200,
+    "checked": "2026-12-21T02:42:18.532Z",
+    "reached": "2026-12-21T02:42:18.532Z"
   },
   {
     "url": "https://www.expertinctive-shops.com/en/shop/double-three-four-five/",
@@ -812,9 +1317,44 @@
     "reached": "2026-12-21T02:01:16.282Z"
   },
   {
+    "url": "https://www.francetvpro.fr/contenu-de-presse/dj-souilletek",
+    "code": 200,
+    "checked": "2026-12-21T02:42:27.982Z",
+    "reached": "2026-12-21T02:42:27.982Z"
+  },
+  {
+    "url": "https://www.frescobaldi.org/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:23.314Z",
+    "reached": "2026-12-21T02:42:23.314Z"
+  },
+  {
+    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2014.00645/full",
+    "code": 503,
+    "checked": "2026-12-21T02:42:18.752Z"
+  },
+  {
     "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2016.01487/full",
     "code": 0,
     "checked": "2026-12-21T02:01:21.960Z"
+  },
+  {
+    "url": "https://www.genelec.com/monitor-placement/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:23.994Z",
+    "reached": "2026-12-21T02:42:23.994Z"
+  },
+  {
+    "url": "https://www.giadamusic.com/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:23.756Z",
+    "reached": "2026-12-21T02:42:23.756Z"
+  },
+  {
+    "url": "https://www.guitarworld.com/lessons/bob-marley-reggae-rhythm-guitar",
+    "code": 200,
+    "checked": "2026-12-21T02:42:29.118Z",
+    "reached": "2026-12-21T02:42:29.118Z"
   },
   {
     "url": "https://www.hoqs.com.au/projects/paraflex-1x18-type-o-subwoofer",
@@ -823,10 +1363,28 @@
     "reached": "2026-12-21T02:01:21.609Z"
   },
   {
+    "url": "https://www.hoqs.com.au/projects/paraflex-cram-2x18-type-o-subwoofer",
+    "code": 200,
+    "checked": "2026-12-21T02:42:21.543Z",
+    "reached": "2026-12-21T02:42:21.543Z"
+  },
+  {
+    "url": "https://www.instructables.com/Arduino-Chiptunes/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:20.494Z",
+    "reached": "2026-12-21T02:42:20.494Z"
+  },
+  {
     "url": "https://www.instrumentalozon.ro/",
     "code": 200,
     "checked": "2026-12-21T02:01:24.421Z",
     "reached": "2026-12-21T02:01:24.421Z"
+  },
+  {
+    "url": "https://www.itma.ie/playlists/selections-from-the-marcas-o-murchu-collection/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:19.340Z",
+    "reached": "2026-12-21T02:42:19.340Z"
   },
   {
     "url": "https://www.jazzguitar.be/forum/jazz-guitar-forum/",
@@ -835,16 +1393,83 @@
     "reached": "2026-12-21T02:01:17.790Z"
   },
   {
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002681273",
+    "code": 405,
+    "checked": "2026-12-21T02:42:29.509Z"
+  },
+  {
+    "url": "https://www.kexp.org/shows/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:25.553Z",
+    "reached": "2026-12-21T02:42:25.553Z"
+  },
+  {
     "url": "https://www.magicviolin.uk/post/practice-and-play-along-to-hora-moldoveneasca-balkan-melody-mastery-course",
     "code": 200,
     "checked": "2026-12-21T02:01:19.052Z",
     "reached": "2026-12-21T02:01:19.052Z"
   },
   {
+    "url": "https://www.maqamworld.com/en/maqam.php",
+    "code": 200,
+    "checked": "2026-12-21T02:42:21.776Z",
+    "reached": "2026-12-21T02:42:21.776Z"
+  },
+  {
+    "url": "https://www.melodigging.com/genre/acousmatic",
+    "code": 200,
+    "checked": "2026-12-21T02:42:18.359Z",
+    "reached": "2026-12-21T02:42:18.359Z"
+  },
+  {
+    "url": "https://www.metmuseum.org/essays/music-in-the-ancient-andes",
+    "code": 429,
+    "checked": "2026-12-21T02:42:21.951Z"
+  },
+  {
+    "url": "https://www.mixonline.com/live-sound/tours/papadosio-rolls-towards-hiatus",
+    "code": 200,
+    "checked": "2026-12-21T02:42:26.047Z",
+    "reached": "2026-12-21T02:42:26.047Z"
+  },
+  {
+    "url": "https://www.musictheory.net/lessons",
+    "code": 200,
+    "checked": "2026-12-21T02:42:22.080Z",
+    "reached": "2026-12-21T02:42:22.080Z"
+  },
+  {
+    "url": "https://www.nasa.gov/audio-and-ringtones/",
+    "code": 0,
+    "checked": "2026-12-21T02:42:18.391Z"
+  },
+  {
     "url": "https://www.neutrik.com/media/8051/download/xlr-xx-14-series.pdf?v=1",
     "code": 200,
     "checked": "2026-12-21T02:01:19.981Z",
     "reached": "2026-12-21T02:01:19.981Z"
+  },
+  {
+    "url": "https://www.nfsa.gov.au/collection/curated/australia-song",
+    "code": 403,
+    "checked": "2026-12-21T02:42:19.149Z"
+  },
+  {
+    "url": "https://www.nps.gov/yell/learn/photosmultimedia/soundlibrary.htm",
+    "code": 200,
+    "checked": "2026-12-21T02:42:18.400Z",
+    "reached": "2026-12-21T02:42:18.400Z"
+  },
+  {
+    "url": "https://www.nts.live/shows",
+    "code": 200,
+    "checked": "2026-12-21T02:42:24.513Z",
+    "reached": "2026-12-21T02:42:24.513Z"
+  },
+  {
+    "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=75712&intro=1&section=0",
+    "code": 403,
+    "checked": "2026-12-21T02:42:23.845Z"
   },
   {
     "url": "https://www.petitfute.co.uk/v41713-victoria/c1168-shopping-mode-cadeaux/c521-librairie/88498-antigone.html",
@@ -858,10 +1483,22 @@
     "reached": "2026-12-21T02:01:27.036Z"
   },
   {
+    "url": "https://www.pmel.noaa.gov/acoustics/sounds.html",
+    "code": 200,
+    "checked": "2026-12-21T02:42:19.371Z",
+    "reached": "2026-12-21T02:42:19.371Z"
+  },
+  {
     "url": "https://www.reddit.com/r/TechnoProduction/comments/hryqy8/answers_mastering_engineer_alain_paul_tommy_four/",
     "code": 200,
     "checked": "2026-12-21T02:01:15.248Z",
     "reached": "2026-12-21T02:01:15.248Z"
+  },
+  {
+    "url": "https://www.reddit.com/r/Tekno/comments/1prucs8/any_advice_for_mixingmastering/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:18.324Z",
+    "reached": "2026-12-21T02:42:18.324Z"
   },
   {
     "url": "https://www.researchcatalogue.net/researches/123774",
@@ -873,6 +1510,12 @@
     "url": "https://www.researchgate.net/publication/394681421_Beats_that_Commute_Algebraic_and_Kinesthetic_Models_for_Math-Rock_Grooves",
     "code": 403,
     "checked": "2026-12-21T02:01:32.520Z"
+  },
+  {
+    "url": "https://www.rewirefestival.nl/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:26.029Z",
+    "reached": "2026-12-21T02:42:26.029Z"
   },
   {
     "url": "https://www.river-camp.com/meetings-and-events",
@@ -893,10 +1536,33 @@
     "reached": "2026-12-21T02:01:19.224Z"
   },
   {
+    "url": "https://www.rrr.org.au/explore/programs",
+    "code": 200,
+    "checked": "2026-12-21T02:42:24.519Z",
+    "reached": "2026-12-21T02:42:24.519Z"
+  },
+  {
+    "url": "https://www.smithsonianmag.com/smithsonian-institution/electric-guitars-long-and-louder-strange-trip-180954193/",
+    "code": 403,
+    "checked": "2026-12-21T02:42:29.752Z"
+  },
+  {
+    "url": "https://www.soundsofchanges.eu/sounds/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:19.558Z",
+    "reached": "2026-12-21T02:42:19.558Z"
+  },
+  {
     "url": "https://www.speakerplans.com/index.php?id=18superscooper",
     "code": 200,
     "checked": "2026-12-21T02:01:20.326Z",
     "reached": "2026-12-21T02:01:20.326Z"
+  },
+  {
+    "url": "https://www.speakerplans.com/index.php?id=gsub",
+    "code": 200,
+    "checked": "2026-12-21T02:42:20.626Z",
+    "reached": "2026-12-21T02:42:20.626Z"
   },
   {
     "url": "https://www.supersonic.se/dokument/BeymaEnclosureDesigns2009.pdf",
@@ -905,10 +1571,33 @@
     "reached": "2026-12-21T02:01:26.137Z"
   },
   {
+    "url": "https://www.tapatalk.com/groups/dubroom/dub-reggae-production-forum-f130/",
+    "code": 403,
+    "checked": "2026-12-21T02:42:27.287Z"
+  },
+  {
     "url": "https://www.telefunken-elektroakustik.com/pages/multitracks",
     "code": 200,
     "checked": "2026-12-21T02:01:18.452Z",
     "reached": "2026-12-21T02:01:18.452Z"
+  },
+  {
+    "url": "https://www.teoria.com/en/tutorials/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:21.970Z",
+    "reached": "2026-12-21T02:42:21.970Z"
+  },
+  {
+    "url": "https://www.thereminworld.com/theremin-faq",
+    "code": 200,
+    "checked": "2026-12-21T02:42:23.251Z",
+    "reached": "2026-12-21T02:42:23.251Z"
+  },
+  {
+    "url": "https://www.tokyodawn.net/tdr-kotelnikov/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:19.942Z",
+    "reached": "2026-12-21T02:42:19.942Z"
   },
   {
     "url": "https://www.tokyodawn.net/tdr-nova/",
@@ -921,6 +1610,47 @@
     "code": 200,
     "checked": "2026-12-21T02:01:16.172Z",
     "reached": "2026-12-21T02:01:16.172Z"
+  },
+  {
+    "url": "https://www.transartists.org/en/transartists-calls",
+    "code": 200,
+    "checked": "2026-12-21T02:42:25.840Z",
+    "reached": "2026-12-21T02:42:25.840Z"
+  },
+  {
+    "url": "https://www.udiscovermusic.com/stories/blue-note-and-hip-hop-influence/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:27.867Z",
+    "reached": "2026-12-21T02:42:27.867Z"
+  },
+  {
+    "url": "https://www.virtualdj.com/download/",
+    "code": 301,
+    "checked": "2026-12-21T02:42:22.389Z"
+  },
+  {
+    "url": "https://www.voxengo.com/product/tempodelay/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:19.212Z",
+    "reached": "2026-12-21T02:42:19.212Z"
+  },
+  {
+    "url": "https://www.worldcircuit.co.uk/artists/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:24.989Z",
+    "reached": "2026-12-21T02:42:24.989Z"
+  },
+  {
+    "url": "https://www.worldwidefm.net/",
+    "code": 200,
+    "checked": "2026-12-21T02:42:24.780Z",
+    "reached": "2026-12-21T02:42:24.780Z"
+  },
+  {
+    "url": "https://www.yamaha.com/en/musical_instrument_guide/trumpet/mechanism/mechanism002.html",
+    "code": 200,
+    "checked": "2026-12-21T02:42:23.816Z",
+    "reached": "2026-12-21T02:42:23.816Z"
   },
   {
     "url": "https://www.zagrebarena.hr/default.aspx?id=300",

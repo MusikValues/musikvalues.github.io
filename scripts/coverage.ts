@@ -3,6 +3,7 @@ import { families, links, sections, topicNames } from '../src/lib/catalog.ts'
 import { projectPairs, readingList } from '../src/lib/guides.ts'
 import {indexEntries, sources} from '../src/lib/genre-index.ts'
 import {listening} from '../src/lib/listening.ts'
+import {editorial,profileSources} from '../src/lib/style-sources.ts'
 
 const topics = Object.keys(topicNames)
 const styles = families.flatMap(family=>[family,...family.children])
@@ -50,15 +51,21 @@ for (const family of families) {
 }
 const entries=indexEntries.map(entry=>listening(entry))
 const allTopics=entries.flatMap(e=>e.areas.flatMap(a=>a.topics))
+const selected=allTopics.filter(t=>t.selected).length
+const pointed=allTopics.filter(t=>!t.selected&&t.direction).length
 lines.push('', '## Index coverage by topic','',
+  'Across '+entries.length+' styles and '+topics.length+' topics, '+selected+' of '+allTopics.length+' combinations have direct sources. Another '+pointed+' point to relevant sections in a genre profile. '+(allTopics.length-selected-pointed)+' need either kind of source. '+entries.filter(e=>e.selected.length===topics.length).length+' index entries have direct coverage of every topic.','',
+  'The supplementary lists contain '+editorial.length+' editorial destinations and '+profileSources.length+' profiles with topic pointers. The [live topic filter](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=mixing&source=missing) lists gaps by style.','',
   'Each index entry has its own listening prompt. The comparison examples come from '+new Set(entries.map(e=>e.guide.id)).size+' other guides. A comparison describes a shared musical feature. It makes no claim of historical influence or shared equipment.','',
-  'The table counts pages per topic. Selected references explicitly address the indexed style. Catalog records include artist, work, release, publication and tag pages. A page may have several kinds of links. Area introductions, external searches, technical projects and comparisons do not count toward direct coverage.','',
-  '| Topic | Selected references | Catalog records | Comparisons | Technical guides | Still needs a selected reference |',
-  '| --- | ---: | ---: | ---: | ---: | ---: |')
+  'Direct sources include selected subject links, studies and findings under scientific studies, tagged music archives and individual performances. A profile pointer leads to a section heading or a matching term in context. Exercises, record metadata, related communities and technical projects do not fill gaps. Each row partitions the index into three mutually exclusive counts.','',
+  '| Topic | Direct | Profile only | Needs a source |',
+  '| --- | ---: | ---: | ---: |')
 for(const topic of topics){
   const rows=allTopics.filter(t=>t.search.id===topic)
-  const direct=rows.filter(t=>t.exact.length).length
-  lines.push('| '+[topicNames[topic],direct,rows.filter(t=>t.record).length,rows.filter(t=>t.example).length,rows.filter(t=>t.technique).length,rows.length-direct].join(' | ')+' |')
+  const direct=rows.filter(t=>t.selected).length
+  const partial=rows.filter(t=>!t.selected&&t.direction).length
+  const url='https://musikvalues.github.io/genres/?view=all&coverage=index&topic='+topic+'&source=missing'
+  lines.push('| '+[topicNames[topic],direct,partial,'['+(rows.length-direct-partial)+']('+url+')'].join(' | ')+' |')
 }
 writeFileSync('COVERAGE.md',lines.join('\n')+'\n')
 console.log('Coverage report saved for '+styles.length+' styles.')

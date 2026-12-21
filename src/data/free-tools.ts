@@ -28,10 +28,12 @@ interface Tool{
 }
 
 const desktop:Builds={windows:['standalone'],macos:['standalone'],linux:['standalone']}
+const winMac:Builds={windows:['standalone'],macos:['standalone']}
 const browser:Builds={web:['browser']}
 const samples:Builds={web:['samples']}
 const plans:Builds={hardware:['plans']}
 const plugins:Builds={windows:['vst3','vst2','aax'],macos:['vst3','vst2','au','aax']}
+const voxengo:Builds={windows:['vst3','vst2','aax'],macos:['vst3','au','aax']}
 const multi:Builds={
   windows:['standalone','vst3','clap'],macos:['standalone','vst3','au','clap'],
   linux:['standalone','vst3','clap','lv2']
@@ -59,6 +61,18 @@ export const freeTools:Tool[]=[
     terms:'The desktop editor works without a cloud subscription.'
   },
   {
+    id:'tool-wavacity',title:'Wavacity',creator:'Wavacity contributors',category:'daw',license:'open',builds:browser,
+    url:'https://wavacity.com/',
+    note:'Open an audio file in a browser version of Audacity, cut a section and export a shorter clip.',
+    terms:'GPL v2 browser editor. No installation required.'
+  },
+  {
+    id:'tool-tenacity',title:'Tenacity',creator:'Tenacity contributors',category:'daw',license:'open',builds:desktop,
+    url:'https://tenacityaudio.org/',
+    note:'Record a second take over a guide track, line up the waveforms and edit the two tracks separately.',
+    terms:'Community-developed multitrack recorder. Check the download page for packages or source builds.'
+  },
+  {
     id:'tool-surge',title:'Surge XT',creator:'Surge Synth Team',category:'synths',license:'open',builds:multi,
     url:'https://surge-synth-team.org/surge-xt/downloads/',
     note:'Build a patch from two scenes. Try the same melody against two different oscillator and filter combinations.',
@@ -70,6 +84,19 @@ export const freeTools:Tool[]=[
     url:'https://tytel.org/helm/',
     note:'Watch modulation move through a subtractive synth as you shape a bass patch.',
     terms:'The synth is free. Contributions to the developer are optional.'
+  },
+  {
+    id:'tool-odin',title:'Odin 2',creator:'TheWaveWarden',category:'synths',license:'open',
+    builds:{windows:['vst3','clap'],macos:['vst3','au','clap'],linux:['vst3','lv2','clap']},
+    url:'https://thewavewarden.com/odin2',
+    note:'Draw an oscillator waveform and compare the same bass line through several analogue filter models.',
+    terms:'Free, open-source instrument. Choose the installer for the plug-in format your host supports.'
+  },
+  {
+    id:'tool-vcv-rack',title:'VCV Rack 2 Free',creator:'VCV',category:'synths',license:'open',builds:desktop,
+    url:'https://vcvrack.com/Rack',
+    note:'Patch a virtual modular synthesizer with cables and hear what changes when a sequencer controls a filter.',
+    terms:'The free standalone app includes access to free modules. Hosting Rack as a DAW plug-in requires Pro.'
   },
   {
     id:'tool-airwindows',title:'Airwindows Consolidated',creator:'Airwindows & Paul Walker',category:'effects',license:'open',builds:multi,
@@ -85,6 +112,18 @@ export const freeTools:Tool[]=[
     terms:'The standard edition is free. The separate GE version costs extra.'
   },
   {
+    id:'tool-tempo-delay',title:'Tempo Delay',creator:'Voxengo',category:'effects',license:'free',builds:voxengo,
+    url:'https://www.voxengo.com/product/tempodelay/',
+    note:'Set echoes to the track tempo, then shape the left and right repeats with separate filters and tremolo.',
+    terms:'Free desktop plug-in. Load it in a compatible audio host.'
+  },
+  {
+    id:'tool-msed',title:'MSED',creator:'Voxengo',category:'effects',license:'free',builds:voxengo,
+    url:'https://www.voxengo.com/product/msed/',
+    note:'Split stereo into mid and side signals, adjust the balance and decode the result back to stereo.',
+    terms:'The free encoder and decoder run as a plug-in inside a host.'
+  },
+  {
     id:'tool-youlean',title:'Youlean Loudness Meter',creator:'Youlean',category:'mastering',license:'freemium',
     builds:{windows:['standalone','vst3','vst2','aax'],macos:['standalone','vst3','vst2','au','aax']},
     url:'https://youlean.co/youlean-loudness-meter/',
@@ -97,6 +136,18 @@ export const freeTools:Tool[]=[
     url:'https://www.tokyodawn.net/tdr-kotelnikov/',
     note:'Listen for how much of a snare transient survives gentle compression across a stereo mix.',
     terms:'Choose Free Download on the standard edition page. GE is sold separately.'
+  },
+  {
+    id:'tool-span',title:'SPAN',creator:'Voxengo',category:'mastering',license:'free',builds:voxengo,
+    url:'https://www.voxengo.com/product/span/',
+    note:'Watch the real-time frequency spectrum as a track moves from a sparse intro to the loudest section.',
+    terms:'Choose the free SPAN download. SPAN Plus is a separate paid product.'
+  },
+  {
+    id:'tool-correlometer',title:'Correlometer',creator:'Voxengo',category:'mastering',license:'free',builds:voxengo,
+    url:'https://www.voxengo.com/product/correlometer/',
+    note:'Check stereo correlation by frequency band to find bass or percussion that may disappear in mono.',
+    terms:'Free multiband meter for compatible plug-in hosts.'
   },
   {
     id:'tool-philharmonia',title:'Sound samples',creator:'Philharmonia Orchestra',category:'samples',license:'samples',builds:samples,
@@ -118,6 +169,24 @@ export const freeTools:Tool[]=[
     terms:'A free account is required for downloads. Licences vary by file, including attribution and non-commercial terms.'
   },
   {
+    id:'tool-vcsl',title:'Versilian Community Sample Library',creator:'Versilian Studios',category:'samples',license:'samples',builds:samples,
+    url:'https://github.com/sgossner/VCSL',
+    note:'Pick individual instrument samples from the collection and map a set of notes across a sampler keyboard.',
+    terms:'CC0 sample collection. The repository includes the licence and instructions for keeping a local copy updated.'
+  },
+  {
+    id:'tool-vsco',title:'VSCO 2 Community Edition',creator:'Versilian Studios',category:'samples',license:'samples',builds:samples,
+    url:'https://versilian-studios.com/vsco-community/',
+    note:'Try an orchestral arrangement with the SFZ instruments or make a custom percussion kit from the raw WAV files.',
+    terms:'The original Community Edition recordings are CC0. Check the requirements of any third-party player.'
+  },
+  {
+    id:'tool-iowa',title:'Musical Instrument Samples',creator:'Lawrence Fritts · University of Iowa',category:'samples',license:'samples',builds:samples,
+    url:'https://theremin.music.uiowa.edu/MIS.html',
+    note:'Compare the tone of different woodwinds on the same note or listen for changes across the range of one instrument.',
+    terms:'The university makes these recordings available for unrestricted use in projects.'
+  },
+  {
     id:'tool-faust',title:'Faust IDE',creator:'GRAME & Inria',category:'code',license:'free',builds:browser,
     url:'https://faustide.grame.fr/',
     note:'Write a DSP signal chain, try it in the browser and inspect the generated block diagram.',
@@ -128,6 +197,30 @@ export const freeTools:Tool[]=[
     url:'https://supercollider.github.io/',
     note:'Design a synthesizer in code, then use patterns to change its pitch, timing and texture.',
     terms:'GPL software. Linux users can follow the source build instructions.'
+  },
+  {
+    id:'tool-pure-data',title:'Pure Data',creator:'Miller Puckette & contributors',category:'code',license:'open',builds:desktop,
+    url:'https://github.com/pure-data/pure-data',
+    note:'Connect objects in a visual patch to turn incoming MIDI notes into sound or process a microphone signal.',
+    terms:'The Pd repository links to free desktop downloads and includes build instructions for Linux.'
+  },
+  {
+    id:'tool-chuck',title:'ChucK',creator:'Ge Wang & contributors',category:'code',license:'open',builds:{...desktop,...browser},
+    url:'https://chuck.stanford.edu/',
+    note:'Program two independent rhythms, change one while the other plays and listen to how the timing shifts.',
+    terms:'Choose a desktop release or run the WebChucK IDE in your browser.'
+  },
+  {
+    id:'tool-csound',title:'Csound',creator:'Csound developers',category:'code',license:'open',builds:{...desktop,...browser},
+    url:'https://csound.com/download.html',
+    note:'Define an instrument in an orchestra file and trigger it from a score with different pitches and durations.',
+    terms:'The synthesis engine uses LGPL 2.1. The download page also links to the online editor.'
+  },
+  {
+    id:'tool-tonejs',title:'Tone.js',creator:'Tone.js contributors',category:'code',license:'open',builds:browser,
+    url:'https://tonejs.github.io/',
+    note:'Build a step sequencer in JavaScript and schedule notes against a shared clock with the Web Audio API.',
+    terms:'MIT-licensed library for browser projects. The examples include runnable code.'
   },
   {
     id:'tool-winterbloom',title:'Sol',creator:'Winterbloom',category:'hardware',license:'designs',builds:plans,
@@ -148,6 +241,24 @@ export const freeTools:Tool[]=[
     terms:'CC BY-SA design files. The physical kit and storage card are separate.'
   },
   {
+    id:'tool-turing-machine',title:'Turing Machine Mk 2',creator:'Tom Whitwell · Music Thing Modular',category:'hardware',license:'designs',builds:plans,
+    url:'https://github.com/TomWhitwell/TuringMachine',
+    note:'Trace the clock and noise circuits of a looping random sequencer through its schematic and board layouts.',
+    terms:'CC BY-SA design files for the main module. Components and expansion boards are separate.'
+  },
+  {
+    id:'tool-ambika',title:'Ambika',creator:'Mutable Instruments',category:'hardware',license:'designs',builds:plans,
+    url:'https://github.com/pichenettes/ambika',
+    note:'Explore how a six-voice hybrid synthesizer divides its circuitry between the main board and individual voice cards.',
+    terms:'Archived CC BY-SA 3.0 schematics and PCB layouts. The firmware uses GPL 3.0. Parts cost extra.'
+  },
+  {
+    id:'tool-shruthi',title:'Shruthi-1',creator:'Mutable Instruments',category:'hardware',license:'designs',builds:plans,
+    url:'https://github.com/pichenettes/shruthi-1',
+    note:'Compare filter board designs for a hybrid monosynth and follow the signal from the oscillator to the output.',
+    terms:'Most designs use CC BY-SA 3.0. Some discontinued filter boards use CC BY-NC-SA 3.0. Parts cost extra.'
+  },
+  {
     id:'tool-rew',title:'Room EQ Wizard',creator:'John Mulcahy',category:'measurement',license:'free',builds:desktop,
     url:'https://www.roomeqwizard.com/',
     note:'Measure how a room changes speaker response and compare subwoofer placements with REW.',
@@ -160,17 +271,40 @@ export const freeTools:Tool[]=[
     terms:'The desktop release uses GPL 3.0. Mobile editions have separate terms.'
   },
   {
+    id:'tool-friture',title:'Friture',creator:'Friture contributors',category:'measurement',license:'open',builds:desktop,
+    url:'https://friture.org/',
+    note:'Watch a microphone feed on a rolling spectrogram or inspect a sustained note with the pitch tracker.',
+    terms:'Free software with a built-in signal generator. Microphones and interfaces are separate.'
+  },
+  {
+    id:'tool-arta',title:'ARTA',creator:'Ivo Mateljan',category:'measurement',license:'free',builds:{windows:['standalone']},
+    url:'https://www.artalabs.hr/download.htm',
+    note:'Measure a speaker’s impulse response and examine how energy at different frequencies decays over time.',
+    terms:'Version 1.9.8 is freeware for Windows. The publisher includes manuals for ARTA, STEPS and LIMP.'
+  },
+  {
     id:'tool-mixxx',title:'Mixxx',creator:'Mixxx developers',category:'dj',license:'open',builds:desktop,
     url:'https://mixxx.org/download/',
     note:'Prepare cue points and loops, practise a transition and build a set from local music files.',
     terms:'Free community software. Check the controller list before choosing hardware.'
   },
   {
-    id:'tool-serato',title:'Serato DJ Lite',creator:'Serato',category:'dj',license:'freemium',
-    builds:{windows:['standalone'],macos:['standalone']},
+    id:'tool-serato',title:'Serato DJ Lite',creator:'Serato',category:'dj',license:'freemium',builds:winMac,
     url:'https://serato.com/dj/lite',
     note:'Try beatmatching in Practice Mode with a laptop before connecting a controller.',
     terms:'Lite is free. Pro tools and third-party streaming plans are separate.'
+  },
+  {
+    id:'tool-virtualdj',title:'VirtualDJ',creator:'Atomix Productions',category:'dj',license:'freemium',builds:winMac,
+    url:'https://www.virtualdj.com/download/',
+    note:'Practise cueing and blending two tracks at home from your laptop.',
+    terms:'Free for non-professional use without DJ controllers or mixers. Professional use and DJ hardware require licensing.'
+  },
+  {
+    id:'tool-djuced',title:'DJUCED',creator:'Hercules',category:'dj',license:'freemium',builds:winMac,
+    url:'https://www.djuced.com/downloaddjuced/',
+    note:'Rehearse a transition with the mouse and keyboard, then check which controllers work with your setup.',
+    terms:'Mouse and keyboard mixing is free. The optional DJUCED PRO trial is separate.'
   },
   {
     id:'tool-musescore',title:'MuseScore Studio',creator:'MuseScore contributors',category:'notation',license:'open',builds:desktop,
@@ -183,6 +317,24 @@ export const freeTools:Tool[]=[
     url:'https://lilypond.org/download.html',
     note:'Describe a score in a text file and typeset detailed sheet music for print.',
     terms:'GPL music engraving software. A text editor is enough to get started.'
+  },
+  {
+    id:'tool-denemo',title:'Denemo',creator:'Denemo developers',category:'notation',license:'open',builds:desktop,
+    url:'https://www.denemo.org/',
+    note:'Enter notes from a computer or MIDI keyboard and prepare a typeset score with LilyPond.',
+    terms:'GPL notation editor. Follow the project’s installation instructions for your system.'
+  },
+  {
+    id:'tool-frescobaldi',title:'Frescobaldi',creator:'Frescobaldi contributors',category:'notation',license:'open',builds:desktop,
+    url:'https://www.frescobaldi.org/',
+    note:'Edit LilyPond source alongside a preview of the score and jump from a printed note to its code.',
+    terms:'Free GPL editor. A LilyPond installation is needed for engraving.'
+  },
+  {
+    id:'tool-abcjs',title:'abcjs',creator:'abcjs contributors',category:'notation',license:'open',builds:browser,
+    url:'https://www.abcjs.net/',
+    note:'Turn a folk tune written in ABC notation into staff notation on a web page using JavaScript.',
+    terms:'MIT-licensed library with online examples for web developers.'
   },
   {
     id:'tool-sonicpi',title:'Sonic Pi',creator:'Sam Aaron & contributors',category:'live',license:'open',
@@ -198,6 +350,18 @@ export const freeTools:Tool[]=[
     terms:'The interactive workshop is free. Check any sample licences separately.'
   },
   {
+    id:'tool-giada',title:'Giada',creator:'monocasual laboratories',category:'live',license:'open',builds:desktop,
+    url:'https://www.giadamusic.com/',
+    note:'Build a live set by layering audio loops and MIDI events, then trigger one-shot samples from a keyboard.',
+    terms:'GPL standalone loop machine. External instruments and effects have their own licences.'
+  },
+  {
+    id:'tool-bespoke',title:'Bespoke Synth',creator:'Bespoke Synth contributors',category:'live',license:'open',builds:desktop,
+    url:'https://www.bespokesynth.com/',
+    note:'Connect sequencers, instruments and effects in a modular workspace and control a live patch over MIDI.',
+    terms:'GPL v3 software. The free and paid downloads contain the same features.'
+  },
+  {
     id:'tool-hydra',title:'Hydra',creator:'Olivia Jack & contributors',category:'visuals',license:'open',builds:browser,
     url:'https://hydra.ojack.xyz/docs/',
     note:'Make live video feedback from oscillators, colour and movement with a browser video synthesizer.',
@@ -208,5 +372,23 @@ export const freeTools:Tool[]=[
     url:'https://obsproject.com/',
     note:'Switch between instrument cameras, screen captures and live visuals during a performance.',
     terms:'Free and open source for video recording and streaming.'
+  },
+  {
+    id:'tool-processing',title:'Processing',creator:'Processing Foundation',category:'visuals',license:'open',builds:desktop,
+    url:'https://processing.org/download',
+    note:'Code a looping animation for a projection and adjust its colour, speed and geometry during rehearsal.',
+    terms:'Open-source desktop environment. The project offers optional donations.'
+  },
+  {
+    id:'tool-p5js',title:'p5.js',creator:'Processing Foundation & contributors',category:'visuals',license:'open',builds:browser,
+    url:'https://p5js.org/',
+    note:'Sketch a visual rhythm with JavaScript in the web editor and change the pattern with keyboard input.',
+    terms:'Free library and web editor. Check the rights to images and audio you import.'
+  },
+  {
+    id:'tool-touchdesigner',title:'TouchDesigner Non-Commercial',creator:'Derivative',category:'visuals',license:'free',builds:winMac,
+    url:'https://derivative.ca/UserGuide/TouchDesigner_Non-Commercial',
+    note:'Connect video generators and audio analysis in a node graph to make visuals respond to a beat.',
+    terms:'Only for uncompensated, non-commercial work. The standard image resolution limit is 1280 × 1280.'
   }
 ]

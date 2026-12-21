@@ -4,9 +4,15 @@ import Hero from '../../components/Hero.astro'
 import Ribbon from '../../components/Ribbon.astro'
 import Sleeve from '../../components/Sleeve.astro'
 import Icon from '../../components/Icon.astro'
-import { families,subgenres,genres,newStyles } from '../../lib/catalog'
-import {fullIndex,groups} from '../../lib/genre-index'
+import { families,subgenres,genres,newStyles,sections,topicNames } from '../../lib/catalog'
+import {fullIndex,groups,indexEntries} from '../../lib/genre-index'
+import {listening} from '../../lib/listening'
 import {genrePath,path} from '../../lib/path'
+const support=new Map(indexEntries.map(entry=>{
+  const {selected,pointed}=listening(entry)
+  return [entry.id,{selected:selected.join(' '),pointed:pointed.join(' ')}]
+}))
+const areaOf=(topic:string)=>Object.keys(sections).find(id=>Object.hasOwn(sections[id as keyof typeof sections].topics,topic))
 ---
 <Site title="Genres" active="genres">
   <Hero title="Genres" label="Music directory">
@@ -53,11 +59,22 @@ import {genrePath,path} from '../../lib/path'
       <select aria-label="Coverage" id="scope-select">
         <option value="">All entries</option><option value="guide">Full guides</option><option value="index">Index entries</option>
       </select>
+      <select aria-label="Topic" id="topic-select">
+        <option value="">All topics</option>
+        {Object.entries(topicNames).map(([id,name])=><option value={id} data-anchor={areaOf(id)+'-'+id}>{name}</option>)}
+      </select>
+      <select aria-label="Source type" id="support-select" hidden>
+        <option value="">Direct or profile section</option>
+        <option value="direct">Direct sources only</option>
+        <option value="profile">Profile section, no direct source</option>
+        <option value="missing">Needs a source</option>
+      </select>
     </div>
-    <small>Full guides cover 18 topics directly. Index entries pair style sources with examples from other guides.</small>
+    <small>Full guides cover 18 topics directly. Pick a topic to find direct sources, sections in style profiles or gaps you can help fill.</small>
   </div>
   <section id="alphabet" hidden aria-label="All styles">
     {fullIndex.map(g=><a href={genrePath(g.id)} data-id={g.id} data-family={g.family} data-kind={g.guide?'guide':'index'} data-subgenre={g.guide&&g.family!==g.id?'yes':undefined}
+      data-direct={support.get(g.id)?.selected} data-profile={support.get(g.id)?.pointed}
       data-new={newStyles.has(g.id)?'true':'false'} data-search={[g.name,g.id,...g.aliases,groups[g.family]].join(' ')}>
         <strong>{g.name}</strong><small>{g.id===g.family?'Genre':groups[g.family]}<span>{g.guide?'Full guide':'Index entry'}</span></small>
       </a>)}
@@ -74,22 +91,53 @@ import {genrePath,path} from '../../lib/path'
   const filters=document.getElementById('browse-filter')!
   const family=document.querySelector<HTMLSelectElement>('#family-select')!
   const scope=document.querySelector<HTMLSelectElement>('#scope-select')!
+  const topic=document.querySelector<HTMLSelectElement>('#topic-select')!
+  const support=document.querySelector<HTMLSelectElement>('#support-select')!
   let mode=params.get('view')??'families'
   family.value=params.get('family')??''
   scope.value=params.get('coverage')??''
+  topic.value=params.get('topic')??''
+  support.value=params.get('source')??''
+  if(topic.selectedIndex<0)topic.selectedIndex=0
+  if(support.selectedIndex<0)support.selectedIndex=0
+  if(topic.value)mode='all'
   find.value=params.get('q')??''
   const norm=(s:string)=>s.toLowerCase().normalize('NFKD').replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]/gu,'')
   let rows=Array.from(list.querySelectorAll<HTMLAnchorElement>('a'),row=>({row,text:norm(row.dataset.search!)}))
   function filter(){
     const q=norm(find.value)
-    const showGrid=!q && mode==='families'&&!family.value&&!scope.value
+    const showGrid=!q && mode==='families'&&!family.value&&!scope.value&&!topic.value
+    support.hidden=!topic.value
+    if(!topic.value)support.value=''
     const extended=!!q||mode==='all'||mode==='families'
     filters.hidden=showGrid||!extended
     grid.hidden=!showGrid
     list.hidden=showGrid
     let count=0
     rows.forEach(({row,text})=>{
+      const guide=row.dataset.kind==='guide'
+      const direct=guide||row.dataset.direct?.split(' ').includes(topic.value)
+      const profile=row.dataset.profile?.split(' ').includes(topic.value)
+      const match=support.value==='direct'?direct:support.value==='profile'?profile:support.value==='missing'?!direct&&!profile:direct||profile
+      if(!guide){
+        const anchor=topic.selectedOptions[0]?.dataset.anchor??''
+        if(row.hash.slice(1)!==anchor)row.hash=anchor
+      }else if(topic.value||row.hash==='#caption'){
+        const area=topic.selectedOptions[0]?.dataset.anchor?.split('-')[0]
+        const destination=new URL(row.href)
+        if(topic.value){
+          destination.searchParams.set('area',area!)
+          destination.searchParams.set('topic',topic.value)
+          destination.hash='caption'
+        }else{
+          destination.searchParams.delete('area')
+          destination.searchParams.delete('topic')
+          destination.hash=''
+        }
+        if(row.href!==destination.href)row.href=destination.href
+      }
       row.hidden=showGrid || (extended ? !text.includes(q)
+        || (!!topic.value&&!match)
         || (!!family.value && row.dataset.family!==family.value)
         || (!!scope.value && row.dataset.kind!==scope.value)
         : (mode==='styles' && row.dataset.subgenre!=='yes')
@@ -104,15 +152,15 @@ import {genrePath,path} from '../../lib/path'
     else url.searchParams.set('view',mode)
     if(q)url.searchParams.set('q',find.value)
     else url.searchParams.delete('q')
-    for (const [param,value] of [['family',family.value],['coverage',scope.value]]) {
+    for (const [param,value] of [['family',family.value],['coverage',scope.value],['topic',topic.value],['source',support.value]]) {
       if(value)url.searchParams.set(param,value)
       else url.searchParams.delete(param)
     }
     history.replaceState(null,'',url)
   }
-  function resetFields(){find.value='';family.value='';scope.value=''}
+  function resetFields(){find.value='';family.value='';scope.value='';topic.value='';support.value=''}
   tabs.forEach(tab=>tab.onclick=()=>{mode=tab.dataset.view!;resetFields();filter()})
-  family.onchange=scope.onchange=()=>{mode='all';filter()}
+  family.onchange=scope.onchange=topic.onchange=support.onchange=()=>{mode='all';filter()}
   find.oninput=filter
   empty.querySelector('button')!.onclick=()=>{resetFields();filter();find.focus()}
   if(code){

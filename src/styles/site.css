@@ -1,9 +1,13 @@
 *{box-sizing:border-box}
 :root{color-scheme:dark;--ink:#111110;--paper:#f5f2e9;--fade:#b3b3ab;--rule:#353530;--red:#ff5939;--mint:#68dcc2;--type:"Times New Roman",Times,serif}
+:root[data-theme=light]{
+  color-scheme:light;--ink:#f7f4eb;--paper:#1b1b19;--fade:#56564e;--rule:#c6c3b9;
+  --red:#ad311c;--mint:#006455;--copy:#393933;--panel:#fffdf7;--gold:#794900
+}
 html{scrollbar-gutter:stable;scroll-padding-top:20px}
 body{margin:0;background:var(--ink);color:var(--paper);font:17px/1.5 var(--type)}
 [hidden],.local-view .world-only,html:not(.local-view) .local-only{display:none!important}
-#local-scene{width:clamp(100px,9vw,150px);border-color:#51514b;color:var(--mint);font-size:16px;font-weight:bold;text-overflow:ellipsis;padding:7px}
+#local-scene{width:clamp(100px,9vw,136px);border-color:#51514b;color:var(--mint);font-size:16px;font-weight:bold;text-overflow:ellipsis;padding:7px}
 #local-scene option{color:var(--paper)}
 .scopebar{display:flex;gap:6px 18px;align-items:center;font-size:15px;flex-wrap:wrap;padding-top:12px}
 .scopebar a,.scopebar button{color:var(--mint)}
@@ -38,19 +42,20 @@ main{min-height:77vh}
 .mono,.num,.eyebrow,.eyelink,kbd{font:14px/1.3 var(--type);letter-spacing:.065em;text-transform:uppercase}
 .mast{border-bottom:1px solid var(--rule);position:relative;z-index:3}
 .bar,.brand,nav,.tools,#find,#saved,footer,.dialogbar,.typebox,.ribbon,.singles a,.eyelink,.actions,.viewbar,.tabs,.topics,.listbar,.types,.filters,.related,.children{display:flex;align-items:center}
-.bar{height:78px;justify-content:space-between;gap:20px}
-.brand{font-size:clamp(22px,1.9vw,29px);white-space:nowrap;gap:8px}
-nav{gap:clamp(12px,1.12vw,22px);font-size:16px;font-weight:700;letter-spacing:normal}
+.bar{height:78px;justify-content:space-between;gap:16px}
+.brand{font-size:clamp(22px,1.9vw,27px);white-space:nowrap;gap:8px}
+nav{gap:14px;font-size:16px;font-weight:700;letter-spacing:normal}
 nav a,.tools a{padding:10px 0}
 [aria-current=page]{color:var(--red)}
 .live{display:inline-block;width:6px;height:6px;background:var(--red);border-radius:50%;vertical-align:top;margin:3px 0 0 4px}
-.tools{gap:20px}
+.tools{gap:14px}
 @media(max-width:390px){.brand img{display:none!important}.bar .brand{font-size:19px}.bar .tools{gap:12px}}
 #find{gap:8px;font-size:16px}
 kbd{color:#c6c6bd;border:1px solid #494941;padding:2px 6px;border-radius:4px;font-size:12px}
-#saved{position:relative;border-left:1px solid #41413c;padding:0 0 0 20px}
+#saved{position:relative;border-left:1px solid #41413c;padding:0 0 0 14px}
 #saved.has::after{content:'';position:absolute;right:-3px;top:-3px;background:var(--red);width:7px;height:7px;border-radius:50%}
-#menu{display:none}
+#menu,#theme-toggle[aria-pressed=false] .moon,#theme-toggle[aria-pressed=true] .sun{display:none}
+#theme-toggle{display:grid;place-items:center;min-height:44px;min-width:28px}
 .hero{position:relative;min-height:clamp(320px,26vw,392px);display:flex;align-items:center}
 .intro{position:relative;z-index:1;width:55%;padding:38px 0 42px}
 .eyebrow{display:flex;align-items:center;gap:11px;color:var(--red);letter-spacing:.115em;font-weight:700}
@@ -189,8 +194,8 @@ dialog[open]{display:flex;flex-direction:column}
 #hits a:has(.thumb),#shelf a:has(.thumb){display:flex;align-items:center;gap:13px;overflow-wrap:anywhere}
 #hits .thumb,#shelf .thumb{width:50px}
 @media(prefers-reduced-motion:reduce){.cover{transition:none}.family:hover .cover{transform:none}}
-@media(max-width:1480px){
-  .wrap{width:92%}.bar{gap:16px}nav{gap:17px;font-size:15px}
+@media(max-width:1510px){
+  .wrap{width:min(92%,1320px)}nav{font-size:15px}
   #find span,kbd{display:none}.brand img{width:38px}.tools{gap:15px}
 }
 @media(max-width:1230px){
@@ -198,7 +203,7 @@ dialog[open]{display:flex;flex-direction:column}
   .cover{width:23%}
   .singles small{display:none}
 }
-@media(max-width:1280px){
+@media(max-width:1320px){
   .bar{height:65px}#menu{display:block}#saved{padding:0;border:0}
   nav{display:none;position:absolute;top:100%;left:0;right:0;background:#191917;border-block:1px solid var(--rule);padding:12px 4.5% 22px}
   nav.open{display:block;max-height:82dvh;overflow:auto}
@@ -269,3 +274,37 @@ dialog[open]{display:flex;flex-direction:column}
   footer.wrap{gap:12px;flex-wrap:wrap;font-size:14px}
 }
 @media(max-width:365px){.brand{font-size:19px}.tools{gap:12px}.tabs{gap:0 13px}.tabs sup{display:none}}
+@media(max-width:500px){
+  .mast .bar{width:95%}
+  .mast .bar .tools{min-width:0;gap:clamp(2px,1.3vw,6px)}
+  #find,#saved,#menu{display:grid;place-items:center;min-width:28px;min-height:44px}
+  #local-scene{min-width:0}
+  #saved.has::after{right:1px;top:7px}
+}
+@media(max-width:375px){
+  .mast .bar .brand{font-size:clamp(17px,5.2vw,19px)}
+  .mast .bar .tools{gap:2px}
+  #find,#saved,#menu,#theme-toggle{min-width:25px}
+}
+
+/* Preserve the palette of covers, charts and vinyl illustrations. */
+:root[data-theme=light] :is(.skip,.typebox,dialog,nav.open,#explore-tree article,#explore){background:var(--panel)}
+:root[data-theme=light] :is(.intro p,.profile p,.pagehead p,#sources p,.listening p,.note,.release,
+    #welcome .opening p:not(.lead),#recordings p,.crews p,aside[data-artist] p,
+    [data-page=market] .opening p,[data-page=market] article p,[data-page=market] aside p,
+    [data-page=soundnews] .feature p,#publications p,[data-page=soundnews] .copy p){color:var(--copy)}
+:root[data-theme=light] :is(kbd,.note small),:root[data-theme=light] input::placeholder{color:var(--fade)}
+:root[data-theme=light] :is(kbd,select,.typebox,.topics button,.children a,.query,dialog),
+:root[data-theme=light] :is(#saved,#local-scene){border-color:#807e74}
+:root[data-theme=light] :is(.typebox,.query):focus-within{border-color:var(--mint)}
+:root[data-theme=light] :is(.pair a+a .thumb+small,.applied,#market-list article[data-venue=index] .source){color:var(--gold)}
+:root[data-theme=light] :is(#shelf-warning,#saved-note){color:var(--red)}
+:root[data-theme=light] #map-hint{color:#f5f2e9}
+:root[data-theme=light] .atlas .key i{outline:1px solid #68685d}
+:root[data-theme=light] :is(#recordings a,.crews a,.filters button):hover{color:var(--paper)}
+/* Darken each genre colour for text without changing its artwork. */
+:root[data-theme=light] :is(article.entry,.profile[style])>*{--tint:var(--mint)}
+@supports (color:color-mix(in srgb,red,black)){
+  :root[data-theme=light] :is(article.entry,.profile[style]){--text-tint:color-mix(in srgb,var(--tint) 38%,#111110)}
+  :root[data-theme=light] :is(article.entry,.profile[style])>*{--tint:var(--text-tint)}
+}

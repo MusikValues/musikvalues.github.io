@@ -46,6 +46,39 @@ const nav = {genres:'Genres',listen:'Listen',latest:'Latest',soundnews:'SoundNew
   {seo.jsonLd&&<script is:inline type="application/ld+json" set:html={seo.jsonLd}/>}
   <meta name="theme-color" content="#111110" />
   <link rel="icon" href={path('mv.svg')} />
+  <link rel="manifest" href={path('manifest.webmanifest')} />
+  <link rel="apple-touch-icon" href={path('icon-192.png')} />
+  <script is:inline>
+    // Apply the stored palette before the browser paints the page.
+    (() => {
+      const key='musik-values:theme'
+      const root=document.documentElement
+      const colour=document.querySelector('meta[name="theme-color"]')
+      function apply(light){
+        root.dataset.theme=light?'light':'dark'
+        colour.content=light?'#f7f4eb':'#111110'
+        const button=document.getElementById('theme-toggle')
+        if(!button)return
+        button.setAttribute('aria-pressed',String(light))
+        button.title=light?'Switch to dark mode':'Switch to light mode'
+      }
+      function restore(){
+        try{apply(localStorage.getItem(key)==='light')}catch{/* Storage can be disabled. */}
+      }
+      restore()
+      document.addEventListener('DOMContentLoaded',()=>{
+        const button=document.getElementById('theme-toggle')
+        apply(root.dataset.theme==='light')
+        button.hidden=false
+        button.onclick=()=>{
+          apply(root.dataset.theme!=='light')
+          try{localStorage.setItem(key,root.dataset.theme)}catch{/* Keep the change on this page. */}
+        }
+      })
+      window.addEventListener('storage',e=>{if(e.key===key||e.key===null)restore()})
+      window.addEventListener('pageshow',e=>{if(e.persisted)restore()})
+    })()
+  </script>
   <script is:inline>
     // Install before any previews can fail, including those served from cache.
     document.addEventListener('error', event=>{
@@ -59,7 +92,7 @@ const nav = {genres:'Genres',listen:'Listen',latest:'Latest',soundnews:'SoundNew
     },true)
   </script>
 </head>
-<body>
+<body data-page={active}>
   <a class="skip" href="#main">Skip to content</a>
   <header class="mast">
     <div class="wrap bar">
@@ -71,6 +104,12 @@ const nav = {genres:'Genres',listen:'Listen',latest:'Latest',soundnews:'SoundNew
         <select id="local-scene" aria-label="Choose country"><option value="">World</option></select>
         <button id="find" aria-label="Search catalog" aria-haspopup="dialog"><Icon name="search"/><span>Search</span><kbd>/</kbd></button>
         <a href={path('saved/')} id="saved" title="My Library" aria-label="My Library" aria-current={active==='saved'?'page':undefined}><Icon name="save"/></a>
+        <button id="theme-toggle" type="button" aria-label="Light mode" aria-pressed="false" hidden>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <g class="sun"><circle cx="12" cy="12" r="4.3"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+            <path class="moon" d="M20.6 14.8A9.1 9.1 0 0 1 9.2 3.4a9.1 9.1 0 1 0 11.4 11.4Z"/>
+          </svg>
+        </button>
         <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><Icon name="menu"/></button>
       </div>
     </div>
@@ -88,6 +127,7 @@ const nav = {genres:'Genres',listen:'Listen',latest:'Latest',soundnews:'SoundNew
   <main class="wrap" id="main"><slot/></main>
   <footer class="wrap">
     <a href={path()}>Musik Values</a>
+    <button id="install-app" type="button" hidden>Install app</button>
     {seo.indexable&&<button type="button" id="share-page" hidden aria-live="polite">Share this page</button>}
     <a href={path('sources/')}>Source checks</a>
     <a href={path('about/')}>About &amp; privacy</a>
@@ -110,6 +150,21 @@ const nav = {genres:'Genres',listen:'Listen',latest:'Latest',soundnews:'SoundNew
     import '../lib/client'
     import '../lib/country-menu'
     import {drawArtwork} from '../lib/artwork'
+    import {path} from '../lib/path'
+    if(import.meta.env.PROD&&window.isSecureContext&&'serviceWorker' in navigator){
+      const install=document.querySelector<HTMLButtonElement>('#install-app')!
+      window.addEventListener('beforeinstallprompt',event=>{
+        event.preventDefault()
+        install.hidden=false
+        install.onclick=async()=>{
+          install.hidden=true
+          await (event as Event&{prompt:()=>Promise<unknown>}).prompt().catch(()=>{})
+        }
+      })
+      window.addEventListener('appinstalled',()=>{install.hidden=true})
+      navigator.serviceWorker.register(path('sw.js'),{scope:path(),updateViaCache:'none'})
+        .catch(()=>{/* The online site also works without persistent storage. */})
+    }
     const share=document.querySelector<HTMLButtonElement>('#share-page')
     if(share){
       const nativeShare=typeof navigator.share==='function'

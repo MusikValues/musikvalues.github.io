@@ -1,0 +1,674 @@
+[
+  {
+    "genre": "britpop",
+    "topics": [
+      "production"
+    ],
+    "title": "Stephen Street",
+    "url": "https://www.soundonsound.com/people/stephen-street",
+    "source": "Sound On Sound",
+    "note": "Sue Sillitoe asks Stephen Street about producing Blur, Sleeper and Shed Seven and his association with Britpop."
+  },
+  {
+    "genre": "dance-pop",
+    "topics": [
+      "mixing"
+    ],
+    "title": "Inside Track: Steps ‘What The Future Holds’",
+    "url": "https://www.soundonsound.com/techniques/inside-track-steps-what-future-holds",
+    "source": "Sound On Sound",
+    "note": "Pete Hofmann explains how he kept the kick and bass focused and left headroom for mastering without losing the energy of the group buses."
+  },
+  {
+    "genre": "deathcore",
+    "topics": [
+      "mastering"
+    ],
+    "title": "How to Master Metalcore / Deathcore",
+    "url": "https://www.youtube.com/watch?v=RDhatk5M-hg",
+    "source": "Jay Maas Recording on YouTube",
+    "note": "Jay Maas works through the master of a MouthBreather track mixed by Nick Cates."
+  },
+  {
+    "genre": "deathcore",
+    "topics": [
+      "mixing",
+      "mastering"
+    ],
+    "title": "HOW TO MIX AND MASTER DEATHCORE / DEATH METAL [In-Depth Tutorial]",
+    "url": "https://www.youtube.com/watch?v=hJ8sBQrFbNI",
+    "source": "Tim Blast on YouTube",
+    "note": "A detailed mix and master walkthrough takes Taro’s “Fatalistic” as its example."
+  },
+  {
+    "genre": "grindcore",
+    "topics": [
+      "recording",
+      "production"
+    ],
+    "title": "GRINDCORE: HOW TO CREATE A MASTERPIECE? | FL Studio Lesson 12",
+    "url": "https://www.youtube.com/watch?v=NtdV2-t7f4Q",
+    "source": "JRP -Нешкола Музыки- on YouTube",
+    "note": "An FL Studio lesson on recording and processing grindcore guitars, drums and other instruments."
+  },
+  {
+    "genre": "old-school-death-metal",
+    "topics": [
+      "mixing",
+      "sound-design"
+    ],
+    "title": "How I Mixed \"Dead to The World\" by Malamor (Old-School DEATH METAL Mixing Contest)",
+    "url": "https://www.youtube.com/watch?v=umTEzMviYoA",
+    "source": "Chernobyl Audio on YouTube",
+    "note": "Scott returns to Malamor’s 1997 recording and demonstrates drum gates, EQ, bass automation and vocal delay."
+  },
+  {
+    "genre": "atmospheric-black-metal",
+    "topics": [
+      "production",
+      "mixing",
+      "vst"
+    ],
+    "title": "Let's Make Atmospheric Black Metal (Instrumental)",
+    "url": "https://www.youtube.com/watch?v=deCUF_Fxqpk",
+    "source": "Francis on YouTube",
+    "note": "A first attempt at atmospheric black metal with Guitar Rig and Kvlt Drums. The production and mixing segment begins at 13:05."
+  },
+  {
+    "genre": "stoner-rock",
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ],
+    "title": "Stoner Rock Mix - Recording, Mixing and Mastering Pusherman by Dreckneck",
+    "url": "https://www.youtube.com/watch?v=ceCJYroZxps",
+    "source": "Audio Toolshed on YouTube",
+    "note": "A session breakdown follows Dreckneck’s “Pusherman” from the original recording through the mix to the master."
+  },
+  {
+    "genre": "heavy-psych",
+    "topics": [
+      "recording",
+      "mixing",
+      "cables"
+    ],
+    "title": "Mixing HEAVY Psych/Stoner Rock on cassette // 8-track cassette recorder - Tascam 688",
+    "url": "https://www.youtube.com/watch?v=MNqdf7i652s",
+    "source": "Sleeping Orchard on YouTube",
+    "note": "The band maps live guitar and drum microphones to the eight tracks of a Tascam 688 and walks through the cassette mix."
+  },
+  {
+    "genre": "stoner-rock",
+    "topics": [
+      "diy",
+      "sound-design",
+      "forums",
+      "discussions"
+    ],
+    "title": "Biohazard - Ultra Stoner Mk II - Grind Custom Fx",
+    "url": "https://forum.pedalpcb.com/threads/biohazard-ultra-stoner-mk-ii-grind-custom-fx.14462/",
+    "source": "PedalPCB",
+    "note": "A builder documents a stripboard pedal project for midrange-heavy stoner rock and compares notes with other builders."
+  },
+  {
+    "genre": "old-school-death-metal",
+    "topics": [
+      "diy",
+      "sound-design",
+      "forums",
+      "discussions"
+    ],
+    "title": "What overdrive should I build for Heavy music",
+    "url": "https://forum.pedalpcb.com/threads/what-overdrive-should-i-build-for-heavy-music.9371/",
+    "source": "PedalPCB",
+    "note": "A player names Morbid Angel and Blood Incantation as references. Builders weigh overdrive projects for that sound."
+  },
+  {
+    "genre": "memphis-rap",
+    "topics": [
+      "production",
+      "innovation"
+    ],
+    "title": "Memphis rap: Its key artists, history, and enduring influence on hip hop",
+    "url": "https://splice.com/blog/what-is-memphis-rap/",
+    "source": "Splice",
+    "note": "A history of the scene connects early cassette production with the sounds carried into contemporary phonk."
+  },
+  {
+    "genre": "bedroom-pop",
+    "topics": [
+      "mixing",
+      "mastering",
+      "vst"
+    ],
+    "title": "How to mix and master a song from start-to-finish",
+    "url": "https://izotope.com/community/blog/mix-and-master",
+    "source": "iZotope",
+    "note": "Nick Messitte takes Glorian’s “Gimme Power” through a full mix and master, including mix bus processing and final delivery."
+  },
+  {
+    "genre": "bedroom-pop",
+    "topics": [
+      "production",
+      "sound-design",
+      "vst"
+    ],
+    "title": "6 Genres and the Effects Chains that Define Them",
+    "url": "https://www.izotope.com/community/blog/6-genres-and-the-effects-chains-that-define-them",
+    "source": "iZotope",
+    "note": "The bedroom pop section runs a guitar through Ozone EQ, Vinyl pitch warping and Auto Pan tremolo, with listening examples."
+  },
+  {
+    "genre": "melodic-death-metal",
+    "topics": [
+      "recording"
+    ],
+    "title": "Recording Melodic Death Metal - Our Session Workflow & Setup",
+    "url": "https://www.youtube.com/watch?v=DcljS5OKGI8",
+    "source": "Ultimate Studios, Inc on YouTube",
+    "note": "A recording studio opens a melodic death metal session to show how the engineers set up and run a tracking day."
+  },
+  {
+    "genre": "skate-punk",
+    "topics": [
+      "mixing"
+    ],
+    "title": "How I Mixed a Hardcore Punk Song for a Skate Punk Band",
+    "url": "https://www.youtube.com/watch?v=k7PuQOVBTD8",
+    "source": "Terry Beckley Recording on YouTube",
+    "note": "Terry Beckley explains the mixing choices he made for a skate punk band working on a hardcore song."
+  },
+  {
+    "genre": "screamo",
+    "topics": [
+      "performance",
+      "composition",
+      "recording",
+      "production"
+    ],
+    "title": "How to make SCREAMO/SKRAMZ from scratch",
+    "url": "https://www.youtube.com/watch?v=fYOIF-CttYc",
+    "source": "GridDXI on YouTube",
+    "note": "GridDXI demonstrates guitar and bass parts, then moves from writing the song to recording vocals and creating drums."
+  },
+  {
+    "genre": "rockabilly",
+    "topics": [
+      "recording"
+    ],
+    "title": "Recording In A 1950s Style Recording Studio",
+    "url": "https://www.youtube.com/watch?v=_Q-scxybnp0",
+    "source": "Sound On Sound on YouTube",
+    "note": "At Sugar Ray’s Vintage Recording Studio, Race With The Devil try recording the whole band to tape through one microphone."
+  },
+  {
+    "genre": "beatboxing",
+    "topics": [
+      "soundsystem",
+      "mixing",
+      "forums",
+      "discussions"
+    ],
+    "title": "Settings for Beatboxing",
+    "url": "https://www.reddit.com/r/livesound/comments/1yc57lj/settings_for_beatboxing/",
+    "source": "r/livesound",
+    "note": "Live engineers compare SM58 and Audix OM2 microphones and ways to balance a beatboxer’s low and middle frequencies."
+  },
+  {
+    "genre": "folk-rock",
+    "topics": [
+      "soundsystem",
+      "cables",
+      "discussions"
+    ],
+    "title": "Running an acoustic in a full band setting.",
+    "url": "https://www.reddit.com/r/livesound/comments/1tve4r2/running_an_acoustic_in_a_full_band_setting/",
+    "source": "r/livesound",
+    "note": "The discussion covers sending an acoustic guitar directly to the PA and deciding how much space it needs in a folk rock band."
+  },
+  {
+    "genre": "rockabilly",
+    "topics": [
+      "soundsystem",
+      "mixing",
+      "cables",
+      "forums",
+      "discussions"
+    ],
+    "title": "What does FOH want in my upright bass DI?",
+    "url": "https://www.reddit.com/r/livesound/comments/1yhwcxi/what_does_foh_want_in_my_upright_bass_di/",
+    "source": "r/livesound",
+    "note": "Bassists and engineers describe piezo feedback and the sharp slap transients that reach the front-of-house mix."
+  },
+  {
+    "genre": "noise-rock",
+    "topics": [
+      "diy",
+      "sound-design",
+      "forums",
+      "discussions"
+    ],
+    "title": "New (Coffee Stained) Fuzz!",
+    "url": "https://www.reddit.com/r/diypedals/comments/1n72faz",
+    "source": "r/diypedals",
+    "note": "A builder shares a handmade fuzz circuit for noise rock and discusses the pedal’s construction."
+  },
+  {
+    "genre": "surf-rock",
+    "topics": [
+      "diy",
+      "sound-design",
+      "forums",
+      "discussions"
+    ],
+    "title": "Update on my analog spring reverb builds",
+    "url": "https://www.reddit.com/r/diypedals/comments/p4aztx",
+    "source": "r/diypedals",
+    "note": "A builder compares driver circuits for a physical spring tank. Replies explain the part the 6G15 played in surf guitar."
+  },
+  {
+    "genre": "doomgaze",
+    "topics": [
+      "recording",
+      "production",
+      "cables",
+      "sound-design"
+    ],
+    "title": "How I recorded an 8½-minute post-metal / doomgaze track solo (FFO Russian Circles, Year of No Light, Nadja, Jesu)",
+    "url": "https://www.reddit.com/r/metalmusicians/comments/1yntwwl/how_i_recorded_an_8%C2%BDminute_postmetal_doomgaze/",
+    "source": "r/metalmusicians",
+    "note": "A Glasgow musician details separate guitar chains for a sustained drone, heavy rhythm, baritone bass part and clean passage."
+  },
+  {
+    "genre": "pluggnb",
+    "topics": [
+      "mixing"
+    ],
+    "title": "How To Mix PLUGGNB Vocals In FL Studio",
+    "url": "https://www.youtube.com/watch?v=3rN4L3EyTko",
+    "source": "Farai The Producer on YouTube",
+    "note": "A vocal mixing walkthrough in FL Studio with Summrs and Autumn as stylistic references."
+  },
+  {
+    "genre": "memphis-rap",
+    "topics": [
+      "production",
+      "composition"
+    ],
+    "title": "From Scratch: Memphis rap (Phonk part 2)",
+    "url": "https://www.youtube.com/watch?v=Pj2TSdcG8yc",
+    "source": "J. Rent on YouTube",
+    "note": "J. Rent starts with a blank FL Studio project and builds a trap beat drawing on Memphis rap."
+  },
+  {
+    "genre": "emo-rap",
+    "topics": [
+      "mixing",
+      "mastering",
+      "vst"
+    ],
+    "title": "MIXING & MASTERING EMO RAP VOCALS WITH WAVES PLUG-INS IN FL STUDIO 20.7(Juice WRLD Vocal Chain)",
+    "url": "https://www.youtube.com/watch?v=d7h0pSGjzuY",
+    "source": "Gabila on YouTube",
+    "note": "Gabila works through a Juice WRLD-inspired vocal chain with Waves plug-ins in FL Studio."
+  },
+  {
+    "genre": "beatboxing",
+    "topics": [
+      "recording"
+    ],
+    "title": "BandLab - BeatBoxing",
+    "url": "https://www.youtube.com/watch?v=ht3qP3oSSKg",
+    "source": "Aus MusiTeach on YouTube",
+    "note": "A first recording lesson covers microphone capture in BandLab and keeping the metronome out of the take."
+  },
+  {
+    "genre": "beatboxing",
+    "topics": [
+      "performance",
+      "recording",
+      "soundsystem"
+    ],
+    "title": "Tutorial #42: How to Hold a Mic || YOU Can Beatbox",
+    "url": "https://www.youtube.com/watch?v=RpgUcAPPkyA",
+    "source": "The Orthobox on YouTube",
+    "note": "Compare microphone grips for projecting beatbox sounds through a PA and capturing them during recording."
+  },
+  {
+    "genre": "post-metal",
+    "topics": [
+      "mastering"
+    ],
+    "title": "Join a real MASTERING SESSION with GOMEZ (Behemoth, Ghost, Mayhem)",
+    "url": "https://www.youtube.com/watch?v=-M1AucTWDzU",
+    "source": "Kohle Audio Kult on YouTube",
+    "note": "Gomez masters a song with French industrial post-metal band Your Inland Empire, comparing analogue compression, mid-side EQ and limiting."
+  },
+  {
+    "genre": "surf-rock",
+    "topics": [
+      "recording"
+    ],
+    "title": "Recording Surf Rock To Tape | Cue the Tape EP3",
+    "url": "https://www.youtube.com/watch?v=Gm_pLzXA8hk",
+    "source": "Ultimate Studios, Inc on YouTube",
+    "note": "A tape session brings drums, bass, guitar and organ together for a 1960s-inspired surf track."
+  },
+  {
+    "genre": "post-grunge",
+    "topics": [
+      "composition",
+      "mixing",
+      "vst"
+    ],
+    "title": "Mixing and Music Ep 02: The Human Condition (post-grunge)",
+    "url": "https://www.youtube.com/watch?v=Jh5hdov3Il8",
+    "source": "SketchGuitars on YouTube",
+    "note": "A breakdown of “The Human Condition” by Space Cadets connects composition and instrumentation with plug-in choices and EQ."
+  },
+  {
+    "genre": "pop-rock",
+    "topics": [
+      "recording",
+      "production",
+      "mixing",
+      "mastering"
+    ],
+    "title": "Mixing Tutorial “Down on Earth” | HOFA XMAS MIX CONTEST 2022 Mix Documentary",
+    "url": "https://www.youtube.com/watch?v=Dh7XMTIVISg",
+    "source": "HOFA on YouTube",
+    "note": "Jochen Sachse works through overheads, bass, dobro, Rhodes and layered vocals before reaching the master bus at 21:02."
+  },
+  {
+    "genre": "jam-band",
+    "topics": [
+      "soundsystem",
+      "mixing",
+      "cables"
+    ],
+    "title": "Papadosio Rolls Towards Hiatus",
+    "url": "https://www.mixonline.com/live-sound/tours/papadosio-rolls-towards-hiatus",
+    "source": "Mix",
+    "note": "Jon Chadwick describes splitting front-of-house and monitor audio over Dante with three stage expanders."
+  },
+  {
+    "genre": "folk-rock",
+    "topics": [
+      "soundsystem",
+      "mixing",
+      "cables"
+    ],
+    "title": "The Lumineers ‘Automatic’ 2025 World Tour",
+    "url": "https://fohonline.com/articles/production-profile/the-lumineers-automatic-2025-world-tour/",
+    "source": "Front of House",
+    "note": "The crew describes mixing a many-layered folk rock arrangement. The gear list covers stadium arrays, flown subs and fills."
+  },
+  {
+    "genre": "rockabilly",
+    "topics": [
+      "soundsystem",
+      "mixing"
+    ],
+    "title": "Imelda May’s North American Tour",
+    "url": "https://www.mixonline.com/live-sound/imelda-may-s-north-american-tour-368342",
+    "source": "Mix",
+    "note": "The tour profile explains why the crew carries May’s e965 vocal microphone from show to show."
+  },
+  {
+    "genre": "glam-rock",
+    "topics": [
+      "soundsystem",
+      "mixing",
+      "cables"
+    ],
+    "title": "Måneskin Tours With DPA Vocal Microphone",
+    "url": "https://www.mixonline.com/the-wire/maneskin-tours-with-dpa-vocal-microphone",
+    "source": "Mix",
+    "note": "The touring engineer traces the vocal chain through a Yamaha Rivage preamp, desk EQ and an 1176 compressor."
+  },
+  {
+    "genre": "glam-rock",
+    "topics": [
+      "recording",
+      "production",
+      "mixing"
+    ],
+    "title": "In the Studio with The Darkness",
+    "url": "https://www.mixonline.com/recording/profiles/in-the-studio-with-the-darkness",
+    "source": "Mix",
+    "note": "Dan Hawkins describes keeping the drums miked for writing sessions and communicating with the drummer over headphones."
+  },
+  {
+    "genre": "dance-pop",
+    "topics": [
+      "soundsystem",
+      "mixing"
+    ],
+    "title": "Demi Lovato’s 'It’s Not That Deep' Tour",
+    "url": "https://fohonline.com/articles/production-profile/demi-lovatos-its-not-that-deep-tour/",
+    "source": "Front of House",
+    "note": "A tour profile covers the live mix, wireless vocal microphone and in-ear monitoring used for a set spanning dance-pop and ballads."
+  },
+  {
+    "genre": "folk-rock",
+    "topics": [
+      "soundsystem",
+      "mixing"
+    ],
+    "title": "Mumford & Sons Tour Profile",
+    "url": "https://www.mixonline.com/live-sound/mumford-sons-tour-profile-368241",
+    "source": "Mix",
+    "note": "Engineers explain the challenges of an open stage, shared microphones and a different local PA at each show."
+  },
+  {
+    "genre": "new-wave",
+    "topics": [
+      "soundsystem",
+      "mixing",
+      "cables"
+    ],
+    "title": "Soundcraft Joins Culture Club On Tour",
+    "url": "https://www.mixonline.com/live-sound/soundcraft-joins-culture-club-on-tour",
+    "source": "Mix",
+    "note": "Jimmy Sarikas explains how he runs 53 channels for the vocalists and instruments on a Soundcraft Vi3000."
+  },
+  {
+    "genre": "industrial-rock",
+    "topics": [
+      "soundsystem",
+      "mixing",
+      "cables"
+    ],
+    "title": "Miking Danny Elfman’s 121-Input Festival Set",
+    "url": "https://www.mixonline.com/live-sound/tours/miking-danny-elfman",
+    "source": "Mix",
+    "note": "Ryan John describes keeping orchestral microphones isolated in a show that combines film scores with industrial rock."
+  },
+  {
+    "genre": "rap-rock",
+    "topics": [
+      "soundsystem",
+      "mixing"
+    ],
+    "title": "From Town to Town with From Ashes To New",
+    "url": "https://www.mixonline.com/live-sound/tours/from-town-to-town-with-from-ashes-to-new",
+    "source": "Mix",
+    "note": "Taylor “Squid” Veraldi discusses changing mixing consoles after the band reached the limits of its touring desk."
+  },
+  {
+    "genre": "industrial-metal",
+    "topics": [
+      "mixing"
+    ],
+    "title": "I Turned This Homemade METAL Mix Into a PROFESSIONAL SOUND",
+    "url": "https://www.youtube.com/watch?v=v4Cmas2zEV0",
+    "source": "JFT Producciones on YouTube",
+    "note": "The engineer compares three mix decisions with the band’s home version in this free excerpt from a longer class."
+  },
+  {
+    "genre": "southern-rock",
+    "topics": [
+      "soundsystem"
+    ],
+    "title": "Them Dirty Roses Wraps The “Lost in The Valley” Tour With JH Audio",
+    "url": "https://www.mixonline.com/the-wire/them-dirty-roses-wraps-the-lost-in-the-valley-tour-with-jh-audio",
+    "source": "Mix",
+    "note": "All four musicians in Them Dirty Roses use in-ear monitors for their loud southern rock shows."
+  },
+  {
+    "genre": "alternative-metal",
+    "topics": [
+      "soundsystem",
+      "mixing"
+    ],
+    "title": "A Perfect Circle Mixed With DiGiCo D5 Live",
+    "url": "https://www.mixonline.com/recording/perfect-circle-mixed-digico-d5-live-376729",
+    "source": "Mix",
+    "note": "Michael Mulé describes learning the DiGiCo D5 Live ahead of rehearsals and using it to mix A Perfect Circle’s stage monitors."
+  },
+  {
+    "genre": "instrumental-rock",
+    "topics": [
+      "soundsystem",
+      "mixing"
+    ],
+    "title": "Joe Satriani",
+    "url": "https://www.mixonline.com/recording/joe-satriani-427420",
+    "source": "Mix",
+    "note": "The crew balances onstage guitar volume against the room that engineer Michael “Ace” Baker needs to mix for the audience."
+  },
+  {
+    "genre": "funk-rock",
+    "topics": [
+      "recording",
+      "production"
+    ],
+    "title": "They’re Hot",
+    "url": "https://www.mixonline.com/recording/theyre-hot-377339",
+    "source": "Mix",
+    "note": "Rick Rubin and Mark Linett recorded the Red Hot Chili Peppers playing together in one room onto a Studer A800."
+  },
+  {
+    "genre": "electropop",
+    "topics": [
+      "soundsystem",
+      "mixing"
+    ],
+    "title": "Electropop Powerhouse MØ Goes On Tour With DPA Microphones",
+    "url": "https://www.mixonline.com/the-wire/mo-tours-with-dpa-microphones",
+    "source": "Mix",
+    "note": "A look at vocal microphone choice for MØ’s stage mix of samples, live drums and guitar."
+  },
+  {
+    "genre": "electropop",
+    "topics": [
+      "recording",
+      "production"
+    ],
+    "title": "Passion Pit's \"Gossamer\" Showcases TELEFUNKEN Copperhead Tube Mic",
+    "url": "https://www.mixonline.com/the-wire/passion-pits-gossamer-showcases-telefunken-copperhead-tube-mic-415490",
+    "source": "Mix",
+    "note": "Chris Zane describes trying a Copperhead tube microphone while recording Passion Pit’s second album at Gigantic Studios."
+  },
+  {
+    "genre": "symphonic-metal",
+    "topics": [
+      "soundsystem",
+      "mixing"
+    ],
+    "title": "Rob Thomas Brings Sonic Weight to Apocalyptica and W.A.S.P. with Midas HD96 and AVL Media Group",
+    "url": "https://www.mixonline.com/the-wire/rob-thomas-brings-sonic-weight-to-apocalyptica-and-w-a-s-p-with-midas-hd96-and-avl-media-group",
+    "source": "Mix",
+    "note": "Rob Thomas describes the front-of-house and monitor desks on Apocalyptica’s cello-led tour and compares them with his W.A.S.P. setup."
+  },
+  {
+    "genre": "power-pop",
+    "topics": [
+      "recording",
+      "production",
+      "composition"
+    ],
+    "title": "Classic Track: Rick Springfield, \"Jessie's Girl\"",
+    "url": "https://www.mixonline.com/recording/classic-tracks/classic-track-rick-springfield-jessies-girl-367585-2",
+    "source": "Mix",
+    "note": "The story of Rick Springfield’s hook and Keith Olsen’s production leads back to the 1981 sessions at Sound City."
+  },
+  {
+    "genre": "arena-rock",
+    "topics": [
+      "recording",
+      "mixing",
+      "production"
+    ],
+    "title": "Classic Tracks: Prince and the Revolution’s “Purple Rain”",
+    "url": "https://www.mixonline.com/recording/classic-tracks-prince-and-revolutions-purple-rain-366056",
+    "source": "Mix",
+    "note": "The account traces a live performance from the band’s stage monitors to the console, compression and reverb used in the studio."
+  },
+  {
+    "genre": "arena-rock",
+    "topics": [
+      "soundsystem",
+      "mixing"
+    ],
+    "title": "All Access: Queen and Paul Rodgers",
+    "url": "https://www.mixonline.com/live-sound/all-access-queen-and-paul-rodgers-367888",
+    "source": "Mix",
+    "note": "Front-of-house engineer Trip Khalaf discusses mixing Queen’s arena shows with Paul Rodgers."
+  },
+  {
+    "genre": "art-rock",
+    "topics": [
+      "recording",
+      "production"
+    ],
+    "title": "John Vanderslice and Tiny Telephone",
+    "url": "https://www.mixonline.com/recording/mix-regional-bay-area-john-vanderslice-and-tiny-telephone",
+    "source": "Mix",
+    "note": "Vanderslice explains how layered, separate takes let the studio become a creative part of an art rock arrangement."
+  },
+  {
+    "genre": "rock-opera",
+    "topics": [
+      "soundsystem"
+    ],
+    "title": "Godspeed: A Rock Opera Calls on DPA Microphones to Support Extreme Sound Levels and Tones",
+    "url": "https://www.mixonline.com/the-wire/godspeed-rock-opera-calls-dpa-microphones-support-extreme-sound-levels-and-tones-426132",
+    "source": "Mix",
+    "note": "A production account explains how the crew selected microphones for the dynamic range of rock and operatic voices."
+  },
+  {
+    "genre": "rock-opera",
+    "topics": [
+      "recording"
+    ],
+    "title": "Mojave Audio and Royer Labs Microphones Used Extensively on Dream Theater’s “The Astonishing”",
+    "url": "https://www.mixonline.com/the-wire/mojave-audio-and-royer-labs-microphones-used-extensively-dream-theater-s-astonishing-426731",
+    "source": "Mix",
+    "note": "An account of the microphone choices for Dream Theater’s 34-song studio rock opera."
+  },
+  {
+    "genre": "technical-death-metal",
+    "topics": [
+      "mastering",
+      "vst"
+    ],
+    "title": "How to master DEATH METAL [w/ Joel Wanasek + Cognizance]",
+    "url": "https://www.youtube.com/watch?v=WoeswTFUDsM",
+    "source": "URM Academy on YouTube",
+    "note": "Joel Wanasek masters a Cognizance track using Cubase EQ and the Slate Digital FG-X processor."
+  },
+  {
+    "genre": "brutal-death-metal",
+    "topics": [
+      "mixing",
+      "mastering",
+      "sound-design"
+    ],
+    "title": "Mixing Brutal Death Metal Vocals Sound FX And Mastering",
+    "url": "https://www.youtube.com/watch?v=eCcedeVy4Xk",
+    "source": "Evil Wizard Productions on YouTube",
+    "note": "A home studio walkthrough of vocal processing, sound effects and mastering for brutal death metal."
+  }
+]

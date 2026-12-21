@@ -2,7 +2,9 @@
 import {groups,nearby,sources,type IndexEntry} from '../lib/genre-index'
 import {byId,colors} from '../lib/catalog'
 import {listening} from '../lib/listening'
-import {featuredRecording,musicFor} from '../lib/music'
+import {musicFor} from '../lib/music'
+import Save from './Save.astro'
+import {contactLink} from '../lib/support'
 import {path,genrePath} from '../lib/path'
 import Icon from './Icon.astro'
 import Thumbnail from './Thumbnail.astro'
@@ -19,8 +21,7 @@ for(const pick of Object.values(musicFor(g.id)).flat()){
     name:new URL(pick.reference).hostname.replace(/^www\./,''),title:[pick.artist,pick.title].filter(Boolean).join(' — '),url:pick.reference
   })
 }
-const {guide,prompt,areas}=listening(g)
-const recording=featuredRecording(g.id)
+const {guide,prompt,areas,selected,pointed}=listening(g)
 const related=nearby(g)
 const i=Object.keys(groups).indexOf(g.family)
 const tint=colors[i%colors.length]
@@ -53,7 +54,7 @@ const number=Number.parseInt(g.mbid.slice(0,6),16)
   <StyleResearch genre={g.id} name={g.name}/>
   <div class="jumps" aria-label="Jump to an area">
     <a href="#sources">Sources</a>
-    {areas.map(area=><a href={'#'+area.id}>{area.name}</a>)}
+    {areas.map(area=><a href={'#'+area.id} data-supported={area.topics.some(t=>t.selected||t.direction)?'yes':'no'}>{area.name}</a>)}
   </div>
   <div class="listbar" id="sources"><h2>Sources for {g.name}</h2><small>Index entry</small></div>
   <p class="explain">Explore records linked by MusicBrainz and Wikidata. Community tags and credits can change. {parent&&<a href={genrePath(parent.id)}>Open the {parent.name} guide →</a>}</p>
@@ -64,8 +65,17 @@ const number=Number.parseInt(g.mbid.slice(0,6),16)
     </a>)}
   </div>
   <h2 id="topics">Explore by topic</h2>
-  <p class="explain world-only">Start with the {g.name} sources, then listen alongside <a href={genrePath(guide.id)}>{guide.name} →</a>.
-    Each comparison comes from that guide. Technical projects are independent suggestions. We’re still collecting dedicated references for all 18 topics.</p>
+  <div class="summary">
+    <span class="local-only">Worldwide references</span>
+    <span><b>{selected.length}</b> topics with direct sources</span>
+    <span><b>{pointed.length}</b> more in the style profile</span>
+    <a href={contactLink('Suggest a source for '+g.name)}>Suggest a source ↗</a>
+  </div>
+  <p class="explain">Direct sources include performances, research and tagged archives. Profile links point to sections of a longer guide. A listening exercise or equipment suggestion makes no claim about the artist’s setup.</p>
+  <div class="view-options world-only">
+    <label><input id="style-only" type="checkbox"/> Only topics with direct sources or profile sections</label>
+    <a href={genrePath(guide.id)}>Compare with {guide.name} →</a>
+  </div>
   {areas.map(area=><section id={area.id}>
     <div class="area-head">
       <h3>{area.name}</h3>
@@ -75,19 +85,39 @@ const number=Number.parseInt(g.mbid.slice(0,6),16)
       </a>
     </div>
     <div class="topic-grid">
-      {area.topics.map(({search,record,exact,example,technique})=><div class="topic" id={area.id+'-'+search.id}>
+      {area.topics.map(({search,record,exact,example,technique,direction,performance,selected:hasSource,cue})=><div
+        class="topic" data-supported={hasSource||!!direction?'yes':'no'} id={area.id+'-'+search.id}>
         <h4>{search.title}</h4>
-        {search.id==='performance'&&<a class="local-only" href="#listen">Local recordings ↑</a>}
-        {exact.map(item=><a class="own" href={item.url} target="_blank" rel="noopener noreferrer">
-          <Thumbnail item={item}/>
-          <span><small>{g.name} · {item.source}</small>{item.title} ↗
-          <span class="context">{item.note}</span></span>
-        </a>)}
+        {search.id==='performance'&&<a class="local-only" href="#listen">Check the local selection ↑</a>}
+        {exact.map(item=><div class="dedicated">
+          <a class="own" href={item.url} target="_blank" rel="noopener noreferrer">
+            <Thumbnail item={item}/>
+            <span><small>{g.name} · {item.source}</small>{item.title} ↗
+            <span class="context">{item.note}</span></span>
+          </a>
+          <Save title={item.title} url={item.url} source={item.source} kind={item.id.startsWith('paper-')?'Article':'Resource'}
+            catalogId={item.id.startsWith('paper-')?undefined:item.id}/>
+        </div>)}
+        {performance&&!exact.some(i=>i.url===performance.url)&&<a class="own" href={performance.url} target="_blank" rel="noopener noreferrer">
+          <Thumbnail item={performance}/>
+          <span><small>{g.name} · <span class="local-only">World selection · </span>Recording</small>{performance.title} ↗</span>
+        </a>}
+        {direction&&!exact.some(i=>i.url===direction.url)&&<a class="own" href={direction.url} target="_blank" rel="noopener noreferrer">
+          <Thumbnail item={direction}/>
+          <span><small>{g.name} · {direction.source}</small>{direction.title} ↗
+          {direction.keyword&&<span class="context">Look for “{direction.keyword}” in this section.</span>}</span>
+        </a>}
         {record&&<a class="own" href={record.url} target="_blank" rel="noopener noreferrer">
           <Thumbnail item={record}/>
           <span><small>{g.name} · {record.name}</small>{record.title} ↗</span>
         </a>}
-        {example&&<a class="world-only" href={example.url} target="_blank" rel="noopener noreferrer">
+        {cue&&<a class="exercise world-only" href={cue.url} target="_blank" rel="noopener noreferrer">
+          <span><small>Listening exercise · {g.name}</small>{cue.title} ↗<span class="context">{cue.note}</span></span>
+        </a>}
+        {!hasSource&&!direction&&!record&&<a class:list={['starting-point',{'local-only':cue}]} href={area.anchor.url} target="_blank" rel="noopener noreferrer">
+          <span><small>{g.name} · Background</small>{area.anchor.title} ↗</span>
+        </a>}
+        {!hasSource&&!direction&&example&&<a class="world-only" href={example.url} target="_blank" rel="noopener noreferrer">
           <Thumbnail item={example}/>
           <span><small>Compare · {guide.name}</small>{example.title} ↗</span>
         </a>}
@@ -95,13 +125,7 @@ const number=Number.parseInt(g.mbid.slice(0,6),16)
           <Thumbnail item={technique}/>
           <span><small>Technical guide · {technique.source}</small>{technique.title} ↗</span>
         </a>}
-        {search.id==='performance'?recording?.direct&&<a class="own world-only" href={recording.direct.url} target="_blank" rel="noopener noreferrer">
-          <Thumbnail item={recording.direct}/>
-          <span><small>{g.name} · Recording</small>{recording.artist} — {recording.title} ↗</span>
-        </a>:<a class="search-link" href={search.url} target="_blank" rel="noopener noreferrer"
-          aria-label={'Search '+search.source+' for '+g.name+' · '+search.title}>
-          <Icon name="search"/> Search {search.source}
-        </a>}
+        {!hasSource&&!direction&&<a class="contribute" href={contactLink(g.name+' · '+search.title+' source')}>Suggest a {g.name} source ↗</a>}
       </div>)}
     </div>
   </section>)}
@@ -133,6 +157,15 @@ const number=Number.parseInt(g.mbid.slice(0,6),16)
   .topic{display:flex;flex-direction:column;align-items:start;padding:15px 0;border-top:1px solid var(--rule);overflow-wrap:anywhere}
   .topic a{padding:5px 0 9px}
   .context{display:block;color:var(--fade);font-size:15px;margin-top:4px}
-  .topic .search-link{margin-top:auto;display:flex;align-items:center;gap:6px;color:var(--fade);font-size:15px}
-  .topic .search-link:hover{color:var(--mint)}
+  .summary,.view-options{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:baseline}
+  .summary b{font-size:24px;color:var(--tint);font-weight:400}
+  .summary a,.view-options a{color:var(--mint)}
+  .view-options{margin:18px 0}
+  .view-options label,.view-options input{cursor:pointer;accent-color:var(--mint);width:auto}
+  .entry:has(#style-only:checked) [data-supported=no],
+  .entry:has(#style-only:checked) section:has(.topic-grid):not(:has([data-supported=yes])){display:none}
+  .topic .contribute{margin-top:auto;padding-top:12px;color:var(--fade);font-size:15px}
+  .topic .contribute:hover{color:var(--mint)}
+  .dedicated :global(.library-save){margin:0 0 12px 48px}
+  .exercise small,.starting-point small{color:var(--tint)}
 </style>

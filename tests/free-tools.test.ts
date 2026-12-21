@@ -5,7 +5,7 @@ import {freeTools,toolCategories,toolLibrary,toolFormats,toolPlatforms,matchesTo
 test('Free Tools covers all twelve categories with distinct source links and stable bookmark IDs',()=>{
   assert.equal(Object.keys(toolCategories).length,12)
   for(const category of Object.keys(toolCategories)){
-    assert.ok(freeTools.filter(t=>matchesTool(t,{category})).length>=2,category)
+    assert.ok(freeTools.filter(t=>matchesTool(t,{category})).length>=4,category)
   }
   assert.equal(new Set(freeTools.map(t=>t.url)).size,freeTools.length)
   assert.equal(new Set(freeTools.map(t=>t.id)).size,freeTools.length)
@@ -39,4 +39,28 @@ test('search combines maker, platform and purpose and separates hardware from de
   assert.ok(plans.length>=2)
   assert.ok(plans.every(t=>!matchesTool(t,{os:'windows'})&&matchesTool(t,{format:'plans'})))
   assert.ok(freeTools.some(t=>matchesTool(t,{category:'samples',format:'browser'})))
+})
+
+test('free desktop hosts, plug-ins and browser builds stay distinct',()=>{
+  const tool=(id:string)=>freeTools.find(t=>t.id===id)!
+  for(const id of ['tool-vcv-rack','tool-giada','tool-bespoke']){
+    assert.ok(matchesTool(tool(id),{os:'linux',format:'standalone'}))
+    assert.equal(matchesTool(tool(id),{format:'vst3'}),false)
+  }
+  assert.ok(matchesTool(tool('tool-odin'),{os:'linux',format:'lv2'}))
+  assert.equal(matchesTool(tool('tool-odin'),{os:'macos',format:'lv2'}),false)
+  assert.deepEqual(matchingBuilds(tool('tool-span'),{format:'vst2'}).map(([os])=>os),['windows'])
+  for(const id of ['tool-chuck','tool-csound']){
+    assert.ok(matchesTool(tool(id),{category:'code',os:'web',format:'browser'}))
+    assert.equal(matchesTool(tool(id),{os:'web',format:'standalone'}),false)
+  }
+})
+
+test('licence limits and platform constraints remain searchable',()=>{
+  const ids=(filters:Parameters<typeof matchesTool>[1])=>freeTools.filter(t=>matchesTool(t,filters)).map(t=>t.id)
+  assert.deepEqual(ids({category:'dj',q:'non-professional',license:'freemium'}),['tool-virtualdj'])
+  assert.deepEqual(ids({category:'visuals',q:'non-commercial',os:'macos'}),['tool-touchdesigner'])
+  assert.deepEqual(ids({category:'measurement',q:'ARTA',os:'linux'}),[])
+  assert.deepEqual(ids({category:'measurement',q:'ARTA',os:'windows'}),['tool-arta'])
+  assert.ok(ids({category:'samples',q:'CC0',format:'samples'}).length>=2)
 })

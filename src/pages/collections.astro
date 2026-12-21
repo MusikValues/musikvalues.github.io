@@ -3,7 +3,7 @@ import Site from '../layouts/Site.astro'
 import Icon from '../components/Icon.astro'
 import Thumbnail from '../components/Thumbnail.astro'
 import Save from '../components/Save.astro'
-import {collectionEntries,collectionTopics,type CollectionTopic} from '../lib/collections'
+import {collectionEntries,collectionTopics,soundGroups,type CollectionTopic} from '../lib/collections'
 import {path} from '../lib/path'
 import {contactLink} from '../lib/support'
 
@@ -12,7 +12,7 @@ const shelves=(Object.keys(collectionTopics) as CollectionTopic[]).map((topic,i)
   items:collectionEntries.filter(row=>row.topic===topic)
 }))
 ---
-<Site active="collections" title="Collections" description="Browse independent radio, label catalogues, sound archives, music theory lessons, event programmes and opportunities for musicians.">
+<Site active="collections" title="Collections" description="Explore sound archives, music history, instruments, audio engineering, lessons, radio, label catalogues, events and opportunities for musicians.">
   <header>
     <div>
       <div class="eyebrow">Worldwide · {collectionEntries.length} sources</div>
@@ -24,7 +24,16 @@ const shelves=(Object.keys(collectionTopics) as CollectionTopic[]).map((topic,i)
     <a href={path('collections/')} data-filter="" aria-current="true">All</a>
     {shelves.map(s=><a href={path('collections/?topic='+s.topic)} data-filter={s.topic}>{s.name} <sup>{s.items.length}</sup></a>)}
   </div>
-  <div id="selection" class="visually-hidden" role="status"></div>
+  <form role="search" aria-label="Filter collections" id="shelf-search" hidden>
+    <label><Icon name="search"/><input type="search" placeholder="Search titles, descriptions and access notes" aria-label="Search collections"/></label>
+    <select aria-label="Sound Library category">
+      <option value="">All sounds</option>
+      {Object.entries(soundGroups).map(([id,name])=><option value={id}>{name}</option>)}
+    </select>
+    <button type="reset">Clear filters</button>
+    <span id="selection" role="status"></span>
+  </form>
+  <p id="no-results" hidden>No matches here. Try a shorter search or clear the filters.</p>
   {shelves.map(s=><section data-topic={s.topic} aria-labelledby={'shelf-'+s.topic}>
     <div class="introduction">
       <span class="eyebrow">Collection {s.number}</span>
@@ -33,11 +42,11 @@ const shelves=(Object.keys(collectionTopics) as CollectionTopic[]).map((topic,i)
       <a href={path(s.route)}>{s.related} <Icon name="right"/></a>
     </div>
     <div>
-      {s.items.map(item=><article id={item.id}>
+      {s.items.map(item=><article id={item.id} data-group={item.group}>
         <a href={item.url} target="_blank" rel="noopener noreferrer">
           <Thumbnail item={item}/>
           <div>
-            <small>{item.source}</small>
+            <small>{item.group&&<strong>{soundGroups[item.group]} · </strong>}{item.source}</small>
             <h3>{item.title} <Icon name="out"/></h3>
             <p>{item.note}</p>
             <small class="access">{item.access}</small>
@@ -50,26 +59,76 @@ const shelves=(Object.keys(collectionTopics) as CollectionTopic[]).map((topic,i)
   <aside>Know a source from your scene? <a href={contactLink('Collections suggestion')}>Suggest a collection ↗</a></aside>
 </Site>
 <script>
-  import {collectionTopic} from '../lib/collections'
   const links=document.querySelectorAll<HTMLAnchorElement>('.shelf-links a')
   const sections=document.querySelectorAll<HTMLElement>('section[data-topic]')
   const status=document.getElementById('selection')!
+  const form=document.querySelector<HTMLFormElement>('#shelf-search')!
+  const input=form.querySelector('input')!
+  const groups=form.querySelector('select')!
+  const empty=document.getElementById('no-results')!
+  const fold=(s:string)=>s.normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase()
+  const cards=[...sections].map(section=>({
+    section,items:[...section.querySelectorAll('article')].map(element=>({
+      element,text:fold(section.querySelector('h2')!.textContent+' '+element.querySelector('a')!.textContent)
+    }))
+  }))
+  form.hidden=false
   function selectShelf(){
-    const selected=collectionTopic(new URL(location.href).searchParams.get('topic'))
-    for(const section of sections)section.hidden=!!selected&&section.dataset.topic!==selected
+    const params=new URL(location.href).searchParams
+    const selected=[...links].find(l=>l.dataset.filter===params.get('topic'))?.dataset.filter||''
+    groups.hidden=!!selected&&selected!=='sound-library'
+    groups.value=groups.hidden?'':params.get('group')||''
+    if(groups.selectedIndex<0)groups.selectedIndex=0
+    input.value=params.get('q')||''
+    const words=fold(input.value).trim().split(/\s+/)
+    let total=0
+    for(const {section,items} of cards){
+      section.hidden=!!selected&&section.dataset.topic!==selected
+      if(section.hidden)continue
+      let n=0
+      for(const {element,text} of items){
+        element.hidden=!!groups.value&&element.dataset.group!==groups.value||!words.every(w=>text.includes(w))
+        if(!element.hidden)n++
+      }
+      total+=n
+      section.hidden=!n
+    }
+    empty.hidden=total>0
+    status.textContent=total+(total===1?' source':' sources')
     for(const link of links){
-      const on=link.dataset.filter===(selected??'')
-      if(on){
-        link.setAttribute('aria-current','true')
-        status.textContent=selected?'Showing '+link.textContent:'Showing all collections'
-      }else link.removeAttribute('aria-current')
+      if(link.dataset.filter===selected)link.setAttribute('aria-current','true')
+      else link.removeAttribute('aria-current')
       const url=new URL(location.href)
       url.hash=''
+      url.searchParams.delete('group')
       if(link.dataset.filter)url.searchParams.set('topic',link.dataset.filter)
       else url.searchParams.delete('topic')
       link.href=url.href
     }
   }
+  function update(push=false){
+    const url=new URL(location.href)
+    url.hash=''
+    if(input.value)url.searchParams.set('q',input.value)
+    else url.searchParams.delete('q')
+    if(groups.value){
+      url.searchParams.set('topic','sound-library')
+      url.searchParams.set('group',groups.value)
+    }else url.searchParams.delete('group')
+    if(push)history.pushState(null,'',url)
+    else history.replaceState(null,'',url)
+    selectShelf()
+  }
+  input.addEventListener('input',()=>update())
+  groups.addEventListener('change',()=>update(true))
+  form.addEventListener('submit',e=>e.preventDefault())
+  form.addEventListener('reset',e=>{
+    e.preventDefault()
+    input.value=''
+    groups.value=''
+    update(true)
+    input.focus()
+  })
   for(const link of links)link.addEventListener('click',e=>{
     if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return
     e.preventDefault()
@@ -88,7 +147,17 @@ const shelves=(Object.keys(collectionTopics) as CollectionTopic[]).map((topic,i)
   .shelf-links a{padding:6px 0}
   .shelf-links [aria-current]{color:var(--mint);text-decoration:underline;text-underline-offset:6px}
   sup{color:var(--fade);font-size:13px}
-  .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  form,form label{display:flex;align-items:center;gap:12px}
+  form{padding:16px 0;border-bottom:1px solid var(--rule);flex-wrap:wrap}
+  form label{flex:1 1 270px;background:transparent;min-width:0}
+  form input,form select{font:inherit;color:inherit;background:transparent;padding:8px 0;min-width:0;border:0}
+  form input{width:100%}
+  form select{border-bottom:1px solid var(--rule)}
+  form option{color:CanvasText;background:Canvas}
+  form button,article strong{color:var(--mint);font-weight:400}
+  #selection{color:var(--fade);margin-left:auto}
+  #no-results{padding:35px 0}
+  [hidden]{display:none!important}
   section{padding:30px 0 42px;border-bottom:1px solid var(--rule)}
   .introduction{align-self:start;position:sticky;top:30px}
   .introduction span,h3 :global(.icon){color:var(--red)}

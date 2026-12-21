@@ -3,11 +3,14 @@ import {freeTools} from './free-tools.ts'
 import {collectionEntries} from './collections.ts'
 import {market} from './market.ts'
 import {references} from './science.ts'
+import {editorial,profileSources} from './style-sources.ts'
 import {linkKey,type Source} from './source-status.ts'
 
 const groups:Source[][]=[
   freeTools.map(c=>({area:'Free Tools',title:c.title,url:c.url})),
   collectionEntries.map(c=>({area:'Collections',title:c.title,url:c.url})),
+  editorial.map(c=>({area:'Style guides',title:c.title,url:c.url})),
+  profileSources,
   links.map(c=>({area:'Guides',title:c.title,url:c.url})),
   references.map(c=>({area:'Research',title:c.title,url:c.url})),
   market.map(c=>({area:'Market',title:c.name,url:c.url}))

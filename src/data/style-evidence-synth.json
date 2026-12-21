@@ -1,0 +1,115 @@
+[
+  {
+    "genre": "chiptune",
+    "topics": [
+      "composition",
+      "production"
+    ],
+    "title": "Chiptune Crash Course: Arranging in Four Channels",
+    "url": "https://soundfly.com/courses/arranging-in-four-channels",
+    "source": "Chipocrite · Soundfly",
+    "note": "Paul Weinstein builds a bass line, melody and drumbeat in Little Sound Dj, sharing four Game Boy channels between the parts."
+  },
+  {
+    "genre": "chiptune",
+    "topics": [
+      "groups"
+    ],
+    "title": "Chipspace",
+    "url": "https://super.magfest.org/activities/music/chipspace/",
+    "source": "Super MAGFest",
+    "note": "The chiptune community meets at Chipspace for open mics, collaborations and showcases by artists working with vintage electronics."
+  },
+  {
+    "genre": "chiptune",
+    "topics": [
+      "vst"
+    ],
+    "title": "Magical 8bit Plug 2",
+    "url": "https://ymck.net/app/magical-8bit-plug-en/",
+    "source": "YMCK",
+    "note": "Yokemura’s free synthesizer recreates early game console sounds. YMCK provides the plug-in for VST and Audio Units hosts and links to its video lessons."
+  },
+  {
+    "genre": "chiptune",
+    "topics": [
+      "soundsystem"
+    ],
+    "title": "Noise Management for Recording and Live Mixing",
+    "url": "https://chipmusic.org/forums/topic/24955/noise-management-for-recording-and-live-mixing/",
+    "source": "ChipMusic.org",
+    "note": "Game Boy Advance musicians compare background noise in recordings with what they heard through a PA at live shows."
+  },
+  {
+    "genre": "chiptune",
+    "topics": [
+      "soundsystem"
+    ],
+    "title": "Gameboy/Launchpad/Ableton Live setup",
+    "url": "https://chipmusic.org/forums/topic/8481/gameboylaunchpadableton-live-setup/page/2/",
+    "source": "ChipMusic.org",
+    "note": "A player asks how to connect a SYNTHBOY+ and a computer audio interface to speakers while using Ableton Live on stage."
+  },
+  {
+    "genre": "dark-ambient",
+    "topics": [
+      "recording",
+      "mastering"
+    ],
+    "title": "Reflections at the Sea",
+    "url": "https://cryochamber.bandcamp.com/album/reflections-at-the-sea",
+    "source": "SiJ & Textere Oris · Cryo Chamber",
+    "note": "The album credits identify Vladislav Sikach and Ilya Fursov as the field recordists. Fursov also mixed and mastered the release."
+  },
+  {
+    "genre": "dark-ambient",
+    "topics": [
+      "forums"
+    ],
+    "title": "Elektron device for Dark Ambient/Industrial?",
+    "url": "https://www.elektronauts.com/t/elektron-device-for-dark-ambient-industrial/6610",
+    "source": "Elektronauts",
+    "note": "Musicians compare the Octatrack and Monomachine, including how Teeth Engraved use both in a dark ambient setup."
+  },
+  {
+    "genre": "dark-ambient",
+    "topics": [
+      "groups",
+      "forums"
+    ],
+    "title": "Dark Ambient Radio · Forum",
+    "url": "https://darkambientradio.de/forum/index.php",
+    "source": "Dark Ambient Radio",
+    "note": "Meet listeners and artists through the station’s discussions. The fourth compilation has its own English-language project board."
+  },
+  {
+    "genre": "dark-ambient",
+    "topics": [
+      "groups"
+    ],
+    "title": "Dark Ambient Radio Vol. 1",
+    "url": "https://darkambientradio.bandcamp.com/album/dark-ambient-radio-vol-1",
+    "source": "Dark Ambient Radio",
+    "note": "The musicians behind this self-produced compilation came together around an online radio stream. The release notes describe how they organised it across borders."
+  },
+  {
+    "genre": "dark-ambient",
+    "topics": [
+      "vst"
+    ],
+    "title": "Wraith",
+    "url": "https://www.kvraudio.com/product/wraith-by-frozenplain",
+    "source": "FrozenPlain · KVR Audio",
+    "note": "The instrument listing covers Wraith’s dark ambient pads and drones, its Floe player and the VST3 format."
+  },
+  {
+    "genre": "dark-ambient",
+    "topics": [
+      "soundsystem"
+    ],
+    "title": "Quadraphonic Technical Rider",
+    "url": "https://www.peachymango.org/Technical%2BRider",
+    "source": "Franck Martin",
+    "note": "Martin details a four-speaker square for dark ambient modular performances, with the audience between the speakers and the central synthesizer."
+  }
+]

@@ -38,7 +38,9 @@ Press `/` to search worldwide by artist, recording, style, country or resource. 
 
 - [Music Explorer](https://musikvalues.github.io/explore/) connects related styles and their recordings. Shared genre families are listed separately from documented links.
 - [World Map](https://musikvalues.github.io/map/) uses simplified [Natural Earth public domain data](https://www.naturalearthdata.com/about/terms-of-use/). The country selector also covers dispersed territories without a single map position.
-- [Free Tools](https://musikvalues.github.io/free-tools/) filters software by platform and supported format. [Collections](https://musikvalues.github.io/collections/) covers listening archives, theory, radio, labels, events and opportunities.
+- [Free Tools](https://musikvalues.github.io/free-tools/) filters software by platform and supported format. [Collections](https://musikvalues.github.io/collections/) includes sound archives, theory, history, instruments, audio engineering, education, radio, labels, events and opportunities. [Sound Library](https://musikvalues.github.io/collections/?topic=sound-library) supports category filters and searches across access and licence notes.
+- [Genres by topic](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=mixing) separates direct sources, sections inside longer profiles and gaps. Direct coverage includes performances, tagged archives and selected studies. Equipment suggestions and listening exercises are kept separate from recording credits.
+- The theme button remembers the light or dark setting on this device. Browsers supporting installation can add the site to the home screen. After the offline service starts it can retain up to twelve visited public guides without query strings for seven days. It does not cache recordings, external sites, filtered URLs or personal library data.
 
 ## Checking sources
 

@@ -1,0 +1,48 @@
+[
+  {
+    "genre": "dungeon-synth",
+    "topics": [
+      "composition",
+      "sound-design",
+      "production"
+    ],
+    "title": "How I Make Dungeon Synth",
+    "url": "https://www.erichgrunewald.com/posts/how-i-make-dungeon-synth/",
+    "source": "Erich Grunewald",
+    "note": "Follow a piece from short melodic sketches in MuseScore to MIDI orchestration in Live. Grunewald explains how he combined a plucked sample with Korg M1 sounds."
+  },
+  {
+    "genre": "dungeon-synth",
+    "topics": [
+      "groups",
+      "discussions"
+    ],
+    "title": "Tex Arcana (TXDS)",
+    "url": "https://www.synthdigest.com/2024/05/14/tex-arcana-txds/",
+    "source": "Synth Digest",
+    "note": "Members of Texas Dungeon Synth describe how artists in Denton, Austin and Houston connected through small shows and a monthly night."
+  },
+  {
+    "genre": "dungeon-synth",
+    "topics": [
+      "innovation",
+      "diy",
+      "recording",
+      "mastering"
+    ],
+    "title": "Mortiis – The Song of a Long Forgotten Ghost (Remaster)",
+    "url": "https://echoesanddust.com/2019/01/mortiis-the-song-of-a-long-forgotten-ghost/",
+    "source": "Echoes and Dust",
+    "note": "An account of an early bedroom demo traces the four-track recorder operated by Ihsahn and the later restoration and remaster by Jules Seifert."
+  },
+  {
+    "genre": "dungeon-synth",
+    "topics": [
+      "soundsystem"
+    ],
+    "title": "Astral Magi Surround Sound AV with Forwyrd, Lunaxix, h__cam",
+    "url": "https://ra.co/events/2529200",
+    "source": "Resident Advisor · Oakland",
+    "note": "The event listing pairs a dungeon synth set by Forwyrd with a 13-channel concert system. It describes the room and programme without specifying the channel layout of each set."
+  }
+]

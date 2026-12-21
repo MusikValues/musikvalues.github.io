@@ -9,12 +9,14 @@ import {countries} from '../lib/countries'
 import {market} from '../lib/market'
 import {toolLibrary} from '../lib/free-tools'
 import {collectionLibrary} from '../lib/collections'
+import {evidenceLibrary} from '../lib/style-sources'
 import {directorySections} from '../lib/directory-sections'
 import type {APIRoute} from 'astro'
 export const GET:APIRoute = () => Response.json([
   ...directorySections.map(s=>({...s,url:path(s.id+'/')})),
   ...toolLibrary,
   ...collectionLibrary,
+  ...evidenceLibrary,
   {id:'market',title:'Market',source:'Music directory',url:path('market/'),marketCountry:'*',text:'Buy sell second-hand gear hire rental recording studios rehearsal rooms and venues'},
   ...market.map(m=>({id:m.id,title:m.name,source:'Market · '+m.categoryName+' · '+m.location,url:m.url,marketCountry:m.country,destinations:m.countries,unchecked:m.audit?.status==='index'||undefined,text:m.kindName+' '+m.description,preview:thumbnail(m)})),
   {id:'soundnews',title:'SoundNews',source:'Sound science',url:path('soundnews/'),text:'Discoveries in acoustics, audio technology, psychoacoustics, hearing, music cognition, research and preprints'},

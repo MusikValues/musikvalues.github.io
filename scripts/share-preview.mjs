@@ -7,8 +7,8 @@ import {gzipSync} from 'node:zlib'
 import {setTimeout as delay} from 'node:timers/promises'
 
 const marker='tmp/world-share-ready.json'
-const types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.jpg':'image/jpeg','.xml':'application/xml','.txt':'text/plain'}
-const allowed=/^\/(?:(?:[a-z0-9_-]+\/)*index\.html|_astro\/[\w.-]+\.(?:js|css)|(?:country|library|checks|discover)\.json|local\/[A-Z]{2}\.json|search\/[a-zA-Z0-9-]+\.json|mv\.svg|social\/[a-z-]+\.jpg|robots\.txt|sitemap\.xml)$/
+const types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.jpg':'image/jpeg','.xml':'application/xml','.txt':'text/plain','.webmanifest':'application/manifest+json','.png':'image/png'}
+const allowed=/^\/(?:(?:[a-z0-9_-]+\/)*index\.html|_astro\/[\w.-]+\.(?:js|css)|(?:country|library|checks|discover)\.json|local\/[A-Z]{2}\.json|search\/[a-zA-Z0-9-]+\.json|mv\.svg|social\/[a-z-]+\.jpg|robots\.txt|sitemap\.xml|sw\.js|manifest\.webmanifest|icon-(?:192|512)\.png)$/
 async function snapshot(){
   const pages=new Map()
   const digest=createHash('sha256')
@@ -23,7 +23,9 @@ async function snapshot(){
       const body=await readFile(file)
       const jpeg=url.endsWith('.jpg')
       if(jpeg&&(!body.subarray(0,3).equals(Buffer.from([255,216,255]))||body.includes('Exif\0\0')||body.includes('http://ns.adobe.com/xap/')))throw Error('Unexpected image metadata '+url)
-      const content=body.toString()
+      const png=url.endsWith('.png')
+      if(png&&(!body.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10]))||['tEXt','iTXt','zTXt','eXIf'].some(t=>body.includes(t))))throw Error('Unexpected icon metadata '+url)
+      const content=png?'':body.toString()
       if((!jpeg&&/\b[a-z]:\\+[^\\\s]/i.test(content))||/Artwork stuff|-----BEGIN PRIVATE KEY-----|file:\/\/\//i.test(content))throw Error('Private reference '+url)
       digest.update(url+'\0'+body.length+'\0').update(body)
       pages.set(url,{type:types[extname(url)],body})
@@ -68,10 +70,11 @@ async function serve(){
     if(path.endsWith('/'))path+='index.html'
     const page=current.pages.get(path)
     if(!page){res.writeHead(404);res.end();return}
-    const compress=page.type!=='image/jpeg'&&/\bgzip\b/.test(req.headers['accept-encoding']??'')&&page.body.length>1024
+    const binary=['image/jpeg','image/png'].includes(page.type)
+    const compress=!binary&&/\bgzip\b/.test(req.headers['accept-encoding']??'')&&page.body.length>1024
     const data=compress?(page.gz??=gzipSync(page.body,{level:4})):page.body
     if(compress)res.setHeader('Content-Encoding','gzip')
-    res.writeHead(200,{'Content-Type':page.type+(page.type==='image/jpeg'?'':'; charset=utf-8'),'Content-Length':data.length,'Vary':'Accept-Encoding'})
+    res.writeHead(200,{'Content-Type':page.type+(binary?'':'; charset=utf-8'),'Content-Length':data.length,'Vary':'Accept-Encoding'})
     res.end(req.method==='HEAD'?undefined:data)
   })
   // Allow the previous origin to release its port after the replacement is ready.

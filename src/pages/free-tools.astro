@@ -3,6 +3,7 @@ import Site from '../layouts/Site.astro'
 import Icon from '../components/Icon.astro'
 import Thumbnail from '../components/Thumbnail.astro'
 import {contactLink} from '../lib/support'
+import {path} from '../lib/path'
 import {freeTools,toolCategories,toolFormats,toolLicenses,toolPlatforms} from '../lib/free-tools'
 
 const filterFields=[
@@ -35,6 +36,7 @@ const keys=<T extends object>(obj:T)=>Object.keys(obj) as (keyof T)[]
   </form>
   <div class="scope">
     <strong role="status" id="tool-count">{freeTools.length} tools</strong>
+    <a href={path('collections/?topic=sound-library')}>Explore the Sound Library →</a>
     <span>Worldwide · No time-limited trials</span>
     <details>
       <summary>What’s free?</summary>
@@ -116,7 +118,7 @@ const keys=<T extends object>(obj:T)=>Object.keys(obj) as (keyof T)[]
 <style>
   .opening{display:grid;grid-template-columns:55fr 45fr;gap:6%;align-items:center;padding:clamp(34px,4vw,70px) 0}
   .opening h1{font-weight:400;letter-spacing:-.05em}
-  em,.meta span+span,aside a,summary,#tool-empty button{color:var(--mint)}
+  em,.meta span+span,aside a,summary,.scope a,#tool-empty button{color:var(--mint)}
   .opening p{max-width:42ch;font-size:clamp(18px,1.65vw,24px);line-height:1.26}
   .meter>div{display:flex;justify-content:space-between;color:var(--fade);font-size:14px}
   .levels{height:clamp(110px,11vw,160px);gap:1.6%;align-items:end;border-block:1px solid var(--rule);margin:7px 0;padding-bottom:7px;mask-image:repeating-linear-gradient(to top,#000 0 7px,transparent 7px 10px)}

@@ -4,7 +4,7 @@ Run `pnpm coverage` to rebuild this report from the catalog.
 
 2879 distinct resource destinations across 216 full guides. News feeds and external searches are excluded.
 
-Another 1998 [index entries](GENRE-GAPS.md) have 14082 source links, including genre profiles, archive records and linked credits. See [index coverage by topic](#index-coverage-by-topic) for the separate count of references and comparisons. An external destination can be linked from several entries.
+Another 1998 [index entries](GENRE-GAPS.md) have 14083 source links, including genre profiles, archive records and linked credits. See [index coverage by topic](#index-coverage-by-topic) for the separate count of references and comparisons. An external destination can be linked from several entries.
 
 Each cell shows the closest available reference. **D** marks a destination indexed for the style and topic. **P** pairs a recording, performance or production reference for that style with a separate technical project. This pairing makes no claim that an artist used the equipment. **T** indicates a technical guide alone, **F** a family reference and **S** a shared source.
 
@@ -344,27 +344,31 @@ A destination can cover multiple topics. Mastering includes release credits, res
 
 ## Index coverage by topic
 
+Across 1998 styles and 18 topics, 7159 of 35964 combinations have direct sources. Another 6383 point to relevant sections in a genre profile. 22422 need either kind of source. 6 index entries have direct coverage of every topic.
+
+The supplementary lists contain 319 editorial destinations and 1946 profiles with topic pointers. The [live topic filter](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=mixing&source=missing) lists gaps by style.
+
 Each index entry has its own listening prompt. The comparison examples come from 195 other guides. A comparison describes a shared musical feature. It makes no claim of historical influence or shared equipment.
 
-The table counts pages per topic. Selected references explicitly address the indexed style. Catalog records include artist, work, release, publication and tag pages. A page may have several kinds of links. Area introductions, external searches, technical projects and comparisons do not count toward direct coverage.
+Direct sources include selected subject links, studies and findings under scientific studies, tagged music archives and individual performances. A profile pointer leads to a section heading or a matching term in context. Exercises, record metadata, related communities and technical projects do not fill gaps. Each row partitions the index into three mutually exclusive counts.
 
-| Topic | Selected references | Catalog records | Comparisons | Technical guides | Still needs a selected reference |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Playing & performance | 13 | 1074 | 1996 | 0 | 1985 |
-| Composition | 11 | 505 | 1993 | 0 | 1987 |
-| Recording | 10 | 790 | 1996 | 1998 | 1988 |
-| Production | 16 | 0 | 1995 | 0 | 1982 |
-| Sound design | 14 | 0 | 1997 | 0 | 1984 |
-| Mixing | 11 | 0 | 1995 | 1998 | 1987 |
-| Mastering | 8 | 0 | 1995 | 1998 | 1990 |
-| Scientific studies | 14 | 43 | 1994 | 0 | 1984 |
-| Innovation | 10 | 0 | 1992 | 0 | 1988 |
-| Archives | 11 | 1998 | 1996 | 0 | 1987 |
-| Forums | 14 | 0 | 1990 | 0 | 1984 |
-| Groups | 21 | 0 | 1987 | 0 | 1977 |
-| Discussions | 16 | 0 | 1991 | 0 | 1982 |
-| Studio hardware | 5 | 0 | 1998 | 1998 | 1993 |
-| Synths | 15 | 0 | 1989 | 1998 | 1983 |
-| VST plugins | 12 | 0 | 1993 | 1998 | 1986 |
-| Soundsystem | 10 | 0 | 1997 | 1998 | 1988 |
-| Cables & routing | 7 | 0 | 1995 | 1998 | 1991 |
+| Topic | Direct | Profile only | Needs a source |
+| --- | ---: | ---: | ---: |
+| Playing & performance | 1998 | 0 | [0](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=performance&source=missing) |
+| Composition | 85 | 1861 | [52](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=composition&source=missing) |
+| Recording | 40 | 141 | [1817](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=recording&source=missing) |
+| Production | 87 | 1320 | [591](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=production&source=missing) |
+| Sound design | 59 | 1697 | [242](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=sound-design&source=missing) |
+| Mixing | 63 | 552 | [1383](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=mixing&source=missing) |
+| Mastering | 31 | 43 | [1924](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=mastering&source=missing) |
+| Scientific studies | 713 | 0 | [1285](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=studies&source=missing) |
+| Innovation | 1740 | 0 | [258](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=innovation&source=missing) |
+| Archives | 1998 | 0 | [0](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=archives&source=missing) |
+| Forums | 58 | 3 | [1937](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=forums&source=missing) |
+| Groups | 105 | 24 | [1869](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=groups&source=missing) |
+| Discussions | 43 | 0 | [1955](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=discussions&source=missing) |
+| Studio hardware | 19 | 128 | [1851](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=diy&source=missing) |
+| Synths | 33 | 553 | [1412](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=synths&source=missing) |
+| VST plugins | 30 | 1 | [1967](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=vst&source=missing) |
+| Soundsystem | 35 | 57 | [1906](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=soundsystem&source=missing) |
+| Cables & routing | 22 | 3 | [1973](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=cables&source=missing) |
