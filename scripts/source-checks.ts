@@ -57,17 +57,31 @@ export function update(previous:Check|undefined,url:string,code:number,checked:s
   const reached=status(code)==='Responded'?checked:previous?.reached
   return {url,code,checked,...reached?{reached}:{}}
 }
+export function mergeChecks(committed:Check[],cached:Check[]){
+  const rows=new Map<string,Check>()
+  for(const entry of [...committed,...cached]){
+    const old=rows.get(entry.url)
+    if(!old){rows.set(entry.url,entry);continue}
+    const latest=Date.parse(entry.checked)>Date.parse(old.checked)?entry:old
+    const reached=[entry.reached,old.reached].filter((s):s is string=>!!s)
+      .sort((a,b)=>Date.parse(b)-Date.parse(a))[0]
+    rows.set(entry.url,{...latest,...reached?{reached}:{}})
+  }
+  return [...rows.values()]
+}
 if(import.meta.main){
   const {sources}=await import('../src/lib/source-list.ts')
   const {feeds}=await import('../src/lib/feeds.ts')
   const file='src/data/source-checks.json'
-  const prev:Check[]=JSON.parse(await readFile(file,'utf8'))
+  const snapshot:Check[]=JSON.parse(await readFile(file,'utf8'))
+  const merge=process.argv[2]==='--merge'
+  const prev=merge?mergeChecks(JSON.parse(await readFile(process.argv[3],'utf8')),snapshot):snapshot
   const active=new Set(sources.map(s=>linkKey(s.url)))
   const checks=new Map(prev.filter(c=>active.has(c.url)).map(c=>[c.url,c]))
-  const limit=Number(process.argv[2]??72)
+  const limit=merge?1:Number(process.argv[2]??72)
   if(!Number.isInteger(limit)||limit<1||limit>200)throw Error('Use 1–200 URLs per batch')
   const skip=new Set([...feeds.map(f=>service(f.url)),'bandcamp.com','youtube.com','youtu.be','soundcloud.com','mixcloud.com'])
-  const queue=batch([...active],prev,limit,Date.now(),skip)
+  const queue=merge?[]:batch([...active],prev,limit,Date.now(),skip)
   console.log(active.size,'source URLs, checking',queue.length,'distinct services')
   const counts:Record<string,number>={}
   async function worker(){

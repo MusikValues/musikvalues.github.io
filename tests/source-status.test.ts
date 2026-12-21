@@ -1,7 +1,18 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
-import {publicIP,batch,service,update} from '../scripts/source-checks.ts'
+import {publicIP,batch,service,update,mergeChecks} from '../scripts/source-checks.ts'
 import {linkKey,status,reportText} from '../src/lib/source-status.ts'
+
+test('a scheduled cache cannot erase committed links or a newer check and its last known success',()=>{
+  const a=update(undefined,'https://a.org/',200,'2026-03-24T11:00Z')
+  const b=update(undefined,'https://b.org/',301,'2026-03-24T11:30Z')
+  const c=update(undefined,'https://c.org/',200,'2026-03-24T11:30Z')
+  const restricted=update(undefined,a.url,403,'2026-03-25T12:00Z')
+  for(const [first,second] of [[[a,b],[restricted,c]],[[restricted,c],[a,b]]]){
+    const merged=mergeChecks(first,second).sort((x,y)=>x.url.localeCompare(y.url))
+    assert.deepEqual(merged,[{...restricted,reached:a.checked},b,c])
+  }
+})
 
 test('link checks limit each service and skip private destinations',()=>{
   for(const s of ['http://example.org','https://user@example.com','https://localhost/','https://example.com:9000','https://[::1]/'])assert.equal(service(s),'')

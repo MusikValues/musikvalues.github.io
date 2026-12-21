@@ -67,6 +67,9 @@ jobs:
           restore-keys: |
             musik-values-world-v1-${{ hashFiles('src/data/world-*.json') }}-
 
+      - name: Preserve checks from the published commit before restoring scheduled results
+        run: cp src/data/source-checks.json "$RUNNER_TEMP/committed-checks.json"
+
       - name: Retain the latest public link checks
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
         with:
@@ -74,6 +77,9 @@ jobs:
           key: musik-values-checks-v1-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
             musik-values-checks-v1-
+
+      - name: Keep the newest check per public source
+        run: node scripts/source-checks.ts --merge "$RUNNER_TEMP/committed-checks.json"
 
       # Ship the verified snapshot on a push or manual run, even if a feed is down.
       - run: pnpm refresh:romania --scheduled
