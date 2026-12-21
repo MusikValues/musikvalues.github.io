@@ -1,7 +1,92 @@
 ---
 import Site from '../layouts/Site.astro'
+import {path} from '../lib/path'
+import {shelves} from '../lib/personal'
 ---
-<Site active="saved" title="Saved">
-  <div class="pagehead"><div class="eyebrow">Your library</div><h1>Saved</h1><p id="saved-note">Your bookmarked resources stay in this browser.</p></div>
-  <section id="shelf" aria-live="polite">Loading saved resources…</section>
+<Site active="saved" title="My Library">
+  <div class="pagehead">
+    <div class="eyebrow">Your personal collection</div>
+    <h1>My <em>Library</em></h1>
+    <p>Saved in this browser, across all countries. Export a copy before clearing your browser or switching devices.</p>
+    <p id="saved-note" hidden>Storage is unavailable. Changes last only here until you leave the page. Export your library to keep them.</p>
+  </div>
+  <div class="shelf-bar">
+    <label>Find in your library<input type="search" id="shelf-search" placeholder="Artist, track, title or source" autocomplete="off"/></label>
+    <label>View<select id="shelf-kind">
+      <option value="">All bookmarks</option>
+      {Object.entries(shelves).map(([key,title])=><option value={key}>{title}</option>)}
+    </select></label>
+    <label>Collection<select id="shelf-collection"><option value="">All collections</option></select></label>
+    <button id="shelf-reset">Reset</button>
+  </div>
+  <div class="library-tools">
+    <form id="collection-new">
+      <input id="collection-name" aria-label="Collection name" placeholder="Collection name" required maxlength="64" autocomplete="off"/>
+      <button>Create collection</button>
+    </form>
+    <button id="collection-remove" hidden>Delete collection</button>
+    <details>
+      <summary>Back up &amp; transfer</summary>
+      <p>Export all bookmarks and collections to a JSON file. Importing adds missing items and keeps your existing choices. Only open links from backups you trust.</p>
+      <button id="shelf-export">Export library</button>
+      <button id="shelf-import">Import library</button>
+      <input id="shelf-file" hidden type="file" accept=".json,application/json"/>
+    </details>
+  </div>
+  <div class="shelf-summary">
+    <span id="shelf-summary" role="status"></span>
+    <span id="shelf-feedback" role="status"></span>
+    <button id="shelf-undo" hidden>Undo removal</button>
+  </div>
+  <p id="shelf-warning" hidden>Could not refresh the directory. Your saved references are still here. Reload to try again.</p>
+  <section id="shelf" aria-label="Your bookmarks">Loading saved resources…</section>
+  <aside id="shelf-intro" hidden>
+    <h2>Start with a sound.</h2>
+    <p>Choose “Listen later” on a recording, “Read later” on a story or the bookmark symbol on a guide. Return here to put each find in a collection.</p>
+    <a href={path('listen/underground/')}>Find a recording →</a>
+    <a href={path('soundnews/')}>Read SoundNews →</a>
+    <a href={path('genres/')}>Browse genres →</a>
+  </aside>
 </Site>
+<script>
+  import '../lib/personal-shelf'
+</script>
+<style>
+  h1 em{color:var(--mint);font-weight:400}
+  .shelf-bar,.library-tools,.library-tools form,.shelf-summary{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap}
+  .shelf-bar{align-items:end;border-block:1px solid var(--rule);padding:16px 0}
+  .shelf-bar label{flex:1 1 152px;min-width:0;color:var(--fade);font-size:15px}
+  .shelf-bar label:first-child{flex-grow:2}
+  .shelf-bar input,.shelf-bar select,.library-tools input,#shelf :global(select){min-width:0;border:1px solid #595952;padding:8px 12px;color:var(--paper);background:var(--ink);font:17px/1.35 var(--type);height:44px;text-overflow:ellipsis}
+  .shelf-bar input,.shelf-bar select{display:block;width:100%;margin-top:5px}
+  .library-tools{align-items:baseline;padding:18px 0}
+  .library-tools form{flex:1;min-width:min(100%,300px);max-width:480px}
+  .library-tools input{flex:1 1 130px}
+  .library-tools details{margin-left:auto;max-width:420px;color:var(--fade)}
+  .library-tools p{margin:8px 0}
+  .library-tools details button+button{margin-left:20px}
+  button,summary,#shelf-intro a,.shelf-summary #shelf-feedback{color:var(--mint)}
+  button,summary{min-height:42px;padding:8px 0;cursor:pointer}
+  button:hover,summary:hover,#shelf-intro a:hover{color:var(--paper);text-decoration:underline}
+  button:disabled{opacity:.5;cursor:default}
+  .shelf-summary{padding:10px 0;border-bottom:1px solid var(--rule);color:var(--fade)}
+  #shelf-intro{padding:36px 0}
+  #shelf-intro p{max-width:59ch;color:var(--fade);margin:12px 0}
+  #shelf-intro a{display:inline-block;margin:8px 22px 4px 0}
+  #shelf-warning,#saved-note{color:#ff977c}
+  #shelf :global(article){display:flex;align-items:center;gap:12px 25px;border-bottom:1px solid var(--rule);padding-block:12px}
+  #shelf :global(.saved-entry){flex:1;min-width:0;overflow-wrap:anywhere}
+  #shelf :global(.saved-entry a){font-size:21px;padding:0}
+  #shelf :global(.saved-entry small){margin-top:4px}
+  #shelf :global(select){width:min(235px,35vw);font-size:16px}
+  #shelf :global(button){min-height:42px;color:var(--fade)}
+  #shelf :global(button:hover){color:var(--red)}
+  #shelf :global(.no-matches){color:var(--fade);margin:24px 0}
+  @media(max-width:720px){
+    .library-tools details{width:100%;max-width:none;margin:0}
+    #shelf :global(article){flex-wrap:wrap;justify-content:space-between}
+    #shelf :global(.saved-entry){flex-basis:100%}
+    #shelf :global(select){width:60%}
+    .shelf-bar label:first-child{flex-basis:100%}
+  }
+</style>

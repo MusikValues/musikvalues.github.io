@@ -18,6 +18,11 @@ const previous: Channel = {
 function rss(...items: string[]) {
   return `<rss version="2.0"><channel>${items.join('')}</channel></rss>`
 }
+test('a valid empty RSS edition keeps the last issue and reports no new items', async () => {
+  const xml=rss('<title>Sound</title><link>https://news.example/</link>')
+  const result=await collect(feed,previous,now,async()=>new Response(xml))
+  assert.deepEqual(result,{...previous,empty:true,checked:now.toISOString()})
+})
 
 function item({ title = story.title, url = story.url, date = published } = {}) {
   return `<item><title>${title}</title><link>${url}</link><pubDate>${date}</pubDate></item>`

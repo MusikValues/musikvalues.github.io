@@ -1,0 +1,47 @@
+---
+import Site from '../layouts/Site.astro'
+import {path} from '../lib/path'
+import {fullIndex} from '../lib/genre-index'
+import {genres} from '../lib/catalog'
+---
+<Site title="About Musik Values" active="about" description="Why the directory exists, how we select sources and how your library and country preferences work.">
+  <div class="pagehead">
+    <div class="eyebrow">Musik Values · About</div>
+    <h1>Follow the sound</h1>
+    <p>One record can lead you to a city, a community of musicians or the circuit inside a drum machine. Musik Values brings those starting points together. You can explore for free without an account.</p>
+    <p><a href="#selection">Selection</a> · <a href="#privacy">Privacy</a> · <a href="#changes">What’s new</a></p>
+  </div>
+  <section id="selection">
+    <h2>How we select sources</h2>
+    <div>
+      <p>We look for the closest available source. That may be an artist’s upload, an archive’s catalogue, a builder’s drawings, a label’s credits or a paper reporting a result. We link out so you can read the original context and hear the artist where they published.</p>
+      <p>Of {fullIndex.length.toLocaleString('en')} indexed styles, {genres.length} have full guides covering performance, studio work, research, community and DIY. Other entries vary in depth. A suggested search is a starting point for digging. A linked credit documents a contribution, and a technical comparison does not imply the artist used that equipment.</p>
+      <p>A connection to a country can mean a collaboration or recording location. Check the notes before drawing conclusions about an artist’s origins. We distinguish upload dates from documented release dates where available.</p>
+      <p>Preprints may change before publication. Forum posts represent individual experiences. Shops, publishers and artists set their own terms and prices. Inclusion is independent of donations.</p>
+      <p>Use “Report a link” to flag an error or <a href={path('contact/')}>contact us</a> about a missing source, a credit, rights or removal. <a href={path('sources/')}>See recent checks →</a></p>
+    </div>
+  </section>
+  <section id="privacy">
+    <h2>Privacy &amp; your library</h2>
+    <div>
+      <p>Musik Values stores your country choice and library in this browser when local storage is available. You can return to World, remove items, export a backup or clear site data in your browser. Clearing site data removes local preferences and saved items. Keep a backup before changing devices.</p>
+      <p>Search runs in the browser. The browser requests parts of our index according to the words you enter. Filters can appear in the address, browser history and links you share. Check the address before sending it to someone else.</p>
+      <p>GitHub Pages serves the site. Loading thumbnails or following a link can also connect your browser to a third party. These services receive network requests and apply their own policies. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub privacy statement ↗</a></p>
+      <p>Reports open as drafts for you to review. If you send an email, we receive your address, message and any details you include. Please send only the information needed to review the entry.</p>
+    </div>
+  </section>
+  <section id="changes">
+    <h2>What’s new</h2>
+    <div>
+      <p><strong>December 2026</strong> · Search across scenes, save individual recordings in <a href={path('saved/')}>My Library</a>, explore <a href={path('free-tools/')}>Free Tools</a> and check source status. You can share filters and send a correction from the page where you found the link.</p>
+      <p><a href="https://github.com/MusikValues/musikvalues.github.io/commits/main/" target="_blank" rel="noopener noreferrer">Full change history ↗</a></p>
+    </div>
+  </section>
+</Site>
+<style>
+  section{display:grid;grid-template-columns:1fr 2fr;border-top:1px solid var(--rule);padding:30px 0;gap:20px}
+  section p{max-width:70ch;font-size:19px}
+  p+p{margin-top:16px}
+  section a{color:var(--mint);text-decoration:underline;text-underline-offset:3px}
+  @media(max-width:720px){section{grid-template-columns:1fr}}
+</style>

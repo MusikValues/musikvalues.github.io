@@ -1,0 +1,6 @@
+---
+import {linkId,type Link} from '../lib/personal'
+const {url,title,source,kind,catalogId}=Astro.props as Link & {catalogId?:string}
+const target=url.startsWith('/')?url:new URL(url).href
+---
+<button type="button" class="library-save" data-kind={kind} data-title={title} data-source={source} data-bookmark={catalogId??linkId(target)} aria-label={'Save · '+title}>Save</button>

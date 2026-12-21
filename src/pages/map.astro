@@ -1,0 +1,246 @@
+---
+import Site from '../layouts/Site.astro'
+import {atlas,coverageBand} from '../lib/atlas'
+import {shapes} from '../lib/atlas-shapes'
+import {path} from '../lib/path'
+const covered=atlas.filter(c=>c.tracks)
+const mapped=atlas.filter(c=>shapes[c.code])
+const count=atlas.reduce((sum,c)=>sum+c.tracks,0)
+const totals=(n:number)=>n.toLocaleString('en')
+const starts=['RO','NL','BR','ZA','JP','JM'].map(code=>atlas.find(c=>c.code===code)!)
+---
+<Site active="map" title="World Map" description="Explore local recordings, artists, music styles, studios and venues by country or territory on the Musik Values world map.">
+  <div class="pagehead">
+    <div class="eyebrow">Listening atlas · {atlas.length} countries &amp; territories</div>
+    <h1>World <em>Map</em></h1>
+    <p>Select a place for a recording, local artists and links to studios and venues. The colours show how much music we have catalogued so far.</p>
+  </div>
+  <div class="toolbar">
+    <label for="atlas-place">Explore</label>
+    <select id="atlas-place">
+      <option value="">World</option>
+      {atlas.map(c=><option value={c.code}>{c.name}</option>)}
+    </select>
+    <button id="atlas-random">Surprise me ↗</button>
+    <a href={path('scenes/')}>Country directory →</a>
+  </div>
+  <div class="atlas">
+    <figure>
+      <div class="chart">
+        <svg id="map" viewBox="0 0 4320 2160" aria-hidden="true">
+          <defs>
+            <pattern id="grid" width="360" height="360" patternUnits="userSpaceOnUse"><path d="M0 360V0H360" stroke="#394541" fill="none" stroke-width="2"/></pattern>
+          </defs>
+          <rect width="4320" height="2160" fill="url(#grid)"/>
+          <path d="M0 1080H4320" stroke="#62716a" stroke-dasharray="14 14" stroke-width="2"/>
+          <path d={shapes.ZZ[2]} fill="#252624"/>
+          {mapped.map(c=>{
+            const [x,y,d]=shapes[c.code]
+            return <g data-map-code={c.code} data-x={x} data-y={y} class={'band-'+coverageBand(c.tracks)}>
+              <title>{c.name} · {totals(c.tracks)} recordings</title>
+              {d?<path d={d} fill-rule="evenodd"/>:<circle cx={x} cy={y} r={8}/>}
+            </g>
+          })}
+          <circle id="locator" fill="none" stroke="#fff4dd" stroke-width="2" vector-effect="non-scaling-stroke" pointer-events="none" visibility="hidden"/>
+        </svg>
+        <div class="controls">
+          <button id="zoom-in" aria-label="Zoom in">+</button>
+          <button id="zoom-out" aria-label="Zoom out">−</button>
+          <button id="zoom-reset">Fit world</button>
+        </div>
+        <div id="map-hint" aria-hidden="true">Choose a place</div>
+      </div>
+      <figcaption>
+        <div class="key">
+          <span>Recordings</span>
+          {['None yet','1–9','10–99','100–999','1,000+'].map((value,i)=><span class={'band-'+i}><i/>{value}</span>)}
+          <span class="selected"><i/>Selected</span>
+        </div>
+        <small>Zoom in and drag to explore. Use the list for small islands and the U.S. Outlying Islands. Choosing a place here previews the scene. Open its archive to browse locally.</small>
+      </figcaption>
+    </figure>
+    <aside aria-live="polite">
+      <div id="world">
+        <h2>{totals(count)}</h2>
+        <p>Recording credits across {covered.length} countries and territories. One track can belong to more than one place.</p>
+        <h3>Start with a scene</h3>
+        <div class="links">{starts.map(c=><a data-start={c.code} href={path(c.route)}>{c.name} →</a>)}</div>
+        <p>Local connections include collaborations and recording locations.</p>
+      </div>
+      <div id="scene" hidden>
+        <h2 id="place-name"></h2>
+        <p id="place-summary"></p>
+        <a id="open-scene"></a>
+        <div id="sample"></div>
+        <h3 id="artist-title">Artists &amp; collaborators</h3>
+        <div class="links" id="place-artists"></div>
+        <h3 id="styles-title">Recorded styles</h3>
+        <div class="links" id="place-styles"></div>
+        <h3>Local directory</h3>
+        <div class="links" id="place-market"></div>
+      </div>
+    </aside>
+  </div>
+  <small class="note">Made with <a href="https://www.naturalearthdata.com/about/terms-of-use/" target="_blank" rel="noopener noreferrer">Natural Earth ↗</a>. Simplified public domain map units and label positions. Colours reflect the archive’s coverage. Small places may be shown as dots.</small>
+  <script type="application/json" id="atlas-data" set:html={JSON.stringify(atlas).replaceAll('<','\\u003c')}/>
+</Site>
+<script>
+  import type {atlas} from '../lib/atlas'
+  import {code} from '../lib/scope'
+  import {path} from '../lib/path'
+  import {makeSaveButton} from '../lib/personal-client'
+  const el=(id:string)=>document.getElementById(id)!
+  const places=JSON.parse(el('atlas-data').textContent!) as typeof atlas
+  const byCode=new Map(places.map(c=>[c.code,c]))
+  const choices=places.filter(c=>c.tracks)
+  const selector=el('atlas-place') as HTMLSelectElement
+  const url=new URL(location.href)
+  const surface=document.querySelector<SVGSVGElement>('#map')!
+  const features=new Map(Array.from(surface.querySelectorAll<SVGGElement>('[data-map-code]'),node=>[node.dataset.mapCode!,node]))
+  const marker=document.querySelector<SVGCircleElement>('#locator')!
+  const format=(n:number,label:string)=>n.toLocaleString('en')+' '+label+(n===1?'':'s')
+  const link=(text:string,href:string)=>{
+    const a=document.createElement('a')
+    a.textContent=text
+    a.href=href
+    return a
+  }
+  const marketLabels:Record<string,string>={recording:'Studios',venues:'Venues',rehearsal:'Rehearsal'}
+  let zoom=1,x=2160,y=1080
+  function draw(){
+    const w=4320/zoom,h=2160/zoom
+    x=Math.max(w/2,Math.min(4320-w/2,x))
+    y=Math.max(h/2,Math.min(2160-h/2,y))
+    surface.setAttribute('viewBox',[x-w/2,y-h/2,w,h].join(' '))
+    surface.classList.toggle('zoomed',zoom>1)
+    marker.setAttribute('r',String(40/zoom))
+    ;(el('zoom-in') as HTMLButtonElement).disabled=zoom===8
+    ;(el('zoom-out') as HTMLButtonElement).disabled=zoom===1
+  }
+  function centre(node?:SVGGElement){
+    if(!node)return
+    x=Number(node.dataset.x)
+    y=Number(node.dataset.y)
+  }
+  el('zoom-in').onclick=()=>{if(zoom===1)centre(features.get(selector.value));zoom=Math.min(8,zoom*2);draw()}
+  el('zoom-out').onclick=()=>{zoom=Math.max(1,zoom/2);draw()}
+  el('zoom-reset').onclick=()=>{zoom=1;draw()}
+  function preview(value:string,persist=true){
+    const c=byCode.get(value)
+    const node=features.get(value)
+    selector.value=c?.code??''
+    if(persist){
+      url.searchParams.set('place',c?.code??'world')
+      history.replaceState(null,'',url)
+    }
+    el('world').hidden=!!c
+    el('scene').hidden=!c
+    surface.querySelector('.selected')?.classList.remove('selected')
+    marker.setAttribute('visibility',node?'visible':'hidden')
+    if(node){
+      node.classList.add('selected')
+      marker.setAttribute('cx',node.dataset.x!)
+      marker.setAttribute('cy',node.dataset.y!)
+      centre(node)
+    }else zoom=1
+    draw()
+    el('map-hint').textContent=c?.name??'Choose a place'
+    if(!c)return
+    const route=path(c.route)
+    el('place-name').textContent=c.name
+    el('place-summary').textContent=c.tracks?[format(c.tracks,'recording'),format(c.artists,'artist credit'),format(c.styles,'style')].join(' · '):'No recording linked yet. Explore the local sources or suggest one.'
+    const open=el('open-scene') as HTMLAnchorElement
+    open.href=route+(c.tracks?'#recordings':'')
+    open.textContent=c.tracks?'Browse recordings →':'Explore local sources →'
+    const sample=el('sample')
+    sample.replaceChildren()
+    if(c.sample){
+      const listen=link(c.sample.title+' ↗',c.sample.url)
+      listen.target='_blank'
+      listen.rel='noopener noreferrer'
+      sample.append(listen,makeSaveButton(c.sample.url,c.sample.title,c.name,'Recording'))
+    }else sample.append(link('Suggest a recording →',path('contact/')))
+    el('artist-title').hidden=!c.artistNames.length
+    el('styles-title').hidden=!c.styleNames.length
+    el('place-artists').replaceChildren(...c.artistNames.map(name=>link(name,route+'?artist='+encodeURIComponent(name)+'#recordings')))
+    el('place-styles').replaceChildren(...c.styleNames.map(s=>link(s.name,route+'?genre='+encodeURIComponent(s.id)+'#recordings')))
+    const market=path('market/?country='+c.code+'&local=1')
+    el('place-market').replaceChildren(...c.categories.map(key=>link(marketLabels[key],market+'&category='+key)),
+      link('Market ('+c.market+')',market),link('Latest',path('latest/?country='+c.code)))
+  }
+  selector.onchange=()=>preview(selector.value)
+  document.querySelectorAll<HTMLAnchorElement>('[data-start]').forEach(a=>a.onclick=e=>{
+    if(e.ctrlKey||e.shiftKey||e.altKey||e.metaKey)return
+    e.preventDefault()
+    preview(a.dataset.start!)
+  })
+  el('atlas-random').onclick=()=>{
+    const available=choices.filter(c=>c.code!==selector.value)
+    preview(available[Math.floor(Math.random()*available.length)].code)
+  }
+  let drag:{id:number;px:number;py:number;x:number;y:number;scale:number;moved:boolean}|undefined
+  const placeAt=(e:PointerEvent)=>(e.target as Element).closest<SVGGElement>('[data-map-code]')?.dataset.mapCode
+  surface.onpointerdown=e=>{
+    if(e.button!==0||!e.isPrimary)return
+    drag={id:e.pointerId,x,y,px:e.clientX,py:e.clientY,scale:4320/(zoom*surface.getBoundingClientRect().width),moved:false}
+  }
+  surface.onpointermove=e=>{
+    if(drag&&drag.id===e.pointerId){
+      const dx=e.clientX-drag.px,dy=e.clientY-drag.py
+      if(Math.hypot(dx,dy)>6)drag.moved=true
+      if(drag.moved&&zoom>1){
+        surface.setPointerCapture(e.pointerId)
+        x=drag.x-dx*drag.scale
+        y=drag.y-dy*drag.scale
+        draw()
+      }
+    }else{
+      const place=byCode.get(placeAt(e)??'')
+      el('map-hint').textContent=place?place.name+' · '+format(place.tracks,'recording'):byCode.get(selector.value)?.name??'Choose a place'
+    }
+  }
+  surface.onpointerup=e=>{
+    const key=placeAt(e)
+    if(drag?.id===e.pointerId&&!drag.moved&&key)preview(key)
+    drag=undefined
+  }
+  surface.onpointercancel=()=>{drag=undefined}
+  surface.onpointerleave=()=>{
+    if(!surface.hasPointerCapture(drag?.id??0))drag=undefined
+    el('map-hint').textContent=byCode.get(selector.value)?.name??'Choose a place'
+  }
+  preview(url.searchParams.get('place')?.toUpperCase()??code??'',false)
+</script>
+<style>
+  h1 em{color:var(--mint);font-weight:400}
+  .toolbar,.key,.links,.controls{display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap}
+  .toolbar{padding:14px 0;border-block:1px solid var(--rule)}
+  .toolbar a{margin-left:auto}
+  select{font:inherit;border:1px solid #68685d;padding:8px 12px;background:var(--ink);max-width:100%}
+  a,button,.links :global(a),#sample :global(a){color:var(--mint)}
+  a:hover,button:hover,.links :global(a:hover),#sample :global(a:hover){color:var(--paper);text-decoration:underline}
+  .atlas{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(266px,1fr);gap:32px;margin:26px 0}
+  figure{margin:0}
+  .chart{position:relative;background:#141e1d;border:1px solid var(--rule)}
+  svg{display:block;width:100%;aspect-ratio:2}
+  svg.zoomed{touch-action:none;cursor:grab}
+  g{fill:var(--land);stroke:#111110;stroke-width:1.75;cursor:pointer}
+  .band-0{--land:#52534d}.band-1{--land:#376562}.band-2{--land:#479e91}.band-3{--land:#77ddbd}.band-4{--land:#f4dfae}
+  .selected{--land:var(--red)}
+  g:hover{fill:white}
+  .controls{position:absolute;left:8px;bottom:8px;background:var(--ink);gap:0}
+  .controls button{padding:6px 11px;font-size:16px;border:1px solid var(--rule)}
+  .controls button:disabled{opacity:.5}
+  #map-hint{position:absolute;top:8px;left:8px;background:#111110da;padding:3px 8px;pointer-events:none;color:var(--paper);font-size:15px}
+  .key{margin:12px 0;font-size:15px}
+  i{display:inline-block;width:10px;height:10px;background:var(--land);margin-right:6px}
+  aside{border-top:3px solid var(--red);padding:15px 0;overflow-wrap:anywhere}
+  h2{font-size:clamp(29px,3vw,48px)}
+  h3{margin:18px 0 5px;font-weight:400;font-size:20px}
+  aside p{color:var(--fade);margin:8px 0 12px}
+  #sample{margin-top:14px;border-block:1px solid var(--rule);padding:10px 0}
+  #sample :global(a){display:block;font-size:19px;color:var(--paper);line-height:1.2}
+  .note{border-top:1px solid var(--rule);padding-top:16px}
+  @media(max-width:850px){.atlas{grid-template-columns:1fr;gap:14px}.toolbar a{margin-left:0}}
+  @media(max-width:550px){.controls{position:static}.key{gap:4px 12px}#map-hint{position:static}}
+</style>

@@ -1,0 +1,74 @@
+---
+import Site from '../layouts/Site.astro'
+import {sources} from '../lib/source-list'
+import {linkKey,status,type Check} from '../lib/source-status'
+import snapshot from '../data/source-checks.json'
+import {path} from '../lib/path'
+import {channels,lastChecked,timestamp} from '../lib/news'
+const lookup=new Map((snapshot as Check[]).map(c=>[c.url,c]))
+const rows=sources.flatMap(s=>{
+  const c=lookup.get(linkKey(s.url))
+  return c?[{...c,...s,report:status(c.code)}]:[]
+}).sort((a,b)=>b.checked.localeCompare(a.checked))
+const states=['Responded','Redirect','Review link','Restricted','Inconclusive']
+---
+<Site title="Source checks" active="sources" description="Review recent checks on music resources, browse publisher feed status and flag a broken link or incorrect credit.">
+  <div class="pagehead">
+    <div class="eyebrow">Editorial desk · Worldwide</div>
+    <h1>Source checks</h1>
+    <p>We rotate through links in guides, research, Free Tools and Market. Each scheduled run checks at most one page per service. Playback links and news feeds have separate checks.</p>
+    <p><a href={path('latest/#sources')}>News · {channels.filter(c=>c.success===c.checked&&c.success).length} of {channels.length} feeds refreshed {lastChecked&&' · '+timestamp(lastChecked)} →</a></p>
+  </div>
+  <section class="summary" aria-label="Status totals">
+    <div><strong>{rows.length.toLocaleString('en')} / {sources.length.toLocaleString('en')}</strong>Links checked</div>
+    {states.map(s=><div><strong>{rows.filter(r=>r.report===s).length}</strong>{s}</div>)}
+  </section>
+  <p class="note">A response confirms that a server returned headers. It cannot confirm the content, price or rights. We leave redirects for manual review. Some sites block automated requests, so a restriction or timeout does not mean a page is gone. HTTP 404 and 410 need review.</p>
+  <div class="filters">
+    <label class="typebox"><input type="search" id="source-query" placeholder="Search title or domain" aria-label="Search title or domain"/></label>
+    <select id="source-area" aria-label="Section"><option value="">All sections</option>{[...new Set(rows.map(r=>r.area))].sort().map(a=><option>{a}</option>)}</select>
+    <select id="source-state" aria-label="Status"><option value="">All results</option>{states.map(s=><option>{s}</option>)}</select>
+    <small id="source-count" role="status"></small>
+  </div>
+  <div class="checks">
+    {rows.map((r,i)=><a href={r.url} target="_blank" rel="noopener noreferrer" data-status={r.report} data-area={r.area} hidden={i>=40}>
+      <span>{r.title} ↗<small>{r.area} · {new URL(r.url).hostname}</small></span>
+      <span>{r.report} {r.code?'· '+r.code:''}
+        <small>{r.checked.slice(0,10)} UTC{r.reached&&r.reached!==r.checked?' · Last response '+r.reached.slice(0,10):''}</small>
+      </span>
+    </a>)}
+  </div>
+  <button class="load-more" id="source-more" hidden>Show more ↓</button>
+  <p class="note">See something wrong? Choose “Report a link” at the top, then select the entry to prepare a correction. <a href={path('about/')}>Read our selection policy →</a></p>
+</Site>
+<script>
+  const rows=[...document.querySelectorAll<HTMLElement>('.checks a')]
+  const query=document.querySelector<HTMLInputElement>('#source-query')!
+  const area=document.querySelector<HTMLSelectElement>('#source-area')!
+  const state=document.querySelector<HTMLSelectElement>('#source-state')!
+  const more=document.getElementById('source-more')!
+  let limit=40
+  const titles=rows.map(a=>a.textContent!.toLowerCase())
+  function show(){
+    let n=0
+    const term=query.value.trim().toLowerCase()
+    rows.forEach((a,i)=>{
+      const match=(!area.value||area.value===a.dataset.area)&&(!state.value||state.value===a.dataset.status)&&titles[i].includes(term)
+      a.hidden=!match||++n>limit
+    })
+    more.hidden=n<=limit
+    document.getElementById('source-count')!.textContent=n?Math.min(limit,n)+' of '+n:'No matching checks'
+  }
+  for(const field of [query,area,state])field.oninput=()=>{limit=40;show()}
+  more.onclick=()=>{limit+=40;show()}
+  show()
+</script>
+<style>
+  .summary{display:flex;gap:14px 36px;flex-wrap:wrap;border-block:1px solid var(--rule);padding:20px 0}
+  strong{display:block;color:var(--mint);font-size:26px;font-weight:400}
+  .checks a{display:grid;grid-template-columns:2fr 1fr;gap:14px;padding:15px 0;border-bottom:1px solid var(--rule);overflow-wrap:anywhere}
+  .checks a[data-status="Review link"] span+span{color:var(--red)}
+  .note{max-width:76ch;color:var(--fade);margin:24px 0}
+  .note a{color:var(--mint)}
+  @media(max-width:570px){.checks a{grid-template-columns:1fr;gap:6px}}
+</style>

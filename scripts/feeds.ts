@@ -7,6 +7,7 @@ export interface Channel {
   source: string
   checked: string
   success: string | null
+  empty?: boolean
   items: Headline[]
 }
 export interface Snapshot { channels: Channel[] }
@@ -140,7 +141,16 @@ export async function collect(feed: Feed, previous: Channel | undefined, now:Dat
       if (size > 3500000) { await reader.cancel(); throw Error('Feed exceeds size limit') }
       xml += decoder.decode(part.value, {stream:true})
     }
-    const items = parseFeed(xml + decoder.decode(), now)
+    xml+=decoder.decode()
+    const items = parseFeed(xml, now)
+    // A named channel (e.g. arXiv on a quiet day) can publish an empty issue.
+    // Truncated editions and rejected/undated items are still refresh failures.
+    if(!items.length&&/<\/channel>\s*<\/rss>\s*$/i.test(xml)&&!/<item\b/i.test(xml)){
+      const channel=parser.parse(xml).rss?.channel
+      if(channel?.title&&channel.link&&channel.item===undefined){
+        return {source:feed.source,checked,empty:true,success:previous?.success??null,items:previous?.items??[]}
+      }
+    }
     if (!items.length) throw Error('No recent, dated entries')
     return {source:feed.source,checked,success:checked,items}
   } catch (e) {

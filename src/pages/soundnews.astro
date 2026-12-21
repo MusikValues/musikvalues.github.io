@@ -4,6 +4,7 @@ import RegionalReading from '../components/RegionalReading.astro'
 import Site from '../layouts/Site.astro'
 import Icon from '../components/Icon.astro'
 import Thumbnail from '../components/Thumbnail.astro'
+import Save from '../components/Save.astro'
 import {science,topics,formats,publications} from '../lib/soundnews'
 import {displayDate,timestamp} from '../lib/news'
 import {path} from '../lib/path'
@@ -39,6 +40,7 @@ const paths=Array.from({length:43},(_,i)=>Array.from({length:141},(_,j)=>{
       <small>Acoustical Society of America · Conference report · <time datetime="2026-12-16">16 Dec 2026</time> ↗</small>
     </div>
   </a>
+  <div class="save-feature"><Save url={saw} title="Why does a bent saw sing?" source="Acoustical Society of America" kind="Article"/></div>
   <section aria-labelledby="research-title">
     <div class="listbar"><h2 id="research-title">Research feed<span class="local-only"> · <span data-place/></span></h2><small id="result-count" role="status">{science.length} articles</small></div>
     <form class="filters" role="search" aria-label="Filter sound research">
@@ -68,6 +70,7 @@ const paths=Array.from({length:43},(_,i)=>Array.from({length:141},(_,j)=>{
           <div class="publisher"><strong>{formats[s.format]}</strong><small>{s.source.replace(' · Acoustics.org','')}</small></div>
           <Icon name="out"/>
         </a>
+        <Save url={s.url} title={s.title} source={s.source} kind="Article"/>
       </article>)}
       <p class="notice" hidden={science.length>0}>{science.length?'No articles match these filters. Try another topic or reset the filters.':'No recent research articles are available. Explore the publications below.'}</p>
     </div>
@@ -80,7 +83,7 @@ const paths=Array.from({length:43},(_,i)=>Array.from({length:141},(_,j)=>{
     <div class="publishers">
       {publications.map(p=><a href={p.url} target="_blank" rel="noopener noreferrer">
         <strong>{p.source} ↗</strong>
-        <small>{p.success?(p.success===p.checked?'Updated ':'Cached from ')+timestamp(p.success):'Awaiting an update'}</small>
+        <small>{p.empty?'No new items'+(p.success?' · Last items from '+timestamp(p.success):''):p.success?(p.success===p.checked?'Updated ':'Cached from ')+timestamp(p.success):'Awaiting an update'}</small>
       </a>)}
     </div>
     <a href={path('research/')}>Explore studies, innovation and archives →</a>
@@ -145,7 +148,9 @@ const paths=Array.from({length:43},(_,i)=>Array.from({length:141},(_,j)=>{
   .preprints{padding:10px 0;border-bottom:1px solid var(--rule)}
   .preprints a{color:var(--mint)}
   .filters button{padding:8px 10px}
-  .reports a{display:grid;grid-template-columns:94px auto minmax(0,1fr) 18% 22px;gap:clamp(14px,2vw,28px);align-items:center;border-bottom:1px solid var(--rule);padding:20px 0;overflow-wrap:anywhere}
+  .feature[hidden]+.save-feature{display:none}
+  .reports article{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px;align-items:center;border-bottom:1px solid var(--rule)}
+  .reports a{display:grid;grid-template-columns:94px auto minmax(0,1fr) 18% 22px;gap:clamp(14px,2vw,28px);align-items:center;padding:20px 0;overflow-wrap:anywhere}
   .reports time{color:var(--red);font-size:15px}
   .reports :global(.thumb){width:clamp(78px,8vw,112px);aspect-ratio:1.28}
   h3{margin:3px 0;font-size:clamp(19px,1.55vw,24px);line-height:1.17}
@@ -157,6 +162,8 @@ const paths=Array.from({length:43},(_,i)=>Array.from({length:141},(_,j)=>{
   .publishers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));column-gap:28px;margin-bottom:20px}
   .publishers a{border-top:1px solid var(--rule);padding:15px 0}
   @media(max-width:760px){
+    .reports article{display:block;padding-bottom:10px}
+    .reports a{padding-bottom:6px}
     .heading{padding-top:25px}.sources{text-align:left}
     .feature{display:flex;flex-direction:column;align-items:start;gap:18px}
     .feature svg{height:144px}

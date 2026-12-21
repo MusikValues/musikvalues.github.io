@@ -149,6 +149,7 @@ const artistPath=(name:string,scene='tekno')=>'?scene='+scene+'&artist='+encodeU
       </select>
       <button type="reset" hidden>Clear filters</button>
     </form>
+    <div id="save-artist"></div>
     <div id="artist-info">
       {roster.map(({name,links,catalogs,across})=><aside hidden data-artist={name}>
         <h3>{name}</h3>
@@ -294,6 +295,7 @@ const artistPath=(name:string,scene='tekno')=>'?scene='+scene+'&artist='+encodeU
   }
 </style>
 <script>
+  import {makeSaveButton,refreshSaved} from '../lib/personal-client'
   function openDirectory(){
     if(location.hash==='#artists')document.querySelector<HTMLDetailsElement>('#artists>details')!.open=true
   }
@@ -316,6 +318,10 @@ const artistPath=(name:string,scene='tekno')=>'?scene='+scene+'&artist='+encodeU
   }
   data.remove()
   const initial=Array.from(document.querySelectorAll<HTMLElement>('.record-grid article'))
+  function addSave(article:HTMLElement,r:Recording){
+    article.querySelector('.credit')!.append(makeSaveButton(r.url,r.artist+' — '+r.title,'Romania · '+r.service,'Recording'))
+  }
+  initial.forEach((article,index)=>addSave(article,catalog[index]))
   const rows=catalog.map((row,index)=>{
     const names=row.names??[row.artist]
     const text=normalize([row.artist,...names,row.title,row.note,row.stamp,row.format,row.city,scenes[row.scene],
@@ -369,6 +375,7 @@ const artistPath=(name:string,scene='tekno')=>'?scene='+scene+'&artist='+encodeU
     }
     for(const alt of r.alternates??[])external(alt.url,alt.service)
     if(r.source)external(r.source,'Source')
+    addSave(article,r)
     return article
   }
   let visible:typeof rows=[]
@@ -377,6 +384,7 @@ const artistPath=(name:string,scene='tekno')=>'?scene='+scene+'&artist='+encodeU
     const chunk=visible.slice(shown,shown+pageSize).map(card)
     if(!shown)grid.replaceChildren(...chunk)
     else grid.append(...chunk)
+    refreshSaved()
     shown+=chunk.length
     more.hidden=shown===visible.length
     more.textContent='Show more recordings ('+shown+' of '+visible.length+')'
@@ -393,6 +401,9 @@ const artistPath=(name:string,scene='tekno')=>'?scene='+scene+'&artist='+encodeU
     const credits=new Set(rows.filter(({row})=>!scene.value||row.scene===scene.value).flatMap(r=>r.names))
     for(const option of artist.options)option.hidden=!!option.value&&!credits.has(option.value)
     if(artist.value&&!credits.has(artist.value))artist.value=''
+    const saveArtist=document.getElementById('save-artist')!
+    saveArtist.replaceChildren()
+    if(artist.value)saveArtist.append(makeSaveButton(location.pathname+'?artist='+encodeURIComponent(artist.value)+'#recordings',artist.value,'Romania','Artist'))
     for(const entry of info){
       entry.hidden=entry.dataset.artist!==artist.value
       if(!entry.hidden){

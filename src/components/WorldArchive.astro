@@ -12,7 +12,7 @@ const familyIds=[...new Set(styles.map(g=>g.family))].sort((a,b)=>groups[a].loca
 const date=new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'})
 const artistUrl=(artist:string)=>path(route)+'?artist='+encodeURIComponent(artist)+'#recordings'
 ---
-{tracks.length>0&&<section id="recordings">
+{tracks.length>0&&<section id="recordings" data-country-name={name}>
   <div class="top">
     <h2>{tracks.every(r=>r.repertoire)?'Community recordings':tracks.some(r=>r.repertoire)?'Underground and community recordings':'Underground recordings'}</h2>
     <a href="#artists">{artists.length} {artists.length===1?'artist or project':'artists and projects'} ↓</a>
@@ -37,7 +37,7 @@ const artistUrl=(artist:string)=>path(route)+'?artist='+encodeURIComponent(artis
     </select>
     <button type="reset">Clear filters</button>
   </form>
-  <small role="status">{tracks.length} recordings</small>
+  <div class="top"><small role="status">{tracks.length} recordings</small><span id="save-artist"></span></div>
   <div class="music-list">
     {tracks.map(t=>{
       const tags=styles.filter(g=>t.genres.includes(g.id))
@@ -95,9 +95,15 @@ const artistUrl=(artist:string)=>path(route)+'?artist='+encodeURIComponent(artis
   sup{font-size:14px}
 </style>
 <script>
+  import {makeSaveButton,refreshSaved} from '../lib/personal-client'
   import {artistQuery} from '../lib/artist-search'
   const section=document.querySelector<HTMLElement>('#recordings')
   if(section){
+    const country=section.dataset.countryName!
+    const saveArtist=(name:string)=>makeSaveButton(location.pathname+'?artist='+encodeURIComponent(name)+'#recordings',name,country,'Artist')
+    for(const entry of section.querySelectorAll<HTMLElement>('.artist[data-member]')){
+      entry.append(saveArtist(entry.dataset.member!))
+    }
     const form=section.querySelector('form')!
     const fields=Array.from(form.querySelectorAll<HTMLInputElement|HTMLSelectElement>('input,select'))
     const grid=section.querySelector<HTMLElement>('.music-list')!
@@ -108,7 +114,16 @@ const artistUrl=(artist:string)=>path(route)+'?artist='+encodeURIComponent(artis
     const source=new URL(location.href)
     let visible=rows,shown=0
     function next(){
-      for(const row of visible.slice(shown,shown+36))grid.append(row.el)
+      for(const {el} of visible.slice(shown,shown+36)){
+        if(!el.querySelector('.library-save')){
+          const a=el.querySelector<HTMLAnchorElement>('a.play')!
+          const source=a.querySelector('small')!.textContent!
+          const title=a.querySelector('span:last-child')!.textContent!.slice(0,-source.length)
+          el.querySelector('.related')!.append(makeSaveButton(a.href,title,country+' · '+source.replace(/ ↗$/,''),'Recording'))
+        }
+        grid.append(el)
+      }
+      refreshSaved()
       shown=grid.childElementCount
       more.hidden=shown>=visible.length
       status.textContent=!visible.length?'No matches. Try clearing a filter.':
@@ -128,6 +143,9 @@ const artistUrl=(artist:string)=>path(route)+'?artist='+encodeURIComponent(artis
       }
       history.replaceState(null,'',source)
       const artist=get('artist'),genre=get('genre'),text=norm(artistQuery(get('q').trim()))
+      const save=section!.querySelector('#save-artist')!
+      save.replaceChildren()
+      if(artist)save.append(saveArtist(artist))
       visible=rows.filter(({data:d,text:s})=>(!artist||artist===d.artist)&&(!genre||d.genre!.split(' ').includes(genre))
         &&(!family||d.family!.split(' ').includes(family))&&s.includes(text))
       if(get('order')==='oldest')visible.sort((a,b)=>(a.data.date||'z').localeCompare(b.data.date||'z'))

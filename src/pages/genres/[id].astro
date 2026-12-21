@@ -31,6 +31,7 @@ const more=g&&parent?related(g.id).filter(k=>k!==parent.id&&!parent.children.som
       <h1>{g.name}</h1>
       <p>{g.intro}</p>
       <SoundLink name={g.name}/>
+      <button class="library-save" type="button" data-title={g.name} data-bookmark={'style-'+g.id}>Save</button>
       {more.length>0&&<div class="related">Related {more.map(id=><a href={genrePath(id)}>{labelOf(id)}</a>)}</div>}
     </div>
   </div>

@@ -8,6 +8,9 @@ import { countries } from '../src/lib/countries.ts'
 import {scienceFor} from '../src/lib/science.ts'
 import {sceneFor} from '../src/lib/world.ts'
 import {market} from '../src/lib/market.ts'
+import {toolLibrary} from '../src/lib/free-tools.ts'
+import {collectionLibrary} from '../src/lib/collections.ts'
+import {directorySections} from '../src/lib/directory-sections.ts'
 import {writeFileSync} from 'node:fs'
 import {publicSite} from '../src/lib/seo.ts'
 
@@ -102,7 +105,14 @@ if(!home.includes('id="welcome"')||!home.includes('href="'+base+'genres/"'))thro
 check(base+'genres/','home')
 check(base+'soundnews/','home')
 const library: {url:string, id:string, title:string}[] = JSON.parse(readFileSync('dist/library.json', 'utf8'))
-if (library.length !== fullIndex.length + links.length + countries.length + market.length + 2) throw Error('Incomplete library index')
+if (library.length !== fullIndex.length + links.length + countries.length + market.length + 2 + toolLibrary.length + collectionLibrary.length + directorySections.length) throw Error('Incomplete library index')
+for(const section of directorySections)check(base+section.id+'/','Directory')
+const toolsHTML=readFileSync('dist/free-tools/index.html','utf8')
+for(const t of toolLibrary){
+  if(!library.some(r=>r.id===t.id&&r.url===t.url)||!toolsHTML.includes('data-bookmark="'+t.id+'"'))throw Error('Missing tool '+t.title)
+}
+const manifest=JSON.parse(readFileSync('dist/search/catalog.json','utf8'))
+for(const [file] of Object.values(manifest.prefixes) as [string,number][])check(base+'search/'+file+'.json','Universal Search')
 check(base+'market/','library.json')
 const directory=readFileSync('dist/market/index.html','utf8')
 const bookmarks=new Set(Array.from(directory.matchAll(/data-bookmark="(market-[^"]+)"/g),m=>m[1].replaceAll('&#39;',"'")))

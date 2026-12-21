@@ -1,6 +1,7 @@
 ---
 import '../styles/site.css'
 import Icon from '../components/Icon.astro'
+import SourceReport from '../components/SourceReport.astro'
 import {path} from '../lib/path'
 import {byId,sections} from '../lib/catalog'
 import {featuredRecording} from '../lib/music'
@@ -16,7 +17,7 @@ const seo=pageMeta({
   title,description,site:Astro.site,base:path(),pathname:Astro.url.pathname,images:socialImages,
   recording:style&&!byId.has(style)?featuredRecording(style):undefined
 })
-const nav = {genres:'Genres',listen:'Listen',latest:'Latest',soundnews:'SoundNews',...Object.fromEntries(Object.entries(sections).map(([id,s])=>[id,s.name])),market:'Market'}
+const nav = {genres:'Genres',listen:'Listen',latest:'Latest',soundnews:'SoundNews',...Object.fromEntries(Object.entries(sections).map(([id,s])=>[id,s.name])),'free-tools':'Free Tools',market:'Market'}
 ---
 <!doctype html>
 <html lang="en">
@@ -69,30 +70,41 @@ const nav = {genres:'Genres',listen:'Listen',latest:'Latest',soundnews:'SoundNew
       <div class="tools">
         <select id="local-scene" aria-label="Choose country"><option value="">World</option></select>
         <button id="find" aria-label="Search catalog" aria-haspopup="dialog"><Icon name="search"/><span>Search</span><kbd>/</kbd></button>
-        <a href={path('saved/')} id="saved" title="Saved resources" aria-label="Saved resources" aria-current={active==='saved'?'page':undefined}><Icon name="save"/></a>
+        <a href={path('saved/')} id="saved" title="My Library" aria-label="My Library" aria-current={active==='saved'?'page':undefined}><Icon name="save"/></a>
         <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><Icon name="menu"/></button>
       </div>
     </div>
   </header>
   <div class:list={['wrap','scopebar',{'local-only':active==='home'}]}>
     <a id="scope-archive" href={path('scenes/')}>Browse all countries →</a>
+    <a href={path('map/')} aria-current={active==='map'?'page':undefined}>World Map</a>
+    <a href={path('explore/')} aria-current={active==='explore'?'page':undefined}>Music Explorer</a>
+    <a href={path('collections/')} aria-current={active==='collections'?'page':undefined}>Collections</a>
     <small id="scope-size"></small>
     <button id="scope-reset" hidden>Back to World</button>
     <span id="scope-error" hidden role="alert">Could not load local data. Reload to try again.</span>
+    {active!=='home'&&active!=='saved'&&<SourceReport/>}
   </div>
   <main class="wrap" id="main"><slot/></main>
   <footer class="wrap">
     <a href={path()}>Musik Values</a>
     {seo.indexable&&<button type="button" id="share-page" hidden aria-live="polite">Share this page</button>}
-    <a href={path('latest/#sources')}>News sources</a>
+    <a href={path('sources/')}>Source checks</a>
+    <a href={path('about/')}>About &amp; privacy</a>
+    <a href={path('saved/')}>My Library</a>
     <a href={path('contact/')} aria-current={active==='contact'?'page':undefined}>Contact</a>
     <a href={path('donations/')} aria-current={active==='donations'?'page':undefined}>Donations</a>
     <a href={source + '#software-license-and-content-rights'}>Source code · MPL 2.0</a>
     <a href="#main">Back to top ↑</a>
   </footer>
   <dialog id="searchBox" aria-label="Search catalog">
-    <div class="dialogbar"><Icon name="search"/><input autofocus type="search" aria-label="Search genres, artists and resources" placeholder="Search genres, artists and resources" autocomplete="off"/><button aria-label="Close"><Icon name="close"/></button></div>
-    <div id="hits" aria-live="polite"></div>
+    <div class="dialogbar"><Icon name="search"/><input autofocus type="search" aria-label="Search genres, artists and resources" placeholder="Artist, track, genre, gear…" autocomplete="off"/><button aria-label="Close"><Icon name="close"/></button></div>
+    <div class="search-refine">
+      <select aria-label="Search in country" id="search-country"><option value="">Worldwide</option></select>
+      <select aria-label="Search category" id="search-category"><option value="">All categories</option></select>
+      <small id="search-status" role="status"></small>
+    </div>
+    <div id="hits"></div>
   </dialog>
   <script>
     import '../lib/client'

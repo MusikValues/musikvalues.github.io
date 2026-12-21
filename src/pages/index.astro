@@ -3,9 +3,14 @@ import Site from '../layouts/Site.astro'
 import AlbumArt from '../components/AlbumArt.astro'
 import Icon from '../components/Icon.astro'
 import Ribbon from '../components/Ribbon.astro'
+import Discover from '../components/Discover.astro'
 import {path} from '../lib/path'
 import {fullIndex} from '../lib/genre-index'
 const sections=[
+  ['explore','Music Explorer','Start with a sound and follow its connections to other styles.'],
+  ['map','World Map','Visit a local scene through its artists, recordings and venues.'],
+  ['free-tools','Free Tools','Choose music software, plug-ins and design files for your setup.'],
+  ['collections','Collections','Dig through field recordings, music theory, radio, labels, events and open calls.'],
   ['studio','Studio','Hear how musicians play, record, mix and master their work.'],
   ['research/styles','Research','Find studies and discoveries by musical style, from rhythm to acoustics.'],
   ['communities','Communities','Join the conversations where musicians trade techniques and ideas.'],
@@ -35,6 +40,7 @@ const sections=[
     <div class="sleeve-art"><AlbumArt/></div>
   </section>
   <Ribbon/>
+  <Discover/>
   <section class="routes" aria-label="Explore the directory">
     {sections.map(([key,title,description])=><a href={path(key+'/')}>
       <h2>{title}<Icon name="right"/></h2>
@@ -81,10 +87,10 @@ const sections=[
   .start .explore{background:var(--red);color:var(--ink);padding:11px 20px;border-radius:4px}
   .explore:hover{background:var(--paper)}
   .scenes :global(svg){color:var(--mint)}
-  .routes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:32px 0 34px;border-bottom:1px solid var(--rule)}
+  .routes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));row-gap:32px;padding:32px 0 34px;border-bottom:1px solid var(--rule)}
   .routes a{padding:0 25px;border-left:1px solid var(--rule)}
-  .routes a:first-child{padding-left:0;border:0}
-  .routes a:last-child{padding-right:0}
+  .routes a:nth-child(4n+1){padding-left:0;border:0}
+  .routes a:nth-child(4n){padding-right:0}
   .routes h2{justify-content:space-between;font-size:clamp(22px,1.95vw,30px);gap:8px}
   .routes h2 :global(svg){color:var(--red)}
   .routes p,.browse{color:var(--fade);font-size:17px}

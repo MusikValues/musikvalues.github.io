@@ -23,7 +23,7 @@ const sections:Record<string,[string,string]>={
   'listen/underground/':['Underground music by genre','Listen to independent artists and small labels across genres. Search by artist or recording and explore the local scenes behind the music.'],
   'listen/commercial/':['Commercial music by genre','Browse major artists and crossover releases by musical style. Search for a recording or compare it with underground selections.'],
   'listen/repertoire/':['Traditional music and historical recordings','Explore repertoire by genre, from field recordings and historical performances to the origins of local scenes.'],
-  'saved/':['Saved resources','Return to the recordings, links and music resources you saved in this browser.']
+  'saved/':['My Library','Return to recordings, tools, collections and articles saved in this browser.']
 }
 
 function genreSummary(name:string,recording:PageMeta['recording']){

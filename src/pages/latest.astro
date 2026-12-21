@@ -3,6 +3,7 @@ import {storyCountries} from '../lib/news-regions'
 import Site from '../layouts/Site.astro'
 import Icon from '../components/Icon.astro'
 import Thumbnail from '../components/Thumbnail.astro'
+import Save from '../components/Save.astro'
 import {stories,channels,lastChecked,timestamp,displayDate} from '../lib/news'
 import {desks,sectionDesks} from '../lib/feeds'
 import {path} from '../lib/path'
@@ -36,15 +37,18 @@ const successful=channels.filter(c=>c.success&&c.success===c.checked).length
     <span id="news-count" class="mono" aria-live="polite"></span>
   </div>
   <section id="headlines">
-    {stories.map((s,i)=><a href={s.url} target="_blank" rel="noopener noreferrer" data-countries={storyCountries(s).join(' ')} data-source={s.source} data-desk={s.desk}
+    {stories.map((s,i)=><article data-countries={storyCountries(s).join(' ')} data-source={s.source} data-desk={s.desk}
       data-areas={Object.entries(sectionDesks).filter(([,topics])=>topics.includes(s.desk)).map(([id])=>'area-'+id).join(' ')}
       data-family={s.family} hidden={i>=20}>
+      <a href={s.url} target="_blank" rel="noopener noreferrer">
       <time datetime={s.date} title={timestamp(s.date)}>{displayDate(s.date)}</time>
       <Thumbnail item={s}/>
       <strong>{s.title}{s.url.endsWith('/sunny-side-festival-returns-to-malta-for-its-2027-edition/')&&<small>Featuring Priku from Romania</small>}</strong>
       <div>{s.source}<small>{s.section}</small></div>
       <Icon name="out"/>
-    </a>)}
+      </a>
+      <Save url={s.url} title={s.title} source={s.source} kind="Article"/>
+    </article>)}
     <p class="notice" hidden>No headlines match these filters. Try another source or reset the filters.</p>
   </section>
   <button class="load-more">Show more ↓</button>
@@ -62,7 +66,7 @@ const successful=channels.filter(c=>c.success&&c.success===c.checked).length
         <span>
         <strong>{c.source} ↗</strong>
         <small>{c.checked?'Checked '+timestamp(c.checked):'Awaiting first check'}</small>
-        <small class:list={{warn:c.success!==c.checked}}>{c.success===c.checked&&c.success?'Updated':c.success?'Cached from '+timestamp(c.success):'Unavailable'}</small>
+        <small class:list={{warn:!c.empty&&c.success!==c.checked}}>{c.empty?'No new items'+(c.success?' · Last items from '+timestamp(c.success):''):c.success===c.checked&&c.success?'Updated':c.success?'Cached from '+timestamp(c.success):'Unavailable'}</small>
         </span>
       </a>)}
     </div>
@@ -84,7 +88,7 @@ const successful=channels.filter(c=>c.success&&c.success===c.checked).length
   const search=document.querySelector<HTMLInputElement>('#q')!
   const selectors=Array.from(document.querySelectorAll<HTMLSelectElement>('.filters select'))
   const more=document.querySelector<HTMLButtonElement>('.load-more')!
-  const articles=Array.from(document.querySelectorAll<HTMLElement>('#headlines a'))
+  const articles=Array.from(document.querySelectorAll<HTMLElement>('#headlines article'))
   if(code)for(const select of selectors)for(const option of [...select.options]){
     if(option.value&&!articles.some(row=>inScope(row)&&(row.dataset[select.id]===option.value||row.dataset.areas?.split(' ').includes(option.value))))option.remove()
   }
@@ -123,3 +127,11 @@ const successful=channels.filter(c=>c.success&&c.success===c.checked).length
   more.onclick=()=>{limit+=20;refresh()}
   refresh()
 </script>
+<style>
+  #headlines article{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:22px;align-items:center;border-bottom:1px solid var(--rule)}
+  #headlines article a{border:0}
+  @media(max-width:850px){
+    #headlines article{display:block;padding-bottom:10px}
+    #headlines article a{padding-bottom:6px}
+  }
+</style>

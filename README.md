@@ -30,6 +30,22 @@ The public inbox is set in `src/lib/support.ts`. Contact links open the visitor'
 
 To enable contributions, confirm the owner and destination, then set the repository variable `PUBLIC_DONATION_URL` to the complete public Ko-fi, GitHub Sponsors or PayPal.Me profile URL. For a local build, use a local environment variable with the same name. Only a public URL belongs here. Build again and verify the link and recipient before announcing it. Clear the variable and rebuild to disable contributions.
 
+## Exploring and saving music
+
+Press `/` to search worldwide by artist, recording, style, country or resource. The country filter in the search dialog is independent of the main country selector. The static index is split into prefix files under `/search/`. Three letters start a partial word match. Shorter words match complete tokens.
+
+[My Library](https://musikvalues.github.io/saved/) reads existing browser bookmarks and supports named collections. Export the library before clearing browser data or changing devices. Import merges missing items from a trusted JSON backup. Files stay local.
+
+- [Music Explorer](https://musikvalues.github.io/explore/) connects related styles and their recordings. Shared genre families are listed separately from documented links.
+- [World Map](https://musikvalues.github.io/map/) uses simplified [Natural Earth public domain data](https://www.naturalearthdata.com/about/terms-of-use/). The country selector also covers dispersed territories without a single map position.
+- [Free Tools](https://musikvalues.github.io/free-tools/) filters software by platform and supported format. [Collections](https://musikvalues.github.io/collections/) covers listening archives, theory, radio, labels, events and opportunities.
+
+## Checking sources
+
+The [source report](https://musikvalues.github.io/sources/) shows a rotating sample of reviewed directory URLs. The scheduled build runs `pnpm check:sources` before building. Run `pnpm check:sources 30` to check up to 30 services locally. The script retains the last response date, separates redirects and restrictions from missing pages, excludes dedicated feed and playback services, and pauses checks on a restricted service for seven days. It does not follow redirects or remove catalog entries. Review a flagged link in context before changing it.
+
+Use **Report a link** and select an external source to prepare an email draft. The site does not send corrections automatically.
+
 ## Project reports
 
 [Pilot scorecard](beta/scorecard.html) · [Editorial coverage](COVERAGE.md) · [Genre review](GENRE-GAPS.md)

@@ -62,7 +62,10 @@ type Listing={name:string;category:string;also?:string[];kind:string;country:str
 function listing(row:Listing){
   const place=row.country==='*'?'International':[row.city,countryName(row.country)].filter(Boolean).join(', ')
   const location=row.related?'Related to '+place+' · External source':place
-  const id='market-'+encodeURIComponent(row.url)
+  // Keep the original bookmark ID after the Pan House site moved.
+  const key=row.url==='https://angelharpsgrenada.com/index.php?option=com_sppagebuilder&view=page&id=77&Itemid=2143'
+    ?'https://angelharpsgrenada.com/about-us/pan-house-project':row.url
+  const id='market-'+encodeURIComponent(key)
   const tags=[row.category,...row.also??[]]
   const audit=venueAudit.get(row.url)
   const source=row.imported?'Imported product · Regional storefront':

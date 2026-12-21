@@ -1,0 +1,106 @@
+---
+import {path} from '../lib/path'
+import {contactEmail} from '../lib/support'
+---
+<button id="report-mode" hidden type="button" aria-pressed="false">Report a link</button>
+<aside id="report-hint" hidden>
+  <span role="status">Choose a source on this page to report it.</span>
+  <button type="button" id="report-general">Suggest a source</button>
+  <button type="button" id="report-cancel">Cancel</button>
+</aside>
+<dialog id="report-window" aria-labelledby="report-title">
+  <form method="dialog">
+    <div><h2 id="report-title">Help improve this entry</h2><button aria-label="Close report">×</button></div>
+    <p id="report-source"></p>
+    <small id="report-status" role="status"></small>
+    <label>What needs attention?
+      <select id="report-kind">
+        <option>Broken link</option><option>Correct a credit or date</option>
+        <option>Access or pricing changed</option><option>Suggest a source</option>
+        <option>Rights or attribution</option>
+      </select>
+    </label>
+    <label>Draft for {contactEmail}<textarea id="report-body" readonly rows="6"></textarea></label>
+    <small>Edit the draft in your email app before sending. Use public links only. Nothing is sent automatically.</small>
+    <div><a id="report-mail">Open email app ↗</a><button type="button" id="report-copy">Copy draft</button></div>
+    <a href={path('sources/')}>How we check sources →</a>
+  </form>
+</dialog>
+<script>
+  import {contactLink} from '../lib/support'
+  import {path} from '../lib/path'
+  import {linkKey,status,reportText,type Check} from '../lib/source-status'
+  const mode=document.querySelector<HTMLButtonElement>('#report-mode')!
+  const main=document.querySelector('main')!
+  const hint=document.getElementById('report-hint')!
+  const modal=document.querySelector<HTMLDialogElement>('#report-window')!
+  const kind=document.querySelector<HTMLSelectElement>('#report-kind')!
+  const body=document.querySelector<HTMLTextAreaElement>('#report-body')!
+  const copy=document.querySelector<HTMLButtonElement>('#report-copy')!
+  const info=document.getElementById('report-status')!
+  let target:{title:string;url:string}|undefined
+  let checks:Promise<Check[]>|undefined
+  function select(active:boolean){
+    hint.hidden=!active
+    main.classList.toggle('reporting',active)
+    mode.setAttribute('aria-pressed',String(active))
+  }
+  function draft(){
+    body.value=reportText(kind.value,location.href,target)
+    document.querySelector<HTMLAnchorElement>('#report-mail')!.href=contactLink(kind.value)+'&body='+encodeURIComponent(body.value)
+    copy.textContent='Copy draft'
+  }
+  function open(a?:HTMLAnchorElement){
+    select(false)
+    const credit=a?.closest('article')?.querySelector<HTMLButtonElement>('[data-kind="Recording"]')?.dataset.title
+    const title=credit||a?.innerText.trim().replace(/\s+/g,' ').slice(0,160)||a?.getAttribute('aria-label')||a?.hostname||''
+    target=a?{title,url:a.href}:undefined
+    document.getElementById('report-source')!.textContent=title
+    kind.value=a?'Broken link':'Suggest a source'
+    draft()
+    info.textContent=''
+    if(a){
+      const url=a.href
+      checks??=fetch(path('checks.json')).then(r=>r.json()).catch(()=>[])
+      void checks!.then(list=>{
+        if(target?.url!==url)return
+        const check=list.find(c=>c.url===linkKey(url))
+        info.textContent=check?status(check.code)+' · '+check.checked.slice(0,10)+' UTC':'No automated check for this link yet.'
+      })
+    }
+    modal.showModal()
+  }
+  mode.hidden=false
+  mode.onclick=()=>select(hint.hidden)
+  document.getElementById('report-general')!.onclick=()=>open()
+  document.getElementById('report-cancel')!.onclick=()=>select(false)
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')select(false)})
+  main.addEventListener('click',event=>{
+    if(hint.hidden||!(event.target instanceof Element))return
+    const a=event.target.closest('a')
+    if(!(a instanceof HTMLAnchorElement)||!/^https?:$/.test(a.protocol)||a.origin===location.origin)return
+    event.preventDefault()
+    event.stopPropagation()
+    open(a)
+  },true)
+  kind.onchange=draft
+  copy.onclick=async()=>{
+    try{await navigator.clipboard.writeText(body.value);copy.textContent='Copied'}
+    catch{body.select();copy.textContent='Selected · Copy manually'}
+  }
+</script>
+<style>
+  #report-mode{margin-left:auto;color:var(--fade);text-decoration:underline;text-underline-offset:4px}
+  #report-mode:hover{color:var(--mint)}
+  #report-hint{position:fixed;inset:auto 0 0;background:var(--paper);color:var(--ink);z-index:5;display:flex;gap:8px 18px;flex-wrap:wrap;justify-content:center;padding:12px}
+  #report-hint button{margin:0;color:var(--ink);text-decoration:underline}
+  :global(main.reporting){padding-bottom:100px}
+  :global(main.reporting a[href^="http"]:is(:hover,:focus)){outline:2px solid var(--mint);outline-offset:3px;cursor:help}
+  form{padding:24px;display:grid;gap:14px;min-width:0;overflow:auto;font-size:17px}
+  form div{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  #report-source{overflow-wrap:anywhere}
+  #report-source:empty,#report-status:empty{display:none}
+  form select,textarea{display:block;width:100%;margin-top:5px;border:1px solid #67675e;background:var(--ink);color:inherit;font:inherit;padding:9px}
+  form a,form button{color:var(--mint);margin:0}
+  #report-mail{padding:9px 16px;background:var(--mint);color:var(--ink)}
+</style>

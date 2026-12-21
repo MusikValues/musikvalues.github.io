@@ -15,6 +15,7 @@
     "preview": "astro preview --host 127.0.0.1",
     "check": "astro check",
     "refresh": "node scripts/refresh.ts",
+    "check:sources": "node scripts/source-checks.ts",
     "refresh:romania": "node scripts/refresh-romania.ts",
     "archive:romania": "node scripts/romania-archive.ts --scheduled",
     "tasks:romania": "node scripts/romania-tasks.ts",

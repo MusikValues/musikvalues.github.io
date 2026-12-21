@@ -1,0 +1,125 @@
+---
+import Site from '../layouts/Site.astro'
+import Icon from '../components/Icon.astro'
+import Thumbnail from '../components/Thumbnail.astro'
+import Save from '../components/Save.astro'
+import {collectionEntries,collectionTopics,type CollectionTopic} from '../lib/collections'
+import {path} from '../lib/path'
+import {contactLink} from '../lib/support'
+
+const shelves=(Object.keys(collectionTopics) as CollectionTopic[]).map((topic,i)=>({
+  topic,number:String(i+1).padStart(2,'0'), ...collectionTopics[topic],
+  items:collectionEntries.filter(row=>row.topic===topic)
+}))
+---
+<Site active="collections" title="Collections" description="Browse independent radio, label catalogues, sound archives, music theory lessons, event programmes and opportunities for musicians.">
+  <header>
+    <div>
+      <div class="eyebrow">Worldwide · {collectionEntries.length} sources</div>
+      <h1>Collections</h1>
+    </div>
+    <p>Find a sound to work with, a station to spend the evening with or a place to play your next set.</p>
+  </header>
+  <div class="shelf-links" role="navigation" aria-label="Collections">
+    <a href={path('collections/')} data-filter="" aria-current="true">All</a>
+    {shelves.map(s=><a href={path('collections/?topic='+s.topic)} data-filter={s.topic}>{s.name} <sup>{s.items.length}</sup></a>)}
+  </div>
+  <div id="selection" class="visually-hidden" role="status"></div>
+  {shelves.map(s=><section data-topic={s.topic} aria-labelledby={'shelf-'+s.topic}>
+    <div class="introduction">
+      <span class="eyebrow">Collection {s.number}</span>
+      <h2 id={'shelf-'+s.topic}>{s.name}</h2>
+      <p>{s.intro}</p>
+      <a href={path(s.route)}>{s.related} <Icon name="right"/></a>
+    </div>
+    <div>
+      {s.items.map(item=><article id={item.id}>
+        <a href={item.url} target="_blank" rel="noopener noreferrer">
+          <Thumbnail item={item}/>
+          <div>
+            <small>{item.source}</small>
+            <h3>{item.title} <Icon name="out"/></h3>
+            <p>{item.note}</p>
+            <small class="access">{item.access}</small>
+          </div>
+        </a>
+        <Save title={item.title} url={item.url} source={item.source} kind="Resource" catalogId={item.id}/>
+      </article>)}
+    </div>
+  </section>)}
+  <aside>Know a source from your scene? <a href={contactLink('Collections suggestion')}>Suggest a collection ↗</a></aside>
+</Site>
+<script>
+  import {collectionTopic} from '../lib/collections'
+  const links=document.querySelectorAll<HTMLAnchorElement>('.shelf-links a')
+  const sections=document.querySelectorAll<HTMLElement>('section[data-topic]')
+  const status=document.getElementById('selection')!
+  function selectShelf(){
+    const selected=collectionTopic(new URL(location.href).searchParams.get('topic'))
+    for(const section of sections)section.hidden=!!selected&&section.dataset.topic!==selected
+    for(const link of links){
+      const on=link.dataset.filter===(selected??'')
+      if(on){
+        link.setAttribute('aria-current','true')
+        status.textContent=selected?'Showing '+link.textContent:'Showing all collections'
+      }else link.removeAttribute('aria-current')
+      const url=new URL(location.href)
+      url.hash=''
+      if(link.dataset.filter)url.searchParams.set('topic',link.dataset.filter)
+      else url.searchParams.delete('topic')
+      link.href=url.href
+    }
+  }
+  for(const link of links)link.addEventListener('click',e=>{
+    if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return
+    e.preventDefault()
+    if(location.href!==link.href)history.pushState(null,'',link.href)
+    selectShelf()
+  })
+  selectShelf()
+  window.addEventListener('popstate',selectShelf)
+</script>
+<style>
+  header,section{display:grid;grid-template-columns:30fr 62fr;gap:8%}
+  header{grid-template-columns:auto minmax(0,39ch);align-items:end;justify-content:space-between;padding:clamp(34px,4.7vw,74px) 0}
+  h1{font-weight:400;letter-spacing:-.05em;margin-bottom:0}
+  header p{font-size:clamp(20px,1.7vw,26px);line-height:1.28;text-wrap:pretty}
+  .shelf-links{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline;border-block:1px solid var(--rule);padding:10px 0}
+  .shelf-links a{padding:6px 0}
+  .shelf-links [aria-current]{color:var(--mint);text-decoration:underline;text-underline-offset:6px}
+  sup{color:var(--fade);font-size:13px}
+  .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  section{padding:30px 0 42px;border-bottom:1px solid var(--rule)}
+  .introduction{align-self:start;position:sticky;top:30px}
+  .introduction span,h3 :global(.icon){color:var(--red)}
+  h2{font-size:clamp(31px,3.8vw,58px);letter-spacing:-.035em;font-weight:400;overflow-wrap:anywhere;line-height:1.03;margin:7px 0 15px}
+  .introduction p{line-height:1.36;max-width:39ch;color:var(--fade)}
+  .introduction a{display:inline-flex;align-items:center;gap:7px;margin-top:18px}
+  .introduction a,aside a{color:var(--mint)}
+  .introduction a:hover,aside a:hover{text-decoration:underline}
+  article,article a{display:flex;gap:18px;align-items:flex-start;justify-content:space-between}
+  article{padding:24px 0}
+  article:first-child{padding-top:0}
+  article+article{border-top:1px solid var(--rule)}
+  article a{justify-content:flex-start}
+  article a :global(.thumb){width:60px;margin-top:5px}
+  h3{margin:4px 0 8px;font-size:clamp(22px,2vw,28px);line-height:1.12;letter-spacing:-.015em}
+  h3 :global(.icon){display:inline;width:16px;height:16px}
+  article p{color:var(--paper);line-height:1.38;max-width:62ch}
+  .access{margin-top:7px;line-height:1.3}
+  aside{padding:24px 0}
+  @media(max-width:850px){
+    header,section{display:block}
+    header p{margin-top:16px;max-width:40ch}
+    .introduction{position:static;margin-bottom:26px}
+    .introduction p{max-width:58ch}
+  }
+  @media(max-width:530px){
+    .shelf-links{gap:4px 16px}
+    .introduction a{margin-top:10px}
+    article{display:block}
+    article a{gap:12px}
+    article a :global(.thumb){width:42px}
+    article :global(.library-save){margin:6px 0 0 54px}
+  }
+</style>

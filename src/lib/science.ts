@@ -14,13 +14,14 @@ import waveRhythm from '../data/science-wave-rhythm.json' with {type:'json'}
 import waveTraditions from '../data/science-wave-traditions.json' with {type:'json'}
 import waveSources from '../data/science-wave-sources.json' with {type:'json'}
 import waveResearch from '../data/science-wave-research.json' with {type:'json'}
+import beta from '../data/science-wave-beta.json' with {type:'json'}
 
 export const scienceTopics={studies:'Studies',discovery:'Discoveries',innovation:'Innovations'}
 export type ScienceTopic=keyof typeof scienceTopics
 export type Reference={genre:string;topic:string;title:string;url:string;source:string;note:string}
 export const contributions:Reference[]=[
   ...guides,...electronic,...regional,...additional,...findings,...pubmed,...bibliography,...techniques,
-  ...waveBands,...waveRegional,...waveRhythm,...waveTraditions,...waveSources,...waveResearch
+  ...waveBands,...waveRegional,...waveRhythm,...waveTraditions,...waveSources,...waveResearch,...beta
 ]
 const selected=new Map<string,Reference>()
 function add(r:Reference){

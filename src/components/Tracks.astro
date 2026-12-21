@@ -31,6 +31,25 @@ const visible=references.length?tracks.filter(p=>p.direct):tracks
   <summary>Additional credits without a recording link ({references.length})</summary>
   {references.map(p=><p>{[p.artist,p.title].filter(Boolean).join(' — ')}</p>)}
 </details>}
+<script>
+  import {makeSaveButton} from '../lib/personal-client'
+  // The listening directory can contain tens of thousands of hidden credits.
+  // Only attach controls when a group of recordings approaches the viewport.
+  function decorate(group:Element){
+    for(const a of group.querySelectorAll<HTMLAnchorElement>('.cut a.recording')){
+      const title=[a.querySelector('strong')?.textContent,a.querySelector('.release')?.textContent].filter(Boolean).join(' — ')
+      const source=a.querySelector('small')?.textContent?.replace(/ ↗$/,'')||'Music'
+      a.after(makeSaveButton(a.href,title,source,'Recording'))
+    }
+  }
+  const observer=typeof IntersectionObserver==='undefined'?null:new IntersectionObserver(entries=>{
+    for(const {target,isIntersecting} of entries)if(isIntersecting){
+      observer?.unobserve(target)
+      decorate(target)
+    }
+  },{rootMargin:'500px 0px'})
+  for(const group of document.querySelectorAll('.cuts'))observer?observer.observe(group):decorate(group)
+</script>
 <style>
   details{color:var(--fade);margin-top:16px;font-size:15px}
   summary{cursor:pointer;width:fit-content}

@@ -10,8 +10,8 @@ The country selector filters the styles in this directory using recordings and d
 
 | Family | Styles | Studies | Discoveries | Innovations | All three | None |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **Total** | 2,214 | 912 | 495 | 1,953 | 319 | 0 |
-| Electronic | 388 | 125 | 43 | 372 | 37 | 0 |
+| **Total** | 2,214 | 912 | 496 | 1,953 | 320 | 0 |
+| Electronic | 388 | 125 | 44 | 372 | 38 | 0 |
 | Hip-hop | 96 | 33 | 17 | 90 | 14 | 0 |
 | Jazz | 55 | 27 | 11 | 51 | 8 | 0 |
 | Rock | 140 | 45 | 22 | 126 | 10 | 0 |
@@ -39,7 +39,7 @@ The country selector filters the styles in this directory using recordings and d
 | Spoken word | 22 | 9 | 2 | 22 | 2 | 0 |
 | Cross-genre terms | 6 | 2 | 1 | 6 | 1 | 0 |
 
-3,241 distinct URLs across 3,819 style and topic references.
+3,248 distinct URLs across 3,826 style and topic references.
 
 ## Review queue
 
@@ -960,7 +960,6 @@ The country selector filters the styles in this directory using recordings and d
 | [Jump blues](/genres/jump-blues/#style-research) | Blues | Studies, Discoveries |
 | [Jump up](/genres/jump-up/#style-research) | Electronic | Studies, Discoveries |
 | [Jumpstyle](/genres/jumpstyle/#style-research) | Electronic | Studies, Discoveries |
-| [Jungle](/genres/jungle/#style-research) | Electronic | Discoveries |
 | [Jungle dutch](/genres/jungle-dutch/#style-research) | Electronic | Studies, Discoveries |
 | [Jungle techno](/genres/jungle-techno/#style-research) | Electronic | Studies, Discoveries |
 | [Jungle terror](/genres/jungle-terror/#style-research) | Electronic | Studies, Discoveries |

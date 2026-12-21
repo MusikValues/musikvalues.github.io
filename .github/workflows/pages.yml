@@ -67,11 +67,23 @@ jobs:
           restore-keys: |
             musik-values-world-v1-${{ hashFiles('src/data/world-*.json') }}-
 
+      - name: Retain the latest public link checks
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
+        with:
+          path: src/data/source-checks.json
+          key: musik-values-checks-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            musik-values-checks-v1-
+
       # Ship the verified snapshot on a push or manual run, even if a feed is down.
       - run: pnpm refresh:romania --scheduled
         if: github.event_name == 'schedule'
       - run: pnpm refresh
         if: github.event_name == 'schedule'
+      - run: pnpm check:sources
+        if: github.event_name == 'schedule'
+        timeout-minutes: 4
+        continue-on-error: true
       - run: pnpm test
       - run: pnpm check
       - run: pnpm build

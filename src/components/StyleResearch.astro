@@ -2,6 +2,7 @@
 import {scienceFor} from '../lib/science'
 import {path} from '../lib/path'
 import Thumbnail from './Thumbnail.astro'
+import Save from './Save.astro'
 interface Props {genre:string;name:string}
 const {genre,name}=Astro.props
 const groups=scienceFor(genre)
@@ -13,10 +14,10 @@ const groups=scienceFor(genre)
     {groups.map(group=><div>
       <h3 id={'science-'+group.topic}>{group.label}</h3>
       {group.items.length===0&&<small>No dedicated source yet.</small>}
-      {group.items.map(r=><a href={r.url} target="_blank" rel="noopener noreferrer">
+      {group.items.map(r=><article><a href={r.url} target="_blank" rel="noopener noreferrer">
         <Thumbnail item={r}/>
         <span><small>{r.source}</small><strong>{r.title} ↗</strong><span>{r.note}</span></span>
-      </a>)}
+      </a><Save url={r.url} title={r.title} source={r.source} kind="Article"/></article>)}
     </div>)}
   </div>
 </section>
@@ -25,7 +26,8 @@ const groups=scienceFor(genre)
   .papers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
   .papers h3{margin:0 0 12px;color:var(--mint);font-size:19px}
   .papers a{display:flex;align-items:flex-start;gap:12px;overflow-wrap:anywhere}
-  .papers a+a{margin-top:20px}
+  .papers article+article{margin-top:20px}
+  .papers article :global(.library-save){margin:6px 0 0 60px}
   .papers strong{display:block;font-size:18px;margin:3px 0 6px}
   .papers span span{display:block;color:var(--fade);font-size:16px;line-height:1.35}
   .listbar a{color:var(--mint)}

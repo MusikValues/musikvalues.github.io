@@ -1,7 +1,7 @@
 import snapshot from '../data/news.json' with { type:'json' }
 import { feeds, desks } from './feeds.ts'
 import { familyKey, byId, families } from './catalog.ts'
-export const channels = feeds.map(feed=>({...feed, ...snapshot.channels.find(c=>c.source===feed.source)}))
+export const channels = feeds.map(feed=>({empty:false, ...feed, ...snapshot.channels.find(c=>c.source===feed.source)}))
 export const lastChecked = channels.map(c=>c.checked || '').sort().at(-1)
 export const displayDate = (stamp:string) => new Date(stamp).toLocaleDateString('en-GB',{day:'numeric', month:'short',year:'numeric',timeZone:'UTC'})
 export const timestamp = (stamp:string) => displayDate(stamp)+' · '+stamp.slice(11,16)+' UTC'

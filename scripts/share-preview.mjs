@@ -8,7 +8,7 @@ import {setTimeout as delay} from 'node:timers/promises'
 
 const marker='tmp/world-share-ready.json'
 const types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.jpg':'image/jpeg','.xml':'application/xml','.txt':'text/plain'}
-const allowed=/^\/(?:(?:[a-z0-9_-]+\/)*index\.html|_astro\/[\w.-]+\.(?:js|css)|(?:country|library)\.json|local\/[A-Z]{2}\.json|mv\.svg|social\/[a-z-]+\.jpg|robots\.txt|sitemap\.xml)$/
+const allowed=/^\/(?:(?:[a-z0-9_-]+\/)*index\.html|_astro\/[\w.-]+\.(?:js|css)|(?:country|library|checks|discover)\.json|local\/[A-Z]{2}\.json|search\/[a-zA-Z0-9-]+\.json|mv\.svg|social\/[a-z-]+\.jpg|robots\.txt|sitemap\.xml)$/
 async function snapshot(){
   const pages=new Map()
   const digest=createHash('sha256')

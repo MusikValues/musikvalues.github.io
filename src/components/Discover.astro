@@ -1,0 +1,70 @@
+<section hidden id="discover" aria-labelledby="dig-title">
+  <h2 id="dig-title">Discover something new</h2>
+  <div class="pick">
+    <select aria-label="What to discover" id="dig-kind">
+      <option value="track">A recording</option><option value="style">A style</option>
+      <option value="study">A study</option><option value="build">A DIY resource</option>
+    </select>
+    <button id="dig-go" type="button">Surprise me ↗</button>
+  </div>
+  <div id="dig-result" aria-live="polite" hidden></div>
+</section>
+<script>
+  import type {Suggestion} from '../pages/discover.json'
+  import {makeSaveButton} from '../lib/personal-client'
+  import {code,region,place} from '../lib/scope'
+  import {path} from '../lib/path'
+  const kind=document.querySelector<HTMLSelectElement>('#dig-kind')!
+  const go=document.querySelector<HTMLButtonElement>('#dig-go')!
+  const result=document.getElementById('dig-result')!
+  document.getElementById('discover')!.hidden=false
+  let data:Record<string,Suggestion[]>|undefined
+  let prev=''
+  kind.onchange=()=>{result.hidden=true;go.textContent='Surprise me ↗'}
+  go.onclick=async()=>{
+    go.disabled=kind.disabled=true
+    result.hidden=false
+    result.textContent='Looking through the archive…'
+    try{
+      const local=await region
+      if(code&&!local)throw Error()
+      const key=kind.value
+      let list:Suggestion[]
+      if(local&&key==='track'){
+        list=[...new Map(Object.values(local.samples).flat().map(c=>[c.url,{...c,source:c.artist}])).values()]
+      }else{
+        if(!data){
+          const res=await fetch(path('discover.json'))
+          if(!res.ok)throw Error()
+          data=await res.json()
+        }
+        const ids=new Set(local?.ids)
+        list=data![key].filter(c=>!local||c.genres.some(id=>ids.has(id)))
+      }
+      if(!list.length){result.textContent='No picks here yet for '+place+'. Try a different category or switch to World.';return}
+      if(list.length>1)list=list.filter(c=>c.url!==prev)
+      const row=list[Math.floor(Math.random()*list.length)]
+      prev=row.url
+      const a=document.createElement('a')
+      a.href=row.url
+      const external=a.origin!==location.origin
+      if(external){a.target='_blank';a.rel='noopener noreferrer'}
+      a.textContent=row.title+(external?' ↗':' →')
+      const meta=document.createElement('small')
+      meta.textContent=row.source
+      result.replaceChildren(meta,a,makeSaveButton(row.url,row.title,row.source,key==='track'?'Recording':key==='study'?'Article':'Resource',row.id))
+      go.textContent='Pick another ↻'
+    }catch{result.textContent='Could not load suggestions. Please try again.'}
+    finally{go.disabled=kind.disabled=false}
+  }
+</script>
+<style>
+  #discover,.pick,#dig-result{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap}
+  #discover{padding:24px 0;border-bottom:1px solid var(--rule)}
+  h2{margin-right:auto;font-size:clamp(23px,2.1vw,30px);font-style:italic;font-weight:400}
+  .pick select{padding:7px 10px;border:1px solid #67675e;background:var(--ink);font-size:17px}
+  .pick button{color:var(--mint);font-size:19px}
+  #dig-result{width:100%;margin-top:8px;overflow-wrap:anywhere}
+  #dig-result :global(a){font-size:22px}
+  @media(max-width:500px){.pick{gap:14px}.pick button{font-size:17px}.pick select{padding:6px}}
+</style>

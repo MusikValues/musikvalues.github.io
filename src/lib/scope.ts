@@ -1,5 +1,6 @@
 import {countryCode,countryName,countryRoute} from './visitor'
 import {path} from './path'
+import {makeSaveButton} from './personal-client'
 import type {Region} from './regions'
 
 export const scopeKey='musik-values:scope'
@@ -59,6 +60,8 @@ export function localList(container:HTMLElement,items:Region['recent']){
     stamp.textContent=clip.date?clip.kind+' '+clip.date:'Date unknown'
     label.append(stamp)
     a.append(thumb,label)
-    container.append(a)
+    const row=document.createElement('div')
+    row.append(a,makeSaveButton(clip.url,clip.artist+' — '+clip.title,place||'Local recordings','Recording'))
+    container.append(row)
   }
 }

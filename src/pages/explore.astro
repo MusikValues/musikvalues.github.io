@@ -1,0 +1,242 @@
+---
+import Site from '../layouts/Site.astro'
+import Icon from '../components/Icon.astro'
+import {groups} from '../lib/genre-index'
+import {genrePath,path} from '../lib/path'
+import {explorerIndex} from '../lib/explorer'
+import {branches} from '../lib/explorer-selection'
+const styles=explorerIndex()
+const first=styles.find(s=>s.id==='dub-techno')!
+const initial=branches(styles,first)
+const href=(id:string)=>path('explore/?genre='+id)
+---
+<Site title="Music Explorer" active="explore" description="Follow connections between genres, listen to one recording at a time and browse the local scenes behind each style.">
+  <header class="intro">
+    <div class="eyebrow">Music Explorer · <span id="explore-size">{styles.length.toLocaleString('en')} styles</span></div>
+    <h1>Follow a sound</h1>
+    <p>Start with a style. Listen to a track, then follow a branch to hear what changes.</p>
+  </header>
+  <form class="picker" hidden id="explore-picker">
+    <label class="typebox"><Icon name="search"/><input type="search" placeholder="Find a style or alias" aria-label="Find a style or alias" autocomplete="off"/></label>
+    <select aria-label="Genre family" id="explore-family"><option value="">All families</option></select>
+    <select aria-label="Select a style" id="explore-choice"></select>
+    <button type="submit">Explore →</button>
+  </form>
+  <p role="status" id="explore-note" hidden></p>
+  <section id="explore-tree" aria-labelledby="explore-title">
+    <article>
+      <a id="family-link" href={path('genres/?view=all&family='+first.family)}>{groups[first.family]} ↗</a>
+      <h2 tabindex="-1" id="explore-title">{first.name}</h2>
+      <p id="explore-description">{first.intro}</p>
+      <div class="resources">
+        <a id="style-link" href={genrePath(first.id)}>Open style →</a>
+        <a id="research-link" href={genrePath(first.id)+'#style-research'}>Research →</a>
+      </div>
+      <div id="explore-track">
+        <svg viewBox="0 0 96 96" width="82" height="82" aria-hidden="true">
+          <circle cx="48" cy="48" r="48" fill="#121210"/>
+          {Array.from({length:10},(_,i)=><circle cx="48" cy="48" r={45-i*2.7} stroke={i===5?'#68dcc2':'#66665d'} fill="none" stroke-width=".8"/>)}
+          <circle cx="48" cy="48" r="17" fill="#ff5939"/><circle cx="48" cy="48" r="3" fill="#121210"/>
+        </svg>
+        <div>
+          <small id="clip-label">{first.recording?.label} · Listen</small>
+          <a id="clip-link" href={first.recording?.url} target="_blank" rel="noopener noreferrer">{first.recording?.title} ↗</a>
+          <span id="clip-save"></span>
+        </div>
+      </div>
+    </article>
+    <aside aria-label="Explore neighbouring styles">
+      <section id="explore-related">
+        <h3>Related styles</h3>
+        <div class="branches">
+          {initial.related.slice(0,5).map(s=><a href={href(s.id)}>{s.name} →</a>)}
+        </div>
+      </section>
+      <section id="explore-peers">
+        <h3>In the same family</h3>
+        <div class="branches">
+          {initial.peers.slice(0,3).map(s=><a href={href(s.id)}>{s.name} →</a>)}
+        </div>
+      </section>
+      <a class="directory" href={path('genres/?view=all')}>Browse the A–Z directory →</a>
+    </aside>
+  </section>
+  <section id="explore-places" hidden>
+    <h2>Recordings by scene</h2>
+    <p>Counts include collaborations and recording locations. Choose a scene to hear more of this style.</p>
+    <div id="scene-links"></div>
+  </section>
+  <p class="about">Related styles follow links in our genre guides and catalog records. Branches are listening suggestions. They do not establish which genre came first. <a href={path('contact/')}>Suggest a connection →</a></p>
+  <script type="application/json" id="explore-data" is:inline set:html={JSON.stringify({styles,groups}).replaceAll('<','\\u003c')}/>
+</Site>
+<script>
+  import type {ExplorerStyle} from '../lib/explorer'
+  import {branches,findStyles} from '../lib/explorer-selection'
+  import {countryName,countryRoute} from '../lib/visitor'
+  import {path,genrePath} from '../lib/path'
+  import {code,region,place} from '../lib/scope'
+  import {makeSaveButton} from '../lib/personal-client'
+  const el=(id:string)=>document.getElementById(id)!
+  const link=(id:string)=>el(id) as HTMLAnchorElement
+  const picker=el('explore-picker') as HTMLFormElement
+  const box=picker.querySelector('input')!
+  const family=el('explore-family') as HTMLSelectElement
+  const choice=el('explore-choice') as HTMLSelectElement
+  const note=el('explore-note')
+  const {styles,groups}:{styles:ExplorerStyle[];groups:Record<string,string>}=JSON.parse(el('explore-data').textContent!)
+  function message(text=''){
+    note.hidden=!text
+    note.textContent=text
+  }
+  function address(id:string){
+    const url=new URL(location.href)
+    url.searchParams.set('genre',id)
+    url.hash=''
+    return url.pathname+url.search
+  }
+  void region.then(local=>{
+    const ids=new Set(local?.ids)
+    const list=local?styles.filter(s=>ids.has(s.id)):styles
+    el('explore-size').textContent=list.length.toLocaleString('en')+' styles · '+(local?place:'World')
+    if(!list.length){
+      el('explore-tree').hidden=true
+      message('No local styles yet. ')
+      const world=document.createElement('a')
+      world.href=path('explore/?country=world')
+      world.textContent='Explore worldwide →'
+      note.append(world)
+      return
+    }
+    const names=new Set(list.map(s=>s.family))
+    for(const id of [...names].sort((a,b)=>groups[a].localeCompare(groups[b],'en')))family.add(new Option(groups[id],id))
+    picker.hidden=false
+    function filter(){
+      const matches=findStyles(list,family.value,box.value)
+      choice.replaceChildren(...matches.map(s=>new Option(s.name,s.id)))
+      choice.disabled=picker.querySelector('button')!.disabled=!matches.length
+      message(matches.length?'':'No styles found. Try a different family or spelling.')
+    }
+    box.oninput=family.onchange=filter
+    picker.onsubmit=event=>{
+      event.preventDefault()
+      if(choice.value)visit(choice.value)
+    }
+    function visit(id:string){
+      const url=address(id)
+      if(url!==location.pathname+location.search+location.hash)history.pushState(null,'',url)
+      render()
+      el('explore-title').focus()
+    }
+    function branch(id:string,items:ExplorerStyle[],limit:number){
+      const section=el(id)
+      const holder=section.querySelector<HTMLElement>('.branches')!
+      section.hidden=!items.length
+      holder.replaceChildren()
+      for(const row of items.slice(0,limit)){
+        const a=document.createElement('a')
+        a.href=address(row.id)
+        a.textContent=row.name+' →'
+        a.onclick=e=>{
+          if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button!==0)return
+          e.preventDefault()
+          visit(row.id)
+        }
+        holder.append(a)
+      }
+      if(items.length>limit){
+        const more=document.createElement('button')
+        more.textContent='Show '+(items.length-limit)+' more ↓'
+        more.onclick=()=>{
+          branch(id,items,items.length)
+          holder.querySelectorAll('a')[limit]?.focus()
+        }
+        holder.append(more)
+      }
+    }
+    function render(){
+      const id=new URL(location.href).searchParams.get('genre')
+      const row=list.find(s=>s.id===(id||'dub-techno'))??list.find(s=>s.places.length)??list[0]
+      box.value=family.value=''
+      filter()
+      choice.value=row.id
+      if(id&&id!==row.id)message('That style is outside this selection. Showing '+row.name+' instead.')
+      if(id!==row.id)history.replaceState(null,'',address(row.id))
+      const {related,peers}=branches(list,row)
+      el('explore-title').textContent=row.name
+      document.title=row.name+' · Music Explorer — Musik Values'
+      el('explore-description').textContent=row.intro??(row.aliases.length?'Also known as '+row.aliases.join(', ')+'.':'')
+      link('family-link').textContent=groups[row.family]+' ↗'
+      link('family-link').href=path('genres/?view=all&family='+row.family)
+      link('style-link').href=genrePath(row.id)
+      link('research-link').href=genrePath(row.id)+'#style-research'
+      branch('explore-related',related,5)
+      branch('explore-peers',peers,related.length?3:6)
+      const clip=local?.samples[row.id]?.[0]
+      const recording=local?(clip&&{title:clip.artist+' — '+clip.title,url:clip.url,label:place}):row.recording
+      el('clip-save').replaceChildren()
+      link('clip-link').hidden=!recording
+      if(recording){
+        el('clip-label').textContent=recording.label+' · Listen'
+        link('clip-link').href=recording.url
+        link('clip-link').textContent=recording.title+' ↗'
+        el('clip-save').append(makeSaveButton(recording.url,recording.title,row.name,'Recording'))
+      }else el('clip-label').textContent=local?'No local recording linked yet.':'No direct recording linked yet.'
+      const scenes=el('scene-links')
+      scenes.replaceChildren()
+      for(const [key,n] of row.places){
+        if(local&&key!==code)continue
+        const a=document.createElement('a')
+        a.href=path(countryRoute(key))+'?genre='+row.id+'#recordings'
+        a.textContent=countryName(key)+' · '+n.toLocaleString('en')+' →'
+        scenes.append(a)
+      }
+      el('explore-places').hidden=!scenes.childElementCount
+    }
+    window.addEventListener('popstate',render)
+    render()
+  })
+</script>
+<style>
+  .intro{padding:42px 0 24px}
+  .intro h1{font-size:clamp(46px,6.6vw,96px);margin:10px 0 13px}
+  .intro p{font-size:clamp(18px,1.65vw,23px)}
+  .picker{display:flex;flex-wrap:wrap;gap:12px;padding:12px 0 20px}
+  .picker label,.picker select{flex:1 1 190px;min-width:0;max-width:100%}
+  .picker button{padding:7px 20px;color:var(--ink);background:var(--mint);border-radius:4px;font-weight:bold}
+  .picker button:hover{background:var(--paper)}
+  .picker button:disabled{opacity:.5}
+  #explore-note{padding:0 0 14px;color:var(--mint)}
+  #explore-tree{display:grid;grid-template-columns:1fr 1fr;gap:10%;align-items:center;padding:35px 0;border-block:1px solid var(--rule)}
+  article,aside{min-width:0;overflow-wrap:anywhere}
+  article{background:#1b1b19;padding:clamp(22px,3vw,42px);border-left:3px solid var(--red);position:relative}
+  article:after{position:absolute;content:"";inset:50% auto auto 100%;width:11.5%;border-top:1px solid #827d6d}
+  #family-link,.resources a,.about a,.directory{color:var(--mint)}
+  #family-link:hover,.resources a:hover,.about a:hover,.directory:hover{color:var(--paper)}
+  #explore-title{font-size:clamp(38px,4.6vw,78px);font-weight:400;letter-spacing:-.04em;margin:15px 0;outline:none}
+  #explore-description{font-size:20px;line-height:1.35}
+  .resources{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:24px}
+  #explore-track{margin-top:24px;padding-top:22px;border-top:1px solid var(--rule);display:flex;align-items:center;gap:16px}
+  #explore-track svg{width:clamp(56px,6vw,92px);height:auto;flex:none}
+  #clip-link{display:block;font-size:19px;line-height:1.24;margin:6px 0}
+  aside{border-left:1px solid #827d6d;margin-left:-11.1%;padding:0 0 0 11.1%}
+  h3{margin:0 0 6px;font-size:18px;color:var(--fade);font-weight:400;font-style:italic}
+  .branches :global(a){font-size:clamp(20px,1.7vw,27px);display:block;padding:7px 0;border-bottom:1px solid var(--rule);position:relative}
+  .branches :global(a:before){content:"";position:absolute;right:103%;width:8%;top:50%;border-top:1px solid #827d6d}
+  .branches :global(a:after){content:"";position:absolute;right:102%;top:calc(50% - 3px);width:7px;height:7px;border-radius:100%;background:var(--mint)}
+  #explore-related .branches :global(a:after){background:var(--red)}
+  .branches :global(button){font-size:16px;color:var(--mint);padding-top:10px}
+  aside section{margin-bottom:20px}
+  #explore-places{padding:25px 0}
+  #explore-places p,.about{color:var(--fade);margin:10px 0}
+  #scene-links{display:flex;gap:8px 24px;flex-wrap:wrap}
+  #scene-links :global(a){border-bottom:1px solid var(--rule);padding:4px 0}
+  .about{font-size:16px;padding-bottom:22px}
+  @media(max-width:740px){
+    #explore-tree{grid-template-columns:1fr;gap:28px;padding:22px 0}
+    article:after{inset:100% auto auto 4%;height:28px;width:0;border-left:1px solid #827d6d}
+    aside{margin-left:4%;padding-left:9%}
+    .branches :global(a:before){width:7.5%}
+    .picker label,.picker select{flex-basis:100%}
+    .picker button{width:100%}
+  }
+</style>

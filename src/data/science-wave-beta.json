@@ -1,0 +1,66 @@
+[
+  {
+    "genre": "free-tekno",
+    "topic": "discovery",
+    "title": "What keeps a Czech freetekno scene together?",
+    "url": "https://dspace.cuni.cz/handle/20.500.11956/124696",
+    "source": "Daniel Frantál · Charles University · 2021",
+    "note": "Interviews and field observations led Frantál to argue that shared ideas about authenticity give participants a reason to return and newcomers a way into the scene."
+  },
+  {
+    "genre": "acid-techno",
+    "topic": "innovation",
+    "title": "Improvising acid techno with a hardware studio",
+    "url": "https://computermusic.org.au/proceedings/ACMC2020-proceedings/haberfeld-composing-real-time.html",
+    "source": "David Haberfeld · ACMC · 2020",
+    "note": "In this artist talk, Honeysmack treats his drum machines and synths as a single instrument. He connects the small adjustments possible on the TB-303 to decisions about the shape of a live set."
+  },
+  {
+    "genre": "dub-techno",
+    "topic": "innovation",
+    "title": "Bringing jazz improvisation into dub techno",
+    "url": "https://remix.berklee.edu/graduate-studies-production-technology/321/",
+    "source": "Juan Moreno · Berklee College of Music · 2023",
+    "note": "For his album Deviant, Moreno combined guitar, bass and drums with Maschine and Push 2. His graduate project explores how to bring improvised harmony into dub techno and minimal house arrangements."
+  },
+  {
+    "genre": "drum-and-bass",
+    "topic": "discovery",
+    "title": "How Vienna’s drum and bass DJs built careers",
+    "url": "https://dj.dancecult.net/index.php/dancecult/article/view/315",
+    "source": "Rosa Reitsamer · Dancecult · 2011",
+    "note": "Reitsamer found that DJs working in Vienna’s techno and drum and bass scenes combined club sets with other work, including running labels, organising nights and producing records."
+  },
+  {
+    "genre": "jungle",
+    "topic": "discovery",
+    "title": "Finding the first beat in a cut-up break",
+    "url": "https://ismir2012.ismir.net/event/papers/169_ISMIR_2012.pdf",
+    "source": "Hockman, Davies and Fujinaga · ISMIR · 2012",
+    "note": "A detector trained on classic breaks located downbeats more accurately than four general methods in a test of 206 excerpts from hardcore, jungle and drum and bass."
+  },
+  {
+    "genre": "romanian-minimal",
+    "topic": "studies",
+    "title": "How a Romanian minimal retreat presented itself online",
+    "url": "https://doi.org/10.59392/medok.1393",
+    "source": "Dorottya Herbály · ME.DOK · 2025",
+    "note": "A case study of Red Dot’s ninth retreat examines 184 social media posts to ask how an underground event communicates its identity. The abstract also places the event alongside Sunrise and Sunwaves."
+  },
+  {
+    "genre": "romanian-minimal",
+    "topic": "studies",
+    "title": "The history of Rominimal",
+    "url": "https://medok.ro/storage/app/media/2026-1/2026_1_CS4_MINTA.pdf#page=81",
+    "source": "Dorottya Herbály · ME.DOK · 2026 · pp. 81 onwards",
+    "note": "Herbály traces the scene from Bucharest clubs to international festivals and examines how artists and promoters kept their community connected during the pandemic."
+  },
+  {
+    "genre": "gabber",
+    "topic": "studies",
+    "title": "Alles naar de klote",
+    "url": "https://thesis.eur.nl/pub/17913/",
+    "source": "Monique de Ruiter · Erasmus University Rotterdam · 2012",
+    "note": "A sociology thesis in Dutch investigates how gabber took shape in Rotterdam in the 1990s and why it attracted such a large youth following."
+  }
+]

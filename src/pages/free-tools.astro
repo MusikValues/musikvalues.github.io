@@ -1,0 +1,164 @@
+---
+import Site from '../layouts/Site.astro'
+import Icon from '../components/Icon.astro'
+import Thumbnail from '../components/Thumbnail.astro'
+import {contactLink} from '../lib/support'
+import {freeTools,toolCategories,toolFormats,toolLicenses,toolPlatforms} from '../lib/free-tools'
+
+const filterFields=[
+  ['category','All categories',toolCategories],['os','All platforms',toolPlatforms],
+  ['format','All formats',toolFormats],['license','All access types',toolLicenses]
+] as const
+const levels=[5,7,10,9,7,4,8,7,10,11,8,5,4,6,9,8,6,4,3,4,6,3,2,1]
+const keys=<T extends object>(obj:T)=>Object.keys(obj) as (keyof T)[]
+---
+<Site active="free-tools" title="Free Tools" description="Find free music software, open hardware designs and sample libraries. Filter by platform, plug-in format and access type, then visit the original creator.">
+  <header class="opening">
+    <div>
+      <div class="eyebrow">Software, samples & open hardware</div>
+      <h1>Free <em>Tools</em></h1>
+      <p>Start a track, measure a room or code a live set. Every link leads to the people behind the tool.</p>
+    </div>
+    <div class="meter" aria-hidden="true">
+      <div class="eyebrow"><span>Input</span><span>Musik Values</span></div>
+      <div class="levels">{levels.map(level=><span style={'height:'+level*8+'%'}/>)}</div>
+      <div><i>30 Hz</i><i>250 Hz</i><i>1 kHz</i><i>4 kHz</i><i>16 kHz</i></div>
+    </div>
+  </header>
+  <form role="search" aria-label="Filter free tools" id="tool-filter" hidden>
+    <label class="typebox"><Icon name="search"/><input type="search" name="q" aria-label="Search free tools" placeholder="Search by name, maker or use"/></label>
+    {filterFields.map(([key,label,options])=><select name={key} aria-label={label.slice(4)}>
+      <option value="">{label}</option>
+      {Object.entries(options).map(([id,name])=><option value={id}>{name}</option>)}
+    </select>)}
+    <button type="reset">Clear filters</button>
+  </form>
+  <div class="scope">
+    <strong role="status" id="tool-count">{freeTools.length} tools</strong>
+    <span>Worldwide · No time-limited trials</span>
+    <details>
+      <summary>What’s free?</summary>
+      <p>Open source includes code you can study under the project’s licence. Free editions are separate downloads. Freemium tools offer an ongoing free tier with paid extras. Hardware plans cover the design files only. Check sample licences before release.</p>
+      <p>Formats describe the free version itself. Choose a platform to narrow the list to its documented builds. Check the creator’s current system requirements before downloading.</p>
+    </details>
+  </div>
+  <p id="tool-empty" hidden>No tools match this combination. <button type="reset" form="tool-filter">Show all tools</button></p>
+  <section class="tool-grid" aria-label="Free tools">
+    {freeTools.map(tool=><article id={tool.id}>
+      <div class="meta"><span>{toolCategories[tool.category]}</span><span>{toolLicenses[tool.license]}</span></div>
+      <div class="identity">
+        <a href={tool.url} target="_blank" rel="noopener noreferrer">
+          <Thumbnail item={tool}/>
+          <div><h2>{tool.title} <Icon name="out"/></h2><small>{tool.creator}</small></div>
+        </a>
+        <button type="button" data-title={tool.title} data-bookmark={tool.id} aria-label={'Save '+tool.title}><Icon name="save"/></button>
+      </div>
+      <p>{tool.note}</p>
+      <small>{tool.terms}</small>
+      <div class="spec">
+        <span>{keys(tool.builds).map(os=>toolPlatforms[os]).join(' · ')}</span>
+        <small>{[...new Set(Object.values(tool.builds).flat())].map(f=>toolFormats[f]).join(' · ')}</small>
+      </div>
+    </article>)}
+  </section>
+  <aside>Found another free tool or a change in pricing? <a href={contactLink('Free Tools suggestion or correction')}>Send the creator’s link ↗</a></aside>
+</Site>
+<script>
+  import {freeTools,matchesTool,matchingBuilds,toolKeys,toolFormats,toolPlatforms,type ToolFilters} from '../lib/free-tools'
+  const form=document.querySelector<HTMLFormElement>('#tool-filter')!
+  const count=document.getElementById('tool-count')!
+  const empty=document.getElementById('tool-empty')!
+  const field=(key:string)=>form.elements.namedItem(key) as HTMLSelectElement|HTMLInputElement
+  const rows=freeTools.map(tool=>{
+    const article=document.getElementById(tool.id)!
+    const spec=article.querySelector<HTMLElement>('.spec')!
+    return {tool,article,platform:spec.querySelector('span')!,formats:spec.querySelector('small')!}
+  })
+  function render(){
+    const filters:ToolFilters={}
+    const url=new URL(location.href)
+    for(const key of toolKeys){
+      const value=field(key).value
+      if(value){
+        filters[key]=value
+        url.searchParams.set(key,value)
+      }else url.searchParams.delete(key)
+    }
+    let shown=0
+    for(const {tool,article,platform,formats} of rows){
+      article.hidden=!matchesTool(tool,filters)
+      if(article.hidden)continue
+      shown++
+      const builds=matchingBuilds(tool,filters)
+      platform.textContent=builds.map(([os])=>toolPlatforms[os as keyof typeof toolPlatforms]).join(' · ')
+      formats.textContent=[...new Set(builds.flatMap(([,items])=>items))].map(id=>toolFormats[id]).join(' · ')
+    }
+    empty.hidden=shown!==0
+    count.textContent=shown+' of '+rows.length+' tools'
+    if(url.href!==location.href)history.replaceState(history.state,'',url)
+  }
+  function restore(){
+    const query=new URLSearchParams(location.search)
+    for(const key of toolKeys){
+      const el=field(key)
+      el.value=query.get(key)??''
+      if(el instanceof HTMLSelectElement&&el.selectedIndex===-1)el.selectedIndex=0
+    }
+    render()
+  }
+  form.addEventListener('input',render)
+  form.addEventListener('submit',e=>{e.preventDefault();render()})
+  form.addEventListener('reset',()=>{queueMicrotask(()=>{render();field('q').focus()})})
+  window.addEventListener('popstate',restore)
+  restore()
+  form.hidden=false
+</script>
+<style>
+  .opening{display:grid;grid-template-columns:55fr 45fr;gap:6%;align-items:center;padding:clamp(34px,4vw,70px) 0}
+  .opening h1{font-weight:400;letter-spacing:-.05em}
+  em,.meta span+span,aside a,summary,#tool-empty button{color:var(--mint)}
+  .opening p{max-width:42ch;font-size:clamp(18px,1.65vw,24px);line-height:1.26}
+  .meter>div{display:flex;justify-content:space-between;color:var(--fade);font-size:14px}
+  .levels{height:clamp(110px,11vw,160px);gap:1.6%;align-items:end;border-block:1px solid var(--rule);margin:7px 0;padding-bottom:7px;mask-image:repeating-linear-gradient(to top,#000 0 7px,transparent 7px 10px)}
+  .levels span{flex:1;background:linear-gradient(to top,var(--mint) 0 68%,var(--paper) 68% 85%,var(--red) 85%)}
+  form{display:grid;align-items:center;gap:10px;grid-template-columns:minmax(220px,2fr) repeat(4,minmax(0,1fr)) auto;border-block:1px solid var(--rule);padding:16px 0}
+  .typebox,select{margin:0;width:100%;max-width:none;min-width:0;height:44px}
+  .typebox{gap:9px;padding-inline:11px}
+  form button{padding:9px 5px}
+  .scope,.meta,.identity,.identity a{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .scope{padding:18px 0;flex-wrap:wrap;font-size:16px}
+  .scope span{color:var(--fade);margin-right:auto}
+  summary{cursor:pointer}
+  details[open]{width:100%}
+  details p{margin:9px 0;max-width:75ch;color:var(--fade)}
+  .tool-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 30px}
+  article{display:flex;flex-direction:column;gap:10px;border-top:1px solid var(--rule);padding:20px 0 26px}
+  .meta,.spec{font-size:15px}
+  .meta{color:var(--fade);margin-bottom:4px}
+  .meta span+span{text-align:right}
+  .identity a{justify-content:flex-start;overflow-wrap:anywhere;gap:13px}
+  h2{font-size:clamp(22px,1.8vw,27px);line-height:1.08}
+  h2 :global(.icon){display:inline-block;width:16px;height:16px;color:var(--red)}
+  .identity button{align-self:start;padding:9px}
+  .identity button[aria-pressed=true]{color:var(--mint)}
+  .identity button[aria-pressed=true] :global(.icon){fill:currentColor}
+  article p{line-height:1.34}
+  article>small{line-height:1.3}
+  .spec{margin-top:auto;padding-top:10px}
+  aside,#tool-empty{border-top:1px solid var(--rule);padding:24px 0}
+  aside a:hover,#tool-empty button:hover{text-decoration:underline}
+  @media(max-width:1100px){
+    form{grid-template-columns:repeat(4,minmax(0,1fr))}
+    .typebox{grid-column:span 3}
+    form button{grid-area:1/4}
+    .tool-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media(max-width:700px){
+    .opening{display:block}
+    .meter{display:none}
+    form{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .typebox{grid-column:span 2}
+    form button{grid-area:auto;grid-column:span 2}
+    .tool-grid{grid-template-columns:1fr}
+  }
+</style>

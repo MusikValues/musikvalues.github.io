@@ -2,10 +2,10 @@
 export const socialImages:Record<string,{file:string;alt:string}>={}
 for(const [id,title,routes] of [
   ['cover','Free music directory',['']],
-  ['genres','Music genres',['genres/']],
-  ['scenes','Local scenes',['scenes/','romania/','listen/']],
+  ['genres','Music genres',['genres/','explore/']],
+  ['scenes','Local scenes',['scenes/','romania/','listen/','map/']],
   ['sound','SoundNews',['soundnews/','research/']],
-  ['build','DIY & gear',['diy/','market/']],
+  ['build','DIY & gear',['diy/','market/','free-tools/']],
   ['studio','Studio',['studio/']],
   ['community','Community',['communities/','contact/','latest/']]
 ] as const){
