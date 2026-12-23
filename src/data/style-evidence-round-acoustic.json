@@ -1,0 +1,1522 @@
+[
+  {
+    "genre": "concerto",
+    "topics": [
+      "production",
+      "mixing",
+      "mastering"
+    ],
+    "title": "Zhen Chen · Mozart Piano Concertos",
+    "url": "https://eclassical.textalk.se/shop/17115/art27/5126227-f8f99e-4260123644581_02.pdf#page=2",
+    "source": "Solo Musica · Album booklet",
+    "note": "The production credits distinguish Liang Pan’s role from Manfred Schumacher’s recording, editing, mix and master of the Mozart sessions."
+  },
+  {
+    "genre": "concerto",
+    "topics": [
+      "diy",
+      "soundsystem",
+      "cables",
+      "synths"
+    ],
+    "title": "Bird Concerto with Pianosong · Electronic requirements",
+    "url": "https://www.fabermusic.com/music/bird-concerto-with-pianosong-3750",
+    "source": "Faber Music",
+    "note": "Jonathan Harvey’s score calls for a Yamaha SY77 and an E64 sampler. The equipment list covers MIDI and audio cables, a mixer and two possible loudspeaker arrays."
+  },
+  {
+    "genre": "concerto",
+    "topics": [
+      "sound-design"
+    ],
+    "title": "Bird Concerto with Pianosong · Programming the calls",
+    "url": "https://www.fabermusic.com/news/harveys-bird-concerto-with-pianosong-performed-by-ensemble-insomnio-at-the-muziekgebouw26112024",
+    "source": "Faber Music",
+    "note": "See how Harvey turned California birdsong into material for the keyboard soloist and the surrounding ensemble."
+  },
+  {
+    "genre": "concerto",
+    "topics": [
+      "vst"
+    ],
+    "title": "Rachmaninoff · Piano Concerto No. 2, orchestral accompaniment",
+    "url": "https://www.youtube.com/watch?v=kRmXFar7dr4",
+    "source": "YouTube · VSL Synchron Prime",
+    "note": "Hear how the orchestral parts are sequenced with VST instruments, leaving the piano part open for practice."
+  },
+  {
+    "genre": "concerto",
+    "topics": [
+      "synths",
+      "sound-design"
+    ],
+    "title": "The Minimoog Concerto",
+    "url": "https://wford.substack.com/p/the-minimoog-concerto-a-composer",
+    "source": "William E. Ford · AtlantaMusicCritic",
+    "note": "Gabriel Prokofiev explains how the identity of the Minimoog shapes its role as a concerto soloist."
+  },
+  {
+    "genre": "eai",
+    "topics": [
+      "sound-design",
+      "cables",
+      "synths"
+    ],
+    "title": "Elements of Electroacoustic Music Improvisation and Performance · Mixer feedback",
+    "url": "https://taju.uniarts.fi/server/api/core/bitstreams/78894f54-0a92-4201-ad6c-c8630542ffc2/content#page=74",
+    "source": "Uniarts Helsinki",
+    "note": "Page 74 describes an improvising setup with synths and effects. The mixer can become a sound source through feedback paths on its auxiliary channels."
+  },
+  {
+    "genre": "eai",
+    "topics": [
+      "soundsystem"
+    ],
+    "title": "Electroacoustic improvisation · Listening positions",
+    "url": "https://taju.uniarts.fi/server/api/core/bitstreams/78894f54-0a92-4201-ad6c-c8630542ffc2/content#page=189",
+    "source": "Uniarts Helsinki",
+    "note": "Page 189 considers how performers and audiences hear a shared space and proposes experiments with moving loudspeakers."
+  },
+  {
+    "genre": "eai",
+    "topics": [
+      "forums",
+      "discussions"
+    ],
+    "title": "EAI · Roots and influences",
+    "url": "https://ihatemusic.noquam.com/viewtopic.php?p=274358",
+    "source": "I Hate Music forum",
+    "note": "Participants challenge a proposed listening list, comparing editions and early electronic improvisation records."
+  },
+  {
+    "genre": "eai",
+    "topics": [
+      "production",
+      "vst"
+    ],
+    "title": "Nicole Mitchell & Fabio Paolizzo · Medusae",
+    "url": "https://dongiovannirecords.com/products/nicole-mitchell-fabio-paolizzo-medusae-cd",
+    "source": "Don Giovanni Records",
+    "note": "The duo describe how they made this improvised album with a responsive computer system, the Video Interactive VST Orchestra."
+  },
+  {
+    "genre": "eai",
+    "topics": [
+      "sound-design",
+      "vst",
+      "production"
+    ],
+    "title": "Live Convolution with Time-Varying Filters",
+    "url": "https://www.mdpi.com/2076-3417/8/1/103",
+    "source": "Applied Sciences",
+    "note": "Follow the cross-processing of two musicians’ signals through VST instruments developed and tried out in improvised studio sessions."
+  },
+  {
+    "genre": "eai",
+    "topics": [
+      "synths"
+    ],
+    "title": "Café OTO sextet · Jamie Drouin on analogue synthesizer and radio",
+    "url": "https://www.squidco.com/miva/merchant.mvc?Category_Code=ELECTRO&Product_Code=18311&Screen=PROD&Store_Code=S",
+    "source": "Squidco · Another Timbre",
+    "note": "An improvising sextet brings together material tried in smaller groups. Listen for the radio and synth alongside Phil Durrant’s electronics."
+  },
+  {
+    "genre": "contemporary-classical",
+    "topics": [
+      "production",
+      "diy",
+      "soundsystem",
+      "cables"
+    ],
+    "title": "Pierre Boulez · Répons at ManiFeste 2021",
+    "url": "https://brahms.ircam.fr/en/sidney/repons-manifeste-2021",
+    "source": "IRCAM · Sidney",
+    "note": "Consult this production’s interface requirements, speaker layout and Max patch routing for the live electronic part."
+  },
+  {
+    "genre": "contemporary-classical",
+    "topics": [
+      "composition",
+      "sound-design"
+    ],
+    "title": "Pierre Boulez · Anthèmes 2",
+    "url": "https://brahms.ircam.fr/en/analysis/analyse-de-i-anthemes-2-i-%281997%29-de-pierre-boulez",
+    "source": "IRCAM · Analysis",
+    "note": "Trace how violin gestures interact with electronic transformations and how score following can trigger processing during a performance."
+  },
+  {
+    "genre": "contemporary-classical",
+    "topics": [
+      "forums",
+      "discussions"
+    ],
+    "title": "A fascinating article on modern classical music",
+    "url": "https://forums.stevehoffman.tv/threads/a-fascinating-article-on-modern-classical-music.1222663/",
+    "source": "Steve Hoffman Music Forums",
+    "note": "A discussion of contemporary composers moves between academic modernism, children’s opera and the experience of a new orchestral score."
+  },
+  {
+    "genre": "contemporary-classical",
+    "topics": [
+      "synths"
+    ],
+    "title": "Gabriel Prokofiev and Inna Faliks · The Minimoog as a soloist",
+    "url": "https://interlude.hk/with-gabriel-prokofiev-inna-faliks/",
+    "source": "Interlude",
+    "note": "The composer and soloist discuss writing for a monophonic electronic instrument in a contemporary orchestral setting."
+  },
+  {
+    "genre": "contemporary-classical",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "title": "Rast Sound · Contemporary Colours",
+    "url": "https://www.bestservice.com/en/contemporary_colours.html",
+    "source": "Best Service",
+    "note": "This commercial library turns contemporary classical recordings into hybrid instruments and phrase sets. It requires the full version of Kontakt, available as a VST3 plug-in."
+  },
+  {
+    "genre": "string-quartet",
+    "topics": [
+      "composition",
+      "recording",
+      "production"
+    ],
+    "title": "Robert Paterson · String Quartets 1–3",
+    "url": "https://americanmodernrecordings.bandcamp.com/album/robert-paterson-string-quartets-1-3",
+    "source": "American Modern Recordings",
+    "note": "Paterson describes composing successive quartets for different players. The credits document the Indianapolis Quartet sessions at Ruth Lilly Performance Hall with producer Adam Abeshouse."
+  },
+  {
+    "genre": "string-quartet",
+    "topics": [
+      "composition",
+      "sound-design"
+    ],
+    "title": "Nahuel Bronzini · The String Quartet Experience",
+    "url": "https://nahuelbronzini.bandcamp.com/album/the-string-quartet-experience",
+    "source": "Nahuel Bronzini · Bandcamp",
+    "note": "The arranger describes writing a separate quartet part for each song and shaping the timbral palette around the lyrics."
+  },
+  {
+    "genre": "string-quartet",
+    "topics": [
+      "mixing",
+      "mastering"
+    ],
+    "title": "Darcy Baylis · String Quartet No. 1",
+    "url": "https://darcybaylis.bandcamp.com/album/string-quartet-no-1",
+    "source": "Darcy Baylis · Bandcamp",
+    "note": "Baylis mixed this quartet and Joseph Buchan mastered it. See the release credits for the division of roles."
+  },
+  {
+    "genre": "string-quartet",
+    "topics": [
+      "diy",
+      "cables"
+    ],
+    "title": "Atom String Quartet · Technical rider",
+    "url": "https://atomstringquartet.com/wp-content/uploads/2022/06/Atom-String-QUartet_technical-Rider_eng.pdf#page=1",
+    "source": "Atom String Quartet",
+    "note": "The quartet specifies six phantom-powered microphone lines with XLR connections. Follow the stage equipment and cabling requirements."
+  },
+  {
+    "genre": "string-quartet",
+    "topics": [
+      "synths"
+    ],
+    "title": "Nelly · A string quartet played on synthesizers",
+    "url": "https://www.synthtopia.com/content/2019/07/21/synth-quartet-in-b-minor-nelly/",
+    "source": "Synthtopia",
+    "note": "The musician traces a vocal idea through a five-part chorale to a quartet score and explains why synths took the four string parts."
+  },
+  {
+    "genre": "string-quartet",
+    "topics": [
+      "groups"
+    ],
+    "title": "National String Quartet Foundation",
+    "url": "https://nsqf.ie/about",
+    "source": "National String Quartet Foundation · Ireland",
+    "note": "Meet the Irish organisation that brings performing quartets together with concert venues across the country."
+  },
+  {
+    "genre": "string-quartet",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "title": "Feathersome Strings · String quartet sample library",
+    "url": "https://wrongtools.com/kontakt-instruments/feathersome-strings/",
+    "source": "Wrongtools",
+    "note": "The developer presents a quartet as a playable Kontakt instrument. Compare the sound examples with the controls on its channel strips."
+  },
+  {
+    "genre": "smooth-jazz",
+    "topics": [
+      "groups",
+      "diy",
+      "cables",
+      "soundsystem"
+    ],
+    "title": "Cabo Frio · Electronic press kit and stage plot",
+    "url": "https://cabofriojaz.com/epk",
+    "source": "Cabo Frio",
+    "note": "This Rochester smooth jazz ensemble lists its stage and PA needs, including four direct boxes for keyboards and bass, sax mics and five monitor mixes."
+  },
+  {
+    "genre": "smooth-jazz",
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production",
+      "synths"
+    ],
+    "title": "Ghost Jazz Trio · Groovin Smooth",
+    "url": "https://jamesmorganjazz1.bandcamp.com/album/groovin-smooth-a-james-morgan-dean-brown-production",
+    "source": "James Morgan · Bandcamp",
+    "note": "Read about Dean Brown’s guitar, keyboard and synth parts and Alan Sanderson’s work on the recording, mix and master at Pacific Beat in San Diego."
+  },
+  {
+    "genre": "smooth-jazz",
+    "topics": [
+      "sound-design",
+      "vst"
+    ],
+    "title": "Audiolounge · Smooth Jazz Guitar",
+    "url": "https://www.kvraudio.com/news/audiolounge-releases-the-smooth-jazz-guitar-vst-au-instrument-plugin-62644",
+    "source": "KVR Audio",
+    "note": "Mike Bannwart’s commercial instrument draws on the GB10 guitar sound for smooth jazz lead lines and is available in VST and AU formats."
+  },
+  {
+    "genre": "dixieland",
+    "topics": [
+      "recording",
+      "production",
+      "innovation"
+    ],
+    "title": "The First Jazz Recording · One Hundred Years Later",
+    "url": "https://blogs.loc.gov/now-see-hear/2017/03/the-first-jazz-recording-one-hundred-years-later/",
+    "source": "Library of Congress",
+    "note": "David Sager reconstructs the Original Dixieland Jass Band’s Victor session and the constraints of recording a dance band through an acoustic horn."
+  },
+  {
+    "genre": "dixieland",
+    "topics": [
+      "forums",
+      "diy"
+    ],
+    "title": "How do I get started on learning Dixieland?",
+    "url": "https://www.banjohangout.org/archive/405959",
+    "source": "Banjo Hangout",
+    "note": "Players compare banjo techniques, amplification and pickup choices for keeping up with brass and piano."
+  },
+  {
+    "genre": "dixieland",
+    "topics": [
+      "composition",
+      "sound-design"
+    ],
+    "title": "Early derivative styles · Original Dixieland Jazz Band",
+    "url": "https://jazzednet.org/tradjazz/content/assets/tjck-style-guide-2014.pdf#page=9",
+    "source": "Jazz Education Network",
+    "note": "The style guide pairs the ensemble’s instrumental colours with its multitheme repertoire, horn phrasing and characteristic closing tag."
+  },
+  {
+    "genre": "dixieland",
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ],
+    "title": "S.A. For Dixieland Band · I’ve found new baby",
+    "url": "https://safordixielandband.bandcamp.com/track/ive-found-new-baby",
+    "source": "S.A. For Dixieland Band · Bandcamp",
+    "note": "The band credits Paco Garnelo with recording, mixing and mastering this example of its New Orleans repertoire."
+  },
+  {
+    "genre": "dixieland",
+    "topics": [
+      "soundsystem",
+      "diy"
+    ],
+    "title": "Reinforcing Dixieland at a jazz festival",
+    "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-DB-Magazine/90s/db-1991-03-04.pdf#page=45",
+    "source": "db Magazine · March and April 1991",
+    "note": "Page 45 explains how to preserve the band’s acoustic balance while helping quieter players reach the back rows, with specific mic positions for piano and sousaphone."
+  },
+  {
+    "genre": "dixieland",
+    "topics": [
+      "cables",
+      "soundsystem"
+    ],
+    "title": "Dixieland festival mixing · Stage connections and monitors",
+    "url": "https://www.worldradiohistory.com/Archive-All-Audio/Archive-DB-Magazine/90s/db-1991-03-04.pdf#page=46",
+    "source": "db Magazine · March and April 1991",
+    "note": "The next page covers stage cabling, monitor positions and how to hear a monitor feed from the main mix position."
+  },
+  {
+    "genre": "data-sonification",
+    "topics": [
+      "soundsystem",
+      "synths"
+    ],
+    "title": "OZEAN SONOR · Turning wave heights into sound",
+    "url": "https://www.sonicspacebasel.ch/dam/jcr%3Aac142108-64f6-497c-9cc4-42cc5c4e4a77/OZEAN%20SONOR_Project%20Description.pdf#page=1",
+    "source": "Sonic Space Basel",
+    "note": "Measurements from the ocean modulate an oscillator in an installation built around three low-frequency loudspeakers."
+  },
+  {
+    "genre": "data-sonification",
+    "topics": [
+      "vst"
+    ],
+    "title": "Data Path · Data sonification MIDI plug-in",
+    "url": "https://manifest.audio/data-path",
+    "source": "Manifest Audio",
+    "note": "Follow the mapping from numerical data to chords or sequences, including microtonal output over MPE. The software is available in VST3 format."
+  },
+  {
+    "genre": "data-sonification",
+    "topics": [
+      "mixing",
+      "mastering"
+    ],
+    "title": "Very Pleasing Orchestration of Library [Data]",
+    "url": "https://cloudrecordings.bandcamp.com/album/very-pleasing-orchestration-of-library-data",
+    "source": "Cloud Recordings · Bandcamp",
+    "note": "Michigan Tech’s library and performing arts department translated library datasets into music. The credits identify the producer, mixer and mastering engineer."
+  },
+  {
+    "genre": "data-sonification",
+    "topics": [
+      "diy",
+      "cables",
+      "synths"
+    ],
+    "title": "Biodata Sonification",
+    "url": "https://www.instructables.com/Biodata-Sonification/",
+    "source": "Instructables",
+    "note": "The circuit guide traces a sensor reading through a breadboard and out over a MIDI cable to an external synthesizer."
+  },
+  {
+    "genre": "data-sonification",
+    "topics": [
+      "forums",
+      "discussions"
+    ],
+    "title": "Ableton for an arts installation running continuously",
+    "url": "https://forum.ableton.com/viewtopic.php?t=224950",
+    "source": "Ableton Forum",
+    "note": "The artist converts a quantised data stream to MIDI notes. Contributors discuss keeping the sonification running in an installation for a month."
+  },
+  {
+    "genre": "data-sonification",
+    "topics": [
+      "forums",
+      "discussions"
+    ],
+    "title": "CSV data to sound",
+    "url": "https://cycling74.com/forums/-csv-data-to-sound",
+    "source": "Cycling ’74 · Max Forum",
+    "note": "A radio telescope dataset prompts a practical discussion about reading numbers into Max and turning them into sound."
+  },
+  {
+    "genre": "data-sonification",
+    "topics": [
+      "groups"
+    ],
+    "title": "International Community for Auditory Display",
+    "url": "https://icad.org/about/",
+    "source": "ICAD",
+    "note": "A research community for auditory display, including sonification, audification and the use of sound for data exploration."
+  },
+  {
+    "genre": "data-sonification",
+    "topics": [
+      "recording"
+    ],
+    "title": "Melissa F. Clarke · Arrays",
+    "url": "https://melissafclarke.info/arrays",
+    "source": "Melissa F. Clarke",
+    "note": "Clarke describes combining sonified datasets with field recordings captured on the coast of Greenland and recordings from two performances."
+  },
+  {
+    "genre": "jazz-funk",
+    "topics": [
+      "mastering",
+      "synths"
+    ],
+    "title": "Ben Todd · Memento",
+    "url": "https://bentodd.bandcamp.com/album/memento",
+    "source": "Ben Todd · Bandcamp",
+    "note": "The credits for this jazz-funk and fusion release identify Gerald Peter’s synth solo on track five and Alex Marder’s mastering at Disk-Edits."
+  },
+  {
+    "genre": "jazz-funk",
+    "topics": [
+      "sound-design",
+      "vst"
+    ],
+    "title": "Two free VST synths for funk production",
+    "url": "https://www.waxadisc.com/post/two-brilliant-free-vst-synths-for-disco-boogie-funk-production",
+    "source": "Waxadisc",
+    "note": "A pair of sound-design demonstrations for dance and funk producers. The presenter specifically includes jazz-funk among the intended uses."
+  },
+  {
+    "genre": "jazz-funk",
+    "topics": [
+      "forums",
+      "discussions"
+    ],
+    "title": "Jazz-funk recommendations?",
+    "url": "https://www.reddit.com/r/Jazz/comments/1gs671h",
+    "source": "r/Jazz",
+    "note": "Listeners compare the grooves on records by Butcher Brown, Snarky Puppy and other bands working across jazz and funk."
+  },
+  {
+    "genre": "jazz-funk",
+    "topics": [
+      "groups",
+      "soundsystem",
+      "diy"
+    ],
+    "title": "Level 42 · Touring with Electro-Voice and Dynacord",
+    "url": "https://www.etnow.com/news/2022/4/level-42-level-up-with-electro-voice-and-dynacord-for-uk-tour",
+    "source": "Entertainment Technology Now",
+    "note": "Follow the British jazz-funk group’s PA design from amplifiers to the main array. In some venues the crew changed the subwoofer pattern to reduce stage resonance."
+  },
+  {
+    "genre": "jazz-funk",
+    "topics": [
+      "studies"
+    ],
+    "title": "Cultural identity and transnational heritage in contemporary jazz",
+    "url": "https://www.napier.ac.uk/-/media/worktribe/output-182664/cultural-identity-and-transnational-heritage-in-contemporary-jazz-a-practice-based-study.ashx#page=32",
+    "source": "Edinburgh Napier University",
+    "note": "Page 32 places jazz-funk in the context of late-night club programming and its young audiences. The study also covers other strands of jazz."
+  },
+  {
+    "genre": "jazz-funk",
+    "topics": [
+      "cables",
+      "diy"
+    ],
+    "title": "Level 42 · Mixing and monitoring on tour",
+    "url": "https://ftp.plasa.org/news/level-42-mixed-and-monitored-with-digico",
+    "source": "Lighting & Sound International",
+    "note": "The front-of-house and monitor engineers discuss managing 48 signals from the stage and the connection options on their touring consoles."
+  },
+  {
+    "genre": "jazz-funk",
+    "topics": [
+      "studies"
+    ],
+    "title": "Soul explosion, fragmentation and decline",
+    "url": "https://www.cambridge.org/core/books/abs/keeping-the-faith/soul-explosion-fragmentation-and-decline/498ABFF9CD7E9547D4BE11BDD4D2A906",
+    "source": "Cambridge University Press",
+    "note": "This chapter examines how disco and jazz-funk changed the choices available to DJs and dancers in the northern soul scene."
+  },
+  {
+    "genre": "gagaku",
+    "topics": [
+      "mixing",
+      "mastering"
+    ],
+    "title": "Fabio Rambelli · New Heritage",
+    "url": "https://fabiorambelli.bandcamp.com/album/new-heritage",
+    "source": "Fabio Rambelli · Bandcamp",
+    "note": "The trio performs new music for gagaku instruments. Compare the individual track mixes with Chris Kung’s album master in Toronto."
+  },
+  {
+    "genre": "gagaku",
+    "topics": [
+      "production",
+      "sound-design",
+      "synths",
+      "diy"
+    ],
+    "title": "Masayasu Tzboguchi · Electronic Gagaku",
+    "url": "https://masayasutzboguchi.bandcamp.com/track/electronic-gagaku",
+    "source": "Masayasu Tzboguchi · Bandcamp",
+    "note": "The musician reimagines material from several gagaku pieces on a modular system with an Arturia DrumBrute. The notes identify the hardware and the source pieces."
+  },
+  {
+    "genre": "gagaku",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "title": "Sonica Instruments · Sho",
+    "url": "https://www.kvraudio.com/product/sho---virtuoso-japanese-series-by-sonica-instruments",
+    "source": "KVR Audio",
+    "note": "Compare individually sampled pipes with the chord articulations of this gagaku mouth organ in a commercial Kontakt Player instrument with VST3 support."
+  },
+  {
+    "genre": "gagaku",
+    "topics": [
+      "forums",
+      "discussions"
+    ],
+    "title": "Finding recordings of the shō",
+    "url": "https://www.reddit.com/r/classicalmusic/comments/1iq2iix",
+    "source": "Reddit · Listener discussion",
+    "note": "Listeners point to gagaku recordings and discuss hearing the same instrument in a contemporary orchestral setting."
+  },
+  {
+    "genre": "gagaku",
+    "topics": [
+      "soundsystem",
+      "diy"
+    ],
+    "title": "Sarah Peebles · Strange Nature",
+    "url": "https://www.sarahpeebles.net/stnature.htm",
+    "source": "Sarah Peebles",
+    "note": "A contemporary installation pairs the shō used in gagaku with ten loudspeakers and a hand-built controller for sampled bird calls."
+  },
+  {
+    "genre": "gagaku",
+    "topics": [
+      "soundsystem",
+      "cables"
+    ],
+    "title": "Are You Still Melting · Quadraphonic routing",
+    "url": "https://www.cambridge.org/core/journals/organised-sound/article/bell-cosmology-and-the-ruins-of-time-exploring-intermediality-and-narrativity-in-audiovisual-live-electronics/039D5316826F533DB7814F92C7209DF1",
+    "source": "Organised Sound",
+    "note": "The artist considers the shō in gagaku practice alongside Chinese bells and details how samples, prepared piano and electronics reach four speakers."
+  },
+  {
+    "genre": "gamelan",
+    "topics": [
+      "composition",
+      "recording",
+      "mixing",
+      "mastering"
+    ],
+    "title": "El Club del Gamelan · Lumbre",
+    "url": "https://clubdelgamelan.bandcamp.com/album/lumbre",
+    "source": "El Club del Gamelan · Bandcamp",
+    "note": "Compare Balinese repertoire with the group’s own composition. The release identifies the live session in Buenos Aires and credits Nicolás Daniel Aimone for the mix and master."
+  },
+  {
+    "genre": "gamelan",
+    "topics": [
+      "recording",
+      "diy",
+      "production"
+    ],
+    "title": "Gamelan Melayu · Sound preservation and archiving",
+    "url": "https://www.logos-verlag.de/PDFS/aemr.6-2.pdf#page=11",
+    "source": "Logos Verlag Berlin",
+    "note": "The recording tables document microphones, polar patterns and placement for instruments in a Malay gamelan ensemble."
+  },
+  {
+    "genre": "gamelan",
+    "topics": [
+      "sound-design",
+      "synths",
+      "vst"
+    ],
+    "title": "GAMELAN · Sample synthesis",
+    "url": "https://www.samplelogic.com/products/gamelan/",
+    "source": "Sample Logic",
+    "note": "The developer describes turning recordings of 25 Balinese instruments into a commercial Kontakt Player library with a hybrid synthesis engine."
+  },
+  {
+    "genre": "gamelan",
+    "topics": [
+      "forums"
+    ],
+    "title": "Gamelan libraries · Which do you recommend?",
+    "url": "https://vi-control.net/community/threads/gamelan-libraries-which-do-you-recommend.119084/",
+    "source": "VI-Control",
+    "note": "A forum discussion compares playable libraries for putting gamelan instruments into a digital arrangement."
+  },
+  {
+    "genre": "gamelan",
+    "topics": [
+      "soundsystem",
+      "diy"
+    ],
+    "title": "Alvin Lucier · Music for Gamelan Instruments, Microphones, Amplifiers and Loudspeakers",
+    "url": "https://www.youtube.com/watch?v=xkAvAx-Yucw",
+    "source": "YouTube · Performance",
+    "note": "Hear the amplified instruments in Lucier’s piece. The performance notes trace its première to the Wesleyan University Gamelan Ensemble in 1994."
+  },
+  {
+    "genre": "tape-music",
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ],
+    "title": "Kuro Kasetto & Kotanna · #1",
+    "url": "https://kurokasetto.bandcamp.com/track/1",
+    "source": "Kuro Kasetto & Kotanna · Bandcamp",
+    "note": "Both collaborators recorded the tape-loop piece. Kuro Kasetto is credited with the mix and master."
+  },
+  {
+    "genre": "tape-music",
+    "topics": [
+      "soundsystem",
+      "cables"
+    ],
+    "title": "Diffusion · Performing tape music in space",
+    "url": "https://ringbuffer.org/spatial_audio/history/diffusion/",
+    "source": "RingBuffer",
+    "note": "A mixing desk distributes fixed-media playback to an array of loudspeakers. Follow the routing from a stereo source into the Acousmonium."
+  },
+  {
+    "genre": "tape-music",
+    "topics": [
+      "vst"
+    ],
+    "title": "Strata · Particle tape loop device",
+    "url": "https://puremagnetik.com/products/strata-particle-tape-loop-device-chris-child-micah-frank",
+    "source": "Puremagnetik",
+    "note": "The developers explain how tape music informed this VST effect and how it connects with the release Tape Pieces Volume 2."
+  },
+  {
+    "genre": "tape-music",
+    "topics": [
+      "forums",
+      "discussions"
+    ],
+    "title": "Free tape music software",
+    "url": "https://www.reddit.com/r/ambientmusic/comments/1byzye5",
+    "source": "Reddit · Production discussion",
+    "note": "A request for tape-style looping software leads to a comparison of sampling workflows and effects."
+  },
+  {
+    "genre": "tape-music",
+    "topics": [
+      "groups",
+      "innovation",
+      "diy",
+      "synths"
+    ],
+    "title": "Pauline Oliveros · San Francisco Tape Music Center",
+    "url": "https://dialoguetalk.org/pauline-oliveros-interview/san-francisco-tape-music-center/",
+    "source": "Dialogue Talk",
+    "note": "Oliveros recalls the collective’s early test equipment and how collaborating with Don Buchla led to a new modular instrument."
+  },
+  {
+    "genre": "sound-art",
+    "topics": [
+      "composition",
+      "production",
+      "mixing",
+      "mastering"
+    ],
+    "title": "Thomas Catlaw · needlebox",
+    "url": "https://thomascatlaw.bandcamp.com/track/needlebox",
+    "source": "Thomas Catlaw · Bandcamp",
+    "note": "A sound artwork built from Verde River field recordings. Catlaw describes the composition and credits the production, mix and master."
+  },
+  {
+    "genre": "sound-art",
+    "topics": [
+      "forums",
+      "discussions",
+      "soundsystem",
+      "cables"
+    ],
+    "title": "Positioning six speakers for an Ambisonic installation",
+    "url": "https://cycling74.com/forums/6-speakers-position-setting-for-ambisonics-sound-with-horizontal-and-vertical",
+    "source": "Cycling ’74 · Max Forum",
+    "note": "An installation artist asks how to position six speakers around and above listeners with an eight-channel interface."
+  },
+  {
+    "genre": "sound-art",
+    "topics": [
+      "diy",
+      "vst"
+    ],
+    "title": "Looping forward · The analogue and digital dialogue",
+    "url": "https://www.realtime.org.au/looping-forwardthe-analogue-digital-dialogue/",
+    "source": "RealTime Arts",
+    "note": "Artists discuss a motion-triggered playback system and the creative choices involved in working with VST effects in sound art."
+  },
+  {
+    "genre": "sound-art",
+    "topics": [
+      "synths",
+      "diy"
+    ],
+    "title": "Sonic Arcade · Modular instruments and sound sculpture",
+    "url": "https://press.madmuseum.org/press/releases/sonic-arcade-mads-major-fall-exhibition-explores-sound-material-and-its-unique-power",
+    "source": "Museum of Arts and Design",
+    "note": "Explore the role of Make Noise’s modular instruments and the artists who turn analogue circuits into interactive artworks."
+  },
+  {
+    "genre": "free-improvisation",
+    "topics": [
+      "soundsystem"
+    ],
+    "title": "Sound spatialisation, free improvisation and ambiguity",
+    "url": "https://eprints.whiterose.ac.uk/id/eprint/80583/1/session4_number1_paper23.pdf#page=2",
+    "source": "White Rose Research Online",
+    "note": "A third player uses a loudspeaker array as an instrument while a turntablist and a laptop performer improvise."
+  },
+  {
+    "genre": "free-improvisation",
+    "topics": [
+      "sound-design",
+      "synths",
+      "vst"
+    ],
+    "title": "Kenaxis · Tools for free improvisation",
+    "url": "https://www.kenaxis.com/wp/products/kenaxis-2/",
+    "source": "Kenaxis",
+    "note": "The software developer lists free improvisation among the uses for this VST host with granular synthesis, loops and live sound capture."
+  },
+  {
+    "genre": "free-improvisation",
+    "topics": [
+      "recording",
+      "production",
+      "mixing",
+      "mastering",
+      "synths",
+      "diy"
+    ],
+    "title": "Ilia Belorukov & Sara Zlanabitnig · Binus",
+    "url": "https://iliabelorukov.bandcamp.com/album/binus",
+    "source": "Ilia Belorukov · Bandcamp",
+    "note": "The improvisers recorded in three acoustic spaces and rearranged the takes with field recordings. Credits cover modular electronics, recording and finishing."
+  },
+  {
+    "genre": "free-improvisation",
+    "topics": [
+      "composition"
+    ],
+    "title": "Ilia Belorukov · Scattered Underfoot",
+    "url": "https://iliabelorukov.bandcamp.com/album/scattered-underfoot",
+    "source": "Ilia Belorukov · Bandcamp",
+    "note": "The artist describes assembling electroacoustic compositions from improvised sessions, combining percussion, synthesis and location recordings."
+  },
+  {
+    "genre": "gamelan",
+    "topics": [
+      "diy",
+      "cables"
+    ],
+    "title": "USB MIDI controller for the bonang",
+    "url": "https://etd.repository.ugm.ac.id/penelitian/detail/244254",
+    "source": "Universitas Gadjah Mada",
+    "note": "This Indonesian project uses USB MIDI to carry performance data from a controller representing the bonang within a gamelan ensemble."
+  },
+  {
+    "genre": "gamelan",
+    "topics": [
+      "diy",
+      "cables"
+    ],
+    "title": "Mechanical Gamelan",
+    "url": "https://hackaday.io/project/161695-mechanical-gamelan",
+    "source": "Hackaday.io",
+    "note": "The builders explain how their 24-note mechanical instrument responds to live MIDI and reads sequences from an SD card."
+  },
+  {
+    "genre": "free-improvisation",
+    "topics": [
+      "cables"
+    ],
+    "title": "Resound · Channel assignments for free improvisation",
+    "url": "https://eprints.whiterose.ac.uk/id/eprint/80583/1/session4_number1_paper23.pdf#page=3",
+    "source": "White Rose Research Online",
+    "note": "On page three, follow the mapping of stereo signals to loudspeakers during an improvised performance with live spatialisation."
+  },
+  {
+    "genre": "free-improvisation",
+    "topics": [
+      "forums"
+    ],
+    "title": "Free improvisation with a trace of melody",
+    "url": "https://www.reddit.com/r/freejazz/comments/1pty7dy",
+    "source": "r/FreeJazz",
+    "note": "Listeners recommend performances by Paul Bley, Lennie Tristano and Sun Ra in response to a request for improvised music with melodic footholds."
+  },
+  {
+    "genre": "serialism",
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ],
+    "title": "Łukasz Ciszak · Before the fall",
+    "url": "https://lukaszciszak.bandcamp.com/album/before-the-fall",
+    "source": "Łukasz Ciszak · Bandcamp",
+    "note": "The artist tags this release as serialism and dodecaphony, credits his own recording and mix and names Michał Kupicz as mastering engineer."
+  },
+  {
+    "genre": "serialism",
+    "topics": [
+      "forums"
+    ],
+    "title": "Integrating serial composition into Dorico",
+    "url": "https://forums.steinberg.net/t/integration-of-serial-12-tones-composition-in-dorico-pro/985327",
+    "source": "Steinberg Forums",
+    "note": "Composers discuss generating twelve-tone matrices and transferring selected sections into a score."
+  },
+  {
+    "genre": "serialism",
+    "topics": [
+      "groups"
+    ],
+    "title": "The Darmstadt circle and serial aesthetics",
+    "url": "https://mtosmt.org/issues/mto.03.9.1/mto.03.9.1.perry.html",
+    "source": "Music Theory Online",
+    "note": "This review places the postwar group of serial composers in its European context and compares the different names given to the circle."
+  },
+  {
+    "genre": "serialism",
+    "topics": [
+      "vst"
+    ],
+    "title": "Series · Serial MIDI sequencing",
+    "url": "https://www.xoxos.net/vst/",
+    "source": "Xoxos",
+    "note": "Find Series in the developer’s VST catalogue for an example of a MIDI sequencer built around serialism."
+  },
+  {
+    "genre": "serialism",
+    "topics": [
+      "synths"
+    ],
+    "title": "SERIALSYNTH · Serialism Tool",
+    "url": "https://connorhutchinsonmusic.weebly.com/uploads/1/2/7/2/127260663/serialsytnh_-_serialism_tool_connor_hutchinson.pdf#page=1",
+    "source": "Connor Hutchinson",
+    "note": "This Max instrument includes a serial material generator and a synthesizer with three modulation techniques."
+  },
+  {
+    "genre": "serialism",
+    "topics": [
+      "production"
+    ],
+    "title": "Strict serialism or structured improvisation?",
+    "url": "https://www.research.ed.ac.uk/en/publications/strict-serialism-or-structured-improvisation-the-performance-prac/",
+    "source": "University of Edinburgh",
+    "note": "The researcher looks at the realisation tapes and studio decisions behind Stockhausen’s Gesang der Jünglinge."
+  },
+  {
+    "genre": "serialism",
+    "topics": [
+      "soundsystem",
+      "cables",
+      "diy"
+    ],
+    "title": "Gesang der Jünglinge · Five-channel playback",
+    "url": "https://sites.music.columbia.edu/masterpieces/notes/stockhausen/GesangHistoryandAnalysis.pdf#page=11",
+    "source": "Columbia University",
+    "note": "Four tape channels fed speaker groups around the audience. A second machine supplied the fifth channel for the première of this serial work."
+  },
+  {
+    "genre": "ragtime",
+    "topics": [
+      "composition",
+      "recording",
+      "mixing",
+      "mastering"
+    ],
+    "title": "Heather Pierson · Alone At Last",
+    "url": "https://heatherpierson.bandcamp.com/album/alone-at-last",
+    "source": "Heather Pierson · Bandcamp",
+    "note": "The pianist presents her original rags, with the recording location in Maine and separate engineering, mixing and mastering credits."
+  },
+  {
+    "genre": "ragtime",
+    "topics": [
+      "production",
+      "synths",
+      "sound-design"
+    ],
+    "title": "Ragger · Euphonic Sounds",
+    "url": "https://pitchfork.com/reviews/albums/ragger-euphonic-sounds/",
+    "source": "Pitchfork",
+    "note": "A review of a duo’s approach to recreating early ragtime with synthesizers and electronic drums."
+  },
+  {
+    "genre": "ragtime",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "title": "Honky Tonk Piano",
+    "url": "https://adammonroemusic.com/amhonky.html",
+    "source": "Adam Monroe Music",
+    "note": "The developer describes sampling a percussive piano for ragtime recording and implementing the virtual instrument across several plug-in formats."
+  },
+  {
+    "genre": "ragtime",
+    "topics": [
+      "forums",
+      "composition"
+    ],
+    "title": "Writing an original rag",
+    "url": "https://www.reddit.com/r/ragtime/comments/me0zxt",
+    "source": "r/Ragtime",
+    "note": "A composer asks how to turn basic chord knowledge into a ragtime piece. Follow the replies for practical suggestions."
+  },
+  {
+    "genre": "ragtime",
+    "topics": [
+      "soundsystem",
+      "cables",
+      "diy"
+    ],
+    "title": "Bohém Ragtime Jazz Band · Stage rider",
+    "url": "https://www.bohemragtime.com/images/bohem-rider.pdf#page=1",
+    "source": "Bohém Ragtime Jazz Band",
+    "note": "The band requests monitors for outdoor performances and specifies mic signals from both the acoustic bass and the guitar cabinet."
+  },
+  {
+    "genre": "church-music",
+    "topics": [
+      "composition",
+      "recording",
+      "production",
+      "mixing",
+      "mastering"
+    ],
+    "title": "August Gate Music · Rooted and Built Up in Him",
+    "url": "https://augustgatemusic.bandcamp.com/album/rooted-and-built-up-in-him",
+    "source": "August Gate Music · Bandcamp",
+    "note": "The church musicians wrote and recorded these songs at August Gate. See the production and mixing credits for Kyle Monroe and the mastering credit for Dan Coutant."
+  },
+  {
+    "genre": "church-music",
+    "topics": [
+      "composition",
+      "groups"
+    ],
+    "title": "Getting Hymns Published",
+    "url": "https://hymnsocietygbi.org.uk/2014/10/short-guide-no-18-getting-hymns-published/",
+    "source": "The Hymn Society of Great Britain and Ireland",
+    "note": "The society shares guidance for hymn writers preparing their work for publication and use in congregations."
+  },
+  {
+    "genre": "church-music",
+    "topics": [
+      "soundsystem",
+      "cables",
+      "diy"
+    ],
+    "title": "Fundamentals of Church Music · Sound systems",
+    "url": "https://www.baptistbasics.org/wp-content/uploads/2023/11/20-Sound-System-Basics.pdf#page=5",
+    "source": "Baptist Basics",
+    "note": "Follow the microphone signal through a church mixing desk to amplification and speakers, including the connectors between amplifier and cabinets."
+  },
+  {
+    "genre": "church-music",
+    "topics": [
+      "sound-design",
+      "synths"
+    ],
+    "title": "Make a synth lead keys patch for church musicians",
+    "url": "https://www.youtube.com/watch?v=2XXgeA7tlns",
+    "source": "YouTube · Keyboard tutorial",
+    "note": "A keyboard demonstration of shaping a lead synthesizer patch for a church setting."
+  },
+  {
+    "genre": "church-music",
+    "topics": [
+      "vst"
+    ],
+    "title": "Loop Elements Pro · Mike B expansion",
+    "url": "https://melodyz.shop/product/loop-elements-pro-vst-mike-b-expansion-bundle/",
+    "source": "Melodyz",
+    "note": "This commercial groove instrument for church keyboard players and producers is offered in VST3 and AU formats."
+  },
+  {
+    "genre": "waltz",
+    "topics": [
+      "composition",
+      "recording",
+      "mixing",
+      "mastering"
+    ],
+    "title": "Marc Glickman · Eighteen Waltzes in Five Suites for Piano",
+    "url": "https://marcoglickman.bandcamp.com/album/eighteen-waltzes-in-five-suites-for-piano",
+    "source": "Marc Glickman · Bandcamp",
+    "note": "The composer plays his own waltzes. Charlie Pilzer recorded, mixed and mastered the collection at Tonal Park in Maryland."
+  },
+  {
+    "genre": "waltz",
+    "topics": [
+      "composition",
+      "production",
+      "sound-design",
+      "diy",
+      "synths",
+      "cables"
+    ],
+    "title": "Waltz for Wendy",
+    "url": "https://www.youtube.com/watch?v=uPrp-Av1LO8",
+    "source": "YouTube · Modular performance",
+    "note": "Trace six voices through a pair of Ornament & Crime modules. The musician describes tuning, chord voicings and the modules driving the oscillator."
+  },
+  {
+    "genre": "waltz",
+    "topics": [
+      "forums"
+    ],
+    "title": "Romantic Waltzes",
+    "url": "https://www.kvraudio.com/forum/viewtopic.php?t=573893",
+    "source": "KVR Audio · Music Café",
+    "note": "The composer shares piano waltzes and discusses the challenges of orchestrating the parts with virtual instruments."
+  },
+  {
+    "genre": "waltz",
+    "topics": [
+      "vst"
+    ],
+    "title": "Piano · Waltz patterns",
+    "url": "https://www.kvraudio.com/product/piano-by-titanscore-audio/",
+    "source": "KVR Audio · Titanscore Audio",
+    "note": "Waltz is one of the accompaniment styles in this commercial MIDI pattern generator for VST3 and AU hosts."
+  },
+  {
+    "genre": "waltz",
+    "topics": [
+      "groups"
+    ],
+    "title": "Waltz Time",
+    "url": "https://www.waltztimedances.org/index.html",
+    "source": "Waltz Time · Glen Echo",
+    "note": "A volunteer group organises waltz afternoons with live music and lists the players for each dance."
+  },
+  {
+    "genre": "waltz",
+    "topics": [
+      "soundsystem"
+    ],
+    "title": "Le Travaillant · Cajun dances and live sound",
+    "url": "https://www.gigsalad.com/le_travaillant",
+    "source": "GigSalad · Le Travaillant",
+    "note": "This band’s dance repertoire includes Cajun waltzes. The musicians explain when they use reinforcement depending on audience size and distance."
+  },
+  {
+    "genre": "javanese-gamelan",
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ],
+    "title": "In Flow · New Arrival",
+    "url": "https://inflow1.bandcamp.com/album/new-arrival",
+    "source": "In Flow · Bandcamp",
+    "note": "This improvised project with Javanese gamelan and electronics was recorded in Galway. The credits identify Alain Halimi’s mix and Tadhg Kelly’s master."
+  },
+  {
+    "genre": "javanese-gamelan",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "title": "Javanese Gamelan",
+    "url": "https://impactsoundworks.com/product/javanese-gamelan/",
+    "source": "Impact Soundworks",
+    "note": "Hear a sampled Javanese percussion ensemble and compare its playable instrument groups in the developer’s commercial plug-in."
+  },
+  {
+    "genre": "javanese-gamelan",
+    "topics": [
+      "forums",
+      "discussions"
+    ],
+    "title": "Javanese Gamelan · Instrument discussion",
+    "url": "https://vi-control.net/community/threads/javanese-gamelan-from-impact-soundworks-available-now-w-intro-offer.100164/",
+    "source": "VI-Control",
+    "note": "A discussion of Impact Soundworks’ sampled Javanese instruments with examples from the collection."
+  },
+  {
+    "genre": "audio-drama",
+    "topics": [
+      "sound-design",
+      "vst"
+    ],
+    "title": "Tips and Tricks for Audio Drama Editing",
+    "url": "https://www.edrants.com/tips-and-tricks-for-audio-drama-editing/",
+    "source": "Reluctant Habits",
+    "note": "Follow an audio drama editor through sound effects, processing in Reaper and the use of VST plug-ins."
+  },
+  {
+    "genre": "audio-drama",
+    "topics": [
+      "recording",
+      "production",
+      "mixing",
+      "diy",
+      "cables"
+    ],
+    "title": "WavePod · Audio drama workflow",
+    "url": "https://wavepod.de/",
+    "source": "WavePod",
+    "note": "The developer explains how to map a USB interface to separate voice tracks, assemble takes and deliver dialogue, music and effects stems."
+  },
+  {
+    "genre": "audio-drama",
+    "topics": [
+      "composition"
+    ],
+    "title": "Jared DePasquale · Scoring audio drama",
+    "url": "https://youcanmakealivinginthemusicindustry.podbean.com/e/episode-5-jared-depasquale-love-the-story-telling-process/",
+    "source": "You Can Make a Living in the Music Industry",
+    "note": "DePasquale discusses writing music for stories told without pictures and conducting an orchestra for audio drama."
+  },
+  {
+    "genre": "audio-drama",
+    "topics": [
+      "groups",
+      "forums"
+    ],
+    "title": "Audio Drama Production Links",
+    "url": "https://pmrp.org/links/producers",
+    "source": "The Post-Meridian Radio Players",
+    "note": "A radio theatre group’s directory leads to communities for audio dramatists and to technical discussions for producers."
+  },
+  {
+    "genre": "javanese-gamelan",
+    "topics": [
+      "diy",
+      "soundsystem"
+    ],
+    "title": "Augmented Gamelan",
+    "url": "https://ardisson.net/g/",
+    "source": "Ardisson",
+    "note": "The ensemble attaches devices to Javanese gamelan instruments so their metal bodies can act as loudspeakers shared by players and a computer."
+  },
+  {
+    "genre": "javanese-gamelan",
+    "topics": [
+      "cables"
+    ],
+    "title": "Javanese Gamelan · MIDI input mapping",
+    "url": "https://impactsoundworks.com/manuals/Javanese%20Gamelan%20Manual.pdf#page=4",
+    "source": "Impact Soundworks · Manual",
+    "note": "Page four shows how to route an incoming range of MIDI notes to a selected instrument in the sampled ensemble."
+  },
+  {
+    "genre": "javanese-gamelan",
+    "topics": [
+      "synths"
+    ],
+    "title": "Suite for Javanese Gamelan & Synthesizer",
+    "url": "https://www.sonoluminus.com/dorian/suite-for-javanese-gamelan-synthesizer",
+    "source": "Sono Luminus",
+    "note": "Explore a recorded suite that places a synthesizer alongside the pitched percussion of a Javanese gamelan."
+  },
+  {
+    "genre": "audio-drama",
+    "topics": [
+      "synths"
+    ],
+    "title": "Telestation Alpha · Transmission 02",
+    "url": "https://telestationalpha.bandcamp.com/album/transmission-02",
+    "source": "Telestation Alpha · Bandcamp",
+    "note": "The credits connect analogue synthesizers to the story and voice-over in this science fiction audio drama."
+  },
+  {
+    "genre": "audio-drama",
+    "topics": [
+      "mastering",
+      "forums"
+    ],
+    "title": "Mixing and mastering episodes of audio drama",
+    "url": "https://www.reddit.com/r/audiodrama/comments/1q5nqw5",
+    "source": "r/audiodrama",
+    "note": "Creators discuss preparing a coherent episode from voice recordings of varying quality, including a workflow in Logic Pro."
+  },
+  {
+    "genre": "audio-drama",
+    "topics": [
+      "soundsystem",
+      "diy"
+    ],
+    "title": "Upgrading a home studio for Dolby Atmos",
+    "url": "https://www.production-expert.com/production-expert-1/one-persons-journey-to-upgrade-a-home-studio-to-dolby-atmos-on-a-budget",
+    "source": "Production Expert",
+    "note": "An audio drama engineer for BBC Radio and Audible explains how recording and mixing for headphone listeners led to a multichannel monitoring setup."
+  },
+  {
+    "genre": "microsound",
+    "topics": [
+      "groups"
+    ],
+    "title": "The .microsound mailing list",
+    "url": "https://www.microsound.org/",
+    "source": "microsound.org",
+    "note": "The organisers describe the former mailing list, its community and the kinds of artistic questions participants debated."
+  },
+  {
+    "genre": "microsound",
+    "topics": [
+      "forums",
+      "discussions"
+    ],
+    "title": "Any Microsound fans?",
+    "url": "https://www.reddit.com/r/ambientmusic/comments/yyulps",
+    "source": "Reddit · Listener discussion",
+    "note": "Listeners compare the artists and releases they use as entry points to microsound."
+  },
+  {
+    "genre": "microsound",
+    "topics": [
+      "composition",
+      "recording",
+      "production"
+    ],
+    "title": "Shuttle358 · Chessa, 2021 remaster",
+    "url": "https://shuttle358.bandcamp.com/album/chessa-2021-remaster",
+    "source": "Shuttle358 · Bandcamp",
+    "note": "The notes revisit the 2004 sessions, including unreleased tracks, and explain how their rhythms depart from common microsound patterns."
+  },
+  {
+    "genre": "microsound",
+    "topics": [
+      "mixing",
+      "mastering"
+    ],
+    "title": "Alessio Santini · Kenter",
+    "url": "https://ellirecords.bandcamp.com/album/kenter",
+    "source": "Elli Records · Bandcamp",
+    "note": "This microsound release credits Emanuele Battisti with mixing and Stephan Mathieu with mastering."
+  },
+  {
+    "genre": "microsound",
+    "topics": [
+      "diy",
+      "cables"
+    ],
+    "title": "Tape & Microsound Music Machine",
+    "url": "https://www.makenoisemusic.com/systems/tape-microsound-music-machine/",
+    "source": "Make Noise",
+    "note": "Explore the modules in this stereo instrument for reshaping recorded sound, then open the manufacturer’s patch sheet for the connections."
+  },
+  {
+    "genre": "microsound",
+    "topics": [
+      "soundsystem",
+      "production"
+    ],
+    "title": "The Path to Half-life",
+    "url": "https://www.curtisroads.net/s/04-Path-to-Half-Life-nzwg.pdf#page=2",
+    "source": "Curtis Roads",
+    "note": "The composer describes distributing grains of sound across four Klipschorn loudspeakers in the corners of his studio."
+  },
+  {
+    "genre": "microsound",
+    "topics": [
+      "vst"
+    ],
+    "title": "Ember · Microsound Collage Machine",
+    "url": "https://www.kvraudio.com/product/ember-by-puremagnetik",
+    "source": "KVR Audio · Puremagnetik",
+    "note": "Explore a commercial VST instrument that uses granular resynthesis to build a sound collage from short fragments."
+  },
+  {
+    "genre": "poetry",
+    "topics": [
+      "recording",
+      "mixing",
+      "production"
+    ],
+    "title": "Johnny Coley · As I Slip into the Sky",
+    "url": "https://lobbyartrecs.bandcamp.com/album/as-i-slip-into-the-sky",
+    "source": "Lobby Art · Bandcamp",
+    "note": "The release discusses the phone microphone’s imprint on the poet’s voice and credits Joel Nelson with recording, editing and mixing."
+  },
+  {
+    "genre": "poetry",
+    "topics": [
+      "synths",
+      "mastering",
+      "mixing"
+    ],
+    "title": "I/Exploding Flowers · Split CD-R",
+    "url": "https://astralmagic.bandcamp.com/album/i-exploding-flowers-split-cd-r",
+    "source": "Eternal Flashback · Bandcamp",
+    "note": "The credits distinguish Shane Beck’s spoken poetry, Santtu Laakso’s synthesizers and Jonathan Segel’s mastering."
+  },
+  {
+    "genre": "poetry",
+    "topics": [
+      "sound-design",
+      "synths",
+      "vst"
+    ],
+    "title": "Poet · A poetry synthesizer",
+    "url": "https://www.kvraudio.com/product/poet-by-desert-moon-audio/",
+    "source": "KVR Audio · Desert Moon Audio",
+    "note": "A VST3 instrument for the shigin tradition of chanted poetry combines koto, shakuhachi and organ voices with a dedicated scale."
+  },
+  {
+    "genre": "poetry",
+    "topics": [
+      "groups",
+      "diy"
+    ],
+    "title": "The Poetic Phonotheque",
+    "url": "https://poeticphonotheque.com/",
+    "source": "The Poetic Phonotheque",
+    "note": "This multilingual recording project equips partner spaces with a telephone recorder to collect local voices and spoken poems."
+  },
+  {
+    "genre": "poetry",
+    "topics": [
+      "diy",
+      "soundsystem",
+      "cables"
+    ],
+    "title": "The Poetry Machine",
+    "url": "https://cardiffmiller.com/installations/the-poetry-machine/",
+    "source": "Janet Cardiff & George Bures Miller",
+    "note": "The artists explain how pressing the keys of a vintage organ triggers recordings of Leonard Cohen reading poems through an array of speakers."
+  },
+  {
+    "genre": "poetry",
+    "topics": [
+      "soundsystem"
+    ],
+    "title": "Inside-Out Poems",
+    "url": "https://guz.ca/aopa-karentrask/exhibition/inside-out-poems/",
+    "source": "Karen Trask and Jhave",
+    "note": "The artists made a two-speaker installation from recordings of their exchange of poems."
+  },
+  {
+    "genre": "sound-poetry",
+    "topics": [
+      "diy",
+      "soundsystem",
+      "cables"
+    ],
+    "title": "Inner and outer spaces · Clara Oppel",
+    "url": "https://soundingfuture.com/articles/inner-and-outer-spaces",
+    "source": "Sounding Future",
+    "note": "Trace a two-channel sound poem through wired piezo transducers in parchment sheets. Oppel also arranges speakers above listeners to shape a work made from language."
+  },
+  {
+    "genre": "sound-poetry",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "title": "Dafna Naphtali · Processing voices in performance",
+    "url": "https://cycling74.com/articles/an-interview-with-dafna-naphtali",
+    "source": "Cycling ’74",
+    "note": "Naphtali discusses a work drawing on sound poetry and describes her live patch, including the addition of VST plug-ins as computers improved."
+  },
+  {
+    "genre": "sound-poetry",
+    "topics": [
+      "composition",
+      "production",
+      "sound-design",
+      "synths",
+      "diy"
+    ],
+    "title": "Alessandra Eramo · Tracing South",
+    "url": "https://corvorecords.bandcamp.com/album/tracing-south-2",
+    "source": "Corvo Records · Bandcamp",
+    "note": "Eramo combines breath, invented language, a field recording, handmade theremin and synth into a sound poetry composition."
+  },
+  {
+    "genre": "sound-poetry",
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ],
+    "title": "Heinrich Irmer Leahy · Elation",
+    "url": "https://handaxe.bandcamp.com/album/elation",
+    "source": "Handaxe · Bandcamp",
+    "note": "This performance for voice, violin and bass was recorded in Wuppertal. The trio’s notes identify the mix and mastering credits."
+  },
+  {
+    "genre": "sound-poetry",
+    "topics": [
+      "forums",
+      "discussions"
+    ],
+    "title": "Sound artists working with language and phonetics",
+    "url": "https://www.reddit.com/r/ContemporaryArt/comments/1imtw3k",
+    "source": "r/ContemporaryArt",
+    "note": "The replies include an anthology of Peruvian sound poetry and other ways of composing with recorded speech."
+  },
+  {
+    "genre": "sound-poetry",
+    "topics": [
+      "groups"
+    ],
+    "title": "Sound Poetry · Borderblur Poetics",
+    "url": "https://ucp.manifoldapp.org/read/borderblur-poetics/section/3b47730a-f626-4682-a92b-1c38db34f058",
+    "source": "University of Calgary Press · Manifold",
+    "note": "This chapter explores how Canadian sound poets built communities through performance, live gatherings and the circulation of their work."
+  },
+  {
+    "genre": "avant-garde",
+    "topics": [
+      "composition",
+      "production",
+      "soundsystem",
+      "cables",
+      "diy"
+    ],
+    "title": "Edgard Varèse · Poème électronique",
+    "url": "https://sites.music.columbia.edu/masterpieces/notes/varese/more.html",
+    "source": "Columbia University",
+    "note": "Follow the production from concrete and synthesized material to an automated switching system that carried sounds along programmed routes through the pavilion."
+  },
+  {
+    "genre": "avant-garde",
+    "topics": [
+      "vst",
+      "sound-design",
+      "diy"
+    ],
+    "title": "Hammer Klavier · Developer walkthrough",
+    "url": "https://www.youtube.com/watch?v=JctRXN9s30E",
+    "source": "Impact Soundworks · YouTube",
+    "note": "The developer demonstrates an avant-garde VST sampled from an upright piano modified with metal hammers."
+  },
+  {
+    "genre": "avant-garde",
+    "topics": [
+      "forums",
+      "discussions"
+    ],
+    "title": "Where do I start with avant-garde music?",
+    "url": "https://www.reddit.com/r/AvantGardeMusic/comments/1edzrd6",
+    "source": "r/AvantGardeMusic",
+    "note": "Listeners compare possible routes into the classical and band traditions and debate what counts as an avant-garde recording."
+  },
+  {
+    "genre": "avant-garde",
+    "topics": [
+      "synths",
+      "groups",
+      "mastering"
+    ],
+    "title": "Ayumi Ishito & The Spacemen · Volume 2",
+    "url": "https://577records.bandcamp.com/album/ayumi-ishito-the-spacemen-vol-2",
+    "source": "577 Records · Bandcamp",
+    "note": "This experimental jazz group combines tenor sax, theremin and Theo Woodward’s synth. The release identifies Kevin Blackler as mastering engineer."
+  },
+  {
+    "genre": "avant-garde",
+    "topics": [
+      "composition",
+      "production"
+    ],
+    "title": "Morton Subotnick · The studio as an instrument",
+    "url": "https://www.frieze.com/article/morton-subotnick-godfather-techno",
+    "source": "Frieze",
+    "note": "The interview places Silver Apples of the Moon in the history of the electronic avant-garde and discusses writing for the recording medium."
+  }
+]

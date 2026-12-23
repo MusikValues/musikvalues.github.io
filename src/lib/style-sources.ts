@@ -11,15 +11,27 @@ import waveElectronic from '../data/style-evidence-wave-electronic.json' with {t
 import waveEnsemble from '../data/style-evidence-wave-ensemble.json' with {type:'json'}
 import stage from '../data/style-evidence-wave-stage.json' with {type:'json'}
 import threads from '../data/style-evidence-wave-threads.json' with {type:'json'}
+import acoustic from '../data/style-evidence-round-acoustic.json' with {type:'json'}
+import rock from '../data/style-evidence-round-rock.json' with {type:'json'}
+import dance from '../data/style-evidence-round-dance.json' with {type:'json'}
+import lessons from '../data/style-evidence-round-lessons.json' with {type:'json'}
+import global from '../data/style-evidence-round-global.json' with {type:'json'}
+import hiphop from '../data/style-evidence-round-hiphop.json' with {type:'json'}
+import pop from '../data/style-evidence-round-pop.json' with {type:'json'}
+import studies from '../data/style-evidence-round-studies.json' with {type:'json'}
+import local from '../data/style-evidence-round-local.json' with {type:'json'}
 import credits from '../data/style-credits.json' with {type:'json'}
+import youtube from '../data/style-youtube-credits.json' with {type:'json'}
 import pointers from '../data/style-sections.json' with {type:'json'}
+import articles from '../data/style-article-sections.json' with {type:'json'}
 import practice from '../data/style-practice.json' with {type:'json'}
 import {styleProfile,indexEntries} from './genre-index.ts'
 import {topicNames,type Resource} from './catalog.ts'
 
-const batches=[electronic,bands,traditions,groups,tekno,dungeon,synth,ensemble,waveElectronic,waveEnsemble,stage,threads]
+const batches=[electronic,bands,traditions,groups,tekno,dungeon,synth,ensemble,waveElectronic,waveEnsemble,stage,threads,
+  acoustic,rock,dance,lessons,global,hiphop,pop,studies,local]
 const dedicated=batches.flat().map(({genre,...r})=>({...r,genres:[genre]}))
-export const editorial:Resource[]=[...dedicated,...credits].map(r=>({
+export const editorial:Resource[]=[...dedicated,...credits,...youtube].map(r=>({
   ...r,id:'evidence-'+createHash('sha256').update(r.url).digest('hex').slice(0,20)
 }))
 export const evidenceLibrary=editorial.map(({genres,topics,note,...r})=>({
@@ -49,6 +61,23 @@ for(const [id,slug,sections] of pointers as [string,string,Record<string,Pointer
     // Encode the fragment delimiter as well as URI punctuation in a heading.
     const url=base+'#:~:text='+encodeURIComponent(title).replaceAll('-','%2D')
     byPair.set(id+'/'+topic,{title,url,keyword,source})
+  }
+}
+type ArticlePointer=[heading:string,keyword:string,anchor:string]
+const seenProfiles=new Set(profileSources.map(r=>r.url))
+for(const [id,sections] of articles as [string,Record<string,ArticlePointer>][]){
+  const entry=byGenre.get(id)
+  if(!entry)throw Error('Missing genre '+id)
+  for(const [topic,[title,keyword,anchor]] of Object.entries(sections)){
+    const key=id+'/'+topic
+    const base=anchor ? entry.wiki&&'https://en.wikipedia.org/wiki/'+entry.wiki : styleProfile(entry)
+    if(!base||!title||!keyword||byPair.has(key)||!Object.hasOwn(topicNames,topic))throw Error('Invalid reading pointer '+key)
+    if(!seenProfiles.has(base)){
+      profileSources.push({title:entry.name+(anchor?' · Wikipedia':' · Melodigging'),url:base,area:'Style profiles'})
+      seenProfiles.add(base)
+    }
+    const url=anchor?base+'#'+encodeURIComponent(anchor):base+'#:~:text='+encodeURIComponent(title).replaceAll('-','%2D')
+    byPair.set(key,{title,keyword,url,source:anchor?'Wikipedia · Genre article':'Melodigging · History'})
   }
 }
 export function directionFor(id:string,topic:string){return byPair.get(id+'/'+topic)}

@@ -8,6 +8,10 @@ import {sources} from '../src/lib/source-list.ts'
 import {linkKey} from '../src/lib/source-status.ts'
 import {pointers} from '../scripts/style-sections.ts'
 import {practice} from '../scripts/style-practice.ts'
+import {articleTerms} from '../scripts/article-sections.ts'
+import {creditFields,creditRow} from '../scripts/track-credits.ts'
+import youtube from '../src/data/style-youtube-credits.json' with {type:'json'}
+import lessons from '../src/data/style-evidence-round-lessons.json' with {type:'json'}
 import {musicFor} from '../src/lib/music.ts'
 import credits from '../src/data/style-credits.json' with {type:'json'}
 import threads from '../src/data/style-evidence-wave-threads.json' with {type:'json'}
@@ -52,6 +56,44 @@ test('recording notes refer to the same track in every style and discussion link
     assert.ok(new URL(item.url).hash.length>1)
   }
 })
+test('recording credits require named audio roles and an exact catalog link',()=>{
+  assert.deepEqual(creditFields(['Video Producer: Person','Executive producer: Person','Mastering: Unknown',
+    'Mixing styles','Remaster 2022','Film director, producer: Person','Composer: Traditional',
+    'Producer: Not Documented','Composer: D.R.']),[])
+  assert.deepEqual(creditFields(['Mixed & mastered by: Zoë','Composer: Mila','Composer: Mila']).map(r=>[r.topic,r.people]),
+    [['mixing',['Zoë']],['mastering',['Zoë']],['composition',['Mila']]])
+  assert.deepEqual(creditFields(['Composer: Alex','Composer: Jo','Composer: Ren'])[0].people,['Alex','Jo','Ren'])
+  const clip=youtube[0]
+  const [artist,work]=clip.title.split(' — ')
+  const data={title:work,artist,work,genres:clip.genres,notes:['Producer: Example']}
+  assert.equal(creditRow(clip.url,{...data,title:'Mismatched upload'})?.url,undefined)
+  assert.equal(creditRow(clip.url,{...data,artist:'Mismatched performer'})?.url,undefined)
+  for(const entry of youtube)for(const id of entry.genres){
+    const {roots,scene,commercial}=musicFor(id)
+    assert.match(entry.url,/^https:\/\/www\.youtube\.com\/watch\?v=[-\w]{11}$/)
+    assert.ok([...roots,...scene,...commercial].some(p=>p.direct?.url===entry.url&&p.artist+' — '+p.title===entry.title))
+  }
+})
+test('article pointers require relevant sections and a specific phrase',()=>{
+  assert.deepEqual(articleTerms([['A','History',['Mixing styles and mastering the rhythm.']],
+    ['B','Notes',['Recording studios']],['C','Further viewing',['Film produced by a director.']],
+    ['D','Origins',['First recorded in a dictionary. A synthesis of word and tone.']],
+    ['E','Manuscripts',['Chants are recorded with no musical notation.']],
+    ['F','Music',['studio recording [citation needed]']]]),{})
+  assert.deepEqual(articleTerms([['A','Sessions',['Recorded by the band at home.']]]),{recording:['Sessions','Recorded by','A']})
+})
+test('production lessons target an individual style and link to its production heading',()=>{
+  const slugs:Record<string,string>={'dark-psytrance':'dark-psy','forest-psytrance':'forest-psy',
+    'progressive-psytrance':'psy-prog','riddim-dubstep':'riddim','italo-dance':'italodance'}
+  for(const entry of lessons){
+    const url=new URL(entry.url)
+    assert.equal(url.hostname,'sonaa.ca')
+    assert.equal(url.pathname.split('/').at(-2),slugs[entry.genre]??entry.genre)
+    assert.equal(decodeURIComponent(url.hash),'#:~:text='+entry.title)
+    assert.ok(entry.topics.includes('production'))
+    assert.ok(entry.topics.every(t=>!['studies','forums','groups','discussions','innovation'].includes(t)))
+  }
+})
 test('technique matches require an actual term and preserve companion attribution',()=>{
   const {directions,companions}=practice([['Sound design',['Play a TB-303 with a spring reverb.']]])
   assert.deepEqual(directions.synths,['Sound design','TB-303'])
@@ -73,7 +115,11 @@ test('selected sources, profile pointers and open topics form a partition across
       assert.equal(direct,!!exact.length||!!performance||search.id==='archives'&&!!record)
       assert.ok(!cue||!direct&&!direction)
       if(cue)assert.match(cue.url,/bandcamp\.com\/track\/|soundcloud\.com\/|youtube\.com\/watch|youtu\.be\//)
-      if(direction){
+      if(direction?.source==='Wikipedia · Genre article'){
+        const [base,hash]=direction.url.split('#')
+        assert.equal(base,'https://en.wikipedia.org/wiki/'+g.wiki)
+        assert.ok(hash&&direction.keyword&&checked.has(linkKey(base)))
+      }else if(direction){
         const [base,text]=direction.url.split('#:~:text=')
         assert.equal(base,styleProfile(g))
         assert.ok(checked.has(linkKey(base)))
