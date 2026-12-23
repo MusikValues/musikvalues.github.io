@@ -308,3 +308,40 @@ dialog[open]{display:flex;flex-direction:column}
   :root[data-theme=light] :is(article.entry,.profile[style]){--text-tint:color-mix(in srgb,var(--tint) 38%,#111110)}
   :root[data-theme=light] :is(article.entry,.profile[style])>*{--tint:var(--text-tint)}
 }
+.quick-access{display:none}
+@media(max-width:690px){
+  :root{--quick-size:calc(59px + env(safe-area-inset-bottom,0px));scroll-padding-bottom:calc(var(--quick-size) + 10px);scrollbar-gutter:auto}
+  body{padding-bottom:var(--quick-size)}
+  .quick-access{display:grid;grid-template-columns:1fr 1fr 1fr 1.21fr 1fr;position:fixed;inset:auto 0 0;z-index:4;
+    background:var(--ink);border-top:1px solid var(--rule);padding:0 2px env(safe-area-inset-bottom,0px)}
+  .quick-access>*{min-height:58px;display:grid;justify-items:center;align-content:center;gap:4px;
+    font:clamp(12px,3.55vw,15px)/1.1 var(--type);color:var(--paper)}
+  .quick-access [aria-current=page]{color:var(--mint);box-shadow:inset 0 2px var(--mint)}
+  .quick-access .icon{width:20px;height:20px}
+  .quick-access :focus-visible{outline-offset:-3px}
+  body:has(.reporting) .quick-access{display:none}
+  body .library-toast{bottom:calc(var(--quick-size) + 12px)}
+  .mast .bar .tools #find,.mast .bar .tools #saved,.scopebar .wide-link{display:none}
+  .mast .bar{height:60px;width:92%}
+  .mast .bar #local-scene{flex:1;min-width:0;width:clamp(88px,29vw,140px);padding:8px 4px;min-height:40px}
+  .mast .bar .tools :is(#theme-toggle,#menu){display:grid;place-items:center;min-height:44px;min-width:42px}
+  .mast .bar .tools{gap:2px;min-width:0}
+  .mast .bar .brand{font-size:clamp(17px,5.25vw,23px)}
+  .mast #nav.open{display:grid;grid-template-columns:1fr 1fr;gap:0 14px;max-height:calc(100dvh - var(--quick-size) - 60px)}
+  .mast #nav a{min-height:44px;border-bottom:1px solid var(--rule)}
+  .scopebar{gap:0 16px;padding-top:4px}
+  .scopebar :is(a,button){padding:9px 0}
+  .scopebar #scope-size:empty{display:none}
+  .scopebar #scope-reset{margin-left:0}
+  .wrap h1,.wrap h2{overflow-wrap:anywhere}
+  body :is(input,textarea,select):not([type=checkbox]){font-size:16px}
+  #searchBox .dialogbar button{min-width:40px;min-height:40px;display:grid;place-items:center}
+  .wrap .library-save,.wrap .topics button,.wrap .children a{min-height:40px}
+  .wrap .library-save{min-width:44px}
+  .wrap footer a,footer.wrap a{padding:5px 0}
+}
+@media(max-width:355px){
+  .mast .bar{width:96%;gap:3px}
+  .mast .bar .tools :is(#theme-toggle,#menu){min-width:40px}
+}
+@media print{.quick-access{display:none}}

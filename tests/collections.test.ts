@@ -32,15 +32,26 @@ test('each sound has one searchable group and a reuse note',()=>{
     else assert.equal(row.group,undefined,row.id)
   }
 })
-test('study collections link to populated shelves and sound groups',()=>{
-  for(const topic of ['history','instruments','engineering','education'] as const){
-    const rows=collectionEntries.filter(row=>row.topic===topic)
-    assert.ok(rows.length>=5,topic)
-    const related=new URL(collectionTopics[topic].route,'https://example.org/')
+test('collections link to populated shelves and sound groups',()=>{
+  for(const collection of Object.values(collectionTopics)){
+    const related=new URL(collection.route,'https://example.org/')
     if(related.pathname!=='/collections/')continue
     const target=collectionTopic(related.searchParams.get('topic'))
     const group=related.searchParams.get('group')
-    assert.ok(target&&collectionEntries.some(row=>row.topic===target&&(!group||row.group===group)),topic)
+    assert.ok(target&&collectionEntries.some(row=>row.topic===target&&(!group||row.group===group)),collection.name)
+  }
+})
+test('editorial shelves keep their public routes, source names and access details in search',()=>{
+  for(const topic of ['history','instruments','engineering','education','society','health','visual-arts','industry','documentaries','preservation'] as const){
+    assert.equal(collectionTopic(topic),topic)
+    const rows=collectionEntries.filter(row=>row.topic===topic)
+    assert.ok(rows.length>=5,topic)
+    for(const row of rows){
+      const saved=collectionLibrary.find(entry=>entry.id===row.id)
+      assert.equal(saved?.source,collectionTopics[topic].name+' · '+row.source)
+      assert.ok(saved?.text.includes(row.access),row.id)
+      assert.doesNotMatch(row.url,/[?&](q|search_query)=|\/results\?/)
+    }
   }
 })
 test('unrecognised topic values fall back to all collections',()=>{

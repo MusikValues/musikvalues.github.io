@@ -1,14 +1,51 @@
 ---
 import {path} from '../lib/path'
 import {science} from '../lib/soundnews'
+import {timelineStyles} from '../lib/timeline'
+import {sections,byId} from '../lib/catalog'
 interface Props {name:string}
 const {name}=Astro.props
+const id=Astro.params.id!
+const guide=byId.has(id)
 const phrase=(s:string)=>' '+s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim()+' '
 const match=name.length>=5&&science.some(s=>phrase(s.title).includes(phrase(name)))
 ---
 <div class="related sound">
   <a href="#style-research">Studies &amp; discoveries ↓</a>
+  {timelineStyles.has(id)&&<a href={path('timeline/?genre='+id)}>On the timeline →</a>}
   <a href={path('soundnews/')}>SoundNews →</a>
   {match&&<a href={path('soundnews/?format=all&q='+encodeURIComponent(name))}>Search for “{name}” in sound research →</a>}
 </div>
-<style>.sound a{color:var(--mint)}.sound a:hover{text-decoration:underline}</style>
+<select id="jump-to-topic" aria-label="Go to a topic" hidden>
+  <option value="">Go to a topic…</option>
+  <option value="#listen">Listen</option>
+  <option value="#style-research">Studies &amp; discoveries</option>
+  {!guide&&<option value="#sources">Sources</option>}
+  {Object.entries(sections).map(([area,section])=><optgroup label={section.name}>
+    {Object.entries(section.topics).map(([key,title])=><option value={guide?'?area='+area+'&topic='+key+'#caption':'#'+area+'-'+key}>{title}</option>)}
+  </optgroup>)}
+</select>
+<script>
+  const chooser=document.querySelector<HTMLSelectElement>('#jump-to-topic')!
+  chooser.hidden=false
+  chooser.addEventListener('change',()=>{
+    const target=chooser.value
+    if(!target)return
+    chooser.value=''
+    if(target.startsWith('#')){
+      const filter=document.querySelector<HTMLInputElement>('#style-only')
+      if(filter?.checked&&document.getElementById(target.slice(1))?.dataset.supported==='no')filter.checked=false
+      location.hash=target
+    }else{
+      const url=new URL(target,location.href)
+      const params=new URLSearchParams(location.search)
+      for(const key of ['country','listen'])if(params.has(key))url.searchParams.set(key,params.get(key)!)
+      location.assign(url)
+    }
+  })
+</script>
+<style>
+  .sound a{color:var(--mint)}.sound a:hover{text-decoration:underline}
+  #jump-to-topic{width:fit-content;max-width:100%;margin:12px 12px 0 0;padding:9px 16px 9px 10px;min-height:44px;background:var(--ink);color:var(--paper)}
+  @media(max-width:500px){#jump-to-topic{display:block;width:100%;margin-right:0}.sound{gap:7px 14px}.sound a{padding:4px 0}}
+</style>

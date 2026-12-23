@@ -183,6 +183,7 @@ input.oninput=()=>{
 country.onchange=category.onchange=search
 modal.onclose=()=>{request++;window.clearTimeout(delay)}
 document.getElementById('find')!.onclick=openSearch
+document.getElementById('quick-search')!.onclick=openSearch
 modal.querySelector('button')!.onclick=()=>modal.close()
 modal.addEventListener('click',e=>{
   if (e.target===modal) {
@@ -191,7 +192,7 @@ modal.addEventListener('click',e=>{
   }
 })
 document.addEventListener('keydown',e=>{
-  if(e.key==='Escape')toggle(false)
+  if(e.key==='Escape'&&nav.classList.contains('open')){toggle(false);menu.focus()}
   if(e.key==='/'&&!document.querySelector('dialog[open]')&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!(e.target instanceof HTMLInputElement)){
     e.preventDefault()
     void openSearch()

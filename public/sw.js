@@ -5,7 +5,7 @@ const owner='musik-values:'+encodeURIComponent(scope.pathname)+':'
 const guides=owner+'guides-v1'
 const assets=owner+'assets-v1'
 const maxAge=7*24*60*60*1000
-const guide=/^(?:genres\/[a-z0-9_-]+|studio|diy|communities|research|free-tools|collections)\/$/
+const guide=/^(?:genres\/[a-z0-9_-]+|studio|diy|communities|research|free-tools|collections|explore|timeline)\/$/
 const asset=/^_astro\/[\w.-]+\.[\w-]{8,}\.(css|js)$/
 
 self.addEventListener('activate',event=>{

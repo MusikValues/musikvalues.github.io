@@ -56,6 +56,21 @@ test('free desktop hosts, plug-ins and browser builds stay distinct',()=>{
   }
 })
 
+test('browser playgrounds, modular builds and free effect formats stay separate',()=>{
+  const ids=(filters:Parameters<typeof matchesTool>[1])=>freeTools.filter(t=>matchesTool(t,filters)).map(t=>t.id)
+  assert.deepEqual(ids({q:'Ableton Playground',os:'web',format:'browser'}).sort(),['tool-learning-music','tool-learning-synths'])
+  assert.deepEqual(ids({q:'Ableton Playground',format:'standalone'}),[])
+  assert.deepEqual(ids({q:'DX7 SysEx',license:'open',os:'windows',format:'vst3'}),['tool-dexed'])
+  assert.deepEqual(ids({q:'sfz',category:'synths',format:'lv2',os:'linux'}),['tool-sfizz'])
+  assert.deepEqual(ids({q:'Chowdhury',format:'au',os:'macos'}).sort(),['tool-byod','tool-chow-tape'])
+  assert.deepEqual(ids({q:'Chowdhury',format:'au',os:'windows'}),[])
+  assert.ok(ids({category:'effects',format:'clap',os:'linux'}).includes('tool-wolf-shaper'))
+  const cardinal=freeTools.find(t=>t.id==='tool-cardinal')!
+  assert.ok(matchesTool(cardinal,{os:'web',format:'browser'}))
+  assert.ok(matchesTool(cardinal,{os:'windows',format:'vst3'}))
+  assert.equal(matchesTool(cardinal,{os:'web',format:'vst3'}),false)
+})
+
 test('licence limits and platform constraints remain searchable',()=>{
   const ids=(filters:Parameters<typeof matchesTool>[1])=>freeTools.filter(t=>matchesTool(t,filters)).map(t=>t.id)
   assert.deepEqual(ids({category:'dj',q:'non-professional',license:'freemium'}),['tool-virtualdj'])

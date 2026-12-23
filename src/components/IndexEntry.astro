@@ -85,7 +85,7 @@ const number=Number.parseInt(g.mbid.slice(0,6),16)
       </a>
     </div>
     <div class="topic-grid">
-      {area.topics.map(({search,record,exact,example,technique,direction,performance,selected:hasSource,cue})=><div
+      {area.topics.map(({search,record,exact,example,technique,techniqueTerm,direction,performance,selected:hasSource,cue})=><div
         class="topic" data-supported={hasSource||!!direction?'yes':'no'} id={area.id+'-'+search.id}>
         <h4>{search.title}</h4>
         {search.id==='performance'&&<a class="local-only" href="#listen">Check the local selection ↑</a>}
@@ -123,7 +123,9 @@ const number=Number.parseInt(g.mbid.slice(0,6),16)
         </a>}
         {technique&&<a href={technique.url} target="_blank" rel="noopener noreferrer">
           <Thumbnail item={technique}/>
-          <span><small>Technical guide · {technique.source}</small>{technique.title} ↗</span>
+          <span><small>Technical guide · {technique.source}</small>{technique.title} ↗
+            {techniqueTerm&&<span class="context">Related to “{techniqueTerm}” in the {g.name} track guide.</span>}
+          </span>
         </a>}
         {!hasSource&&!direction&&<a class="contribute" href={contactLink(g.name+' · '+search.title+' source')}>Suggest a {g.name} source ↗</a>}
       </div>)}

@@ -56,10 +56,15 @@ test('only unfiltered, public guides and local interface assets enter the scoped
   }
   for(const page of ['saved/','latest/','market/','scenes/ro/'])await request(page,html())
   assert.equal(stores.size,0)
+  assert.match(await (await request(''))!.text(),/Open a guide online first/)
+  for(const page of ['explore/','timeline/']){
+    await request(page,html())
+    assert.match(await (await request(page))!.text(),/Offline copy.*Dub techno/)
+    assert.equal(await request(page+'?genre=acid',html()),undefined)
+  }
   const css='_astro/Site.12345678.css'
   await request(css,new Response('body{}',{headers:{'Content-Type':'text/css'}}),'cors')
   assert.equal(await (await request(css,undefined,'cors'))?.text(),'body{}')
-  assert.match(await (await request(''))!.text(),/Open a guide online first/)
 })
 
 test('network wins, including changed or withdrawn guides and private responses',async()=>{

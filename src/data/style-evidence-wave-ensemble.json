@@ -1,0 +1,719 @@
+[
+  {
+    "genre": "instrumental",
+    "topics": [
+      "soundsystem",
+      "cables",
+      "diy"
+    ],
+    "title": "Time in the Wilderness · Technical rider",
+    "url": "https://www.timeinthewilderness.com/techrider/",
+    "source": "Time in the Wilderness",
+    "note": "Follow the stage plot for this instrumental quintet with two drummers. The rider separates the monitors and microphones needed on stage from the PA and cables the band can bring."
+  },
+  {
+    "genre": "instrumental",
+    "topics": [
+      "forums",
+      "discussions",
+      "vst"
+    ],
+    "title": "Dawn of Neptune · Tracking Earthridden in Renoise",
+    "url": "https://forum.renoise.com/t/after-20-years-of-tracking-i-released-an-instrumental-rock-metal-album-made-entirely-in-renoise-samples-vsts-vst-automation-dawn-of-neptune-earthridden/65146",
+    "source": "Renoise Forums",
+    "note": "The artist answers questions about programming guitar parts on an instrumental rock and metal album. See how note velocity switches a sampled guitar between muted and open notes."
+  },
+  {
+    "genre": "rockabilly",
+    "topics": [
+      "production",
+      "diy"
+    ],
+    "title": "Sun Studio’s Matt Ross-Spang Rediscovers a Vintage Sound",
+    "url": "https://www.wknofm.org/arts/2014-07-22/sun-studios-matt-ross-spang-rediscovers-a-vintage-sound",
+    "source": "WKNO FM",
+    "note": "Matt Ross-Spang explains how Sun Studio put echo directly on the master tape while the musicians played. Listen for the gap between what the band heard on the floor and what made it onto a rockabilly record."
+  },
+  {
+    "genre": "rockabilly",
+    "topics": [
+      "sound-design",
+      "diy"
+    ],
+    "title": "History of Delay · Rockabilly slapback",
+    "url": "https://www.effectrode.com/knowledge-base/history-of-delay/",
+    "source": "Effectrode",
+    "note": "Listen to Scotty Moore’s guitar on Elvis Presley’s That’s All Right. The short repeat illustrates the tape echo that gave early rockabilly guitar its characteristic double attack."
+  },
+  {
+    "genre": "rockabilly",
+    "topics": [
+      "mastering"
+    ],
+    "title": "Ray Campi · The Eager Beaver Boy — Rockabilly Lives",
+    "url": "https://www.bear-family.com/campi-ray-the-eager-beaver-boy-rockabilly-lives-cd.html",
+    "source": "Bear Family Records",
+    "note": "The label credits Bob Jones with mastering this 28-track Ray Campi CD. The running order helps identify the recordings on this particular edition."
+  },
+  {
+    "genre": "rockabilly",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "title": "Slappy · Rockabilly vocal echo",
+    "url": "https://www.deniseaudio.com/plugins/slappy",
+    "source": "Denise Audio",
+    "note": "The developer uses rockabilly vocals to illustrate a fast, single repeat. Compare the dry voice with the slapback sound in this commercial VST and VST3 effect."
+  },
+  {
+    "genre": "rockabilly",
+    "topics": [
+      "synths"
+    ],
+    "title": "Pa4X MUSIKANT OS NEXT · Rockabilly style",
+    "url": "https://downloads.korg.de/Pa4XM/Pa4XM_MusikantStyle_Ergaenzung_v300.pdf#page=1",
+    "source": "KORG",
+    "note": "Find the Rockabilly accompaniment in the German style chart for version 3.00 of the Pa4X MUSIKANT arranger keyboard. The chart identifies the preset by name."
+  },
+  {
+    "genre": "renaissance",
+    "topics": [
+      "synths",
+      "production",
+      "mixing"
+    ],
+    "title": "Gabrieli on Moog Synth · Sonata pian’ e forte",
+    "url": "https://www.youtube.com/watch?v=uoJeqrK3HWc",
+    "source": "YouTube",
+    "note": "Every part of this late Renaissance sonata was played on a Moog Sub 37 and mixed in REAPER. Listen for the contrast between Gabrieli’s two groups of players in the synth arrangement."
+  },
+  {
+    "genre": "renaissance",
+    "topics": [
+      "recording",
+      "production",
+      "mastering"
+    ],
+    "title": "Stile Antico · Missa Papae Marcelli, Kyrie eleison",
+    "url": "https://www.youtube.com/watch?v=hitUqt2KBvo",
+    "source": "Universal Music Group · YouTube",
+    "note": "The credits for this Palestrina movement name Matthew O’Donovan as producer, Dave Rowell as recording and mastering engineer and Brad Michel as digital editor."
+  },
+  {
+    "genre": "renaissance",
+    "topics": [
+      "diy",
+      "recording"
+    ],
+    "title": "Recording Stile Antico in a London church",
+    "url": "https://www.prosoundweb.com/sennheiser-mkh-800-mics-key-top-shelf-recording-project-featuring-stile-antico-at-london-church/",
+    "source": "ProSoundWeb",
+    "note": "Engineer Brad Michel set two omnidirectional MKH 800 microphones high above and well back from the singers. Read how he captured the room along with the Renaissance vocal parts."
+  },
+  {
+    "genre": "brass-band",
+    "topics": [
+      "composition"
+    ],
+    "title": "Writing for brass band · Reference pack and example score",
+    "url": "https://www.derwentbrass.co.uk/assets/documents/bfad6f6d84/dbica-reference-pack.pdf#page=5",
+    "source": "Derwent Brass",
+    "note": "Compare the seating plan with the score for a British brass band. Trace the cornets, tenor horns and lower brass across the page before deciding which section takes a melody."
+  },
+  {
+    "genre": "brass-band",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "title": "Brass Band Soloists · Legato and tone",
+    "url": "https://fracturesounds.com/product/brass-band-soloists/",
+    "source": "Fracture Sounds",
+    "note": "Hear the difference between soprano cornet, flugelhorn, tenor horn and euphonium in the demos for this commercial Kontakt Player library. Compare the transitions between sustained notes."
+  },
+  {
+    "genre": "brass-band",
+    "topics": [
+      "synths",
+      "innovation"
+    ],
+    "title": "Hannah Peel · Kicking Brass",
+    "url": "https://www.electronicsound.co.uk/features/long-reads/hannah-peel-kicking-brass/",
+    "source": "Electronic Sound",
+    "note": "Hannah Peel pairs analogue synthesizers with a full brass band. Read how the arrangement tells the story of Mary Casio, a stargazer in Barnsley who dreams of visiting Cassiopeia."
+  },
+  {
+    "genre": "brass-band",
+    "topics": [
+      "production",
+      "mastering"
+    ],
+    "title": "New Breed Brass Band · Made in New Orleans",
+    "url": "https://shorefire.com/releases/entry/new-breed-brass-band-made-in-new-orleans",
+    "source": "Shore Fire Media",
+    "note": "The album announcement connects New Orleans second-line music to this studio session. Trombone Shorty produced the record and Count mixed and mastered it."
+  },
+  {
+    "genre": "indian-classical",
+    "topics": [
+      "production",
+      "mixing",
+      "mastering"
+    ],
+    "title": "Vibe Master · Raga Jog",
+    "url": "https://www.youtube.com/watch?v=Z7qX_ZGIrf8",
+    "source": "Purbayan Chatterjee & Kumar Bose · YouTube",
+    "note": "The notes for this sitar and tabla duet identify recordings in Kolkata and at the Saptak Festival in Ahmedabad. Derek Roberts handled production, mixing and mastering in the UK."
+  },
+  {
+    "genre": "indian-classical",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "title": "Tanpura in SwarPlug",
+    "url": "https://www.swarvst.com/Instruments/tanpura-vst/",
+    "source": "Swar VST",
+    "note": "The developer describes the sampled tanpura in SwarPlug and its role in establishing the drone for a raga. The commercial instrument supports VST, AU and AAX."
+  },
+  {
+    "genre": "indian-classical",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "title": "Sitar Nation · Classical Instruments of India",
+    "url": "https://impactsoundworks.com/product/sitar-nation/",
+    "source": "Impact Soundworks",
+    "note": "Use the demos to compare the attack and resonance of sampled Indian classical instruments. The product page describes this commercial library and its playback requirements."
+  },
+  {
+    "genre": "indian-classical",
+    "topics": [
+      "diy"
+    ],
+    "title": "Miking world instruments with Alexander Duvel",
+    "url": "https://www.shure.com/en-IN/insights/miking-world-instruments-with-alexander-duvel",
+    "source": "Shure India",
+    "note": "Compare microphone placement for Indian classical instruments using the same KSM137 condenser. Duvel demonstrates ways to bring out the tabla’s quieter attacks and control breath noise on bansuri."
+  },
+  {
+    "genre": "indian-classical",
+    "topics": [
+      "cables"
+    ],
+    "title": "SPEAK · Indian trio stage inputs",
+    "url": "https://leela.dance/wp-content/uploads/2022/10/SPEAK-Tech-Rider-2022.pdf#page=8",
+    "source": "Leela Dance Collective",
+    "note": "The production pairs an Indian trio of sitar, tabla and harmonium with a jazz ensemble. Look for the specified XLR connection with an inline switch at the sitar position."
+  },
+  {
+    "genre": "field-recording",
+    "topics": [
+      "composition",
+      "soundsystem"
+    ],
+    "title": "The Thing About Listening Is… · Writing for eight loudspeakers",
+    "url": "https://www.econtact.ca/16_2/martin_listening.html",
+    "source": "Brona Martin · eContact!",
+    "note": "Martin places a narrator in the front stereo pair and moves other sounds around an eight-speaker ring. Follow her diagram and examples of composing with speech and field recordings."
+  },
+  {
+    "genre": "field-recording",
+    "topics": [
+      "forums",
+      "discussions"
+    ],
+    "title": "Nature recordists from around the world",
+    "url": "https://groups.io/g/Naturerecordists",
+    "source": "Nature Recordists · Groups.io",
+    "note": "The forum covers recording locations, microphones and the calls of different animals. Read the community guidelines before joining the discussion."
+  },
+  {
+    "genre": "field-recording",
+    "topics": [
+      "groups"
+    ],
+    "title": "Phonography Austin · About the collective",
+    "url": "https://phonographyaustin.org/about.html",
+    "source": "Phonography Austin",
+    "note": "The Austin field recording collective welcomes newcomers to its listening and recording activities. Join its mailing list to exchange field notes with other recordists."
+  },
+  {
+    "genre": "field-recording",
+    "topics": [
+      "synths",
+      "vst"
+    ],
+    "title": "Grain Fields · Granular synthesis from field recordings",
+    "url": "https://www.kvraudio.com/product/grain-fields-by-mirak-audio",
+    "source": "KVR Audio",
+    "note": "See how Mirak Audio’s instrument splits recordings into short grains and combines layers on separate channels. The listing includes the supported plug-in formats, including VST3."
+  },
+  {
+    "genre": "field-recording",
+    "topics": [
+      "vst"
+    ],
+    "title": "Mastering Field Recordings in REAPER",
+    "url": "https://reaper.blog/2017/02/mastering-field-recordings-in-reaper/",
+    "source": "The REAPER Blog",
+    "note": "Follow the preparation of a personal field recording library. The video identifies the tools used for denoising, stereo adjustment and dynamic EQ, including RX Dialog Denoiser and TDR Nova."
+  },
+  {
+    "genre": "stoner-rock",
+    "topics": [
+      "composition"
+    ],
+    "title": "How to Write the Perfect Stoner Rock Song",
+    "url": "https://cleanandsoberstoner.com/2020/08/20/how-to-write-the-perfect-stoner-rock-song-on-pedals-amps-and-composition/amp/",
+    "source": "Clean and Sober Stoner",
+    "note": "Follow the author’s example of building a stoner rock song around a fuzz riff. Compare what happens when the same figure moves from single notes to chords."
+  },
+  {
+    "genre": "stoner-rock",
+    "topics": [
+      "production"
+    ],
+    "title": "Kyuss · Making Blues for the Red Sun",
+    "url": "https://www.loudersound.com/features/we-didnt-want-to-be-some-huge-rocknroll-band-we-wanted-to-make-music-for-the-people-the-inside-story-of-kyuss-blues-for-the-red-sun-the-classic-album-that-changed-the-course-of-stoner-rock",
+    "source": "Louder",
+    "note": "The band looks back on working with producer Chris Goss and finding the sound of its second record. Follow the relationship between the desert scene and the studio sessions."
+  },
+  {
+    "genre": "stoner-rock",
+    "topics": [
+      "groups"
+    ],
+    "title": "Stoner Rock Worldwide Community Album 2021",
+    "url": "https://theobelisk.net/obelisk/2022/02/07/stoner-rock-worldwide-community-album-2021-release/",
+    "source": "The Obelisk",
+    "note": "The Stoner Rock Worldwide community paired musicians in different countries to write and record seven tracks remotely. The release story introduces the players and their bands."
+  },
+  {
+    "genre": "stoner-rock",
+    "topics": [
+      "synths"
+    ],
+    "title": "Aromatic Ooze · Synths in a Tromsø garage band",
+    "url": "https://retrofuturista.com/aromatic-ooze-psych-garage-rock-from-tromso-interview/",
+    "source": "RetroFuturista",
+    "note": "The Norwegian band describes its mix of psychedelic garage and stoner rock. Read where a Moog Grandmother and Fender Rhodes fit alongside tape delays and tube amps on the first album."
+  },
+  {
+    "genre": "stoner-rock",
+    "topics": [
+      "vst"
+    ],
+    "title": "Amped Oracle · High-gain guitar tones",
+    "url": "https://ml-sound-lab.com/products/amped-oracle-full-license",
+    "source": "ML Sound Lab",
+    "note": "The developer describes how the amp model handles the long sustain used in stoner rock and doom. The commercial simulator runs as a VST3 plug-in or a standalone amp."
+  },
+  {
+    "genre": "stoner-rock",
+    "topics": [
+      "soundsystem",
+      "cables"
+    ],
+    "title": "Loaded Billy · Stage plan and input list",
+    "url": "https://www.loadedbilly.com/260923-press-kit",
+    "source": "Loaded Billy",
+    "note": "This Adelaide stoner rock band specifies a DI feed from the drummer’s Roland pad to front of house and an XLR return for in-ear monitoring. Compare that with the floor monitor sends."
+  },
+  {
+    "genre": "beatboxing",
+    "topics": [
+      "composition"
+    ],
+    "title": "Beatbox routines · Musicality and structure",
+    "url": "https://www.ukbeatboxchampionships.com/battle-info/",
+    "source": "UK Beatbox Championships",
+    "note": "The judging criteria describe how a routine introduces, develops and resolves musical ideas. Read the sections on rhythm and dynamics before planning a round."
+  },
+  {
+    "genre": "beatboxing",
+    "topics": [
+      "production",
+      "mastering"
+    ],
+    "title": "SBX Kickback Battle 2021 · Loopstation production rules",
+    "url": "https://swissbeatbox.com/newsfeed/sbx-kickback-battle-2021-loopstation-wildcard-competition/",
+    "source": "Swissbeatbox",
+    "note": "The organisers explain the boundary between the performer’s live production and the work done on the battle recordings. Sinjo handled the audio mastering for the event."
+  },
+  {
+    "genre": "beatboxing",
+    "topics": [
+      "diy",
+      "cables"
+    ],
+    "title": "Tabletop loopers and loop pedals for beatboxers",
+    "url": "https://articles.boss.info/the-complete-guide-to-tabletop-loopers-and-loop-pedals-for-beatboxers/",
+    "source": "BOSS",
+    "note": "Compare microphone inputs, track counts and controls on several BOSS loopers. The guide identifies models that accept a microphone over XLR and explains the trade-offs of hands-free operation."
+  },
+  {
+    "genre": "beatboxing",
+    "topics": [
+      "synths",
+      "sound-design"
+    ],
+    "title": "Rythmind · Triggering OSC BOT with the voice",
+    "url": "https://articles.boss.info/boss-x-sbx-exploring-the-rc-505mkii-with-the-worlds-best-beatboxers/",
+    "source": "BOSS × Swissbeatbox",
+    "note": "Rythmind demonstrates how an incoming vocal sound triggers an oscillator in the RC-505mkII. Listen for the change in pitch and texture as the beatboxer switches on OSC BOT."
+  },
+  {
+    "genre": "beatboxing",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "title": "Mouthin’ Off · Beatboxing in a VST instrument",
+    "url": "https://www.musicradar.com/news/mouthin-off-is-a-free-vst-beatboxing-plugin-that-sounds-authentic-and-raw",
+    "source": "MusicRadar",
+    "note": "Explore Reflekt Audio’s sampled kicks, hi-hats and snares and its built-in effects. The article describes a past introductory offer, so check the developer’s current terms."
+  },
+  {
+    "genre": "electroacoustic",
+    "topics": [
+      "composition",
+      "diy",
+      "synths",
+      "cables"
+    ],
+    "title": "Electroacoustic music composition by using analog synthesizer modules",
+    "url": "https://dspace.hmu.gr/server/api/core/bitstreams/0cb28ea8-21b5-41bd-b0cd-c315f40b56b6/content#page=7",
+    "source": "Hellenic Mediterranean University · Repository",
+    "note": "Trace the patch cables between Doepfer A-100 oscillators, modulators and mixer in this thesis. The composer recorded the patches into REAPER for two electroacoustic works. The diagrams accompany Greek text."
+  },
+  {
+    "genre": "electroacoustic",
+    "topics": [
+      "forums",
+      "discussions"
+    ],
+    "title": "Gender and Electroacoustics · The CEC Discuss debate",
+    "url": "https://econtact.ca/1_1/bosma_gender.html",
+    "source": "Hannah Bosma · eContact!",
+    "note": "Bosma revisits a 1998 exchange on the Canadian Electroacoustic Community’s email forum. Follow the questions composers raised about access, recognition and who gets to present work."
+  },
+  {
+    "genre": "electroacoustic",
+    "topics": [
+      "vst",
+      "soundsystem"
+    ],
+    "title": "SpatGRIS and ServerGRIS · Spatial composition tools",
+    "url": "https://gris.musique.umontreal.ca/wp-content/uploads/2019/02/Normandeau-R-Be%CC%81langer-O-Ledoux-D-Lengele%CC%81-C-Paper-Proceedings-of-ICMC2018.pdf#page=1",
+    "source": "Groupe de recherche en immersion spatiale · Université de Montréal",
+    "note": "The developers explain how an electroacoustic composer can automate spatial movement in a DAW and send audio to a loudspeaker array. The paper covers VST support and 2D and 3D layouts."
+  },
+  {
+    "genre": "acousmatic",
+    "topics": [
+      "recording",
+      "synths"
+    ],
+    "title": "Phonai · Synthesizer and recorded voices",
+    "url": "https://johnpalmer.org/works/acousmatic/",
+    "source": "John Palmer",
+    "note": "Find Phonai in Palmer’s acousmatic works. He describes writing for a Yamaha SY-77 and returning to the piece four years later with recordings of his children’s voices."
+  },
+  {
+    "genre": "acousmatic",
+    "topics": [
+      "production",
+      "mastering"
+    ],
+    "title": "Music for headphones · Acousmatic music in binaural spatialisation",
+    "url": "https://forum.ircam.fr/article/detail/music-for-headphones-acousmatic-music-in-binaural-spatialisation/",
+    "source": "IRCAM Forum",
+    "note": "Tiange Zhou and Marco Bidin explain how they rendered six works for headphones. The notes identify the spatial processing used on individual pieces and credit Bidin with mastering."
+  },
+  {
+    "genre": "acousmatic",
+    "topics": [
+      "mixing",
+      "diy"
+    ],
+    "title": "Robert Normandeau · Finishing an acousmatic mix",
+    "url": "https://www.econtact.ca/11_2/normandeauro_ogborn.html",
+    "source": "eContact!",
+    "note": "Normandeau recalls using a Neve console and an Otari 24-track tape machine. He also reflects on the difficult decision to stop revising a work at the final mix."
+  },
+  {
+    "genre": "acousmatic",
+    "topics": [
+      "recording",
+      "mastering"
+    ],
+    "title": "The composition of acousmatic music · Micro-mastering",
+    "url": "https://oa.fagbokforlaget.no/index.php/vboa/catalog/download/67/91/1010?inline=1#page=28",
+    "source": "Natasha Barrett & Anders Tveit · Fagbokforlaget",
+    "note": "Compare close-miked sources with their transformed versions. The authors explain why a shift in pitch can expose abrupt spectral changes and how they adjust individual sounds."
+  },
+  {
+    "genre": "acousmatic",
+    "topics": [
+      "forums",
+      "discussions"
+    ],
+    "title": "Remnant · Sound traces from a non-human world",
+    "url": "https://discussion.forum.ircam.fr/t/remnant-sound-traces-from-a-non-human-world/182583",
+    "source": "IRCAM Forum · Artistic Research",
+    "note": "A composer shares a system for combining orchestral sound, live electronics and eight-channel diffusion. The forum post details how the system analyses timbre and moves between sounds."
+  },
+  {
+    "genre": "acousmatic",
+    "topics": [
+      "vst"
+    ],
+    "title": "AcousModules · Sample instruments",
+    "url": "https://acousmodules.space/sampling.htm",
+    "source": "AcousModules",
+    "note": "These VST3 samplers offer multichannel control for acousmatic composition. Compare the ways a sound can move across separate outputs as the sample plays."
+  },
+  {
+    "genre": "acousmatic",
+    "topics": [
+      "soundsystem",
+      "cables"
+    ],
+    "title": "Acousmonium · The loudspeaker orchestra",
+    "url": "https://www.culture.gouv.fr/Media/Nous-connaitre/Emploi-et-formation/Concours-et-examens-professionnels/files-fichiers/Metiers-de-la-documentation/charge-e-d-etudes-documentaires/Annales/2016/20170725_Page-01-a-80-sur-190-Sujet-dossier-option-documentation-CHED_2016#page=27",
+    "source": "Ministère de la Culture · France",
+    "note": "This French illustrated glossary follows the signal from the projection console through filters, cables and amplifiers to the loudspeaker orchestra used to perform acousmatic works."
+  },
+  {
+    "genre": "mariachi",
+    "topics": [
+      "composition"
+    ],
+    "title": "Mariachi Arranging Techniques",
+    "url": "https://api.hb2504.txst.edu/py/getsyllabus.py?class=271021998#page=1",
+    "source": "Texas State University",
+    "note": "Use the course outline to see how arrangers move from studying classic mariachi repertoire to creating playable arrangements for traditional and contemporary ensembles."
+  },
+  {
+    "genre": "mariachi",
+    "topics": [
+      "recording",
+      "production",
+      "mastering"
+    ],
+    "title": "José María Napoleón and Mariachi Vargas de Tecalitlán · Hombre",
+    "url": "https://www.youtube.com/watch?v=nouiHLxhDr8",
+    "source": "Universal Music Group · YouTube",
+    "note": "The label credits Carlos Martinez with production and arrangement, Alejandro Ramirez and Laura Cerda García with recording, Kiko Cibrián with mixing and Peter Doell with mastering."
+  },
+  {
+    "genre": "mariachi",
+    "topics": [
+      "diy",
+      "innovation"
+    ],
+    "title": "CHG Recording Studio · A room for a full mariachi ensemble",
+    "url": "https://www.genelec.com/-/reference/mexico-s-chg-recording-studio-leverages-genelec-to-drive-new-era-in-mariachi",
+    "source": "Genelec",
+    "note": "Visit the Guadalajara studio through this manufacturer’s account of the installation. Compare its large ensemble room with the control room’s SSL Origin console and Dolby Atmos monitoring system."
+  },
+  {
+    "genre": "mariachi",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "title": "Trompeta Latina · Mariachi vibrato",
+    "url": "https://www.producersvault.com/trompeta-latina-vsti.html",
+    "source": "Producers Vault",
+    "note": "Compare the trumpet library’s Mariachi Vibrato and Banda Vibrato articulations. The commercial virtual instrument also includes short attacks, shakes and swells."
+  },
+  {
+    "genre": "mariachi",
+    "topics": [
+      "synths"
+    ],
+    "title": "Mariachi & Norteño · Keyboard voices and styles",
+    "url": "https://usa.yamaha.com/musical-instruments/keyboards/explore/vse/norteno-mariachi/index.html",
+    "source": "Yamaha",
+    "note": "The keyboard expansion includes sampled vihuela, guitarrón and mariachi trumpets. Look at how the same sound set supplies playable solo voices and accompaniment patterns."
+  },
+  {
+    "genre": "mariachi",
+    "topics": [
+      "cables"
+    ],
+    "title": "Mariachi Monteclaro · Stage inputs",
+    "url": "https://admincatalogo.cultura.gob.cl/adjuntos/ofertas/3Uy6nlUtnz.pdf#page=2",
+    "source": "Mariachi Monteclaro · Chile",
+    "note": "The ensemble’s Spanish technical sheet identifies the XLR lines for guitarrón and vihuela. Match the instrument names with their positions on the short input list."
+  },
+  {
+    "genre": "balinese-gamelan",
+    "topics": [
+      "composition"
+    ],
+    "title": "Kotekan · The technique of interlocking parts in Balinese music",
+    "url": "https://gamelan.org.nz/wp-content/uploads/2015/02/Kotekan-article-Balungan.pdf#page=1",
+    "source": "Wayne Vitale · Balungan",
+    "note": "Read the paired parts separately, then follow how they combine into a single rapid figure. Vitale’s notation shows where the players trade notes and where they land together."
+  },
+  {
+    "genre": "balinese-gamelan",
+    "topics": [
+      "production",
+      "mixing",
+      "mastering"
+    ],
+    "title": "Michael Tenzer · Underleaf recording credits",
+    "url": "https://nwr-site-liner-notes.s3.amazonaws.com/80697.pdf#page=9",
+    "source": "New World Records",
+    "note": "Michael Tenzer produced this project with the Balinese ensemble Çudamani. Natasha Fabijancic recorded Underleaf in Pengosekan, Bali, and François Houle mixed and mastered that recording in Vancouver."
+  },
+  {
+    "genre": "balinese-gamelan",
+    "topics": [
+      "mastering"
+    ],
+    "title": "Bali · Gamelan Semar Pegulingan / Gamelan of the Love God",
+    "url": "https://www.nonesuch.com/albums/bali-gamelan-semar-pegulingan-gamelan-love-god",
+    "source": "Nonesuch Records",
+    "note": "Robert E. Brown recorded the ensemble in Teges Kanyinan, Pliatan. The label distinguishes the original 1972 release from Robert C. Ludwig’s remaster."
+  },
+  {
+    "genre": "balinese-gamelan",
+    "topics": [
+      "forums",
+      "discussions"
+    ],
+    "title": "Mapping Balinese gamelan instruments in Kontakt",
+    "url": "https://www.kvraudio.com/forum/viewtopic.php?t=397025",
+    "source": "KVR Audio Forums",
+    "note": "A sample library creator shares the keyboard layout and release settings for instruments including jegogan and calung. The forum preserves the programming notes from the original project."
+  },
+  {
+    "genre": "balinese-gamelan",
+    "topics": [
+      "diy"
+    ],
+    "title": "David Lewiston · Recording Balinese gamelan and kecak",
+    "url": "https://www.audiotechnology.com/features/david-lewiston-the-father-of-world-music",
+    "source": "AudioTechnology",
+    "note": "Read the section on recording Balinese gamelan to see how Lewiston positioned the gangsa, cymbals and drummers. He explains why the microphone spacing and the seating plan had to work together."
+  },
+  {
+    "genre": "balinese-gamelan",
+    "topics": [
+      "synths"
+    ],
+    "title": "Gong Gaada · Sing Wenten",
+    "url": "https://www.2182recordingcompany.com/gonggaada",
+    "source": "2182 Recording Company",
+    "note": "The trio combines Balinese gongs and suling with Cordey Lopez’s modular synthesizer. Follow the personnel and instrument credits as you listen for electronic and acoustic layers."
+  },
+  {
+    "genre": "balinese-gamelan",
+    "topics": [
+      "soundsystem"
+    ],
+    "title": "Archipelago of Sounds · A dome for gamelan",
+    "url": "https://accesasie.com/en/event/archipelago-of-sounds/",
+    "source": "Festival Accès Asie",
+    "note": "The programme introduces CIRAT Sound and its work on a multichannel loudspeaker dome in Bali for experimental and contemporary gamelan performances."
+  },
+  {
+    "genre": "balinese-gamelan",
+    "topics": [
+      "cables"
+    ],
+    "title": "Gamelan Elektrika · Connecting a Balinese MIDI ensemble",
+    "url": "https://resenv.media.mit.edu/pubs/papers/2011-lektrika.pdf#page=1",
+    "source": "MIT Media Lab · NIME",
+    "note": "Follow the wiring from the instrument sensors to a system that collects six MIDI inputs. The designers explain how they route simultaneous strikes from the ensemble to one output."
+  },
+  {
+    "genre": "surf-rock",
+    "topics": [
+      "production",
+      "mixing",
+      "mastering"
+    ],
+    "title": "The Woodhavens · Barkada",
+    "url": "https://www.doublecrownrecords.com/the-woodhavens-barkada-cd/",
+    "source": "Double Crown Records",
+    "note": "The band worked with Evan Foster on production and mixing at No-Count Studios in Seattle. The release page credits Bill Henderson at Azimuth Mastering with the final master."
+  },
+  {
+    "genre": "surf-rock",
+    "topics": [
+      "studies"
+    ],
+    "title": "Surf Rock · Its Portrayal of Coastal Life and Influence on Culture",
+    "url": "https://journals.psu.edu/ne/article/download/63376/62394/72440#page=4",
+    "source": "Alden J. Murphy · Penn State",
+    "note": "Murphy examines the relationship between the sound of early surf rock and portrayals of Southern California beach life in the late 1950s and early 1960s."
+  },
+  {
+    "genre": "surf-rock",
+    "topics": [
+      "vst"
+    ],
+    "title": "Silver Spring · A virtual spring reverb",
+    "url": "https://bedroomproducersblog.com/2025/09/08/teletone-audio-silver-spring/",
+    "source": "Bedroom Producers Blog",
+    "note": "This review puts Teletone Audio’s commercial VST3 effect in the context of surf guitar. Compare its drive and decay controls with the tone shaping that happens before the virtual spring tank."
+  },
+  {
+    "genre": "surf-rock",
+    "topics": [
+      "composition"
+    ],
+    "title": "Cowabunga! A Beginner’s Guide to Surf Guitar",
+    "url": "https://www.premierguitar.com/lessons/beginner/beginners-guide-to-surf-guitar",
+    "source": "Premier Guitar",
+    "note": "Compare an ascending bass line with the melody above it, then drop the tune an octave. The lesson also spells out the double harmonic scale and chords behind Misirlou."
+  },
+  {
+    "genre": "surf-rock",
+    "topics": [
+      "groups"
+    ],
+    "title": "Inside the SurfGuitar101 community",
+    "url": "https://surfguitar101.com/about/",
+    "source": "SurfGuitar101",
+    "note": "Meet the players and fans behind SurfGuitar101. The group traces its beginnings as a musicians’ mailing list and points newcomers to the present-day forums."
+  },
+  {
+    "genre": "surf-rock",
+    "topics": [
+      "synths"
+    ],
+    "title": "Kioea · Electric Surf EP",
+    "url": "https://www.surfmusicandart.com/2025/07/kioeaelectricsurf.html",
+    "source": "Surf Music and Art",
+    "note": "The review identifies Carand Burnet on synthesizer, sitar and guitar. Listen for the electronic effects around the instrumental melodies on this psychedelic surf rock EP."
+  },
+  {
+    "genre": "surf-rock",
+    "topics": [
+      "soundsystem"
+    ],
+    "title": "PA systems and monitor mixes for instrumental surf",
+    "url": "https://surfguitar101.com/forums/topic/21994/?page=1",
+    "source": "SurfGuitar101 Forums",
+    "note": "A surf guitarist can hear the drums and bass but loses the guitar on stage. Other players compare monitor adjustments and the situations where the amps already cover the room."
+  },
+  {
+    "genre": "surf-rock",
+    "topics": [
+      "cables"
+    ],
+    "title": "Tracing volume loss in a 6G15 reverb setup",
+    "url": "https://surfguitar101.com/forums/topic/31279/",
+    "source": "SurfGuitar101 Forums",
+    "note": "Players follow the signal from the guitar through outboard spring reverb to the amp. The discussion covers patch cable length, pedal order and the position of a buffer."
+  }
+]

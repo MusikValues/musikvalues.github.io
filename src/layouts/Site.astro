@@ -118,13 +118,21 @@ const nav = {genres:'Genres',listen:'Listen',latest:'Latest',soundnews:'SoundNew
     <a id="scope-archive" href={path('scenes/')}>Browse all countries →</a>
     <a href={path('map/')} aria-current={active==='map'?'page':undefined}>World Map</a>
     <a href={path('explore/')} aria-current={active==='explore'?'page':undefined}>Music Explorer</a>
-    <a href={path('collections/')} aria-current={active==='collections'?'page':undefined}>Collections</a>
+    <a class="wide-link" href={path('timeline/')} aria-current={active==='timeline'?'page':undefined}>Music Timeline</a>
+    <a class="wide-link" href={path('collections/')} aria-current={active==='collections'?'page':undefined}>Collections</a>
     <small id="scope-size"></small>
     <button id="scope-reset" hidden>Back to World</button>
     <span id="scope-error" hidden role="alert">Could not load local data. Reload to try again.</span>
     {active!=='home'&&active!=='saved'&&<SourceReport/>}
   </div>
   <main class="wrap" id="main"><slot/></main>
+  <div role="navigation" aria-label="Quick access" class="quick-access">
+    <a href={path('genres/')} aria-current={active==='genres'?'page':undefined}><Icon name="genres"/>Genres</a>
+    <a href={path('timeline/')} aria-current={active==='timeline'?'page':undefined}><Icon name="timeline"/>Timeline</a>
+    <button id="quick-search" aria-haspopup="dialog" type="button" aria-label="Search catalog"><Icon name="search"/>Search</button>
+    <a href={path('collections/')} aria-current={active==='collections'?'page':undefined}><Icon name="shelves"/>Collections</a>
+    <a href={path('saved/')} aria-label="My Library" aria-current={active==='saved'?'page':undefined}><Icon name="save"/>Library</a>
+  </div>
   <footer class="wrap">
     <a href={path()}>Musik Values</a>
     <button id="install-app" type="button" hidden>Install app</button>

@@ -35,7 +35,15 @@ const places=(key:string)=>scenesForGenre.get(key+'/'+genre)??[]
       {key==='scene'&&inRomania.has(genre)&&<a class="explore" href={path('romania/?genre='+genre+'#recordings')}>Romania →</a>}
       {places(key).map(c=><a class="explore" href={path(c.route+'?genre='+genre+'#recordings')}>{c.name} →</a>)}
     </div>}
+    {musicFor(genre)[key].length>12&&<div class="track-tools" hidden>
+      <label><input type="search" placeholder="Find an artist or track" aria-label={'Search '+shelves[key].label+' recordings'}/></label>
+      <span role="status"></span>
+    </div>}
     <Tracks {genre} shelf={key} groupReferences/>
+    {musicFor(genre)[key].length>12&&<div class="more-tracks" hidden>
+      <button type="button" class="more">Show more</button>
+      <button type="button" class="all">Show all</button>
+    </div>}
   </div>)}
   </div>
 </section>
@@ -50,6 +58,13 @@ const places=(key:string)=>scenesForGenre.get(key+'/'+genre)??[]
   .shelf-note{justify-content:space-between;color:var(--fade);font-size:15px;gap:3px 16px;margin:12px 0 20px}
   .shelf-note a{color:var(--mint)}
   .shelf-note a:hover{color:var(--paper)}
+  .track-tools,.more-tracks,.track-tools label{display:flex;align-items:center;gap:12px}
+  .track-tools{flex-wrap:wrap;margin:16px 0 20px;justify-content:space-between}
+  .track-tools label{min-height:44px;flex:1 1 190px;max-width:430px;border:1px solid var(--rule);border-radius:4px;padding:8px 12px}
+  .track-tools span{color:var(--fade);font-size:15px}
+  .more-tracks{margin-top:12px;gap:22px}
+  .more-tracks button{color:var(--mint);min-height:44px}
+  .more-tracks .more{border-bottom:1px solid currentColor}
   @media(max-width:690px){
     .switcher:not(:has(.single)) h2{width:100%;margin-top:12px}
     .single{font-size:16px;padding:14px 0 11px}
@@ -80,6 +95,45 @@ const places=(key:string)=>scenesForGenre.get(key+'/'+genre)??[]
   })
   const switches=section.querySelectorAll<HTMLButtonElement>('[data-shelf]')
   const panels=section.querySelectorAll<HTMLElement>('[data-picks]')
+  const norm=(value:string)=>value.toLowerCase().normalize('NFKD').replace(/\p{M}/gu,'')
+  if(!code)for(const panel of panels){
+    const tools=panel.querySelector<HTMLElement>('.track-tools')
+    if(!tools)continue
+    const list=panel.querySelector<HTMLElement>('.cuts')!
+    const rows=[...list.querySelectorAll<HTMLElement>('.cut')].map(row=>({row,
+      words:norm(row.querySelector('.recording')!.textContent??'')}))
+    if(rows.length<=12)continue
+    const input=tools.querySelector('input')!
+    const status=tools.querySelector('span')!
+    const buttons=panel.querySelector<HTMLElement>('.more-tracks')!
+    const next=buttons.querySelector<HTMLButtonElement>('.more')!
+    const all=buttons.querySelector<HTMLButtonElement>('.all')!
+    const size=12
+    let limit=size
+    function render(focusNew=false){
+      const terms=norm(input.value).trim().split(/\s+/)
+      let n=0,first:HTMLElement|undefined
+      for(const {row,words} of rows){
+        const found=terms.every(term=>words.includes(term))
+        const show=found&&n<limit
+        if(focusNew&&row.hidden&&show)first??=row
+        row.hidden=!show
+        if(found)n++
+      }
+      const visible=Math.min(n,limit)
+      status.textContent=n?visible+' of '+n+(n===1?' recording':' recordings'):'No matching recordings'
+      buttons.hidden=visible>=n
+      next.textContent='Show '+Math.min(size,n-visible)+' more'
+      all.hidden=n-visible<=size
+      list.dispatchEvent(new Event('cuts-changed'))
+      if(first)first.querySelector('a')?.focus()
+    }
+    tools.hidden=false
+    input.addEventListener('input',()=>{limit=size;render()})
+    next.onclick=()=>{limit+=size;render(true)}
+    all.onclick=()=>{limit=rows.length;render(true)}
+    render()
+  }
   function choose(slug:string){
     for(const button of switches)button.setAttribute('aria-pressed',String(button.dataset.shelf===slug))
     for(const panel of panels)panel.hidden=panel.dataset.picks!==slug

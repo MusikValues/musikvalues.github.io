@@ -1,4 +1,5 @@
 import {links} from './catalog.ts'
+import {editorial} from './style-sources.ts'
 import direct from '../data/listening-direct.json' with {type:'json'}
 import guides from '../data/science-guides.json' with {type:'json'}
 import electronic from '../data/science-electronic.json' with {type:'json'}
@@ -15,13 +16,14 @@ import waveTraditions from '../data/science-wave-traditions.json' with {type:'js
 import waveSources from '../data/science-wave-sources.json' with {type:'json'}
 import waveResearch from '../data/science-wave-research.json' with {type:'json'}
 import beta from '../data/science-wave-beta.json' with {type:'json'}
+import next from '../data/science-wave-next.json' with {type:'json'}
 
 export const scienceTopics={studies:'Studies',discovery:'Discoveries',innovation:'Innovations'}
 export type ScienceTopic=keyof typeof scienceTopics
 export type Reference={genre:string;topic:string;title:string;url:string;source:string;note:string}
 export const contributions:Reference[]=[
   ...guides,...electronic,...regional,...additional,...findings,...pubmed,...bibliography,...techniques,
-  ...waveBands,...waveRegional,...waveRhythm,...waveTraditions,...waveSources,...waveResearch,...beta
+  ...waveBands,...waveRegional,...waveRhythm,...waveTraditions,...waveSources,...waveResearch,...beta,...next
 ]
 const selected=new Map<string,Reference>()
 function add(r:Reference){
@@ -37,6 +39,9 @@ function existing(genre:string,id:string,topics:string[]){
 }
 for(const l of links)for(const genre of l.genres)existing(genre,l.id,l.topics)
 for(const [genre,id,topics] of direct as [string,string,string[]][])existing(genre,id,topics)
+for(const {genres,topics:assigned,title,url,source,note} of editorial){
+  for(const genre of genres)for(const topic of assigned)add({genre,topic,title,url,source,note})
+}
 export const references=[...selected.values()]
 const byStyle=Object.groupBy(references,r=>r.genre)
 export const topics=Object.keys(scienceTopics) as ScienceTopic[]

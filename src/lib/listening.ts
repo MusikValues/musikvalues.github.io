@@ -8,7 +8,7 @@ import {byId, links, type Resource, sections, type Section} from './catalog.ts'
 import {discovery, sources, styleProfile, type IndexEntry} from './genre-index.ts'
 import {focusFor} from './guides.ts'
 import {references} from './science.ts'
-import {directionFor,editorial} from './style-sources.ts'
+import {directionFor,editorial,projectFor} from './style-sources.ts'
 import {musicFor} from './music.ts'
 
 // A musical comparison is a listening suggestion, never a taxonomy or a credit.
@@ -32,7 +32,7 @@ for (const [style,key,topics] of direct as [string,string,string[]][]) {
   }
   for (const t of topics) assign(style,t,item)
 }
-for(const item of editorial)for(const topic of item.topics)assign(item.genres[0],topic,item)
+for(const item of editorial)for(const id of item.genres)for(const topic of item.topics)assign(id,topic,item)
 const crossReferences=new Map((additionalTopics as [string,string,string[]][]).map(([id,url,topics])=>[id+'|'+url,topics]))
 for(const ref of references){
   if(!prompts.has(ref.genre))continue
@@ -93,7 +93,9 @@ export function listening(entry:IndexEntry) {
     const topics=searches.filter(q=>Object.hasOwn(section.topics,q.id)).map(search=>{
       const exact=byTopic.get(entry.id+'/'+search.id)??[]
       const examples=byTopic.get(guide+'/'+search.id)!
-      const technique=resources.get(picks[search.id])
+      const candidate=projectFor(entry.id,search.id)
+      const project=candidate&&!exact.some(e=>e.url===resources.get(candidate[0])?.url)?candidate:undefined
+      const technique=resources.get(project?.[0]??picks[search.id])
       const direction=directionFor(entry.id,search.id)
       const record=records[search.id]
       const unique=(l:Resource)=>!exact.some(r=>r.url===l.url)&&l.url!==technique?.url&&l.url!==record?.url
@@ -105,7 +107,7 @@ export function listening(entry:IndexEntry) {
         ?{...tracks[nextTrack++%tracks.length],note:cues[search.id]}:undefined
       return {search,record:record&&uniqueRecord(record.url,exact)?record:undefined,exact,example,
         technique:technique&&uniqueRecord(technique.url,exact)?technique:undefined,
-        direction,performance,selected,cue}
+        direction,performance,selected,cue,techniqueTerm:project?.[1]}
     })
     return {id,name:section.name,anchor:anchors[id as Section],topics}
   })

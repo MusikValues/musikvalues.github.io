@@ -5,6 +5,7 @@ import {groups} from '../lib/genre-index'
 import {genrePath,path} from '../lib/path'
 import {explorerIndex} from '../lib/explorer'
 import {branches} from '../lib/explorer-selection'
+import {timelineStyles} from '../lib/timeline'
 const styles=explorerIndex()
 const first=styles.find(s=>s.id==='dub-techno')!
 const initial=branches(styles,first)
@@ -14,7 +15,7 @@ const href=(id:string)=>path('explore/?genre='+id)
   <header class="intro">
     <div class="eyebrow">Music Explorer · <span id="explore-size">{styles.length.toLocaleString('en')} styles</span></div>
     <h1>Follow a sound</h1>
-    <p>Start with a style. Listen to a track, then follow a branch to hear what changes.</p>
+    <p>Start with a style. Listen to a track, then follow a branch to hear what changes. <a href={path('timeline/')}>Browse the Music Timeline →</a></p>
   </header>
   <form class="picker" hidden id="explore-picker">
     <label class="typebox"><Icon name="search"/><input type="search" placeholder="Find a style or alias" aria-label="Find a style or alias" autocomplete="off"/></label>
@@ -31,6 +32,7 @@ const href=(id:string)=>path('explore/?genre='+id)
       <div class="resources">
         <a id="style-link" href={genrePath(first.id)}>Open style →</a>
         <a id="research-link" href={genrePath(first.id)+'#style-research'}>Research →</a>
+        <a id="timeline-link" href={path('timeline/?genre='+first.id)}>Follow through time →</a>
       </div>
       <div id="explore-track">
         <svg viewBox="0 0 96 96" width="82" height="82" aria-hidden="true">
@@ -67,7 +69,7 @@ const href=(id:string)=>path('explore/?genre='+id)
     <div id="scene-links"></div>
   </section>
   <p class="about">Related styles follow links in our genre guides and catalog records. Branches are listening suggestions. They do not establish which genre came first. <a href={path('contact/')}>Suggest a connection →</a></p>
-  <script type="application/json" id="explore-data" is:inline set:html={JSON.stringify({styles,groups}).replaceAll('<','\\u003c')}/>
+  <script type="application/json" id="explore-data" is:inline set:html={JSON.stringify({styles,groups,undated:styles.filter(g=>!timelineStyles.has(g.id)).map(g=>g.id)}).replaceAll('<','\\u003c')}/>
 </Site>
 <script>
   import type {ExplorerStyle} from '../lib/explorer'
@@ -83,7 +85,7 @@ const href=(id:string)=>path('explore/?genre='+id)
   const family=el('explore-family') as HTMLSelectElement
   const choice=el('explore-choice') as HTMLSelectElement
   const note=el('explore-note')
-  const {styles,groups}:{styles:ExplorerStyle[];groups:Record<string,string>}=JSON.parse(el('explore-data').textContent!)
+  const {styles,groups,undated}:{styles:ExplorerStyle[];groups:Record<string,string>;undated:string[]}=JSON.parse(el('explore-data').textContent!)
   function message(text=''){
     note.hidden=!text
     note.textContent=text
@@ -169,6 +171,8 @@ const href=(id:string)=>path('explore/?genre='+id)
       link('family-link').href=path('genres/?view=all&family='+row.family)
       link('style-link').href=genrePath(row.id)
       link('research-link').href=genrePath(row.id)+'#style-research'
+      link('timeline-link').hidden=undated.includes(row.id)
+      link('timeline-link').href=path('timeline/?genre='+row.id)
       branch('explore-related',related,5)
       branch('explore-peers',peers,related.length?3:6)
       const clip=local?.samples[row.id]?.[0]
@@ -200,6 +204,7 @@ const href=(id:string)=>path('explore/?genre='+id)
   .intro{padding:42px 0 24px}
   .intro h1{font-size:clamp(46px,6.6vw,96px);margin:10px 0 13px}
   .intro p{font-size:clamp(18px,1.65vw,23px)}
+  .intro a{color:var(--mint)}
   .picker{display:flex;flex-wrap:wrap;gap:12px;padding:12px 0 20px}
   .picker label,.picker select{flex:1 1 190px;min-width:0;max-width:100%}
   .picker button{padding:7px 20px;color:var(--ink);background:var(--mint);border-radius:4px;font-weight:bold}

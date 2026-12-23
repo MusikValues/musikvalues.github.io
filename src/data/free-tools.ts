@@ -38,6 +38,10 @@ const multi:Builds={
   windows:['standalone','vst3','clap'],macos:['standalone','vst3','au','clap'],
   linux:['standalone','vst3','clap','lv2']
 }
+const chow:Builds={
+  windows:['standalone','vst2','vst3','clap','aax'],macos:['standalone','vst2','vst3','au','clap','aax'],
+  linux:['standalone','vst3','clap','lv2']
+}
 
 // Only list formats for the free edition. Host support for loading a plug-in
 // is different from the host itself being available in that format.
@@ -73,6 +77,39 @@ export const freeTools:Tool[]=[
     terms:'Community-developed multitrack recorder. Check the download page for packages or source builds.'
   },
   {
+    id:'tool-learning-music',title:'Learning Music Playground',creator:'Ableton',category:'daw',license:'free',builds:browser,
+    url:'https://learningmusic.ableton.com/the-playground',
+    note:'Sequence drums, bass, chords and a melody in sync. Mute one part at a time to hear what each adds to a loop.',
+    terms:'Free browser sequencer. Opening an exported Live Set requires Ableton Live.'
+  },
+  {
+    id:'tool-learning-synths',title:'Learning Synths Playground',creator:'Ableton',category:'synths',license:'free',builds:browser,
+    url:'https://learningsynths.ableton.com/en/playground',
+    note:'Shape a sustained note with an envelope, then use an LFO to move the filter while the note plays.',
+    terms:'Free interactive browser instrument. No software installation required.'
+  },
+  {
+    id:'tool-dexed',title:'Dexed',creator:'Digital Suburban & contributors',category:'synths',license:'open',
+    builds:{windows:['standalone','vst3','clap'],macos:['standalone','vst3','au','clap'],linux:['standalone','vst3','clap']},
+    url:'https://asb2m10.github.io/dexed/',
+    note:'Explore six-operator FM synthesis or use the cartridge manager to exchange SysEx patches with a Yamaha DX7.',
+    terms:'Free GPLv3 instrument. Download the build for your platform from the project releases.'
+  },
+  {
+    id:'tool-cardinal',title:'Cardinal',creator:'DISTRHO',category:'synths',license:'open',
+    builds:{...multi,web:['browser']},
+    url:'https://github.com/DISTRHO/Cardinal',
+    note:'Patch a virtual modular rack inside a DAW or try the web version. Send a sequencer to several oscillators and vary their tuning.',
+    terms:'Open source with a fixed set of bundled modules. External Rack modules cannot be added.'
+  },
+  {
+    id:'tool-sfizz',title:'sfizz',creator:'SFZTools',category:'synths',license:'open',
+    builds:{windows:['vst3'],macos:['vst3','au'],linux:['vst3','lv2']},
+    url:'https://sfztools.github.io/sfizz/',
+    note:'Load a sample library in SFZ format and play its mapped notes and velocity layers from a MIDI keyboard.',
+    terms:'Open-source sampler. Each instrument library has its own sample licence.'
+  },
+  {
     id:'tool-surge',title:'Surge XT',creator:'Surge Synth Team',category:'synths',license:'open',builds:multi,
     url:'https://surge-synth-team.org/surge-xt/downloads/',
     note:'Build a patch from two scenes. Try the same melody against two different oscillator and filter combinations.',
@@ -97,6 +134,25 @@ export const freeTools:Tool[]=[
     url:'https://vcvrack.com/Rack',
     note:'Patch a virtual modular synthesizer with cables and hear what changes when a sequencer controls a filter.',
     terms:'The free standalone app includes access to free modules. Hosting Rack as a DAW plug-in requires Pro.'
+  },
+  {
+    id:'tool-byod',title:'Build-Your-Own-Distortion',creator:'Chowdhury DSP',category:'effects',license:'open',builds:chow,
+    url:'https://github.com/Chowdhury-DSP/BYOD',
+    note:'Connect guitar effects in BYOD to build a custom pedal chain. Compare a filter before and after the distortion stage.',
+    terms:'The open-source desktop version includes a standalone app and plug-ins.'
+  },
+  {
+    id:'tool-chow-tape',title:'Chow Tape Model',creator:'Chowdhury DSP',category:'effects',license:'open',builds:chow,
+    url:'https://chowdsp.com/products.html',
+    note:'Run a drum loop through a reel-to-reel tape model. Compare saturation with the pitch movement from wow and flutter.',
+    terms:'Choose Chow Tape Model on the developer’s product page for the free GPLv3 desktop release.'
+  },
+  {
+    id:'tool-wolf-shaper',title:'Wolf Shaper',creator:'Wolf Plugins',category:'effects',license:'open',
+    builds:{windows:['vst2','vst3','clap'],macos:['vst2','vst3','clap'],linux:['vst2','vst3','clap','lv2']},
+    url:'https://wolf-plugins.github.io/wolf-shaper/',
+    note:'Draw a waveshaping curve to distort a bass line and compare the harmonics at different oversampling settings.',
+    terms:'Free GPLv3 effect. Choose a plug-in format your host supports.'
   },
   {
     id:'tool-airwindows',title:'Airwindows Consolidated',creator:'Airwindows & Paul Walker',category:'effects',license:'open',builds:multi,

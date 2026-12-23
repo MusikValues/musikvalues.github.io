@@ -10,7 +10,7 @@ import {listening} from '../../lib/listening'
 import {genrePath,path} from '../../lib/path'
 const support=new Map(indexEntries.map(entry=>{
   const {selected,pointed}=listening(entry)
-  return [entry.id,{selected:selected.join(' '),pointed:pointed.join(' ')}]
+  return [entry.id,{selected:selected.join(' '),pointed:pointed.join(' '),count:selected.length}]
 }))
 const areaOf=(topic:string)=>Object.keys(sections).find(id=>Object.hasOwn(sections[id as keyof typeof sections].topics,topic))
 ---
@@ -58,6 +58,8 @@ const areaOf=(topic:string)=>Object.keys(sections).find(id=>Object.hasOwn(sectio
       </select>
       <select aria-label="Coverage" id="scope-select">
         <option value="">All entries</option><option value="guide">Full guides</option><option value="index">Index entries</option>
+        <option value="complete">Direct sources in all 18 topics</option>
+        <option value="pending">Still needs direct sources</option>
       </select>
       <select aria-label="Topic" id="topic-select">
         <option value="">All topics</option>
@@ -76,7 +78,7 @@ const areaOf=(topic:string)=>Object.keys(sections).find(id=>Object.hasOwn(sectio
     {fullIndex.map(g=><a href={genrePath(g.id)} data-id={g.id} data-family={g.family} data-kind={g.guide?'guide':'index'} data-subgenre={g.guide&&g.family!==g.id?'yes':undefined}
       data-direct={support.get(g.id)?.selected} data-profile={support.get(g.id)?.pointed}
       data-new={newStyles.has(g.id)?'true':'false'} data-search={[g.name,g.id,...g.aliases,groups[g.family]].join(' ')}>
-        <strong>{g.name}</strong><small>{g.id===g.family?'Genre':groups[g.family]}<span>{g.guide?'Full guide':'Index entry'}</span></small>
+        <strong>{g.name}</strong><small>{g.id===g.family?'Genre':groups[g.family]}<span>{g.guide?'Full guide':support.get(g.id)?.count+' / 18 direct'}</span></small>
       </a>)}
   </section>
   <p class="notice" id="no-results" hidden>No matching genres. <button>Clear search</button></p>
@@ -116,6 +118,8 @@ const areaOf=(topic:string)=>Object.keys(sections).find(id=>Object.hasOwn(sectio
     let count=0
     rows.forEach(({row,text})=>{
       const guide=row.dataset.kind==='guide'
+      const complete=guide||row.dataset.direct?.split(' ').filter(Boolean).length===18
+      const inScope=scope.value==='complete'?complete:scope.value==='pending'?!complete:!scope.value||row.dataset.kind===scope.value
       const direct=guide||row.dataset.direct?.split(' ').includes(topic.value)
       const profile=row.dataset.profile?.split(' ').includes(topic.value)
       const match=support.value==='direct'?direct:support.value==='profile'?profile:support.value==='missing'?!direct&&!profile:direct||profile
@@ -139,7 +143,7 @@ const areaOf=(topic:string)=>Object.keys(sections).find(id=>Object.hasOwn(sectio
       row.hidden=showGrid || (extended ? !text.includes(q)
         || (!!topic.value&&!match)
         || (!!family.value && row.dataset.family!==family.value)
-        || (!!scope.value && row.dataset.kind!==scope.value)
+        || !inScope
         : (mode==='styles' && row.dataset.subgenre!=='yes')
           || (mode==='new' && row.dataset.new!=='true'))
       if(!row.hidden) count++

@@ -1,0 +1,886 @@
+[
+  {
+    "genre": "frenchcore",
+    "topics": [
+      "studies"
+    ],
+    "title": "L’engagement dans un milieu informel, la carrière de teufeur",
+    "url": "https://teuf.tashy.eu/m%C3%A9moire%20version%20final.pdf#page=61",
+    "source": "Rémy Berger · Master’s thesis",
+    "note": "Page 61 compares the appeal of Frenchcore to regular and occasional free-party participants in Berger’s sociology research."
+  },
+  {
+    "genre": "frenchcore",
+    "topics": [
+      "groups"
+    ],
+    "title": "Frenchcore Worldwide",
+    "url": "https://www.scantraxx.com/labels/frenchcore-worldwide",
+    "source": "Scantraxx",
+    "note": "Follow the artist network and events that grew around Dr. Peacock and the Frenchcore Worldwide imprint."
+  },
+  {
+    "genre": "frenchcore",
+    "topics": [
+      "recording",
+      "discussions",
+      "forums"
+    ],
+    "title": "From Daylight to Darkness",
+    "url": "https://www.djresource.eu/Forum/topic/38069/DHC-TR19444-Tha-Rule-From-Daylight-to-Darkness/",
+    "source": "DJResource · Tha Rule",
+    "note": "Tha Rule documents a live broadcast that moves from Frenchcore to uptempo hardcore, with a running order for the hour."
+  },
+  {
+    "genre": "frenchcore",
+    "topics": [
+      "cables"
+    ],
+    "title": "Frenchcore Kick Tutorial & Serum And FL Studio",
+    "url": "https://www.youtube.com/watch?v=L1yyaMfMeMo",
+    "source": "HCONTUNES · YouTube",
+    "note": "The routing chapter at 0:56 connects the Serum kick design to the FL Studio effects chain."
+  },
+  {
+    "genre": "frenchcore",
+    "topics": [
+      "cables"
+    ],
+    "title": "Battlefield · Frenchcore project files",
+    "url": "https://subtraqx.gumroad.com/p/frenchcore-project-sefa-vertile-battlefield-serum-kick-project",
+    "source": "Subtraqx HRDSTYL",
+    "note": "The commercial project listing details mixer routing and automated effects, including separate files for the kick and drops."
+  },
+  {
+    "genre": "schranz",
+    "topics": [
+      "studies"
+    ],
+    "title": "Música electrónica de baile y translocalidad",
+    "url": "https://digibug.ugr.es/bitstream/handle/10481/93459/TFM_Francisco%20Javier%20Yera%20Mart%C3%ADn.pdf?isAllowed=y&sequence=1#page=61",
+    "source": "Francisco Javier Yera Martín · Universidad de Granada",
+    "note": "The thesis distinguishes Schranz from hard techno by tempo and distortion on the percussion. See page 61."
+  },
+  {
+    "genre": "schranz",
+    "topics": [
+      "soundsystem",
+      "forums",
+      "discussions"
+    ],
+    "title": "Welcher Subwoofer für Schranz-musik?",
+    "url": "https://www.hifi-forum.de/viewthread-159-3438.html",
+    "source": "HiFi-Forum",
+    "note": "A German discussion compares sealed and bass-reflex enclosures for Schranz and considers how the room changes the perceived kick."
+  },
+  {
+    "genre": "schranz",
+    "topics": [
+      "diy",
+      "performance"
+    ],
+    "title": "Schranz Set with live TR8s Drum Machine",
+    "url": "https://www.youtube.com/watch?v=QQeGniFK3gY",
+    "source": "egress · YouTube",
+    "note": "The player lists a Roland TR-8S, a Pioneer DJM-V10 mixer and two XDJ-700 players for this live Schranz set."
+  },
+  {
+    "genre": "schranz",
+    "topics": [
+      "recording"
+    ],
+    "title": "3 Hours of Schranz Techno",
+    "url": "https://www.youtube.com/watch?v=sD6pT2UNctU",
+    "source": "Jonn Tebry · YouTube",
+    "note": "Tebry documents an extended set recorded across the 150–160 BPM range and provides a time-coded track list."
+  },
+  {
+    "genre": "schranz",
+    "topics": [
+      "cables"
+    ],
+    "title": "Ultimate Schranz/Hard Techno Rhythm With Vocal Chops",
+    "url": "https://www.youtube.com/watch?v=4oqj4iK7cJw",
+    "source": "Marcin Rajski · YouTube",
+    "note": "A production lesson takes vocal fragments through processing and routing alongside the beat in FL Studio and Ableton Live."
+  },
+  {
+    "genre": "hardtekk",
+    "topics": [
+      "mastering"
+    ],
+    "title": "Hardtekk Tutorial · Studio credits",
+    "url": "https://www.youtube.com/watch?v=iaFEsanubJI",
+    "source": "Universal Music Group · YouTube",
+    "note": "The label names DJ TÖRKE as producer, mix engineer and mastering engineer on this crossover single with Ski Aggu and Mr. Polska."
+  },
+  {
+    "genre": "hardtekk",
+    "topics": [
+      "studies"
+    ],
+    "title": "Hardtekk als identitätsstiftendes Moment für junge Menschen",
+    "url": "https://prodis.agjf-sachsen.de/baesse-ostdeutschland-stormwasser-und-thor-steinar-hardtekk-als-identitaetsstiftendes-moment-fuer-junge-menschen/",
+    "source": "Carl Jonathan Anders · AGJF Sachsen",
+    "note": "This social education report uses the KISSeS model to examine youth identity and participation in eastern German Hardtekk scenes."
+  },
+  {
+    "genre": "hardtekk",
+    "topics": [
+      "recording",
+      "diy",
+      "cables"
+    ],
+    "title": "Korg in FL Studio aufnehmen - Hardtekk Hub",
+    "url": "https://hardtekkhub.de/d/110-korg-in-fl-studio-aufnehmen",
+    "source": "Hardtekk Hub",
+    "note": "A step-by-step account of bringing an Electribe into FL Studio through an audio interface and capturing its output in Edison."
+  },
+  {
+    "genre": "hardtekk",
+    "topics": [
+      "recording",
+      "diy"
+    ],
+    "title": "Aufnahmen mit Der Korg Es2 ohne Interface oder Mixer machen - Hardtekk Hub",
+    "url": "https://hardtekkhub.de/d/226-aufnahmen-mit-der-korg-es2-ohne-interface-oder-mixer-machen",
+    "source": "Hardtekk Hub",
+    "note": "Players compare the noise and input limitations of inexpensive USB sound cards for an ES2 and Audacity recording setup."
+  },
+  {
+    "genre": "hardtekk",
+    "topics": [
+      "soundsystem"
+    ],
+    "title": "Passende PA zu einer Hardtekk Party",
+    "url": "https://www.hifi-forum.de/viewthread-243-538.html",
+    "source": "HiFi-Forum",
+    "note": "A crew considers kick-bass output, the role of a 21-inch driver and how much low end its event actually needs."
+  },
+  {
+    "genre": "industrial-techno",
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ],
+    "title": "PFROPF · Industrial Brain",
+    "url": "https://hxagrmrecords.bandcamp.com/track/industrial-brain",
+    "source": "Hxagrm Records · Bandcamp",
+    "note": "The credits place PFROPF’s recording and mixing in Barcelona and identify Steve Voidloss at London’s Black Monolith Studio as mastering engineer."
+  },
+  {
+    "genre": "industrial-techno",
+    "topics": [
+      "recording",
+      "mastering"
+    ],
+    "title": "The Way Through All Things",
+    "url": "https://orphx.bandcamp.com/album/the-way-through-all-things-sg2396-back-in-stock",
+    "source": "Orphx · Bandcamp",
+    "note": "The sleeve notes give The Aleph as the recording location in 2022 and credit Daniele Antezza at Dadub Studios with mastering."
+  },
+  {
+    "genre": "industrial-techno",
+    "topics": [
+      "groups",
+      "discussions"
+    ],
+    "title": "Interview avec M. Gonzalez, dit Flipnormals",
+    "url": "https://www.dnmadedg.fr/online/2024/sc/engelaere_lucas_article.pdf#page=11",
+    "source": "Lucas Engelaere · Interview",
+    "note": "Flipnormals discusses Kompound, an industrial techno collective and label based in Barcelona. The interview starts on page 11."
+  },
+  {
+    "genre": "industrial-techno",
+    "topics": [
+      "soundsystem"
+    ],
+    "title": "96NOISIΛ x Anthrazit at Darknet",
+    "url": "https://ra.co/events/1859722",
+    "source": "Resident Advisor · Osnabrück",
+    "note": "An archived industrial techno night describes the club’s Funktion-One installation and an upgrade made for this event."
+  },
+  {
+    "genre": "industrial-techno",
+    "topics": [
+      "diy",
+      "cables"
+    ],
+    "title": "Clean cable management for Eurorack modular · Episode 3",
+    "url": "https://www.youtube.com/watch?v=jOYMr1KcHOs",
+    "source": "ATOMS inc. · YouTube",
+    "note": "Watch the performers organise patch cables for a touring Eurorack rig shared across industrial techno, dark techno and IDM sets."
+  },
+  {
+    "genre": "industrial-techno",
+    "topics": [
+      "diy"
+    ],
+    "title": "Industrial Techno Kit for Analog Rytm",
+    "url": "https://mbrauer.gumroad.com/l/wSHfG",
+    "source": "M. Brauer · Gumroad",
+    "note": "A commercial sound bank for Elektron hardware pairs industrial samples with Dual VCO presets for live jams."
+  },
+  {
+    "genre": "industrial-techno",
+    "topics": [
+      "vst"
+    ],
+    "title": "Industrial Techno · Massive presets",
+    "url": "https://sampletoolsbycr2.com/product/industrial-techno/",
+    "source": "Sample Tools by Cr2",
+    "note": "The commercial pack lists ten Native Instruments Massive presets, with MIDI examples and construction kits."
+  },
+  {
+    "genre": "rave",
+    "topics": [
+      "forums",
+      "discussions"
+    ],
+    "title": "Rave culture of the 1990's",
+    "url": "https://www.reddit.com/r/oldskoolrave/comments/12ph0r0/rave_culture_of_the_1990s/",
+    "source": "r/oldskoolrave",
+    "note": "Ravers share first-hand memories of the early scene, including the 1991 New Year’s Eve ToonTown party in San Francisco."
+  },
+  {
+    "genre": "rave",
+    "topics": [
+      "recording",
+      "diy",
+      "cables"
+    ],
+    "title": "Mark Archer / Altern 8",
+    "url": "https://www.dmcworld.net/features/mark-archer-altern-8/",
+    "source": "DMC World Magazine",
+    "note": "Archer remembers layering scratches over Casio samples, then wiring samplers and outboard units to a mixing desk and Atari in his home studio."
+  },
+  {
+    "genre": "rave",
+    "topics": [
+      "diy"
+    ],
+    "title": "How Charly changed The Prodigy’s studio",
+    "url": "https://www.musicradar.com/artists/you-bought-it-you-put-it-into-the-charts-not-us-how-a-novelty-sample-almost-derailed-the-career-of-one-of-the-greatest-electronic-acts-of-all-time",
+    "source": "MusicRadar",
+    "note": "The article revisits Liam Howlett’s account of the Roland W-30, mixer and studio purchases around the first Prodigy releases."
+  },
+  {
+    "genre": "rave",
+    "topics": [
+      "soundsystem"
+    ],
+    "title": "Everyone’s Got an Opinion About the Soundsystem",
+    "url": "https://noboundsfestival.co.uk/No-Bounds-Programme-2019.pdf#page=5",
+    "source": "No Bounds Festival · 2019",
+    "note": "An essay in the festival programme brings Sheffield rave organisers and speaker builders into a conversation about the culture around their rigs."
+  },
+  {
+    "genre": "rave",
+    "topics": [
+      "mastering"
+    ],
+    "title": "Feel So Real · 1992 four-track EP",
+    "url": "https://dreamfrequencyuk.bandcamp.com/album/feel-so-real-4-track-ep-1992",
+    "source": "Dream Frequency · Bandcamp",
+    "note": "Dream Frequency describes digitally remastering the original material in the studio for its 2025 return."
+  },
+  {
+    "genre": "rave",
+    "topics": [
+      "mixing",
+      "cables"
+    ],
+    "title": "Kettama’s ’90s Rave Sound · Production breakdown",
+    "url": "https://theproducerschool.com/blogs/featured-blogs/master-kamas-raw-90s-rave-sound-complete-production-breakdown",
+    "source": "The Producer School",
+    "note": "Compare a frequency-selective sidechain on the lower bass with EQ on a second layer. The accompanying project file is part of a commercial pack."
+  },
+  {
+    "genre": "industrial-techno",
+    "topics": [
+      "studies"
+    ],
+    "title": "Bass enhancement and mix decisions on headphones",
+    "url": "https://www.diva-portal.org/smash/get/diva2%3A1260943/FULLTEXT01.pdf#page=14",
+    "source": "DiVA · Thesis",
+    "note": "Page 14 explains the selection of industrial techno and dub techno excerpts for an experiment on how headphone monitoring affects bass levels."
+  },
+  {
+    "genre": "jump-up",
+    "topics": [
+      "recording"
+    ],
+    "title": "Turno and Dreps · OH SHIT",
+    "url": "https://findyoursounds.com/turno-and-dreps-link-up-on-rambunctious-jump-up-drum-bass-collab-oh-shit-on-bassrush-records/",
+    "source": "FindYourSounds",
+    "note": "Turno recalls recording the scratch vocal together before Dreps refined it at his own studio for the jump-up release."
+  },
+  {
+    "genre": "jump-up",
+    "topics": [
+      "diy"
+    ],
+    "title": "Studio Survival · Jappa",
+    "url": "https://ukf.com/read/studio-survival-jappa/",
+    "source": "UKF · Jappa",
+    "note": "Jappa explains his use of an Access Virus TI2 in a practice that brings jump-up together with rollers and jungle."
+  },
+  {
+    "genre": "jump-up",
+    "topics": [
+      "cables",
+      "mixing"
+    ],
+    "title": "How to Make DnB Like Skantia",
+    "url": "https://noisemasters.eu/blogs/dnb-guides/how-to-make-dnb-like-skantia",
+    "source": "Noise Masters",
+    "note": "Compare two sidechain paths in a jump-up mix. The bass makes space for the kick and ducks by a smaller amount for the snare."
+  },
+  {
+    "genre": "jump-up",
+    "topics": [
+      "forums",
+      "discussions"
+    ],
+    "title": "What are some of your favourite older jump up tunes?",
+    "url": "https://www.reddit.com/r/DnB/comments/1gtj3pv",
+    "source": "r/DnB",
+    "note": "Listeners compare older jump-up records and remember the reaction to DJ Zinc’s Ska on the dance floor."
+  },
+  {
+    "genre": "jump-up",
+    "topics": [
+      "groups",
+      "recording"
+    ],
+    "title": "Jaybee B2B Breakout · The IKEA Rave",
+    "url": "https://www.youtube.com/watch?v=IT_fq23q26U",
+    "source": "JUC Drum & Bass · YouTube",
+    "note": "The Belgian event recording introduces the DNB Collective and its jump-up set in Ghent. Artist and collective links appear in the notes."
+  },
+  {
+    "genre": "jump-up",
+    "topics": [
+      "soundsystem"
+    ],
+    "title": "Nocturne · Mozey at Colour",
+    "url": "https://ra.co/events/1564761",
+    "source": "Resident Advisor · Melbourne",
+    "note": "A live event brief connects Mozey’s jump-up and darker drum and bass repertoire to Colour’s Funktion-One system."
+  },
+  {
+    "genre": "jump-up",
+    "topics": [
+      "studies"
+    ],
+    "title": "An ethnographic and technological study of breakbeats in hardcore, jungle and drum & bass",
+    "url": "https://search.worldcat.org/title/1033210209",
+    "source": "Jason Hockman · McGill University · WorldCat",
+    "note": "Hockman discusses pitched drum breaks in jump-up and ragga jungle. This catalogue record identifies the doctoral thesis."
+  },
+  {
+    "genre": "speedcore",
+    "topics": [
+      "recording",
+      "mixing"
+    ],
+    "title": "Jack Lucifer · Contaminated Black Planet",
+    "url": "https://kotzaakunltd.bandcamp.com/album/contaminated-black-planet",
+    "source": "Kotzaak Unltd. · Bandcamp",
+    "note": "Look up the recording, programming and mix credits for this crossover between speedcore and metal. The label also identifies guest voices."
+  },
+  {
+    "genre": "speedcore",
+    "topics": [
+      "studies"
+    ],
+    "title": "Machine possession: Dancing to repetitive beats",
+    "url": "https://openresearch.lsbu.ac.uk/download/cc22adab77ea67b097c59ac741e3bcc76a2df6238aff27877c6810691013dd3e/217487/RIETVELD-Machine%20Possession%20-%20Accepted%202017.pdf#page=12",
+    "source": "Hillegonda C. Rietveld · London South Bank University",
+    "note": "Rietveld traces the acceleration from gabber to speedcore and describes how very fast pulses can merge into a drone for the listener."
+  },
+  {
+    "genre": "speedcore",
+    "topics": [
+      "vst",
+      "cables"
+    ],
+    "title": "How do I create my Mainstream Hardcore and Speedcore Kickdrums",
+    "url": "https://partyflock.nl/topic/1166709%3AHow-do-I-create-my-Mainstream-Hardcore-and-Speedcore-Kickdrums-by-S-O-T-U-I",
+    "source": "Partyflock · S.O.T.U.I.",
+    "note": "The producer places an EQ before iZotope Trash 2 and explains why the signal sent to the distortion plug-in matters."
+  },
+  {
+    "genre": "speedcore",
+    "topics": [
+      "groups",
+      "soundsystem"
+    ],
+    "title": "AXED #8 · Doc Ross and CRACK",
+    "url": "https://ra.co/events/1688292",
+    "source": "Resident Advisor · Melbourne",
+    "note": "An archived artist profile identifies the local collective and the role of Doc Ross in the CRACK sound system and its speedcore events."
+  },
+  {
+    "genre": "speedcore",
+    "topics": [
+      "diy"
+    ],
+    "title": "Darkness · Live 295 BPM",
+    "url": "https://ihaterobots-at-work.bandcamp.com/track/darkness-creepy-flashcore-speedcore-breakcore-live-295-bpm",
+    "source": "I Hate Robots · Bandcamp",
+    "note": "The equipment notes for this speedcore and flashcore performance list an Elektron Model:Cycles, a Cobalt8X, a Roland S-1 and outboard effects."
+  },
+  {
+    "genre": "speedcore",
+    "topics": [
+      "soundsystem"
+    ],
+    "title": "Ravers Graveyard at The Stretch",
+    "url": "https://ra.co/events/1091270",
+    "source": "Resident Advisor · London",
+    "note": "The bill places speedcore alongside doomcore and gabber with a Funktion-One system, vinyl sets and a live hardware performance."
+  },
+  {
+    "genre": "italo-disco",
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ],
+    "title": "Fred Ventura · Believe Me",
+    "url": "https://flashback-records.bandcamp.com/album/fred-ventura-believe-me",
+    "source": "FlashBack Records · Bandcamp",
+    "note": "The credits name Laurent G. for recording and mixing and Damian Lipinski for mastering this Italo disco release."
+  },
+  {
+    "genre": "italo-disco",
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering"
+    ],
+    "title": "Dyva · Unbelievable",
+    "url": "https://flashback-records.bandcamp.com/album/dyva-unbelievable",
+    "source": "FlashBack Records · Bandcamp",
+    "note": "Massimo Traversoni and Roberto Calzolari share the arrangement, recording and mix credits. Damian Lipinski mastered the release."
+  },
+  {
+    "genre": "italo-disco",
+    "topics": [
+      "forums",
+      "discussions",
+      "vst",
+      "synths"
+    ],
+    "title": "Italo disco · Stabs and pads",
+    "url": "https://gearspace.com/threads/italo-disco.503929/page-3",
+    "source": "Gearspace",
+    "note": "One producer breaks down a demo into Polysix VST stabs, Yamaha SY99 pads and samples."
+  },
+  {
+    "genre": "italo-disco",
+    "topics": [
+      "forums",
+      "discussions",
+      "synths",
+      "diy",
+      "cables"
+    ],
+    "title": "Live Italo disco and synth-pop · Studio rig",
+    "url": "https://gearspace.com/threads/80s-synth-pop-italo-disco-live-from-the-studio-with-emax-akai-junos-jxes-korgs.1189185/",
+    "source": "Gearspace",
+    "note": "This hardware performance uses Roland MC-50 sequencers with an Opcode 128X to coordinate a rack of instruments. The player lists each sampler and synthesizer."
+  },
+  {
+    "genre": "italo-disco",
+    "topics": [
+      "vst"
+    ],
+    "title": "Italo Basslines for Serum 2",
+    "url": "https://dustons.com/blog/italo-basslines-xfer-records-serum-2-presets/",
+    "source": "Dustons",
+    "note": "A commercial Xfer Serum 2 preset bank for Italo disco bass lines."
+  },
+  {
+    "genre": "italo-disco",
+    "topics": [
+      "soundsystem"
+    ],
+    "title": "Maledetta Discoteca at Arciliuto",
+    "url": "https://ra.co/events/2118914",
+    "source": "Resident Advisor · Rome",
+    "note": "The listing pairs Italo disco and house selectors with a double Funktion-One system across two floors."
+  },
+  {
+    "genre": "fm-synthesis",
+    "topics": [
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ],
+    "title": "FM Explorations Vol. 1",
+    "url": "https://thalios.bandcamp.com/album/fm-explorations-vol-1",
+    "source": "Thalios · Bandcamp",
+    "note": "Thalios describes making an entire ambient record with FM synthesizers and handling recording, mixing and mastering in Ableton Live 11."
+  },
+  {
+    "genre": "fm-synthesis",
+    "topics": [
+      "composition",
+      "recording",
+      "mixing",
+      "mastering",
+      "production"
+    ],
+    "title": "Structure and Spectra",
+    "url": "https://danielmkarlsson.bandcamp.com/album/structure-and-spectra",
+    "source": "Daniel M Karlsson · Bandcamp",
+    "note": "The SuperCollider composer credits his recording, editing, mixing and mastering and links to the code behind this FM release."
+  },
+  {
+    "genre": "fm-synthesis",
+    "topics": [
+      "forums",
+      "discussions"
+    ],
+    "title": "FM synthesis: Has Anyone Actually Read Chowning’s Book ?",
+    "url": "https://www.reddit.com/r/synthesizers/comments/1lvwdt8",
+    "source": "r/synthesizers",
+    "note": "Readers of John Chowning’s book compare learning algorithms on the DX series with programming other FM instruments."
+  },
+  {
+    "genre": "fm-synthesis",
+    "topics": [
+      "groups",
+      "forums"
+    ],
+    "title": "A dedicated space for FM synthesis",
+    "url": "https://www.reddit.com/r/FMsynthesis/comments/1tx3yvf/new_moderation_lets_improve_the_discussion_about/",
+    "source": "r/FMsynthesis",
+    "note": "The community’s moderator invites discussion of frequency modulation across different instruments and beyond the Yamaha DX series."
+  },
+  {
+    "genre": "fm-synthesis",
+    "topics": [
+      "composition",
+      "soundsystem"
+    ],
+    "title": "Sabelithe · John Chowning programme notes",
+    "url": "https://www.esm.rochester.edu/uploads/09.28.23-EMuSE-Chowning.pdf#page=3",
+    "source": "Eastman School of Music",
+    "note": "The notes discuss how modelling timbre using FM and composing for a quadraphonic space came together in Chowning’s early computer work."
+  },
+  {
+    "genre": "fm-synthesis",
+    "topics": [
+      "composition",
+      "soundsystem"
+    ],
+    "title": "John Chowning · Spatial composition and FM",
+    "url": "https://arts.mit.edu/people/john-chowning/",
+    "source": "MIT Center for Art, Science & Technology",
+    "note": "MIT presents Chowning’s work with four-channel sound, algorithmic composition and the role of spatial illusions in his discovery of FM synthesis."
+  },
+  {
+    "genre": "raggatek",
+    "topics": [
+      "recording",
+      "diy"
+    ],
+    "title": "Mekong XAnga · Never Give Up",
+    "url": "https://highgradekonnection.bandcamp.com/album/never-give-up",
+    "source": "High Grade Konnection · Bandcamp",
+    "note": "A 2017 release of hardware live sets documenting the overlap between raggatek and jungletek."
+  },
+  {
+    "genre": "raggatek",
+    "topics": [
+      "recording",
+      "performance"
+    ],
+    "title": "Raggatek Mix 2020 · 100% Vinyl",
+    "url": "https://www.youtube.com/watch?v=N-PB6pxoP6w",
+    "source": "Pulse Drumantek6tem · YouTube",
+    "note": "Pulse Drumantek6tem records a vinyl-only DJ set with a mastering credit for DjMiura in Barcelona."
+  },
+  {
+    "genre": "raggatek",
+    "topics": [
+      "forums",
+      "discussions",
+      "mixing",
+      "synths",
+      "vst"
+    ],
+    "title": "Hardtek guides/tips? Google’s out of ideas",
+    "url": "https://www.dogsonacid.com/threads/hardtek-guides-tips-googles-out-of-ideas.768889",
+    "source": "Dogs On Acid",
+    "note": "A raggatek and jungletek producer explains how to tune a Drumatic VST kick, add attack with a sample and edit the offbeat bass to avoid masking."
+  },
+  {
+    "genre": "raggatek",
+    "topics": [
+      "diy",
+      "synths"
+    ],
+    "title": "Jokido · Join the Resistance",
+    "url": "https://jokido.bandcamp.com/album/jokido-join-the-resistance",
+    "source": "Jokido · Bandcamp",
+    "note": "On this raggatek and tribecore release page, Jokido lists the MicroBrute, Volcas, Electribe SX and other hardware used alongside Ableton in the studio."
+  },
+  {
+    "genre": "raggatek",
+    "topics": [
+      "forums",
+      "discussions",
+      "cables"
+    ],
+    "title": "Réglage sono",
+    "url": "https://fr.audiofanzine.com/sono/forums/t.626770%2Creglage-sono.html",
+    "source": "Audiofanzine",
+    "note": "A listener playing raggatek, trance and acid asks how to connect an active crossover. Replies cover frequency splits and phase alignment between tops and subs."
+  },
+  {
+    "genre": "rawstyle",
+    "topics": [
+      "studies"
+    ],
+    "title": "Rawstyle and hardcore identity",
+    "url": "https://scripties.uba.uva.nl/download?fid=c15748667#page=63",
+    "source": "University of Amsterdam · Master’s thesis",
+    "note": "On page 63 the author compares the aesthetics of rawstyle and industrial hardcore and asks how listeners draw boundaries within the Dutch hardcore scene."
+  },
+  {
+    "genre": "rawstyle",
+    "topics": [
+      "forums",
+      "groups",
+      "discussions"
+    ],
+    "title": "Producers over here?",
+    "url": "https://www.reddit.com/r/hardstyle/comments/13wg11x",
+    "source": "r/hardstyle",
+    "note": "A rawstyle producer joins a conversation about finding peers. The thread points to dedicated Discord channels for beginners and track feedback."
+  },
+  {
+    "genre": "rawstyle",
+    "topics": [
+      "forums",
+      "discussions",
+      "composition"
+    ],
+    "title": "How do the parts of a rawstyle track fit together?",
+    "url": "https://www.reddit.com/r/hardstyle/comments/1bu91nr",
+    "source": "r/hardstyle",
+    "note": "A new producer asks about the elements of rawstyle. Replies cover leads, melodies and learning arrangement from a track walkthrough."
+  },
+  {
+    "genre": "rawstyle",
+    "topics": [
+      "mastering"
+    ],
+    "title": "Rawstyle Mix · Oktober 2025",
+    "url": "https://www.youtube.com/watch?v=fB5n2d1CL0I",
+    "source": "Harderstylezz · YouTube",
+    "note": "The DJ credits this rawstyle, hardstyle and uptempo session to Harderstylezz for both mixing and mastering."
+  },
+  {
+    "genre": "rawstyle",
+    "topics": [
+      "recording"
+    ],
+    "title": "Crypsis · Episode 209",
+    "url": "https://www.youtube.com/watch?v=HQfWzurN0Kc",
+    "source": "VinylFarm · YouTube",
+    "note": "A live recording of Crypsis playing rawstyle, hardstyle and hardcore on vinyl at VinylFarm."
+  },
+  {
+    "genre": "rawstyle",
+    "topics": [
+      "cables"
+    ],
+    "title": "How to Make Rawstyle Vocals",
+    "url": "https://onpointsamples.com/blogs/tutorials/rawstyle-vocals?t=234",
+    "source": "On Point Samples",
+    "note": "Follow the sidechain from a vocal to the limiter on the effects return. The tutorial also breaks down pitch adjustment and timing."
+  },
+  {
+    "genre": "rawstyle",
+    "topics": [
+      "diy"
+    ],
+    "title": "Rawstyle Attack · Studio equipment",
+    "url": "https://rekkerd.org/rawstyle-attack-sample-pack-by-singomakers/",
+    "source": "Rekkerd",
+    "note": "The production notes for this commercial sample set identify the Moog Voyager, Virus TI and Korg MS2000, plus the studio’s outboard processors."
+  },
+  {
+    "genre": "rawstyle",
+    "topics": [
+      "soundsystem"
+    ],
+    "title": "Gabbercore at Recede Club Berlin",
+    "url": "https://ra.co/events/1866704",
+    "source": "Resident Advisor · Berlin",
+    "note": "The event lists a Funktion-One system and a late shift from gabber to rawstyle and uptempo on the first floor."
+  },
+  {
+    "genre": "uptempo-hardcore",
+    "topics": [
+      "studies"
+    ],
+    "title": "The rise of uptempo hardcore",
+    "url": "https://scripties.uba.uva.nl/download?fid=c15748667#page=66",
+    "source": "University of Amsterdam · Master’s thesis",
+    "note": "Section 5.4.1 compares the increasingly distorted kicks and high frequencies of uptempo with the visual presentation of other Dutch hardcore styles."
+  },
+  {
+    "genre": "uptempo-hardcore",
+    "topics": [
+      "mastering"
+    ],
+    "title": "Herb-Sty · Fight Night",
+    "url": "https://www.youtube.com/watch?v=Yse5pV8KPE0",
+    "source": "Herb-Sty · YouTube",
+    "note": "Herb-Sty credits the production, mix and master of this uptempo hardcore track built around high-pitched piep kicks."
+  },
+  {
+    "genre": "uptempo-hardcore",
+    "topics": [
+      "recording"
+    ],
+    "title": "Unicorn on K · Relevatez Festival 2026",
+    "url": "https://www.youtube.com/watch?v=o83JkEgcb58",
+    "source": "Relevatez Festival · YouTube",
+    "note": "A live recording of the uptempo and hardcore set on the Power Stage at Relevatez in Switzerland."
+  },
+  {
+    "genre": "uptempo-hardcore",
+    "topics": [
+      "forums",
+      "discussions"
+    ],
+    "title": "Most overrated/underrated uptempo-hardcore producer?",
+    "url": "https://www.reddit.com/r/hardstyle/comments/176u8h1",
+    "source": "r/hardstyle",
+    "note": "Listeners compare producers and name the tracks that shaped their opinions of the uptempo scene."
+  },
+  {
+    "genre": "uptempo-hardcore",
+    "topics": [
+      "forums",
+      "groups"
+    ],
+    "title": "Hardcore & Harder · Production server",
+    "url": "https://www.reddit.com/r/uptempo/comments/glpvco",
+    "source": "r/uptempo",
+    "note": "A 2020 invitation to an uptempo and hardcore production community focused on sharing feedback. The original Discord invite may have expired."
+  },
+  {
+    "genre": "uptempo-hardcore",
+    "topics": [
+      "composition",
+      "cables"
+    ],
+    "title": "Uptempo hardcore · Production guide",
+    "url": "https://sonaa.ca/en/styles/hardcore/uptempo-hardcore/",
+    "source": "SONAA",
+    "note": "The example arrangement places changes every four bars within a longer drop. It also suggests sidechaining a pitched offbeat bass to the kick."
+  },
+  {
+    "genre": "uptempo-hardcore",
+    "topics": [
+      "diy"
+    ],
+    "title": "Uptempo · Hardware synth sounds",
+    "url": "https://www.producerloops.com/Download-Industrial-Strength-Uptempo.html",
+    "source": "Producer Loops · Industrial Strength Samples",
+    "note": "The contents of this commercial hardcore pack distinguish the hardware synth samples from the Sylenth1 and Massive presets."
+  },
+  {
+    "genre": "uptempo-hardcore",
+    "topics": [
+      "soundsystem"
+    ],
+    "title": "Rave am Mittwoch at M-BIA",
+    "url": "https://de.ra.co/events/2201613",
+    "source": "Resident Advisor · Berlin",
+    "note": "The promoter lists Funktion-One reinforcement for a two-floor event with uptempo, rawstyle and gabber in the second room."
+  },
+  {
+    "genre": "raggatek",
+    "topics": [
+      "studies"
+    ],
+    "title": "Assessing the Impact of Music Recommendation Diversity on Listeners",
+    "url": "https://iris.uniroma1.it/retrieve/42747f3c-508c-4c8b-bd5c-0941c80e2b5f/Porcaro_Assessing_2024.pdf#page=38",
+    "source": "Sapienza University of Rome · Research archive",
+    "note": "Table 7 includes raggatek among 165 subgenres sampled to build a listening study. The researchers report effects across the recommendations as a whole."
+  },
+  {
+    "genre": "dance",
+    "topics": [
+      "recording"
+    ],
+    "title": "How to Succeed as a Dance Music Vocalist",
+    "url": "https://basttraining.com/blog/how-to-succeed-as-a-dance-music-vocalist-five-tips-from-an-industry-insider/",
+    "source": "BAST Training",
+    "note": "A dance vocalist explains why being able to record clean takes at home matters when sending parts to producers."
+  },
+  {
+    "genre": "dance",
+    "topics": [
+      "synths",
+      "diy",
+      "cables"
+    ],
+    "title": "Carl Cox is evolving in live dance music",
+    "url": "https://musictech.com/features/interviews/carl-cox-evolution-ultra-music-festival/",
+    "source": "MusicTech",
+    "note": "Cox describes how he fits a 303 bass part, Moog instruments, percussion and Ableton samples into a six-channel live mixer."
+  },
+  {
+    "genre": "dance",
+    "topics": [
+      "vst"
+    ],
+    "title": "Paradoks · The strings in C’est Toi",
+    "url": "https://blog.native-instruments.com/paradoks/",
+    "source": "Native Instruments",
+    "note": "Paradoks explains how to shape Kontakt string parts in dance music, from swells and movement to clearing low mids for the lead vocal."
+  },
+  {
+    "genre": "dance",
+    "topics": [
+      "soundsystem"
+    ],
+    "title": "Aphonik Audio at Monegros Desert Festival 2024",
+    "url": "https://funktion-one.com/news/aphonik-audio-delivers-dynamic-funktion-one-sound-/",
+    "source": "Funktion-One",
+    "note": "The system supplier documents speaker placement, infill and subwoofer choices across five stages hosting house, disco, techno and other dance styles."
+  },
+  {
+    "genre": "dance",
+    "topics": [
+      "groups"
+    ],
+    "title": "Electronic dance music artist community",
+    "url": "https://www.collabhouse.com/community",
+    "source": "Collabhouse",
+    "note": "A network for finding producers, vocalists and engineers, exchanging stems and getting feedback on dance tracks."
+  },
+  {
+    "genre": "dance",
+    "topics": [
+      "forums",
+      "discussions"
+    ],
+    "title": "Opinions on dance music",
+    "url": "https://www.reddit.com/r/synthesizers/comments/xswapw",
+    "source": "r/synthesizers",
+    "note": "Synth players discuss the sound of dance records, tracing examples from I Feel Love to house, techno and drum and bass."
+  }
+]
