@@ -4,6 +4,7 @@ import SceneChoice from '../components/SceneChoice.astro'
 import Hero from '../components/Hero.astro'
 import Icon from '../components/Icon.astro'
 import Thumbnail from '../components/Thumbnail.astro'
+import ArtistFeedback from '../components/ArtistFeedback.astro'
 import {path,genrePath} from '../lib/path'
 import {recordings,scenes,cities,crews,teknoArtists,artists,checks,discographies,profiles} from '../lib/romania'
 import {platform} from '../lib/music'
@@ -150,6 +151,7 @@ const artistPath=(name:string,scene='tekno')=>'?scene='+scene+'&artist='+encodeU
       <button type="reset" hidden>Clear filters</button>
     </form>
     <div id="save-artist"></div>
+    <ArtistFeedback page={path('romania/')}/>
     <div id="artist-info">
       {roster.map(({name,links,catalogs,across})=><aside hidden data-artist={name}>
         <h3>{name}</h3>

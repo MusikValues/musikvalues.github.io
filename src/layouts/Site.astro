@@ -123,7 +123,7 @@ const nav = {genres:'Genres',listen:'Listen',latest:'Latest',soundnews:'SoundNew
     <small id="scope-size"></small>
     <button id="scope-reset" hidden>Back to World</button>
     <span id="scope-error" hidden role="alert">Could not load local data. Reload to try again.</span>
-    {active!=='home'&&active!=='saved'&&<SourceReport/>}
+    {active!=='home'&&active!=='saved'&&active!=='contact'&&<SourceReport/>}
   </div>
   <main class="wrap" id="main"><slot/></main>
   <div role="navigation" aria-label="Quick access" class="quick-access">
@@ -141,6 +141,7 @@ const nav = {genres:'Genres',listen:'Listen',latest:'Latest',soundnews:'SoundNew
     <a href={path('about/')}>About &amp; privacy</a>
     <a href={path('saved/')}>My Library</a>
     <a href={path('contact/')} aria-current={active==='contact'?'page':undefined}>Contact</a>
+    {active!=='contact'&&<a href={path('contact/#report')}>Corrections &amp; suggestions</a>}
     <a href={path('donations/')} aria-current={active==='donations'?'page':undefined}>Donations</a>
     <a href={source + '#software-license-and-content-rights'}>Source code · MPL 2.0</a>
     <a href="#main">Back to top ↑</a>
@@ -182,6 +183,10 @@ const nav = {genres:'Genres',listen:'Listen',latest:'Latest',soundnews:'SoundNew
       let reset:number
       share.onclick=async()=>{
         const url=new URL(location.href)
+          if(document.body.dataset.page==='contact'){
+            url.search=''
+            url.hash='report'
+          }
         // Keep the selected scene, category and recording when sharing.
         for(const key of [...url.searchParams.keys()]){
           if(/^utm_|^(gclid|fbclid)$/i.test(key))url.searchParams.delete(key)

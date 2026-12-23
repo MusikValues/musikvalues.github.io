@@ -1,0 +1,173 @@
+---
+import {reportKinds} from '../lib/feedback'
+import {contactEmail,contactLink} from '../lib/support'
+---
+<section id="report" aria-labelledby="feedback-heading">
+  <header>
+    <div class="eyebrow">Help improve the catalog</div>
+    <h2 id="feedback-heading">Corrections &amp; suggestions</h2>
+    <p>Is an artist missing, a credit wrong or a whole scene overlooked? Tell us what to add or change. A public link helps us check the details.</p>
+    <p class="privacy">We review suggestions before publication. Please leave out private information and unreleased files.</p>
+  </header>
+  <div class="workspace">
+    <noscript><p>Send your suggestion to <a href={contactLink()}>{contactEmail}</a>. Include the artist or subject, what should change and a public link if you have one.</p></noscript>
+    <form id="feedback-form" hidden autocomplete="off">
+      <label>What is this about?
+        <select id="feedback-kind">
+          {Object.entries(reportKinds).map(([key,title])=><option value={key}>{title}</option>)}
+        </select>
+      </label>
+      <label><span id="feedback-label">Artist or subject</span> <small>(optional)</small>
+        <input id="feedback-item" type="text" maxlength="160" placeholder="Artist, track, project or resource" dir="auto"/>
+      </label>
+      <div id="feedback-context" hidden>
+        <span>Related page · <a target="_blank" rel="noopener noreferrer"></a></span>
+        <button type="button" id="feedback-remove">Remove</button>
+      </div>
+      <label>What should we add or change?
+        <textarea id="feedback-details" required maxlength="2000" rows="4" dir="auto" placeholder="Tell us what’s missing or incorrect. A genre, location or release date can help us find the right entry."></textarea>
+      </label>
+      <div>
+        <label for="feedback-link">Supporting link <small>(optional)</small></label>
+        <input id="feedback-link" type="text" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false"
+          maxlength="1500" placeholder="https://" aria-describedby="feedback-hint"/>
+        <small id="feedback-hint">An artist page, track, release, article or other public source.</small>
+      </div>
+      <div class="send-row">
+        <button class="primary" type="submit">Review message →</button>
+        <small>Review your draft here, then send it from your email app.</small>
+      </div>
+    </form>
+    <section id="feedback-preview" aria-labelledby="preview-title" hidden>
+      <h3 id="preview-title" tabindex="-1">Review your message</h3>
+      <p>To <a href={contactLink()}>{contactEmail}</a></p>
+      <p id="feedback-subject"></p>
+      <textarea aria-label="Message preview" id="feedback-message" rows="8" readonly dir="auto"></textarea>
+      <p id="feedback-instructions">Nothing has been sent yet. Open your email app and press Send there, or copy your message into a new email.</p>
+      <div class="send-row">
+        <a class="primary" id="feedback-mail">Open email app ↗</a>
+        <button id="feedback-copy" type="button">Copy message</button>
+        <button id="feedback-edit" type="button">Edit</button>
+      </div>
+      <small role="status" id="feedback-status"></small>
+    </section>
+  </div>
+</section>
+<script>
+  import {line,prepareReport,reportKind,reportPage,supportingLink} from '../lib/feedback'
+  import {contactEmail} from '../lib/support'
+  const form=document.querySelector<HTMLFormElement>('#feedback-form')!
+  const preview=document.getElementById('feedback-preview')!
+  const kind=document.querySelector<HTMLSelectElement>('#feedback-kind')!
+  const item=document.querySelector<HTMLInputElement>('#feedback-item')!
+  const details=document.querySelector<HTMLTextAreaElement>('#feedback-details')!
+  const link=document.querySelector<HTMLInputElement>('#feedback-link')!
+  const context=document.getElementById('feedback-context')!
+  const mail=document.querySelector<HTMLAnchorElement>('#feedback-mail')!
+  const draft=document.querySelector<HTMLTextAreaElement>('#feedback-message')!
+  const status=document.getElementById('feedback-status')!
+  const params=new URLSearchParams(location.search)
+  let page=reportPage(params.get('page')??'')
+  kind.value=reportKind(params.get('kind'))
+  item.value=line(params.get('item')??'').slice(0,item.maxLength)
+  if(page){
+    const related=context.querySelector('a')!
+    related.href=page
+    const url=new URL(related.href)
+    const route=url.pathname.split('/').filter(Boolean)
+    const name=route.at(-1)?.replaceAll('-',' ')||'Home'
+    const label=route.at(-2)==='scenes'?name.toUpperCase():name[0].toUpperCase()+name.slice(1)
+    related.textContent=[label,...new Set(url.searchParams.values())].join(' · ')+' ↗'
+    context.hidden=false
+  }
+  document.getElementById('feedback-remove')!.onclick=()=>{
+    page=''
+    context.hidden=true
+    details.focus()
+  }
+  function updateLabel(){
+    const artist=kind.value==='artist'||kind.value==='missing-artist'
+    document.getElementById('feedback-label')!.textContent=artist?'Artist or project name':'Artist or subject'
+    item.placeholder=artist?'Name or alias':'Artist, track, project or resource'
+    details.placeholder=kind.value==='artist'?'Which credit, alias, location or profile needs correcting?':
+      kind.value==='missing-artist'?'Tell us about their music, genre and local scene.':
+      kind.value==='recording'?'Include the artist, title, version and release date if known.':
+      'Tell us what’s missing or incorrect and where it belongs.'
+  }
+  kind.onchange=updateLabel
+  updateLabel()
+  details.oninput=()=>details.setCustomValidity('')
+  link.oninput=()=>link.setCustomValidity('')
+  form.onsubmit=event=>{
+    event.preventDefault()
+    if(!details.value.trim())details.setCustomValidity('Describe what we should add or change.')
+    if(supportingLink(link.value)===null)link.setCustomValidity('Enter a public web address, such as https://example.org, or leave this blank.')
+    if(!form.reportValidity())return
+    const report=prepareReport({kind:reportKind(kind.value),item:item.value,link:link.value,details:details.value,page})
+    if(!report)return
+    draft.value=report.body
+    document.getElementById('feedback-subject')!.textContent=report.subject
+    // Mail apps can truncate long links. Keep the complete message available to copy.
+    const long=report.mailto.length>1900
+    mail.href=long?'mailto:'+report.to+'?subject='+encodeURIComponent(report.subject):report.mailto
+    document.getElementById('feedback-instructions')!.textContent=long?
+      'This draft is long. Copy the message first, then open your email app, paste it and press Send. Only the address and subject will be filled in.':
+      'Nothing has been sent yet. Open your email app and press Send there, or copy your message into a new email.'
+    status.textContent=''
+    form.hidden=true
+    preview.hidden=false
+    document.getElementById('preview-title')!.focus()
+  }
+  document.getElementById('feedback-edit')!.onclick=()=>{
+    preview.hidden=true
+    form.hidden=false
+    details.focus()
+  }
+  document.getElementById('feedback-copy')!.onclick=async()=>{
+    try{
+      await navigator.clipboard.writeText(draft.value)
+      status.textContent='Message copied. Paste it into an email to '+contactEmail+'.'
+    }catch{
+      draft.focus()
+      draft.select()
+      status.textContent='Message selected. Use your device’s Copy command.'
+    }
+  }
+  form.hidden=false
+</script>
+<style>
+  #report{display:grid;grid-template-columns: minmax(0, .8fr) minmax(0,1.2fr);gap:24px 7%;border-top:1px solid var(--rule);padding:36px 0}
+  h2{margin:16px 0;font-size:clamp(32px,3.8vw,60px);font-weight:400;letter-spacing:-.03em}
+  header p{max-width:42ch;font-size:19px;line-height:1.45}
+  .privacy{font-size:16px;margin-top:18px;color:var(--fade)}
+  form,#feedback-preview{display:grid;gap:18px}
+  .workspace,form>*,label{min-width:0}
+  #feedback-kind{max-width:100%;min-width:0}
+  label small{display:inline}
+  small{color:var(--fade);font-size:15px}
+  select,input,textarea{display:block;width:100%;margin-top:5px;border:1px solid color-mix(in srgb,var(--paper) 42%,var(--ink));border-radius:4px;
+    background:var(--ink);color:var(--paper);font:inherit;padding:10px 12px;min-height:46px}
+  textarea{resize:vertical;min-height:108px;line-height:1.4}
+  textarea::placeholder,input::placeholder{color:var(--fade);opacity:1}
+  #feedback-hint{display:block;margin-top:5px}
+  .send-row,#feedback-context{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap}
+  #feedback-context{font-size:15px;justify-content:space-between;color:var(--fade);margin:-10px 0;overflow-wrap:anywhere}
+  #feedback-context span,.send-row small{flex:1 1 200px;min-width:0}
+  a,button{color:var(--mint);overflow-wrap:anywhere}
+  a:hover,button:hover{text-decoration:underline;text-underline-offset:4px}
+  button,.primary{display:inline-flex;align-items:center;justify-content:center;min-height:44px}
+  .primary{padding:10px 19px;background:var(--mint);color:var(--ink);border-radius:3px;font-weight:bold}
+  .primary:hover{color:var(--ink);text-decoration:none;background:var(--paper)}
+  h3{margin:0;font-size:28px;font-weight:400}
+  #feedback-preview{gap:12px;overflow-wrap:anywhere}
+  #feedback-subject{font-weight:bold}
+  #feedback-instructions{color:var(--fade)}
+  #feedback-status:empty{display:none}
+  @media(max-width:820px){
+    #report{grid-template-columns:1fr;padding:24px 0}
+    h2{margin:10px 0}
+    header p{font-size:17px}
+    .privacy{margin-top:8px;font-size:15px}
+  }
+  @media(max-width:520px){.primary{width:100%}.send-row{gap:10px 20px}.workspace{padding-bottom:18px}}
+</style>

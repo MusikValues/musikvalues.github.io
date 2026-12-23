@@ -4,8 +4,7 @@ import Icon from '../components/Icon.astro'
 import Thumbnail from '../components/Thumbnail.astro'
 import Save from '../components/Save.astro'
 import {collectionEntries,collectionTopics,soundGroups,type CollectionTopic} from '../lib/collections'
-import {path} from '../lib/path'
-import {contactLink} from '../lib/support'
+import {path,reportPath} from '../lib/path'
 
 const shelves=(Object.keys(collectionTopics) as CollectionTopic[]).map((topic,i)=>({
   topic,number:String(i+1).padStart(2,'0'), ...collectionTopics[topic],
@@ -60,9 +59,11 @@ const shelves=(Object.keys(collectionTopics) as CollectionTopic[]).map((topic,i)
       </article>)}
     </div>
   </section>)}
-  <aside>Know a source from your scene? <a href={contactLink('Collections suggestion')}>Suggest a collection ↗</a></aside>
+  <aside>Know a source from your scene? <a id="suggest-collection" href={reportPath('source','Collections',path('collections/'))}>Suggest a source →</a></aside>
 </Site>
 <script>
+  import {path,reportPath} from '../lib/path'
+  const suggest=document.querySelector<HTMLAnchorElement>('#suggest-collection')!
   const links=document.querySelectorAll<HTMLAnchorElement>('.shelf-links a')
   const sections=document.querySelectorAll<HTMLElement>('section[data-topic]')
   const status=document.getElementById('selection')!
@@ -85,6 +86,12 @@ const shelves=(Object.keys(collectionTopics) as CollectionTopic[]).map((topic,i)
     groups.hidden=!!selected&&selected!=='sound-library'
     groups.value=groups.hidden?'':params.get('group')||''
     if(groups.selectedIndex<0)groups.selectedIndex=0
+    const shelf=document.getElementById('shelf-'+selected)?.textContent||'Collections'
+    const subject=groups.value?shelf+' · '+groups.selectedOptions[0].text:shelf
+    const context=new URLSearchParams()
+    if(selected)context.set('topic',selected)
+    if(groups.value)context.set('group',groups.value)
+    suggest.href=reportPath('source',subject,path('collections/'+(context.size?'?'+context:'')))
     input.value=params.get('q')||''
     const words=fold(input.value).trim().split(/\s+/)
     let total=0

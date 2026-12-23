@@ -13,7 +13,33 @@ picker.value=code??''
 picker.title='Choose country · '+place
 const reset=document.getElementById('scope-reset')!
 const sceneLink=document.querySelector<HTMLAnchorElement>('#scope-archive')!
+const contact=route==='contact/'
+let currentCode=code
+let persistInLinks=!!code&&!remembered
+// Country selection only changes navigation on Contact. Leave the draft and
+// its original public reference in memory while the visitor switches scenes.
+function contactScope(next?:string){
+  currentCode=next
+  const place=next?countryName(next):'World'
+  const url=new URL(location.href)
+  if(next)url.searchParams.set('country',next)
+  else url.searchParams.delete('country')
+  history.replaceState(history.state,'',url)
+  picker.value=next??''
+  picker.title='Choose country · '+place
+  document.documentElement.classList.toggle('local-view',!!next)
+  reset.hidden=!next
+  sceneLink.href=path(countryRoute(next))
+  sceneLink.textContent=next?place+' · Artists & recordings →':'Browse all countries →'
+  document.querySelector<HTMLAnchorElement>('#nav a[data-nav=listen]')!.href=next?sceneLink.href:path('listen/underground/')
+  document.getElementById('scope-size')!.textContent=''
+}
 function select(next?:string){
+  if(contact){
+    persistInLinks=!saveScope(next)&&!!next
+    contactScope(next)
+    return
+  }
   const destination=new URL(location.href)
   if(route==='market/'){
     destination.searchParams.delete('country')
@@ -41,7 +67,7 @@ if(code){
   if(route.startsWith('listen/'))location.replace(archive)
   for(const node of document.querySelectorAll<HTMLElement>('[data-place]'))node.textContent=place
   void region.then(local=>{
-    if(!local)return
+    if(!local||currentCode!==code)return
     document.getElementById('scope-size')!.textContent=local.ids.length+' styles · '+local.count.toLocaleString('en')+' recordings'
     if(!route.startsWith('genres/'))return
     const valid=new Set([...local.ids,...local.families])
@@ -53,20 +79,23 @@ if(code){
   })
 }
 // Fallback for private contexts that disallow browser storage.
-if(code&&!remembered)document.addEventListener('click',event=>{
+if(persistInLinks||contact)document.addEventListener('click',event=>{
+  if(!persistInLinks||!currentCode)return
   const a=event.target instanceof Element?event.target.closest('a'):null
   if(a instanceof HTMLAnchorElement&&a.origin===location.origin&&!a.getAttribute('href')?.startsWith('#')){
     const next=new URL(a.href)
-    if(!next.searchParams.has('country'))next.searchParams.set('country',code!)
+    if(!next.searchParams.has('country'))next.searchParams.set('country',currentCode)
     a.href=next.href
   }
 },true)
 window.addEventListener('pageshow',event=>{
+  if(contact){picker.value=currentCode??'';return}
   if(event.persisted)location.reload()
   else picker.value=code??''
 })
 window.addEventListener('storage',e=>{
-  if(e.key!==scopeKey||countryCode(e.newValue)===code)return
+  if(e.key!==scopeKey||countryCode(e.newValue)===currentCode)return
+  if(contact){contactScope(countryCode(e.newValue));return}
   const destination=new URL(location.href)
   destination.searchParams.delete('country')
   if(scene)destination.pathname=path()

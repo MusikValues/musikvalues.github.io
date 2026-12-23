@@ -23,6 +23,9 @@ const profile=donationProfile(process.env.PUBLIC_DONATION_URL)
 const contact=readFileSync('dist/contact/index.html','utf8')
 const donations=readFileSync('dist/donations/index.html','utf8')
 if(!contact.includes('href="mailto:'+contactEmail+'"'))throw Error('Missing public contact link')
+for(const id of ['report','feedback-form','feedback-details','feedback-link','feedback-preview','feedback-mail','feedback-copy']){
+  if(!contact.includes('id="'+id+'"'))throw Error('Missing contact form control '+id)
+}
 if(profile ? !donations.includes('href="'+profile.url+'"') : !donations.includes('Donations are not open yet.')){
   throw Error('Donation state does not match the configured profile')
 }
@@ -51,6 +54,10 @@ for (const file of pages) {
     urls.add(canonical)
   }
   const footer=html.match(/<footer\b[\s\S]*?<\/footer>/)?.[0]
+  if(route!=='contact/'&&!footer?.includes('href="'+base+'contact/#report"'))throw Error('Missing feedback form link on '+file)
+  if(/^(?:romania|scenes\/[a-z]{2}|genres\/[\w-]+)\/$/.test(route)&&!html.includes('data-feedback-page=')){
+    throw Error('Missing artist feedback links on '+file)
+  }
   if(!footer?.includes('#software-license-and-content-rights">Source code · MPL 2.0</a>'))throw Error('Missing source code link on '+file)
   for(const page of ['contact','donations']){
     if(!footer?.includes('href="'+base+page+'/"'))throw Error('Missing '+page+' footer link on '+file)

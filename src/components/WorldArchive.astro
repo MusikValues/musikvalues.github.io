@@ -4,6 +4,7 @@ import {fullIndex,groups} from '../lib/genre-index'
 import {genrePath,path} from '../lib/path'
 import {platform} from '../lib/music'
 import Thumbnail from './Thumbnail.astro'
+import ArtistFeedback from './ArtistFeedback.astro'
 interface Props {code:string;name:string;route:string}
 const {code,name,route}=Astro.props
 const {artists,tracks,genres}=sceneFor(code)
@@ -38,6 +39,7 @@ const artistUrl=(artist:string)=>path(route)+'?artist='+encodeURIComponent(artis
     <button type="reset">Clear filters</button>
   </form>
   <div class="top"><small role="status">{tracks.length} recordings</small><span id="save-artist"></span></div>
+  <ArtistFeedback page={path(route)}/>
   <div class="music-list">
     {tracks.map(t=>{
       const tags=styles.filter(g=>t.genres.includes(g.id))
@@ -71,6 +73,7 @@ const artistUrl=(artist:string)=>path(route)+'?artist='+encodeURIComponent(artis
     </small>:<small>Selected recordings</small>}
   </div>)}
 </section>}
+{!tracks.length&&<ArtistFeedback page={path(route)}/>}
 <style>
   section{border-top:1px solid var(--rule);padding:24px 0}
   .top,form,.related{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}

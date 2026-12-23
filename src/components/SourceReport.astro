@@ -5,7 +5,7 @@ import {contactEmail} from '../lib/support'
 <button id="report-mode" hidden type="button" aria-pressed="false">Report a link</button>
 <aside id="report-hint" hidden>
   <span role="status">Choose a source on this page to report it.</span>
-  <button type="button" id="report-general">Suggest a source</button>
+  <a id="report-general" href={path('contact/#report')}>Artist corrections &amp; suggestions →</a>
   <button type="button" id="report-cancel">Cancel</button>
 </aside>
 <dialog id="report-window" aria-labelledby="report-title">
@@ -28,7 +28,7 @@ import {contactEmail} from '../lib/support'
 </dialog>
 <script>
   import {contactLink} from '../lib/support'
-  import {path} from '../lib/path'
+  import {path,reportPath} from '../lib/path'
   import {linkKey,status,reportText,type Check} from '../lib/source-status'
   const mode=document.querySelector<HTMLButtonElement>('#report-mode')!
   const main=document.querySelector('main')!
@@ -72,7 +72,7 @@ import {contactEmail} from '../lib/support'
   }
   mode.hidden=false
   mode.onclick=()=>select(hint.hidden)
-  document.getElementById('report-general')!.onclick=()=>open()
+  document.querySelector<HTMLAnchorElement>('#report-general')!.href=reportPath('artist','',location.pathname)
   document.getElementById('report-cancel')!.onclick=()=>select(false)
   document.addEventListener('keydown',e=>{if(e.key==='Escape')select(false)})
   main.addEventListener('click',event=>{
@@ -93,7 +93,7 @@ import {contactEmail} from '../lib/support'
   #report-mode{margin-left:auto;color:var(--fade);text-decoration:underline;text-underline-offset:4px}
   #report-mode:hover{color:var(--mint)}
   #report-hint{position:fixed;inset:auto 0 0;background:var(--paper);color:var(--ink);z-index:5;display:flex;gap:8px 18px;flex-wrap:wrap;justify-content:center;padding:12px}
-  #report-hint button{margin:0;color:var(--ink);text-decoration:underline}
+  #report-hint button,#report-hint a{margin:0;color:var(--ink);text-decoration:underline}
   :global(main.reporting){padding-bottom:100px}
   :global(main.reporting a[href^="http"]:is(:hover,:focus)){outline:2px solid var(--mint);outline-offset:3px;cursor:help}
   form{padding:24px;display:grid;gap:14px;min-width:0;overflow:auto;font-size:17px}

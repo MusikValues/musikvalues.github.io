@@ -193,7 +193,8 @@ modal.addEventListener('click',e=>{
 })
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape'&&nav.classList.contains('open')){toggle(false);menu.focus()}
-  if(e.key==='/'&&!document.querySelector('dialog[open]')&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!(e.target instanceof HTMLInputElement)){
+  if(e.key==='/'&&!document.querySelector('dialog[open]')&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&
+    !(e.target instanceof HTMLElement&&(e.target.isContentEditable||e.target.matches('input,textarea,select')))){
     e.preventDefault()
     void openSearch()
   }

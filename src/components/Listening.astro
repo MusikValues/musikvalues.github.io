@@ -1,9 +1,10 @@
 ---
 import {availableShelves,musicFor,shelves} from '../lib/music'
-import {path} from '../lib/path'
+import {path,genrePath} from '../lib/path'
 import {inRomania} from '../lib/romania'
 import {scenesForGenre} from '../lib/world'
 import Tracks from './Tracks.astro'
+import ArtistFeedback from './ArtistFeedback.astro'
 interface Props {genre:string; name:string}
 const {genre,name}=Astro.props
 const options=availableShelves(genre)
@@ -46,6 +47,7 @@ const places=(key:string)=>scenesForGenre.get(key+'/'+genre)??[]
     </div>}
   </div>)}
   </div>
+  <ArtistFeedback page={genrePath(genre)}/>
 </section>
 <style>
   #listen{padding:5px 0 24px;border-bottom:1px solid var(--rule)}

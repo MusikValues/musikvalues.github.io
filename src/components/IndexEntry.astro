@@ -4,8 +4,7 @@ import {byId,colors} from '../lib/catalog'
 import {listening} from '../lib/listening'
 import {musicFor} from '../lib/music'
 import Save from './Save.astro'
-import {contactLink} from '../lib/support'
-import {path,genrePath} from '../lib/path'
+import {path,genrePath,reportPath} from '../lib/path'
 import Icon from './Icon.astro'
 import Thumbnail from './Thumbnail.astro'
 import SoundLink from './SoundLink.astro'
@@ -69,7 +68,7 @@ const number=Number.parseInt(g.mbid.slice(0,6),16)
     <span class="local-only">Worldwide references</span>
     <span><b>{selected.length}</b> topics with direct sources</span>
     <span><b>{pointed.length}</b> more in the style profile</span>
-    <a href={contactLink('Suggest a source for '+g.name)}>Suggest a source ↗</a>
+    <a href={reportPath('source',g.name,genrePath(g.id))}>Suggest a source →</a>
   </div>
   <p class="explain">Direct sources include performances, research and tagged archives. Profile links point to sections of a longer guide. A listening exercise or equipment suggestion makes no claim about the artist’s setup.</p>
   <div class="view-options world-only">
@@ -127,7 +126,7 @@ const number=Number.parseInt(g.mbid.slice(0,6),16)
             {techniqueTerm&&<span class="context">Related to “{techniqueTerm}” in the {g.name} track guide.</span>}
           </span>
         </a>}
-        {!hasSource&&!direction&&<a class="contribute" href={contactLink(g.name+' · '+search.title+' source')}>Suggest a {g.name} source ↗</a>}
+        {!hasSource&&!direction&&<a class="contribute" href={reportPath('source',g.name+' · '+search.title,genrePath(g.id))}>Suggest a {g.name} source →</a>}
       </div>)}
     </div>
   </section>)}

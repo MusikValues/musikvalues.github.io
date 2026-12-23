@@ -2,8 +2,7 @@
 import Site from '../layouts/Site.astro'
 import Icon from '../components/Icon.astro'
 import Thumbnail from '../components/Thumbnail.astro'
-import {contactLink} from '../lib/support'
-import {path} from '../lib/path'
+import {path,reportPath} from '../lib/path'
 import {freeTools,toolCategories,toolFormats,toolLicenses,toolPlatforms} from '../lib/free-tools'
 
 const filterFields=[
@@ -63,10 +62,12 @@ const keys=<T extends object>(obj:T)=>Object.keys(obj) as (keyof T)[]
       </div>
     </article>)}
   </section>
-  <aside>Found another free tool or a change in pricing? <a href={contactLink('Free Tools suggestion or correction')}>Send the creator’s link ↗</a></aside>
+  <aside>Found another free tool or a change in pricing? <a id="suggest-tool" href={reportPath('source','Free Tools',path('free-tools/'))}>Suggest a tool or correction →</a></aside>
 </Site>
 <script>
-  import {freeTools,matchesTool,matchingBuilds,toolKeys,toolFormats,toolPlatforms,type ToolFilters} from '../lib/free-tools'
+  import {freeTools,matchesTool,matchingBuilds,toolKeys,toolFormats,toolPlatforms,toolCategories,type ToolFilters} from '../lib/free-tools'
+  import {path,reportPath} from '../lib/path'
+  const suggest=document.querySelector<HTMLAnchorElement>('#suggest-tool')!
   const form=document.querySelector<HTMLFormElement>('#tool-filter')!
   const count=document.getElementById('tool-count')!
   const empty=document.getElementById('tool-empty')!
@@ -86,6 +87,9 @@ const keys=<T extends object>(obj:T)=>Object.keys(obj) as (keyof T)[]
         url.searchParams.set(key,value)
       }else url.searchParams.delete(key)
     }
+    const category=filters.category
+    const subject=category?'Free Tools · '+toolCategories[category as keyof typeof toolCategories]:'Free Tools'
+    suggest.href=reportPath('source',subject,path('free-tools/'+(category?'?category='+category:'')))
     let shown=0
     for(const {tool,article,platform,formats} of rows){
       article.hidden=!matchesTool(tool,filters)

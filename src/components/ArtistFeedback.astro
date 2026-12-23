@@ -1,0 +1,45 @@
+---
+import {reportPath} from '../lib/path'
+interface Props {page:string}
+const {page}=Astro.props
+---
+<div class="artist-feedback" data-feedback-page={page} role="group" aria-label="Help improve the music catalog">
+  <a data-correct href={reportPath('artist',undefined,page)}>Correct an artist →</a>
+  <a data-missing href={reportPath('missing-artist',undefined,page)}>Suggest an artist →</a>
+  <a data-track href={reportPath('recording',undefined,page)}>Suggest a recording →</a>
+</div>
+<style>
+  .artist-feedback{display:flex;align-items:center;flex-wrap:wrap;gap:0 20px;margin-top:8px;font-size:16px}
+  .artist-feedback a{display:inline-flex;align-items:center;min-height:44px;color:var(--mint)}
+  .artist-feedback a:hover{color:var(--paper);text-decoration:underline;text-underline-offset:3px}
+</style>
+<script>
+  import {reportPath} from '../lib/path'
+  import {code} from '../lib/scope'
+  for(const links of document.querySelectorAll<HTMLElement>('[data-feedback-page]')){
+    const form=links.closest('#recordings')?.querySelector('form')
+    const page=links.dataset.feedbackPage!
+    const value=(name:string)=>form?.querySelector<HTMLSelectElement>('select[name="'+name+'"]')?.value
+    // Keep only public catalog selections. Search terms never leave the archive.
+    function update(){
+      const filters=new URLSearchParams()
+      if(code&&links.closest('#listen'))filters.set('country',code)
+      for(const field of ['scene','genre']){
+        const selected=value(field)
+        if(selected)filters.set(field,selected)
+      }
+      const context=()=>page+(filters.size?'?'+filters.toString():'')
+      links.querySelector<HTMLAnchorElement>('[data-missing]')!.href=reportPath('missing-artist',undefined,context())
+      const artist=value('artist')
+      if(artist)filters.set('artist',artist)
+      links.querySelector<HTMLAnchorElement>('[data-correct]')!.href=reportPath('artist',artist,context())
+      links.querySelector<HTMLAnchorElement>('[data-track]')!.href=reportPath('recording',undefined,context())
+    }
+    // The archive restores artist deep links on startup and validates its own filters first.
+    document.addEventListener('DOMContentLoaded',update,{once:true})
+    form?.addEventListener('input',event=>{
+      if(event.target instanceof HTMLSelectElement)queueMicrotask(update)
+    })
+    form?.addEventListener('reset',()=>queueMicrotask(update))
+  }
+</script>
