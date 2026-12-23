@@ -344,9 +344,9 @@ A destination can cover multiple topics. Mastering includes release credits, res
 
 ## Index coverage by topic
 
-Across 1998 styles and 18 topics, 10853 of 35964 combinations have direct sources. Another 5922 point to relevant sections in a genre profile. 19189 need either kind of source. 166 index entries have direct coverage of every topic.
+Across 1998 styles and 18 topics, 13433 of 35964 combinations have direct sources. Another 4950 point to relevant sections in a genre profile. 17581 need either kind of source. 277 index entries have direct coverage of every topic.
 
-The supplementary lists contain 2245 editorial destinations and 2152 profiles with topic pointers. The [live topic filter](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=mixing&source=missing) lists gaps by style.
+The supplementary lists contain 4228 editorial destinations and 2152 profiles with topic pointers. The [live topic filter](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=mixing&source=missing) lists gaps by style.
 
 Each index entry has its own listening prompt. The comparison examples come from 195 other guides. A comparison describes a shared musical feature. It makes no claim of historical influence or shared equipment.
 
@@ -355,20 +355,20 @@ Direct sources include selected subject links, studies and findings under scient
 | Topic | Direct | Profile only | Needs a source |
 | --- | ---: | ---: | ---: |
 | Playing & performance | 1998 | 0 | [0](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=performance&source=missing) |
-| Composition | 729 | 1230 | [39](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=composition&source=missing) |
-| Recording | 222 | 399 | [1377](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=recording&source=missing) |
-| Production | 529 | 1121 | [348](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=production&source=missing) |
-| Sound design | 287 | 1578 | [133](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=sound-design&source=missing) |
-| Mixing | 319 | 802 | [877](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=mixing&source=missing) |
-| Mastering | 304 | 30 | [1664](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=mastering&source=missing) |
-| Scientific studies | 853 | 0 | [1145](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=studies&source=missing) |
-| Innovation | 1779 | 0 | [219](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=innovation&source=missing) |
+| Composition | 1031 | 934 | [33](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=composition&source=missing) |
+| Recording | 376 | 343 | [1279](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=recording&source=missing) |
+| Production | 781 | 889 | [328](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=production&source=missing) |
+| Sound design | 372 | 1497 | [129](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=sound-design&source=missing) |
+| Mixing | 620 | 600 | [778](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=mixing&source=missing) |
+| Mastering | 474 | 27 | [1497](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=mastering&source=missing) |
+| Scientific studies | 927 | 0 | [1071](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=studies&source=missing) |
+| Innovation | 1790 | 0 | [208](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=innovation&source=missing) |
 | Archives | 1998 | 0 | [0](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=archives&source=missing) |
-| Forums | 183 | 7 | [1808](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=forums&source=missing) |
-| Groups | 225 | 40 | [1733](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=groups&source=missing) |
-| Discussions | 254 | 0 | [1744](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=discussions&source=missing) |
-| Studio hardware | 256 | 164 | [1578](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=diy&source=missing) |
-| Synths | 271 | 463 | [1264](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=synths&source=missing) |
-| VST plugins | 250 | 2 | [1746](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=vst&source=missing) |
-| Soundsystem | 175 | 82 | [1741](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=soundsystem&source=missing) |
-| Cables & routing | 221 | 4 | [1773](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=cables&source=missing) |
+| Forums | 369 | 5 | [1624](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=forums&source=missing) |
+| Groups | 555 | 28 | [1415](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=groups&source=missing) |
+| Discussions | 425 | 0 | [1573](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=discussions&source=missing) |
+| Studio hardware | 339 | 153 | [1506](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=diy&source=missing) |
+| Synths | 390 | 396 | [1212](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=synths&source=missing) |
+| VST plugins | 334 | 2 | [1662](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=vst&source=missing) |
+| Soundsystem | 315 | 72 | [1611](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=soundsystem&source=missing) |
+| Cables & routing | 339 | 4 | [1655](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=cables&source=missing) |

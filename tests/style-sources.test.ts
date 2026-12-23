@@ -59,7 +59,7 @@ test('recording notes refer to the same track in every style and discussion link
 test('recording credits require named audio roles and an exact catalog link',()=>{
   assert.deepEqual(creditFields(['Video Producer: Person','Executive producer: Person','Mastering: Unknown',
     'Mixing styles','Remaster 2022','Film director, producer: Person','Composer: Traditional',
-    'Producer: Not Documented','Composer: D.R.']),[])
+    'Producer: Not Documented','Composer: D.R.','Writer: Traditionell','Composer: Tradizionale']),[])
   assert.deepEqual(creditFields(['Mixed & mastered by: Zoë','Composer: Mila','Composer: Mila']).map(r=>[r.topic,r.people]),
     [['mixing',['Zoë']],['mastering',['Zoë']],['composition',['Mila']]])
   assert.deepEqual(creditFields(['Composer: Alex','Composer: Jo','Composer: Ren'])[0].people,['Alex','Jo','Ren'])
@@ -82,9 +82,17 @@ test('article pointers require relevant sections and a specific phrase',()=>{
     ['F','Music',['studio recording [citation needed]']]]),{})
   assert.deepEqual(articleTerms([['A','Sessions',['Recorded by the band at home.']]]),{recording:['Sessions','Recorded by','A']})
 })
+test('Cuban guaracha stays separate from Colombian club production',()=>{
+  const urlsFor=(id:string)=>listening(entries.get(id)!).areas.flatMap(a=>a.topics).flatMap(t=>t.exact).map(t=>t.url)
+  const cuban=urlsFor('guaracha')
+  assert.ok(cuban.some(url=>url.includes('kikivalera.bandcamp.com')))
+  assert.ok(!cuban.some(url=>url.includes('/house/guaracha/')))
+  assert.ok(urlsFor('guaracha-edm').some(url=>url.includes('/house/guaracha/')))
+})
+
 test('production lessons target an individual style and link to its production heading',()=>{
   const slugs:Record<string,string>={'dark-psytrance':'dark-psy','forest-psytrance':'forest-psy',
-    'progressive-psytrance':'psy-prog','riddim-dubstep':'riddim','italo-dance':'italodance'}
+    'progressive-psytrance':'psy-prog','riddim-dubstep':'riddim','italo-dance':'italodance','guaracha-edm':'guaracha'}
   for(const entry of lessons){
     const url=new URL(entry.url)
     assert.equal(url.hostname,'sonaa.ca')

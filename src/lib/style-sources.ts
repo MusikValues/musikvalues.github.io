@@ -18,6 +18,16 @@ import lessons from '../data/style-evidence-round-lessons.json' with {type:'json
 import global from '../data/style-evidence-round-global.json' with {type:'json'}
 import hiphop from '../data/style-evidence-round-hiphop.json' with {type:'json'}
 import pop from '../data/style-evidence-round-pop.json' with {type:'json'}
+import next_spatial from '../data/style-evidence-next-spatial.json' with {type:'json'}
+import next_ensembles from '../data/style-evidence-next-ensembles.json' with {type:'json'}
+import next_electronic from '../data/style-evidence-next-electronic.json' with {type:'json'}
+import next_acoustic from '../data/style-evidence-next-acoustic.json' with {type:'json'}
+import next_bands from '../data/style-evidence-next-bands.json' with {type:'json'}
+import next_studies from '../data/style-evidence-next-studies.json' with {type:'json'}
+import next_threads from '../data/style-evidence-next-threads.json' with {type:'json'}
+import next_african from '../data/style-evidence-next-african.json' with {type:'json'}
+import next_pop from '../data/style-evidence-next-pop.json' with {type:'json'}
+import next_latin from '../data/style-evidence-next-latin.json' with {type:'json'}
 import studies from '../data/style-evidence-round-studies.json' with {type:'json'}
 import local from '../data/style-evidence-round-local.json' with {type:'json'}
 import credits from '../data/style-credits.json' with {type:'json'}
@@ -29,7 +39,8 @@ import {styleProfile,indexEntries} from './genre-index.ts'
 import {topicNames,type Resource} from './catalog.ts'
 
 const batches=[electronic,bands,traditions,groups,tekno,dungeon,synth,ensemble,waveElectronic,waveEnsemble,stage,threads,
-  acoustic,rock,dance,lessons,global,hiphop,pop,studies,local]
+  acoustic,rock,dance,lessons,global,hiphop,pop,studies,local,
+  next_spatial,next_ensembles,next_electronic,next_acoustic,next_bands,next_studies,next_threads,next_african,next_pop,next_latin]
 const dedicated=batches.flat().map(({genre,...r})=>({...r,genres:[genre]}))
 export const editorial:Resource[]=[...dedicated,...credits,...youtube].map(r=>({
   ...r,id:'evidence-'+createHash('sha256').update(r.url).digest('hex').slice(0,20)

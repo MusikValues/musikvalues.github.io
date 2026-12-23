@@ -34,7 +34,7 @@ export function creditFields(notes:string[]){
     const m=/^([\p{L} ,&/-]{3,110}):\s*(.{2,85})$/u.exec(row)
     if(!m||/\b(video|clip|animation|film|camera|executive|visual|artwork|graphic|remix|cover art|directed)\b/i.test(m[1]))continue
     const name=m[2].trim()
-    if(!/\p{L}/u.test(name)||/[<>℗©@#]|https?:|www\.|^d\.?r\.?$|\b(?:various artists|traditional|unknown|public domain|not (?:applicable|documented|available|listed)|n\/a|uncredited|anonymous|none|pending|unspecified|non music|no data)\b/i.test(name))continue
+    if(!/\p{L}/u.test(name)||/[<>℗©@#]|https?:|www\.|^d\.?r\.?$|\b(?:various artists|traditional|tradizionale|traditionell|unknown|public domain|copyright control|not (?:applicable|documented|available|listed)|n\/a|uncredited|anonymous|none|pending|unspecified|non music|no data)\b/i.test(name))continue
     const jobs=m[1].trim().toLowerCase().replace(/^mixed (?:&|and) mastered by$/,'mixed by, mastered by')
     for(const job of jobs.split(/,\s*/)){
       if(!Object.hasOwn(aliases,job))continue
@@ -67,7 +67,10 @@ if(import.meta.main){
   for(const file of readdirSync('src/data').filter(f=>/^style-(evidence-.*|credits)\.json$/.test(f))){
     for(const row of JSON.parse(read('src/data/'+file,'utf8')))if(row.url)block.add(row.url)
   }
-  const clips=read('tmp/round-video.jsonl','utf8').trim().split('\n').filter(Boolean)
+  // The cache is split by collection pass. Keep earlier verified credits
+  // when processing additional recordings from the same listening lists.
+  const passes=['tmp/round-video.jsonl','tmp/next-video.jsonl']
+  const clips=passes.flatMap(path=>read(path,'utf8').trim().split('\n').filter(Boolean))
   const rows=[]
   for(const line of clips){
     const [url,data]=JSON.parse(line)

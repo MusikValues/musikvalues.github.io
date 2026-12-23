@@ -10,36 +10,36 @@ The country selector filters the styles in this directory using recordings and d
 
 | Family | Styles | Studies | Discoveries | Innovations | All three | None |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **Total** | 2,214 | 1,049 | 496 | 1,995 | 347 | 0 |
-| Electronic | 388 | 147 | 44 | 380 | 40 | 0 |
-| Hip-hop | 96 | 41 | 17 | 91 | 15 | 0 |
-| Jazz | 55 | 34 | 11 | 52 | 8 | 0 |
-| Rock | 140 | 56 | 22 | 128 | 12 | 0 |
+| **Total** | 2,214 | 1,123 | 496 | 2,006 | 353 | 0 |
+| Electronic | 388 | 165 | 44 | 380 | 40 | 0 |
+| Hip-hop | 96 | 45 | 17 | 91 | 15 | 0 |
+| Jazz | 55 | 36 | 11 | 52 | 8 | 0 |
+| Rock | 140 | 65 | 22 | 128 | 12 | 0 |
 | Reggae & dub | 24 | 13 | 2 | 24 | 2 | 0 |
-| Classical | 120 | 71 | 38 | 106 | 28 | 0 |
-| Pop | 96 | 43 | 18 | 85 | 13 | 0 |
-| Metal | 81 | 37 | 21 | 70 | 12 | 0 |
-| R&B and soul | 38 | 19 | 6 | 34 | 4 | 0 |
-| Blues | 28 | 13 | 7 | 26 | 5 | 0 |
-| Folk | 168 | 81 | 43 | 146 | 28 | 0 |
-| Latin music | 287 | 137 | 68 | 247 | 40 | 0 |
-| Punk | 60 | 23 | 12 | 54 | 8 | 0 |
-| Country | 36 | 20 | 9 | 34 | 9 | 0 |
-| African music | 122 | 54 | 29 | 111 | 22 | 0 |
-| South Asian music | 52 | 25 | 14 | 48 | 11 | 0 |
-| Experimental | 44 | 28 | 19 | 41 | 16 | 0 |
+| Classical | 120 | 72 | 38 | 107 | 29 | 0 |
+| Pop | 96 | 50 | 18 | 85 | 13 | 0 |
+| Metal | 81 | 40 | 21 | 73 | 14 | 0 |
+| R&B and soul | 38 | 22 | 6 | 35 | 5 | 0 |
+| Blues | 28 | 17 | 7 | 26 | 5 | 0 |
+| Folk | 168 | 82 | 43 | 146 | 28 | 0 |
+| Latin music | 287 | 144 | 68 | 249 | 42 | 0 |
+| Punk | 60 | 27 | 12 | 54 | 8 | 0 |
+| Country | 36 | 21 | 9 | 36 | 9 | 0 |
+| African music | 122 | 58 | 29 | 112 | 22 | 0 |
+| South Asian music | 52 | 26 | 14 | 48 | 11 | 0 |
+| Experimental | 44 | 30 | 19 | 42 | 16 | 0 |
 | Gospel | 17 | 10 | 2 | 15 | 1 | 0 |
 | Soundtracks | 8 | 6 | 3 | 6 | 2 | 0 |
 | East Asian music | 86 | 52 | 32 | 65 | 18 | 0 |
-| Southeast Asian music | 88 | 49 | 26 | 77 | 17 | 0 |
+| Southeast Asian music | 88 | 51 | 26 | 77 | 17 | 0 |
 | West & Central Asian music | 53 | 25 | 15 | 46 | 11 | 0 |
 | Caribbean music | 42 | 17 | 13 | 37 | 8 | 0 |
 | Pacific music | 13 | 7 | 4 | 8 | 1 | 0 |
 | Sacred music | 44 | 28 | 18 | 36 | 13 | 0 |
-| Spoken word | 22 | 11 | 2 | 22 | 2 | 0 |
+| Spoken word | 22 | 12 | 2 | 22 | 2 | 0 |
 | Cross-genre terms | 6 | 2 | 1 | 6 | 1 | 0 |
 
-3,445 distinct URLs across 4,027 style and topic references.
+3,538 distinct URLs across 4,123 style and topic references.
 
 ## Review queue
 
@@ -66,13 +66,13 @@ The country selector filters the styles in this directory using recordings and d
 | [Adhan](/genres/adhan/#style-research) | Sacred music | Discoveries, Innovations |
 | [Adhunik geet](/genres/adhunik-geet/#style-research) | South Asian music | Studies, Discoveries |
 | [Afoxé](/genres/afoxe/#style-research) | Latin music | Discoveries |
-| [African blues](/genres/african-blues/#style-research) | Blues | Studies, Discoveries |
+| [African blues](/genres/african-blues/#style-research) | Blues | Discoveries |
 | [African music](/genres/african/#style-research) | African music | Discoveries |
 | [Afro house](/genres/afro-house/#style-research) | Electronic | Discoveries |
 | [Afro rock](/genres/afro-rock/#style-research) | Rock | Studies, Discoveries |
 | [Afro trap](/genres/afro-trap/#style-research) | Hip-hop | Discoveries |
 | [Afro-Cuban jazz](/genres/afro-cuban-jazz/#style-research) | Jazz | Discoveries |
-| [Afro-funk](/genres/afro-funk/#style-research) | African music | Studies, Discoveries |
+| [Afro-funk](/genres/afro-funk/#style-research) | African music | Discoveries |
 | [Afro-jazz](/genres/afro-jazz/#style-research) | Jazz | Studies, Discoveries |
 | [Afro-zouk](/genres/afro-zouk/#style-research) | African music | Studies, Discoveries |
 | [Afrobeat](/genres/afrobeat/#style-research) | African music | Discoveries |
@@ -80,7 +80,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Afroswing](/genres/afroswing/#style-research) | Hip-hop | Studies, Discoveries |
 | [Agbadza](/genres/agbadza/#style-research) | African music | Discoveries |
 | [Agbekor](/genres/agbekor/#style-research) | African music | Studies, Discoveries |
-| [Aggrotech](/genres/aggrotech/#style-research) | Electronic | Studies, Discoveries |
+| [Aggrotech](/genres/aggrotech/#style-research) | Electronic | Discoveries |
 | [Agronejo](/genres/agronejo/#style-research) | Latin music | Studies, Discoveries |
 | [Ahwash](/genres/ahwash/#style-research) | African music | Discoveries, Innovations |
 | [Aita](/genres/aita/#style-research) | West & Central Asian music | Studies, Discoveries |
@@ -111,7 +111,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Ambrosian chant](/genres/ambrosian-chant/#style-research) | Sacred music | Innovations |
 | [American gamelan](/genres/american-gamelan/#style-research) | Experimental | Discoveries |
 | [American primitive guitar](/genres/american-primitive-guitar/#style-research) | Folk | Studies, Discoveries |
-| [Americana](/genres/americana/#style-research) | Country | Discoveries, Innovations |
+| [Americana](/genres/americana/#style-research) | Country | Discoveries |
 | [Amigacore](/genres/amigacore/#style-research) | Electronic | Studies, Discoveries |
 | [Anatolian rock](/genres/anatolian-rock/#style-research) | Rock | Discoveries |
 | [Andalusian classical](/genres/andalusian-classical/#style-research) | West & Central Asian music | Innovations |
@@ -191,13 +191,13 @@ The country selector filters the styles in this directory using recordings and d
 | [Beat bruxaria](/genres/beat-bruxaria/#style-research) | Latin music | Studies, Discoveries |
 | [Beat fino](/genres/beat-fino/#style-research) | Latin music | Studies, Discoveries |
 | [Beat music](/genres/beat-music/#style-research) | Rock | Studies, Discoveries |
-| [Beat poetry](/genres/beat-poetry/#style-research) | Spoken word | Studies, Discoveries |
+| [Beat poetry](/genres/beat-poetry/#style-research) | Spoken word | Discoveries |
 | [Beat rock](/genres/beat-rock/#style-research) | Rock | Studies, Discoveries |
 | [Beatdown hardcore](/genres/beatdown-hardcore/#style-research) | Punk | Studies, Discoveries |
 | [Bedoui wahrani](/genres/bedoui-wahrani/#style-research) | West & Central Asian music | Studies, Discoveries |
 | [Bedroom pop](/genres/bedroom-pop/#style-research) | Pop | Discoveries |
 | [Bélé](/genres/bele/#style-research) | Caribbean music | Discoveries |
-| [Belgian techno](/genres/belgian-techno/#style-research) | Electronic | Studies, Discoveries |
+| [Belgian techno](/genres/belgian-techno/#style-research) | Electronic | Discoveries |
 | [Bend-skin](/genres/bend-skin/#style-research) | African music | Studies, Discoveries |
 | [Beneventan chant](/genres/beneventan-chant/#style-research) | Sacred music | Innovations |
 | [Benga](/genres/benga/#style-research) | African music | Discoveries |
@@ -222,7 +222,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Black noise](/genres/black-noise/#style-research) | Experimental | Studies, Discoveries |
 | [Blackened crust](/genres/blackened-crust/#style-research) | Punk | Studies, Discoveries |
 | [Blackened death metal](/genres/blackened-death-metal/#style-research) | Metal | Studies, Discoveries |
-| [Blackgaze](/genres/blackgaze/#style-research) | Metal | Studies, Discoveries |
+| [Blackgaze](/genres/blackgaze/#style-research) | Metal | Discoveries |
 | [Bleep techno](/genres/bleep-techno/#style-research) | Electronic | Discoveries |
 | [Blue-eyed soul](/genres/blue-eyed-soul/#style-research) | R&B and soul | Discoveries, Innovations |
 | [Bluegrass gospel](/genres/bluegrass-gospel/#style-research) | Gospel | Innovations |
@@ -235,9 +235,9 @@ The country selector filters the styles in this directory using recordings and d
 | [Bolero-beat](/genres/bolero-beat/#style-research) | Latin music | Studies, Discoveries |
 | [Bomba](/genres/bomba/#style-research) | Latin music | Studies, Discoveries |
 | [Bomba del chota](/genres/bomba-del-chota/#style-research) | Latin music | Discoveries |
-| [Bongo flava](/genres/bongo-flava/#style-research) | African music | Discoveries, Innovations |
+| [Bongo flava](/genres/bongo-flava/#style-research) | African music | Discoveries |
 | [Boogaloo](/genres/boogaloo/#style-research) | Latin music | Discoveries |
-| [Boogie](/genres/boogie/#style-research) | R&B and soul | Studies, Discoveries |
+| [Boogie](/genres/boogie/#style-research) | R&B and soul | Discoveries |
 | [Boogie rock](/genres/boogie-rock/#style-research) | Rock | Studies, Discoveries |
 | [Boogie-woogie](/genres/boogie-woogie/#style-research) | Blues | Innovations |
 | [Boom bap](/genres/boom-bap/#style-research) | Hip-hop | Discoveries |
@@ -266,7 +266,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Broken beat](/genres/broken-beat/#style-research) | Electronic | Discoveries |
 | [Broken transmission](/genres/broken-transmission/#style-research) | Electronic | Studies, Discoveries |
 | [Brostep](/genres/brostep/#style-research) | Electronic | Discoveries |
-| [Brutal death metal](/genres/brutal-death-metal/#style-research) | Metal | Studies, Discoveries |
+| [Brutal death metal](/genres/brutal-death-metal/#style-research) | Metal | Discoveries |
 | [Brutal prog](/genres/brutal-prog/#style-research) | Rock | Studies, Discoveries |
 | [Bubblegum bass](/genres/bubblegum-bass/#style-research) | Electronic | Studies, Discoveries |
 | [Bubblegum dance](/genres/bubblegum-dance/#style-research) | Electronic | Studies, Discoveries |
@@ -281,7 +281,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Burmese mono](/genres/burmese-mono/#style-research) | Southeast Asian music | Studies, Discoveries |
 | [Burmese stereo](/genres/burmese-stereo/#style-research) | Southeast Asian music | Studies, Discoveries |
 | [Burning spirits](/genres/burning-spirits/#style-research) | Punk | Studies, Discoveries |
-| [Burrakatha](/genres/burrakatha/#style-research) | South Asian music | Studies, Discoveries |
+| [Burrakatha](/genres/burrakatha/#style-research) | South Asian music | Discoveries |
 | [C-pop](/genres/c-pop/#style-research) | Pop | Discoveries, Innovations |
 | [C86](/genres/c86/#style-research) | Pop | Studies, Discoveries |
 | [Ca trù](/genres/ca-tru/#style-research) | Southeast Asian music | Discoveries |
@@ -310,14 +310,14 @@ The country selector filters the styles in this directory using recordings and d
 | [Caporal](/genres/caporal/#style-research) | Latin music | Studies, Discoveries |
 | [Capriccio](/genres/capriccio/#style-research) | Classical | Studies, Discoveries |
 | [Carimbó](/genres/carimbo/#style-research) | Latin music | Discoveries |
-| [Carnavalito](/genres/carnavalito/#style-research) | Latin music | Studies, Discoveries |
+| [Carnavalito](/genres/carnavalito/#style-research) | Latin music | Discoveries |
 | [Carranga](/genres/carranga/#style-research) | Latin music | Studies, Discoveries |
 | [Celtic](/genres/celtic/#style-research) | Folk | Innovations |
 | [Celtic chant](/genres/celtic-chant/#style-research) | Sacred music | Studies, Discoveries |
 | [Celtic electronica](/genres/celtic-electronica/#style-research) | Electronic | Studies, Discoveries |
 | [Celtic metal](/genres/celtic-metal/#style-research) | Metal | Studies, Discoveries |
 | [Celtic new age](/genres/celtic-new-age/#style-research) | Folk | Studies, Discoveries |
-| [Celtic punk](/genres/celtic-punk/#style-research) | Punk | Studies, Discoveries |
+| [Celtic punk](/genres/celtic-punk/#style-research) | Punk | Discoveries |
 | [Celtic rock](/genres/celtic-rock/#style-research) | Rock | Studies, Discoveries |
 | [Central Asian throat singing](/genres/central-asian-throat-singing/#style-research) | West & Central Asian music | Studies, Discoveries |
 | [Chacarera](/genres/chacarera/#style-research) | Latin music | Discoveries |
@@ -379,16 +379,15 @@ The country selector filters the styles in this directory using recordings and d
 | [Classic jazz](/genres/classic-jazz/#style-research) | Jazz | Studies, Discoveries |
 | [Classic ragtime](/genres/classic-ragtime/#style-research) | Jazz | Discoveries |
 | [Classic rock](/genres/classic-rock/#style-research) | Rock | Discoveries |
-| [Classical crossover](/genres/classical-crossover/#style-research) | Classical | Innovations |
 | [Classical period](/genres/classical-period/#style-research) | Classical | Innovations |
 | [Cleveland-style polka](/genres/cleveland-style-polka/#style-research) | Folk | Studies, Discoveries |
 | [Cloud rap](/genres/cloud-rap/#style-research) | Hip-hop | Discoveries |
 | [Cocktail nation](/genres/cocktail-nation/#style-research) | Pop | Studies, Discoveries |
 | [Coco](/genres/coco/#style-research) | Latin music | Studies, Discoveries |
 | [Coke rap](/genres/coke-rap/#style-research) | Hip-hop | Studies, Discoveries |
-| [Coldwave](/genres/coldwave/#style-research) | Punk | Studies, Discoveries |
+| [Coldwave](/genres/coldwave/#style-research) | Punk | Discoveries |
 | [Colindă](/genres/colinda/#style-research) | Folk | Discoveries |
-| [Colour bass](/genres/colour-bass/#style-research) | Electronic | Studies, Discoveries |
+| [Colour bass](/genres/colour-bass/#style-research) | Electronic | Discoveries |
 | [Comédie-ballet](/genres/comedie-ballet/#style-research) | Classical | Innovations |
 | [Comedy](/genres/comedy/#style-research) | Spoken word | Discoveries |
 | [Comedy hip hop](/genres/comedy-hip-hop/#style-research) | Hip-hop | Studies, Discoveries |
@@ -426,13 +425,13 @@ The country selector filters the styles in this directory using recordings and d
 | [Country pop](/genres/country-pop/#style-research) | Country | Discoveries |
 | [Country rock](/genres/country-rock/#style-research) | Country | Studies, Discoveries |
 | [Country yodeling](/genres/country-yodeling/#style-research) | Country | Studies, Discoveries |
-| [Countrypolitan](/genres/countrypolitan/#style-research) | Country | Discoveries, Innovations |
+| [Countrypolitan](/genres/countrypolitan/#style-research) | Country | Discoveries |
 | [Cowboy poetry](/genres/cowboy-poetry/#style-research) | Spoken word | Discoveries |
 | [Cowpunk](/genres/cowpunk/#style-research) | Punk | Studies, Discoveries |
 | [Crack rock steady](/genres/crack-rock-steady/#style-research) | Punk | Studies, Discoveries |
-| [Crime jazz](/genres/crime-jazz/#style-research) | Jazz | Studies, Discoveries |
+| [Crime jazz](/genres/crime-jazz/#style-research) | Jazz | Discoveries |
 | [Crossbreed](/genres/crossbreed/#style-research) | Electronic | Studies, Discoveries |
-| [Crossover jazz](/genres/crossover-jazz/#style-research) | Jazz | Studies, Discoveries |
+| [Crossover jazz](/genres/crossover-jazz/#style-research) | Jazz | Discoveries |
 | [Crossover prog](/genres/crossover-prog/#style-research) | Rock | Studies, Discoveries |
 | [Crossover thrash](/genres/crossover-thrash/#style-research) | Metal | Discoveries |
 | [Cruise](/genres/cruise/#style-research) | Electronic | Studies, Discoveries |
@@ -483,7 +482,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Dariacore](/genres/dariacore/#style-research) | Electronic | Studies, Discoveries |
 | [Dark cabaret](/genres/dark-cabaret/#style-research) | Pop | Studies, Discoveries |
 | [Dark disco](/genres/dark-disco/#style-research) | Electronic | Studies, Discoveries |
-| [Dark electro](/genres/dark-electro/#style-research) | Electronic | Studies, Discoveries |
+| [Dark electro](/genres/dark-electro/#style-research) | Electronic | Discoveries |
 | [Dark folk](/genres/dark-folk/#style-research) | Folk | Studies, Discoveries |
 | [Dark garage](/genres/dark-garage/#style-research) | Electronic | Studies, Discoveries |
 | [Dark jazz](/genres/dark-jazz/#style-research) | Jazz | Studies, Discoveries |
@@ -496,7 +495,6 @@ The country selector filters the styles in this directory using recordings and d
 | [Darksynth](/genres/darksynth/#style-research) | Electronic | Discoveries |
 | [Death 'n' roll](/genres/death-n-roll/#style-research) | Metal | Studies, Discoveries |
 | [Death industrial](/genres/death-industrial/#style-research) | Experimental | Studies, Discoveries |
-| [Death-doom metal](/genres/death-doom-metal/#style-research) | Metal | Innovations |
 | [Deathchant hardcore](/genres/deathchant-hardcore/#style-research) | Electronic | Studies, Discoveries |
 | [Deathcore](/genres/deathcore/#style-research) | Metal | Discoveries |
 | [Deathgrind](/genres/deathgrind/#style-research) | Metal | Studies, Discoveries |
@@ -517,7 +515,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Denpa](/genres/denpa/#style-research) | Pop | Studies, Discoveries |
 | [Depressive black metal](/genres/depressive-black-metal/#style-research) | Metal | Innovations |
 | [Descarga](/genres/descarga/#style-research) | Latin music | Studies, Discoveries |
-| [Desert blues](/genres/desert-blues/#style-research) | African music | Studies, Discoveries |
+| [Desert blues](/genres/desert-blues/#style-research) | African music | Discoveries |
 | [Desert rock](/genres/desert-rock/#style-research) | Rock | Studies, Discoveries |
 | [Desgarrada](/genres/desgarrada/#style-research) | Folk | Studies, Discoveries |
 | [Detroit techno](/genres/detroit-techno/#style-research) | Electronic | Discoveries |
@@ -528,7 +526,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Digicore](/genres/digicore/#style-research) | Pop | Studies, Discoveries |
 | [Digital cumbia](/genres/digital-cumbia/#style-research) | Latin music | Discoveries |
 | [Digital fusion](/genres/digital-fusion/#style-research) | Electronic | Studies, Discoveries |
-| [Digital hardcore](/genres/digital-hardcore/#style-research) | Electronic | Studies, Discoveries |
+| [Digital hardcore](/genres/digital-hardcore/#style-research) | Electronic | Discoveries |
 | [Dikir barat](/genres/dikir-barat/#style-research) | Southeast Asian music | Discoveries |
 | [Dimotiko](/genres/dimotiko/#style-research) | Folk | Studies, Discoveries |
 | [Disco](/genres/disco/#style-research) | R&B and soul | Discoveries |
@@ -558,11 +556,11 @@ The country selector filters the styles in this directory using recordings and d
 | [Dreamwave](/genres/dreamwave/#style-research) | Electronic | Studies, Discoveries |
 | [Drift phonk](/genres/drift-phonk/#style-research) | Electronic | Discoveries |
 | [Drill](/genres/drill/#style-research) | Hip-hop | Discoveries |
-| [Drill and bass](/genres/drill-and-bass/#style-research) | Electronic | Studies, Discoveries |
+| [Drill and bass](/genres/drill-and-bass/#style-research) | Electronic | Discoveries |
 | [Drinking song](/genres/drinking-song/#style-research) | Folk | Studies, Discoveries |
 | [Drone metal](/genres/drone-metal/#style-research) | Metal | Discoveries, Innovations |
 | [Drum and bugle corps](/genres/drum-and-bugle-corps/#style-research) | Classical | Discoveries |
-| [Drumfunk](/genres/drumfunk/#style-research) | Electronic | Studies, Discoveries |
+| [Drumfunk](/genres/drumfunk/#style-research) | Electronic | Discoveries |
 | [Drumless hip hop](/genres/drumless-hip-hop/#style-research) | Hip-hop | Studies, Discoveries |
 | [Drumline](/genres/drumline/#style-research) | Classical | Studies, Discoveries |
 | [Drumstep](/genres/drumstep/#style-research) | Electronic | Studies, Discoveries |
@@ -581,12 +579,12 @@ The country selector filters the styles in this directory using recordings and d
 | [Early hardstyle](/genres/early-hardstyle/#style-research) | Electronic | Studies, Discoveries |
 | [East Coast hip hop](/genres/east-coast-hip-hop/#style-research) | Hip-hop | Discoveries |
 | [Eastern-style polka](/genres/eastern-style-polka/#style-research) | Folk | Studies, Discoveries |
-| [Easycore](/genres/easycore/#style-research) | Punk | Studies, Discoveries |
+| [Easycore](/genres/easycore/#style-research) | Punk | Discoveries |
 | [Eccojams](/genres/eccojams/#style-research) | Electronic | Studies, Discoveries |
 | [Electric blues](/genres/electric-blues/#style-research) | Blues | Discoveries |
 | [Electric Texas blues](/genres/electric-texas-blues/#style-research) | Blues | Studies, Discoveries |
 | [Electro](/genres/electro/#style-research) | Electronic | Discoveries |
-| [Electro hop](/genres/electro-hop/#style-research) | Hip-hop | Studies, Discoveries |
+| [Electro hop](/genres/electro-hop/#style-research) | Hip-hop | Discoveries |
 | [Electro house](/genres/electro-house/#style-research) | Electronic | Discoveries |
 | [Electro latino](/genres/electro-latino/#style-research) | Electronic | Studies, Discoveries |
 | [Electro swing](/genres/electro-swing/#style-research) | Electronic | Discoveries |
@@ -602,7 +600,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Eleki](/genres/eleki/#style-research) | Rock | Studies, Discoveries |
 | [Eletrofunk](/genres/eletrofunk/#style-research) | Latin music | Discoveries |
 | [Embolada](/genres/embolada/#style-research) | Latin music | Studies, Discoveries |
-| [Emo pop](/genres/emo-pop/#style-research) | Punk | Studies, Discoveries |
+| [Emo pop](/genres/emo-pop/#style-research) | Punk | Discoveries |
 | [Emo rap](/genres/emo-rap/#style-research) | Hip-hop | Discoveries |
 | [Emocore](/genres/emocore/#style-research) | Punk | Studies, Discoveries |
 | [Emoviolence](/genres/emoviolence/#style-research) | Punk | Studies, Discoveries |
@@ -620,7 +618,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Euro house](/genres/euro-house/#style-research) | Electronic | Studies, Discoveries |
 | [Euro-disco](/genres/euro-disco/#style-research) | Electronic | Discoveries |
 | [Euro-trance](/genres/euro-trance/#style-research) | Electronic | Studies, Discoveries |
-| [Eurobeat](/genres/eurobeat/#style-research) | Electronic | Studies, Discoveries |
+| [Eurobeat](/genres/eurobeat/#style-research) | Electronic | Discoveries |
 | [Eurodance](/genres/eurodance/#style-research) | Electronic | Discoveries |
 | [Europop](/genres/europop/#style-research) | Pop | Studies, Discoveries |
 | [Euskal kantagintza berria](/genres/euskal-kantagintza-berria/#style-research) | Folk | Studies, Discoveries |
@@ -653,7 +651,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Finnish tango](/genres/finnish-tango/#style-research) | Folk | Discoveries, Innovations |
 | [Flamenco](/genres/flamenco/#style-research) | Folk | Discoveries |
 | [Flamenco jazz](/genres/flamenco-jazz/#style-research) | Jazz | Discoveries |
-| [Flamenco pop](/genres/flamenco-pop/#style-research) | Pop | Studies, Discoveries |
+| [Flamenco pop](/genres/flamenco-pop/#style-research) | Pop | Discoveries |
 | [Flashcore](/genres/flashcore/#style-research) | Electronic | Studies, Discoveries |
 | [Flex dance music](/genres/flex-dance-music/#style-research) | Reggae & dub | Studies, Discoveries |
 | [Florida breaks](/genres/florida-breaks/#style-research) | Electronic | Discoveries |
@@ -702,7 +700,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Funk mandelão](/genres/funk-mandelao/#style-research) | Latin music | Innovations |
 | [Funk metal](/genres/funk-metal/#style-research) | Metal | Studies, Discoveries |
 | [Funk ostentação](/genres/funk-ostentacao/#style-research) | Latin music | Discoveries |
-| [Funk rock](/genres/funk-rock/#style-research) | Rock | Studies, Discoveries |
+| [Funk rock](/genres/funk-rock/#style-research) | Rock | Discoveries |
 | [Funknejo](/genres/funknejo/#style-research) | Latin music | Studies, Discoveries |
 | [Funktronica](/genres/funktronica/#style-research) | Electronic | Studies, Discoveries |
 | [Funky breaks](/genres/funky-breaks/#style-research) | Electronic | Studies, Discoveries |
@@ -723,7 +721,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Gaana](/genres/gaana/#style-research) | South Asian music | Studies, Discoveries |
 | [Gaelic psalm singing](/genres/gaelic-psalm-singing/#style-research) | Sacred music | Discoveries, Innovations |
 | [Gagaku](/genres/gagaku/#style-research) | East Asian music | Discoveries |
-| [Gaita zuliana](/genres/gaita-zuliana/#style-research) | Latin music | Studies, Discoveries |
+| [Gaita zuliana](/genres/gaita-zuliana/#style-research) | Latin music | Discoveries |
 | [Gallican chant](/genres/gallican-chant/#style-research) | Sacred music | Discoveries |
 | [Gamelan beleganjur](/genres/gamelan-beleganjur/#style-research) | Southeast Asian music | Innovations |
 | [Gamelan degung](/genres/gamelan-degung/#style-research) | Southeast Asian music | Discoveries |
@@ -739,7 +737,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Gamelan siteran](/genres/gamelan-siteran/#style-research) | Southeast Asian music | Studies, Discoveries |
 | [Gamelan surakarta](/genres/gamelan-surakarta/#style-research) | Southeast Asian music | Studies, Discoveries |
 | [Gangsta rap](/genres/gangsta-rap/#style-research) | Hip-hop | Discoveries |
-| [Garage house](/genres/garage-house/#style-research) | Electronic | Studies, Discoveries |
+| [Garage house](/genres/garage-house/#style-research) | Electronic | Discoveries |
 | [Garage psych](/genres/garage-psych/#style-research) | Rock | Studies, Discoveries |
 | [Garage rock](/genres/garage-rock/#style-research) | Rock | Discoveries |
 | [Garage rock revival](/genres/garage-rock-revival/#style-research) | Rock | Innovations |
@@ -755,10 +753,10 @@ The country selector filters the styles in this directory using recordings and d
 | [Ghettotech](/genres/ghettotech/#style-research) | Electronic | Studies, Discoveries |
 | [Ginan](/genres/ginan/#style-research) | South Asian music | Discoveries |
 | [Glam](/genres/glam/#style-research) | Rock | Studies, Discoveries |
-| [Glam metal](/genres/glam-metal/#style-research) | Metal | Discoveries, Innovations |
+| [Glam metal](/genres/glam-metal/#style-research) | Metal | Discoveries |
 | [Glam punk](/genres/glam-punk/#style-research) | Punk | Studies, Discoveries |
 | [Glitch](/genres/glitch/#style-research) | Electronic | Discoveries |
-| [Glitch hop](/genres/glitch-hop/#style-research) | Hip-hop | Studies, Discoveries |
+| [Glitch hop](/genres/glitch-hop/#style-research) | Hip-hop | Discoveries |
 | [Glitch hop EDM](/genres/glitch-hop-edm/#style-research) | Electronic | Studies, Discoveries |
 | [Glitch pop](/genres/glitch-pop/#style-research) | Pop | Studies, Discoveries |
 | [Go-go](/genres/go-go/#style-research) | R&B and soul | Studies, Discoveries |
@@ -774,7 +772,6 @@ The country selector filters the styles in this directory using recordings and d
 | [Gospel reggae](/genres/gospel-reggae/#style-research) | Reggae & dub | Studies, Discoveries |
 | [Gothic](/genres/gothic/#style-research) | Rock | Discoveries |
 | [Gothic country](/genres/gothic-country/#style-research) | Country | Studies, Discoveries |
-| [Gothic metal](/genres/gothic-metal/#style-research) | Metal | Innovations |
 | [Gothic rock](/genres/gothic-rock/#style-research) | Rock | Innovations |
 | [Grand opera](/genres/grand-opera/#style-research) | Classical | Studies, Innovations |
 | [Graphical sound](/genres/graphical-sound/#style-research) | Electronic | Discoveries |
@@ -787,14 +784,13 @@ The country selector filters the styles in this directory using recordings and d
 | [Guaguancó](/genres/guaguanco/#style-research) | Latin music | Studies, Discoveries |
 | [Guajira](/genres/guajira/#style-research) | Latin music | Studies, Discoveries |
 | [Guangdong yinyue](/genres/guangdong-yinyue/#style-research) | East Asian music | Studies, Discoveries |
-| [Guaracha](/genres/guaracha/#style-research) | Latin music | Innovations |
 | [Guaracha EDM](/genres/guaracha-edm/#style-research) | Electronic | Studies, Discoveries |
 | [Guaracha santiagueña](/genres/guaracha-santiaguena/#style-research) | Latin music | Studies, Discoveries |
 | [Guarania](/genres/guarania/#style-research) | Latin music | Studies, Discoveries |
 | [Guayla](/genres/guayla/#style-research) | African music | Studies, Discoveries |
 | [Guggenmusik](/genres/guggenmusik/#style-research) | Folk | Studies, Discoveries |
 | [Guided meditation](/genres/guided-meditation/#style-research) | Spoken word | Studies, Discoveries |
-| [Guitarrada](/genres/guitarrada/#style-research) | Latin music | Studies, Discoveries |
+| [Guitarrada](/genres/guitarrada/#style-research) | Latin music | Discoveries |
 | [Gumbe](/genres/gumbe/#style-research) | African music | Studies, Discoveries |
 | [Guoyue](/genres/guoyue/#style-research) | East Asian music | Studies, Discoveries |
 | [Gypsy jazz](/genres/gypsy-jazz/#style-research) | Jazz | Discoveries |
@@ -813,7 +809,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Hard beat](/genres/hard-beat/#style-research) | Electronic | Studies, Discoveries |
 | [Hard bop](/genres/hard-bop/#style-research) | Jazz | Discoveries |
 | [Hard drum](/genres/hard-drum/#style-research) | Electronic | Studies, Discoveries |
-| [Hard house](/genres/hard-house/#style-research) | Electronic | Studies, Discoveries |
+| [Hard house](/genres/hard-house/#style-research) | Electronic | Discoveries |
 | [Hard nrg](/genres/hard-nrg/#style-research) | Electronic | Studies, Discoveries |
 | [Hard renaissance](/genres/hard-renaissance/#style-research) | Electronic | Studies, Discoveries |
 | [Hard rock](/genres/hard-rock/#style-research) | Rock | Discoveries |
@@ -831,8 +827,8 @@ The country selector filters the styles in this directory using recordings and d
 | [Hardwave](/genres/hardwave/#style-research) | Electronic | Studies, Discoveries |
 | [Harsh noise wall](/genres/harsh-noise-wall/#style-research) | Experimental | Innovations |
 | [Hát tuồng](/genres/hat-tuong/#style-research) | Southeast Asian music | Studies, Discoveries |
-| [Hauntology](/genres/hauntology/#style-research) | Experimental | Discoveries, Innovations |
-| [Heartland rock](/genres/heartland-rock/#style-research) | Rock | Studies, Discoveries |
+| [Hauntology](/genres/hauntology/#style-research) | Experimental | Discoveries |
+| [Heartland rock](/genres/heartland-rock/#style-research) | Rock | Discoveries |
 | [Heaven trap](/genres/heaven-trap/#style-research) | Electronic | Studies, Discoveries |
 | [Heavy metal](/genres/heavy-metal/#style-research) | Metal | Discoveries |
 | [Heavy psych](/genres/heavy-psych/#style-research) | Rock | Discoveries |
@@ -853,7 +849,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Hornpipe](/genres/hornpipe/#style-research) | Folk | Studies, Discoveries |
 | [Horror punk](/genres/horror-punk/#style-research) | Punk | Studies, Discoveries |
 | [Horror synth](/genres/horror-synth/#style-research) | Electronic | Studies, Discoveries |
-| [Horrorcore](/genres/horrorcore/#style-research) | Hip-hop | Studies, Discoveries |
+| [Horrorcore](/genres/horrorcore/#style-research) | Hip-hop | Discoveries |
 | [Hot rod music](/genres/hot-rod-music/#style-research) | Rock | Studies, Discoveries |
 | [Houston sound](/genres/houston-sound/#style-research) | Hip-hop | Studies, Discoveries |
 | [Huapango](/genres/huapango/#style-research) | Latin music | Discoveries, Innovations |
@@ -869,7 +865,7 @@ The country selector filters the styles in this directory using recordings and d
 | [IDM](/genres/idm/#style-research) | Electronic | Discoveries |
 | [Idol kayō](/genres/idol-kayo/#style-research) | East Asian music | Studies, Discoveries |
 | [Illbient](/genres/illbient/#style-research) | Electronic | Studies, Discoveries |
-| [Impressionism](/genres/impressionism/#style-research) | Classical | Studies, Discoveries |
+| [Impressionism](/genres/impressionism/#style-research) | Classical | Discoveries |
 | [Impromptu](/genres/impromptu/#style-research) | Classical | Studies, Discoveries |
 | [Indian classical](/genres/indian-classical/#style-research) | South Asian music | Discoveries |
 | [Indian pop](/genres/indian-pop/#style-research) | South Asian music | Studies, Innovations |
@@ -884,7 +880,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Industrial folk song](/genres/industrial-folk-song/#style-research) | Folk | Discoveries |
 | [Industrial hardcore](/genres/industrial-hardcore/#style-research) | Electronic | Studies, Discoveries |
 | [Industrial hip hop](/genres/industrial-hip-hop/#style-research) | Hip-hop | Discoveries |
-| [Industrial metal](/genres/industrial-metal/#style-research) | Metal | Studies, Discoveries |
+| [Industrial metal](/genres/industrial-metal/#style-research) | Metal | Discoveries |
 | [Industrial musical](/genres/industrial-musical/#style-research) | Soundtracks | Studies, Discoveries |
 | [Industrial rock](/genres/industrial-rock/#style-research) | Rock | Discoveries |
 | [Industrial techno](/genres/industrial-techno/#style-research) | Electronic | Discoveries |
@@ -941,9 +937,9 @@ The country selector filters the styles in this directory using recordings and d
 | [Jug band](/genres/jug-band/#style-research) | Blues | Studies, Discoveries |
 | [Jùjú](/genres/juju/#style-research) | African music | Discoveries |
 | [Juke](/genres/juke/#style-research) | Electronic | Discoveries |
-| [Jump blues](/genres/jump-blues/#style-research) | Blues | Studies, Discoveries |
+| [Jump blues](/genres/jump-blues/#style-research) | Blues | Discoveries |
 | [Jump up](/genres/jump-up/#style-research) | Electronic | Discoveries |
-| [Jumpstyle](/genres/jumpstyle/#style-research) | Electronic | Studies, Discoveries |
+| [Jumpstyle](/genres/jumpstyle/#style-research) | Electronic | Discoveries |
 | [Jungle dutch](/genres/jungle-dutch/#style-research) | Electronic | Studies, Discoveries |
 | [Jungle techno](/genres/jungle-techno/#style-research) | Electronic | Discoveries |
 | [Jungle terror](/genres/jungle-terror/#style-research) | Electronic | Studies, Discoveries |
@@ -995,7 +991,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Krautrock](/genres/krautrock/#style-research) | Rock | Discoveries |
 | [Kréyol djaz](/genres/kreyol-djaz/#style-research) | Jazz | Studies, Discoveries |
 | [Krushclub](/genres/krushclub/#style-research) | Electronic | Studies, Discoveries |
-| [Kuda lumping](/genres/kuda-lumping/#style-research) | Southeast Asian music | Studies, Discoveries |
+| [Kuda lumping](/genres/kuda-lumping/#style-research) | Southeast Asian music | Discoveries |
 | [Kujawiak](/genres/kujawiak/#style-research) | Folk | Studies, Discoveries |
 | [Kumi-daiko](/genres/kumi-daiko/#style-research) | East Asian music | Innovations |
 | [Kumiuta](/genres/kumiuta/#style-research) | East Asian music | Discoveries, Innovations |
@@ -1014,7 +1010,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Latin music](/genres/latin/#style-research) | Latin music | Discoveries |
 | [Latin pop](/genres/latin-pop/#style-research) | Latin music | Studies, Discoveries |
 | [Latin rock](/genres/latin-rock/#style-research) | Rock | Studies, Discoveries |
-| [Latin soul](/genres/latin-soul/#style-research) | R&B and soul | Studies, Discoveries |
+| [Latin soul](/genres/latin-soul/#style-research) | R&B and soul | Discoveries |
 | [Lauda](/genres/lauda/#style-research) | Sacred music | Studies, Discoveries |
 | [Lavani](/genres/lavani/#style-research) | South Asian music | Innovations |
 | [Lecture](/genres/lecture/#style-research) | Spoken word | Studies, Discoveries |
@@ -1034,10 +1030,10 @@ The country selector filters the styles in this directory using recordings and d
 | [Loner folk](/genres/loner-folk/#style-research) | Folk | Studies, Discoveries |
 | [Loud kei](/genres/loud-kei/#style-research) | Rock | Studies, Discoveries |
 | [Louisiana blues](/genres/louisiana-blues/#style-research) | Blues | Studies, Discoveries |
-| [Lounge](/genres/lounge/#style-research) | Pop | Studies, Discoveries |
+| [Lounge](/genres/lounge/#style-research) | Pop | Discoveries |
 | [Lovers rock](/genres/lovers-rock/#style-research) | Reggae & dub | Discoveries |
 | [Lowend](/genres/lowend/#style-research) | Hip-hop | Studies, Discoveries |
-| [Lowercase](/genres/lowercase/#style-research) | Experimental | Studies, Discoveries |
+| [Lowercase](/genres/lowercase/#style-research) | Experimental | Discoveries |
 | [Luk krung](/genres/luk-krung/#style-research) | Southeast Asian music | Studies, Discoveries |
 | [Luk thung](/genres/luk-thung/#style-research) | Southeast Asian music | Discoveries |
 | [Lullaby](/genres/lullaby/#style-research) | Folk | Innovations |
@@ -1051,7 +1047,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Mahori](/genres/mahori/#style-research) | Southeast Asian music | Discoveries |
 | [Mahraganat](/genres/mahraganat/#style-research) | West & Central Asian music | Innovations |
 | [Mainstream rock](/genres/mainstream-rock/#style-research) | Rock | Studies, Discoveries |
-| [Makina](/genres/makina/#style-research) | Electronic | Studies, Discoveries |
+| [Makina](/genres/makina/#style-research) | Electronic | Discoveries |
 | [Makossa](/genres/makossa/#style-research) | African music | Studies, Discoveries |
 | [Malagueña venezolana](/genres/malaguena-venezolana/#style-research) | Latin music | Studies, Discoveries |
 | [Malay gamelan](/genres/malay-gamelan/#style-research) | Southeast Asian music | Discoveries |
@@ -1112,9 +1108,9 @@ The country selector filters the styles in this directory using recordings and d
 | [Merengue](/genres/merengue/#style-research) | Latin music | Discoveries |
 | [Merengue típico](/genres/merengue-tipico/#style-research) | Latin music | Discoveries, Innovations |
 | [Merenhouse](/genres/merenhouse/#style-research) | Latin music | Studies, Discoveries |
-| [Merequetengue](/genres/merequetengue/#style-research) | Latin music | Studies, Discoveries |
+| [Merequetengue](/genres/merequetengue/#style-research) | Latin music | Discoveries |
 | [Méringue](/genres/meringue/#style-research) | Caribbean music | Studies, Discoveries |
-| [Merseybeat](/genres/merseybeat/#style-research) | Rock | Studies, Discoveries |
+| [Merseybeat](/genres/merseybeat/#style-research) | Rock | Discoveries |
 | [Meyxana](/genres/meyxana/#style-research) | West & Central Asian music | Discoveries |
 | [Miami bass](/genres/miami-bass/#style-research) | Hip-hop | Discoveries |
 | [Microfunk](/genres/microfunk/#style-research) | Electronic | Studies, Discoveries |
@@ -1136,13 +1132,13 @@ The country selector filters the styles in this directory using recordings and d
 | [Minimal wave](/genres/minimal-wave/#style-research) | Electronic | Studies, Discoveries |
 | [Minimalism](/genres/classical-minimalism/#style-research) | Classical | Discoveries |
 | [Minnesang](/genres/minnesang/#style-research) | Classical | Studies, Discoveries |
-| [Minstrelsy](/genres/minstrelsy/#style-research) | Folk | Studies, Discoveries |
+| [Minstrelsy](/genres/minstrelsy/#style-research) | Folk | Discoveries |
 | [Mobb music](/genres/mobb-music/#style-research) | Hip-hop | Studies, Discoveries |
 | [Mod](/genres/mod/#style-research) | Rock | Studies, Discoveries |
-| [Mod revival](/genres/mod-revival/#style-research) | Rock | Studies, Discoveries |
+| [Mod revival](/genres/mod-revival/#style-research) | Rock | Discoveries |
 | [Moda de viola](/genres/moda-de-viola/#style-research) | Latin music | Discoveries, Innovations |
 | [Modal jazz](/genres/modal-jazz/#style-research) | Jazz | Discoveries |
-| [Modern blues](/genres/modern-blues/#style-research) | Blues | Studies, Discoveries |
+| [Modern blues](/genres/modern-blues/#style-research) | Blues | Discoveries |
 | [Modern classical](/genres/modern-classical/#style-research) | Classical | Studies, Discoveries |
 | [Modern creative](/genres/modern-creative/#style-research) | Jazz | Studies, Discoveries |
 | [Modern laiko](/genres/modern-laiko/#style-research) | Pop | Studies, Discoveries |
@@ -1169,7 +1165,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Muliza](/genres/muliza/#style-research) | Latin music | Studies, Discoveries |
 | [Murga uruguaya](/genres/murga-uruguaya/#style-research) | Latin music | Innovations |
 | [Musette](/genres/musette/#style-research) | Folk | Studies, Discoveries |
-| [Music hall](/genres/music-hall/#style-research) | Pop | Studies, Discoveries |
+| [Music hall](/genres/music-hall/#style-research) | Pop | Discoveries |
 | [Música cebolla](/genres/musica-cebolla/#style-research) | Latin music | Studies, Discoveries |
 | [Música criolla](/genres/musica-criolla/#style-research) | Latin music | Discoveries, Innovations |
 | [Música de intervenção](/genres/musica-de-intervencao/#style-research) | Folk | Studies, Discoveries |
@@ -1220,16 +1216,15 @@ The country selector filters the styles in this directory using recordings and d
 | [Neue deutsche welle](/genres/neue-deutsche-welle/#style-research) | Rock | Discoveries |
 | [Neurofunk](/genres/neurofunk/#style-research) | Electronic | Discoveries |
 | [Neurohop](/genres/neurohop/#style-research) | Electronic | Studies, Discoveries |
-| [New beat](/genres/new-beat/#style-research) | Electronic | Studies, Discoveries |
+| [New beat](/genres/new-beat/#style-research) | Electronic | Discoveries |
 | [New complexity](/genres/new-complexity/#style-research) | Classical | Studies, Discoveries |
-| [New jack swing](/genres/new-jack-swing/#style-research) | R&B and soul | Innovations |
 | [New jazz](/genres/new-jazz/#style-research) | Hip-hop | Studies, Discoveries |
 | [New mexico music](/genres/new-mexico-music/#style-research) | Latin music | Studies, Discoveries |
 | [New Orleans blues](/genres/new-orleans-blues/#style-research) | Blues | Studies, Discoveries |
 | [New Orleans jazz](/genres/new-orleans-jazz/#style-research) | Jazz | Discoveries |
 | [New Orleans R&B](/genres/new-orleans-randb/#style-research) | R&B and soul | Studies, Discoveries |
 | [New rave](/genres/new-rave/#style-research) | Electronic | Studies, Discoveries |
-| [New romantic](/genres/new-romantic/#style-research) | Pop | Studies, Discoveries |
+| [New romantic](/genres/new-romantic/#style-research) | Pop | Discoveries |
 | [New wave](/genres/new-wave/#style-research) | Rock | Discoveries |
 | [New York drill](/genres/new-york-drill/#style-research) | Hip-hop | Studies, Discoveries |
 | [Ngâm thơ](/genres/ngam-tho/#style-research) | Southeast Asian music | Studies, Discoveries |
@@ -1272,7 +1267,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Nyū myūjikku](/genres/nyu-myujikku/#style-research) | East Asian music | Studies, Discoveries |
 | [Occult rock](/genres/occult-rock/#style-research) | Rock | Studies, Discoveries |
 | [Odissi classical](/genres/odissi-classical/#style-research) | South Asian music | Discoveries |
-| [Ogene music](/genres/ogene-music/#style-research) | African music | Studies, Discoveries |
+| [Ogene music](/genres/ogene-music/#style-research) | African music | Discoveries |
 | [Oi](/genres/oi/#style-research) | Punk | Discoveries, Innovations |
 | [Old school death metal](/genres/old-school-death-metal/#style-research) | Metal | Discoveries |
 | [Old school hip hop](/genres/old-school-hip-hop/#style-research) | Hip-hop | Discoveries |
@@ -1292,7 +1287,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Organic house](/genres/organic-house/#style-research) | Electronic | Studies, Discoveries |
 | [Ori deck](/genres/ori-deck/#style-research) | Pacific music | Studies, Discoveries |
 | [Oriental ballad](/genres/oriental-ballad/#style-research) | East Asian music | Studies, Discoveries |
-| [Orkes gambus](/genres/orkes-gambus/#style-research) | Southeast Asian music | Studies, Discoveries |
+| [Orkes gambus](/genres/orkes-gambus/#style-research) | Southeast Asian music | Discoveries |
 | [Orthodox pop](/genres/orthodox-pop/#style-research) | Sacred music | Studies, Discoveries |
 | [Osare kei](/genres/osare-kei/#style-research) | Rock | Studies, Discoveries |
 | [Outlaw country](/genres/outlaw-country/#style-research) | Country | Discoveries |
@@ -1311,13 +1306,13 @@ The country selector filters the styles in this directory using recordings and d
 | [Pala](/genres/pala/#style-research) | South Asian music | Studies, Discoveries |
 | [Palingsound](/genres/palingsound/#style-research) | Pop | Studies, Discoveries |
 | [Palm-wine](/genres/palm-wine/#style-research) | African music | Studies, Discoveries |
-| [Palo de mayo](/genres/palo-de-mayo/#style-research) | Latin music | Studies, Discoveries |
+| [Palo de mayo](/genres/palo-de-mayo/#style-research) | Latin music | Discoveries |
 | [Pandilla](/genres/pandilla/#style-research) | Latin music | Discoveries |
 | [Pansori](/genres/pansori/#style-research) | East Asian music | Discoveries |
 | [Paramaribop](/genres/paramaribop/#style-research) | Jazz | Discoveries |
 | [Parang](/genres/parang/#style-research) | Caribbean music | Innovations |
 | [Parlour music](/genres/parlour-music/#style-research) | Classical | Studies, Discoveries |
-| [Partido alto](/genres/partido-alto/#style-research) | Latin music | Studies, Discoveries |
+| [Partido alto](/genres/partido-alto/#style-research) | Latin music | Discoveries |
 | [Partyschlager](/genres/partyschlager/#style-research) | Pop | Studies, Discoveries |
 | [Pasillo](/genres/pasillo/#style-research) | Latin music | Discoveries, Innovations |
 | [Pasodoble](/genres/pasodoble/#style-research) | Folk | Discoveries |
@@ -1334,7 +1329,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Phonk](/genres/phonk/#style-research) | Hip-hop | Discoveries |
 | [Phonk house](/genres/phonk-house/#style-research) | Electronic | Discoveries |
 | [Piano blues](/genres/piano-blues/#style-research) | Blues | Studies, Discoveries |
-| [Piano rock](/genres/piano-rock/#style-research) | Rock | Studies, Discoveries |
+| [Piano rock](/genres/piano-rock/#style-research) | Rock | Discoveries |
 | [Picopop](/genres/picopop/#style-research) | East Asian music | Studies, Discoveries |
 | [Piedmont blues](/genres/piedmont-blues/#style-research) | Blues | Discoveries |
 | [Pigfuck](/genres/pigfuck/#style-research) | Rock | Studies, Discoveries |
@@ -1362,7 +1357,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Pop ghazal](/genres/pop-ghazal/#style-research) | South Asian music | Studies, Discoveries |
 | [Pop kreatif](/genres/pop-kreatif/#style-research) | Southeast Asian music | Studies, Discoveries |
 | [Pop metal](/genres/pop-metal/#style-research) | Metal | Studies, Discoveries |
-| [Pop rap](/genres/pop-rap/#style-research) | Hip-hop | Studies, Discoveries |
+| [Pop rap](/genres/pop-rap/#style-research) | Hip-hop | Discoveries |
 | [Pop rock](/genres/pop-rock/#style-research) | Rock | Discoveries |
 | [Pop screamo](/genres/pop-screamo/#style-research) | Punk | Studies, Discoveries |
 | [Pop soul](/genres/pop-soul/#style-research) | R&B and soul | Studies, Discoveries |
@@ -1381,10 +1376,10 @@ The country selector filters the styles in this directory using recordings and d
 | [Post-punk](/genres/post-punk/#style-research) | Punk | Discoveries |
 | [Post-punk revival](/genres/post-punk-revival/#style-research) | Punk | Discoveries |
 | [Powada](/genres/powada/#style-research) | South Asian music | Studies, Discoveries |
-| [Power electronics](/genres/power-electronics/#style-research) | Experimental | Studies, Discoveries |
+| [Power electronics](/genres/power-electronics/#style-research) | Experimental | Discoveries |
 | [Power metal](/genres/power-metal/#style-research) | Metal | Discoveries |
 | [Power noise](/genres/power-noise/#style-research) | Experimental | Studies, Discoveries |
-| [Power pop](/genres/power-pop/#style-research) | Pop | Studies, Discoveries |
+| [Power pop](/genres/power-pop/#style-research) | Pop | Discoveries |
 | [Power soca](/genres/power-soca/#style-research) | Caribbean music | Studies, Discoveries |
 | [Powerstomp](/genres/powerstomp/#style-research) | Electronic | Studies, Discoveries |
 | [Powerviolence](/genres/powerviolence/#style-research) | Punk | Studies, Discoveries |
@@ -1395,7 +1390,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Process music](/genres/process-music/#style-research) | Classical | Studies, Discoveries |
 | [Production music](/genres/production-music/#style-research) | Soundtracks | Discoveries |
 | [Progressive](/genres/progressive/#style-research) | Cross-genre terms | Studies, Discoveries |
-| [Progressive bluegrass](/genres/progressive-bluegrass/#style-research) | Country | Studies, Discoveries |
+| [Progressive bluegrass](/genres/progressive-bluegrass/#style-research) | Country | Discoveries |
 | [Progressive breaks](/genres/progressive-breaks/#style-research) | Electronic | Studies, Discoveries |
 | [Progressive electronic](/genres/progressive-electronic/#style-research) | Electronic | Discoveries |
 | [Progressive folk](/genres/progressive-folk/#style-research) | Folk | Studies, Discoveries |
@@ -1410,7 +1405,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Proto-punk](/genres/proto-punk/#style-research) | Punk | Innovations |
 | [Psichedelia occulta italiana](/genres/psichedelia-occulta-italiana/#style-research) | Rock | Studies, Discoveries |
 | [Psybient](/genres/psybient/#style-research) | Electronic | Studies, Discoveries |
-| [Psybreaks](/genres/psybreaks/#style-research) | Electronic | Studies, Discoveries |
+| [Psybreaks](/genres/psybreaks/#style-research) | Electronic | Discoveries |
 | [Psychedelic](/genres/psychedelic/#style-research) | Cross-genre terms | Discoveries |
 | [Psychedelic folk](/genres/psychedelic-folk/#style-research) | Folk | Studies, Discoveries |
 | [Psychedelic pop](/genres/psychedelic-pop/#style-research) | Pop | Studies, Discoveries |
@@ -1436,7 +1431,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Qasidah modern](/genres/qasidah-modern/#style-research) | Southeast Asian music | Studies, Discoveries |
 | [Quan họ](/genres/quan-ho/#style-research) | Southeast Asian music | Discoveries, Innovations |
 | [Queercore](/genres/queercore/#style-research) | Punk | Innovations |
-| [Quiet storm](/genres/quiet-storm/#style-research) | R&B and soul | Studies, Discoveries |
+| [Quiet storm](/genres/quiet-storm/#style-research) | R&B and soul | Discoveries |
 | [Rabbit song](/genres/rabbit-song/#style-research) | Folk | Studies, Discoveries |
 | [Rabiz](/genres/rabiz/#style-research) | West & Central Asian music | Studies, Discoveries |
 | [Raga rock](/genres/raga-rock/#style-research) | Rock | Studies, Discoveries |
@@ -1451,7 +1446,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Raï](/genres/rai/#style-research) | West & Central Asian music | Discoveries |
 | [Ranchera](/genres/ranchera/#style-research) | Latin music | Innovations |
 | [Rap metal](/genres/rap-metal/#style-research) | Metal | Studies, Discoveries |
-| [Rap rock](/genres/rap-rock/#style-research) | Rock | Studies, Discoveries |
+| [Rap rock](/genres/rap-rock/#style-research) | Rock | Discoveries |
 | [Rapcore](/genres/rapcore/#style-research) | Metal | Studies, Discoveries |
 | [Rapso](/genres/rapso/#style-research) | Caribbean music | Innovations |
 | [Rara](/genres/rara/#style-research) | Caribbean music | Innovations |
@@ -1508,7 +1503,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Romantic flow](/genres/romantic-flow/#style-research) | Latin music | Studies, Discoveries |
 | [Romantische oper](/genres/romantische-oper/#style-research) | Classical | Studies, Discoveries |
 | [Roots reggae](/genres/roots-reggae/#style-research) | Reggae & dub | Discoveries |
-| [Roots rock](/genres/roots-rock/#style-research) | Rock | Studies, Discoveries |
+| [Roots rock](/genres/roots-rock/#style-research) | Rock | Discoveries |
 | [Rumba](/genres/rumba/#style-research) | Latin music | Discoveries |
 | [Rumba catalana](/genres/rumba-catalana/#style-research) | Folk | Studies, Discoveries |
 | [Rumba flamenca](/genres/rumba-flamenca/#style-research) | Folk | Studies, Discoveries |
@@ -1525,7 +1520,6 @@ The country selector filters the styles in this directory using recordings and d
 | [Salegy](/genres/salegy/#style-research) | African music | Discoveries |
 | [Salsa choke](/genres/salsa-choke/#style-research) | Latin music | Discoveries, Innovations |
 | [Salsa dura](/genres/salsa-dura/#style-research) | Latin music | Studies, Discoveries |
-| [Salsa romántica](/genres/salsa-romantica/#style-research) | Latin music | Innovations |
 | [Saluang klasik](/genres/saluang-klasik/#style-research) | Southeast Asian music | Studies, Discoveries |
 | [Samba de breque](/genres/samba-de-breque/#style-research) | Latin music | Studies, Discoveries |
 | [Samba rap](/genres/samba-rap/#style-research) | Hip-hop | Studies, Discoveries |
@@ -1604,7 +1598,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Skinhead reggae](/genres/skinhead-reggae/#style-research) | Reggae & dub | Studies, Discoveries |
 | [Skizzo](/genres/skizzo/#style-research) | Electronic | Studies, Discoveries |
 | [Skullstep](/genres/skullstep/#style-research) | Electronic | Studies, Discoveries |
-| [Skweee](/genres/skweee/#style-research) | Electronic | Studies, Discoveries |
+| [Skweee](/genres/skweee/#style-research) | Electronic | Discoveries |
 | [Slack-key guitar](/genres/slack-key-guitar/#style-research) | Pacific music | Innovations |
 | [Slacker rock](/genres/slacker-rock/#style-research) | Rock | Studies, Discoveries |
 | [Slam death metal](/genres/slam-death-metal/#style-research) | Metal | Studies, Discoveries |
@@ -1613,13 +1607,13 @@ The country selector filters the styles in this directory using recordings and d
 | [Sleaze rock](/genres/sleaze-rock/#style-research) | Rock | Studies, Discoveries |
 | [Slimepunk](/genres/slimepunk/#style-research) | Electronic | Studies, Discoveries |
 | [Slow waltz](/genres/slow-waltz/#style-research) | Classical | Discoveries |
-| [Slowcore](/genres/slowcore/#style-research) | Rock | Studies, Discoveries |
+| [Slowcore](/genres/slowcore/#style-research) | Rock | Discoveries |
 | [Slowed & reverb](/genres/slowed-and-reverb/#style-research) | Electronic | Discoveries, Innovations |
 | [Sludge metal](/genres/sludge-metal/#style-research) | Metal | Discoveries |
 | [Slushwave](/genres/slushwave/#style-research) | Electronic | Studies, Discoveries |
 | [Smooth soul](/genres/smooth-soul/#style-research) | R&B and soul | Studies, Discoveries |
 | [Snap](/genres/snap/#style-research) | Hip-hop | Studies, Discoveries |
-| [Soft rock](/genres/soft-rock/#style-research) | Rock | Studies, Discoveries |
+| [Soft rock](/genres/soft-rock/#style-research) | Rock | Discoveries |
 | [Soft visual](/genres/soft-visual/#style-research) | Rock | Studies, Discoveries |
 | [Sōkyoku](/genres/sokyoku/#style-research) | East Asian music | Studies, Discoveries |
 | [Son calentano](/genres/son-calentano/#style-research) | Latin music | Studies, Discoveries |
@@ -1645,7 +1639,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Southern metal](/genres/southern-metal/#style-research) | Metal | Studies, Discoveries |
 | [Southern soul](/genres/southern-soul/#style-research) | R&B and soul | Discoveries |
 | [Sovietwave](/genres/sovietwave/#style-research) | Electronic | Studies, Discoveries |
-| [Space age pop](/genres/space-age-pop/#style-research) | Pop | Studies, Discoveries |
+| [Space age pop](/genres/space-age-pop/#style-research) | Pop | Discoveries |
 | [Space ambient](/genres/space-ambient/#style-research) | Electronic | Studies, Discoveries |
 | [Space disco](/genres/space-disco/#style-research) | Electronic | Studies, Discoveries |
 | [Space rock](/genres/space-rock/#style-research) | Rock | Studies, Discoveries |
@@ -1681,12 +1675,12 @@ The country selector filters the styles in this directory using recordings and d
 | [Sufiana kalam](/genres/sufiana-kalam/#style-research) | South Asian music | Studies, Discoveries |
 | [Sundanese pop](/genres/sundanese-pop/#style-research) | Southeast Asian music | Studies, Discoveries |
 | [Sungura](/genres/sungura/#style-research) | African music | Innovations |
-| [Sunshine pop](/genres/sunshine-pop/#style-research) | Pop | Studies, Discoveries |
+| [Sunshine pop](/genres/sunshine-pop/#style-research) | Pop | Discoveries |
 | [Suomisaundi](/genres/suomisaundi/#style-research) | Electronic | Studies, Discoveries |
 | [Surf](/genres/surf/#style-research) | Rock | Studies, Discoveries |
 | [Surf punk](/genres/surf-punk/#style-research) | Punk | Studies, Discoveries |
 | [Surf rock](/genres/surf-rock/#style-research) | Rock | Discoveries |
-| [Swamp blues](/genres/swamp-blues/#style-research) | Blues | Studies, Discoveries |
+| [Swamp blues](/genres/swamp-blues/#style-research) | Blues | Discoveries |
 | [Swamp pop](/genres/swamp-pop/#style-research) | Country | Discoveries |
 | [Swamp rock](/genres/swamp-rock/#style-research) | Rock | Studies, Discoveries |
 | [Swancore](/genres/swancore/#style-research) | Punk | Studies, Discoveries |
@@ -1728,7 +1722,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Technical thrash metal](/genres/technical-thrash-metal/#style-research) | Metal | Studies, Discoveries |
 | [Techno bass](/genres/techno-bass/#style-research) | Electronic | Studies, Discoveries |
 | [Techno kayō](/genres/techno-kayo/#style-research) | Pop | Studies, Discoveries |
-| [Technobanda](/genres/technobanda/#style-research) | Latin music | Studies, Discoveries |
+| [Technobanda](/genres/technobanda/#style-research) | Latin music | Discoveries |
 | [Technoid](/genres/technoid/#style-research) | Electronic | Studies, Discoveries |
 | [Techstep](/genres/techstep/#style-research) | Electronic | Studies, Discoveries |
 | [Tecnobrega](/genres/tecnobrega/#style-research) | Latin music | Innovations |
@@ -1787,7 +1781,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Tread](/genres/tread/#style-research) | Hip-hop | Studies, Discoveries |
 | [Tribal ambient](/genres/tribal-ambient/#style-research) | Electronic | Studies, Discoveries |
 | [Tribal guarachero](/genres/tribal-guarachero/#style-research) | Electronic | Studies, Discoveries |
-| [Tribal house](/genres/tribal-house/#style-research) | Electronic | Studies, Discoveries |
+| [Tribal house](/genres/tribal-house/#style-research) | Electronic | Discoveries |
 | [Trikitixa](/genres/trikitixa/#style-research) | Folk | Studies, Discoveries |
 | [Trip-hop](/genres/trip-hop/#style-research) | Electronic | Discoveries |
 | [Troparion](/genres/troparion/#style-research) | Sacred music | Studies, Discoveries |
@@ -1799,7 +1793,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Trova](/genres/trova/#style-research) | Latin music | Studies, Discoveries |
 | [Trova yucateca](/genres/trova-yucateca/#style-research) | Latin music | Studies, Discoveries |
 | [Truck driving country](/genres/truck-driving-country/#style-research) | Country | Studies, Discoveries |
-| [Tsonga disco](/genres/tsonga-disco/#style-research) | African music | Studies, Discoveries |
+| [Tsonga disco](/genres/tsonga-disco/#style-research) | African music | Discoveries |
 | [Tsugaru-jamisen](/genres/tsugaru-jamisen/#style-research) | East Asian music | Discoveries, Innovations |
 | [Tumba](/genres/tumba/#style-research) | Caribbean music | Studies, Discoveries |
 | [Tumbélé](/genres/tumbele/#style-research) | Caribbean music | Studies, Discoveries |
@@ -1813,7 +1807,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Uaajeerneq](/genres/uaajeerneq/#style-research) | Folk | Studies, Discoveries |
 | [Udigrudi](/genres/udigrudi/#style-research) | Rock | Studies, Discoveries |
 | [Ufie music](/genres/ufie-music/#style-research) | African music | Discoveries |
-| [UK funky](/genres/uk-funky/#style-research) | Electronic | Studies, Discoveries |
+| [UK funky](/genres/uk-funky/#style-research) | Electronic | Discoveries |
 | [UK garage](/genres/uk-garage/#style-research) | Electronic | Discoveries |
 | [UK hardcore](/genres/uk-hardcore/#style-research) | Electronic | Discoveries |
 | [UK jackin](/genres/uk-jackin/#style-research) | Electronic | Studies, Discoveries |
@@ -1853,7 +1847,7 @@ The country selector filters the styles in this directory using recordings and d
 | [Vocal house](/genres/vocal-house/#style-research) | Electronic | Discoveries |
 | [Vocal jazz](/genres/vocal-jazz/#style-research) | Jazz | Innovations |
 | [Vocal surf](/genres/vocal-surf/#style-research) | Rock | Studies, Discoveries |
-| [Vocal trance](/genres/vocal-trance/#style-research) | Electronic | Studies, Discoveries |
+| [Vocal trance](/genres/vocal-trance/#style-research) | Electronic | Discoveries |
 | [Vocalese](/genres/vocalese/#style-research) | Jazz | Discoveries |
 | [Volkstümliche musik](/genres/volkstumliche-musik/#style-research) | Folk | Studies, Discoveries |
 | [Vude](/genres/vude/#style-research) | Pacific music | Studies, Discoveries |
