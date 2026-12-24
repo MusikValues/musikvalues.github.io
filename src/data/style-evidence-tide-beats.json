@@ -1,0 +1,397 @@
+[
+  {
+    "genre": "sample-drill",
+    "topics": [
+      "sound-design",
+      "diy"
+    ],
+    "title": "Making sample drill with Cash Cobain",
+    "url": "https://www.gq.com/story/cash-cobain-new-york-sample-drill-rap-producer-making-beats",
+    "source": "GQ",
+    "note": "Follow Cash Cobain’s choices as he builds around the drop in a sample on an MSI Katana laptop running FL Studio 11."
+  },
+  {
+    "genre": "sample-drill",
+    "topics": [
+      "groups"
+    ],
+    "title": "A Beginner’s Guide to NYC Sample Drill",
+    "url": "https://blog.lyricallemonade.com/p/a-beginners-guide-to-nyc-sample-drill/",
+    "source": "Lyrical Lemonade",
+    "note": "The guide traces Cash Cobain’s connections with Yellow Tape Boys, Big Yaya, Shawny Binladen and other New York collaborators."
+  },
+  {
+    "genre": "frat-rap",
+    "topics": [
+      "groups"
+    ],
+    "title": "A Guide to Understanding Frat Rap in 2014",
+    "url": "https://www.complex.com/music/a/max-goldberg/guide-to-frat-rap",
+    "source": "Complex",
+    "note": "The guide compares Hoodie Allen and Sammy Adams with Aer’s division of rap verses and sung hooks."
+  },
+  {
+    "genre": "frat-rap",
+    "topics": [
+      "soundsystem"
+    ],
+    "title": "Hoodie Allen at Johns Hopkins University",
+    "url": "https://klassicsound.com/portfolio/highlights/",
+    "source": "Klassic Sound & Stage",
+    "note": "The production company lists the concert PA it supplied alongside staging and lighting for the campus show."
+  },
+  {
+    "genre": "rage",
+    "topics": [
+      "studies"
+    ],
+    "title": "Rage beats in hypertrap",
+    "url": "https://premisrecerca.uvic.cat/sites/default/files/webform/webform_1/3132/final%20pseudonim.pdf#page=83",
+    "source": "University of Vic · Research projects",
+    "note": "This Catalan research project compares the synth melodies and 808s associated with Playboi Carti’s Whole Lotta Red and Trippie Redd’s Trip at Knight."
+  },
+  {
+    "genre": "rage",
+    "topics": [
+      "sound-design",
+      "synths",
+      "vst"
+    ],
+    "title": "Rage melodies for Playboi Carti beats",
+    "url": "https://www.youtube.com/watch?v=wuwNH-19-UM",
+    "source": "YouTube",
+    "note": "Follow the creation of a rage lead from scratch inside the Serum synthesizer plug-in."
+  },
+  {
+    "genre": "rage",
+    "topics": [
+      "forums",
+      "discussions"
+    ],
+    "title": "Whole Lotta Red’s influence?",
+    "url": "https://www.reddit.com/r/playboicarti/comments/107z5hf",
+    "source": "r/playboicarti",
+    "note": "Fans debate the role of fan edits, Trippie Redd and Carti’s album in the spread of rage beats."
+  },
+  {
+    "genre": "rage",
+    "topics": [
+      "cables",
+      "sound-design"
+    ],
+    "title": "Rage beat programming in FL Studio",
+    "url": "https://nameonthebeat.com/en/blogs/alles-over-beats/how-to-make-a-rage-beat-in-fl-studio",
+    "source": "Name on the Beat",
+    "note": "The tutorial uses the kick to trigger sidechain compression on the 808 and adds a tempo-synced delay to the lead."
+  },
+  {
+    "genre": "rage",
+    "topics": [
+      "diy",
+      "production"
+    ],
+    "title": "F1LTHY’s laptop setup",
+    "url": "https://www.image-line.com/artists/f1lthy",
+    "source": "Image-Line",
+    "note": "The producer discusses the bass sound behind his work with Playboi Carti and the small laptop setup he uses at home."
+  },
+  {
+    "genre": "rage",
+    "topics": [
+      "soundsystem"
+    ],
+    "title": "Playboi Carti at E11EVEN Miami",
+    "url": "https://www.11miami.com/blog/playboi-carti-at-e11even-miami",
+    "source": "E11EVEN Miami",
+    "note": "The venue recalls how its club system handled Carti’s bass-heavy performances during Rolling Loud weekends."
+  },
+  {
+    "genre": "alternative-randb",
+    "topics": [
+      "innovation"
+    ],
+    "title": "How Frank Ocean and The Weeknd shaped alternative R&B",
+    "url": "https://www.hitthefloor.com/features/nostalgia-ultra-house-of-balloons-and-the-rb-paradigm-shift/",
+    "source": "Hit The Floor",
+    "note": "Compare the use of game sounds and interludes on Nostalgia, Ultra with the production of House of Balloons."
+  },
+  {
+    "genre": "alternative-randb",
+    "topics": [
+      "forums",
+      "discussions"
+    ],
+    "title": "Best Alternative R&B albums?",
+    "url": "https://www.reddit.com/r/rnb/comments/1jzsw2n/best_alternative_rb_albums/",
+    "source": "r/rnb",
+    "note": "Listeners share their favourite albums and consider which records belong in the alternative R&B category."
+  },
+  {
+    "genre": "alternative-randb",
+    "topics": [
+      "diy",
+      "soundsystem"
+    ],
+    "title": "The Weeknd · Stadium monitoring",
+    "url": "https://fohonline.com/articles/production-profile/the-weeknd/",
+    "source": "FOH",
+    "note": "The crew explains how a tall set influenced loudspeaker placement and why the monitor engineer used a Rupert Neve Designs Primary Source Enhancer."
+  },
+  {
+    "genre": "jersey-club-rap",
+    "topics": [
+      "groups"
+    ],
+    "title": "Bandmanrill, Sha EK and MCVERTT — Pistons",
+    "url": "https://hiphopsince1987.com/2023/music/bandmanrill-sha-ek-and-mcvertt-drop-video-for-pistons/",
+    "source": "HipHopSince1987",
+    "note": "The Defiant collaborators link New York drill and Jersey club rap across the Hudson."
+  },
+  {
+    "genre": "jersey-club-rap",
+    "topics": [
+      "recording",
+      "diy"
+    ],
+    "title": "Benjamin Thomas on Just Wanna Rock",
+    "url": "https://www.revolt.tv/article/2023-07-20/316862/benjamin-thomas-talks-lil-uzi-verts-work-ethic-in-the-studio-interview",
+    "source": "Revolt",
+    "note": "Thomas recalls setting up a mobile rig in a living room to record Lil Uzi Vert over a beat sent by MCVERTT."
+  },
+  {
+    "genre": "jersey-club-rap",
+    "topics": [
+      "sound-design",
+      "synths",
+      "vst"
+    ],
+    "title": "Jersey club beats in FL Studio",
+    "url": "https://tiger-sounds.com/how-to-make-a-jersey-club-beat/",
+    "source": "Tiger Sounds",
+    "note": "The tutorial describes the sparse synth approach behind Just Wanna Rock and explains how to chop sounds with Fruity Slicer or Slicex."
+  },
+  {
+    "genre": "p-funk",
+    "topics": [
+      "diy",
+      "cables",
+      "innovation",
+      "sound-design"
+    ],
+    "title": "Bernie Worrell’s linked Minimoogs",
+    "url": "https://www.zzounds.com/lp/legends-parliament-funkadelic/530",
+    "source": "zZounds",
+    "note": "The gear profile explains how Worrell chained Minimoogs together for the bass sound on Flash Light."
+  },
+  {
+    "genre": "p-funk",
+    "topics": [
+      "vst",
+      "sound-design"
+    ],
+    "title": "Flash Light · Synth bass patch",
+    "url": "https://www.syntorial.com/preset-recipe/parliament-funkadelic-flashlight-bass/",
+    "source": "Syntorial",
+    "note": "Compare the P-Funk bass sound with a subtractive patch that can be built in Vital, Serum or Pigments."
+  },
+  {
+    "genre": "p-funk",
+    "topics": [
+      "forums",
+      "discussions"
+    ],
+    "title": "Favourite P-Funk albums",
+    "url": "https://www.reddit.com/r/funk/comments/is1u5p",
+    "source": "r/funk",
+    "note": "Listeners compare records across the P-Funk collective, including Standing on the Verge of Getting It On."
+  },
+  {
+    "genre": "p-funk",
+    "topics": [
+      "mastering"
+    ],
+    "title": "Restoring the first Funkadelic albums",
+    "url": "https://flamingomag.com/george-clinton-parliament-funkadelic/",
+    "source": "Flamingo",
+    "note": "The feature follows the restoration and remastering of the original tapes for Funkadelic’s first three albums."
+  },
+  {
+    "genre": "go-go",
+    "topics": [
+      "studies"
+    ],
+    "title": "Washington go-go · Conference presentations",
+    "url": "https://www.ethnomusicology.org/resource/resmgr/2016_annual_meeting/abstract_book_final_11.02.16.pdf#page=101",
+    "source": "Society for Ethnomusicology",
+    "note": "The annual meeting abstracts introduce musical demonstrations of the rhythmic and percussion practices behind Washington go-go."
+  },
+  {
+    "genre": "go-go",
+    "topics": [
+      "forums",
+      "discussions"
+    ],
+    "title": "Is DC still making go-go?",
+    "url": "https://www.reddit.com/r/washingtondc/comments/ox6cgq",
+    "source": "r/washingtondc",
+    "note": "Washington listeners discuss contemporary bands, including the go-go influence on Black Alley."
+  },
+  {
+    "genre": "alternative-randb",
+    "topics": [
+      "sound-design",
+      "synths",
+      "vst"
+    ],
+    "title": "How Frank Ocean Created “In My Room”",
+    "url": "https://reverbmachine.com/blog/how-frank-ocean-created-in-my-room/",
+    "source": "Reverb Machine",
+    "note": "The updated reconstruction uses Arturia OP-Xa V to spread synth voices across the stereo field and filters a square wave for the low end."
+  },
+  {
+    "genre": "alternative-randb",
+    "topics": [
+      "cables",
+      "mixing"
+    ],
+    "title": "Inside Track: The Weeknd",
+    "url": "https://www.soundonsound.com/techniques/inside-track-weeknd",
+    "source": "Sound On Sound",
+    "note": "The session breakdown follows a parallel vocal compression path into a group track that feeds five effects sends."
+  },
+  {
+    "genre": "alternative-randb",
+    "topics": [
+      "groups"
+    ],
+    "title": "Majid Jordan · Artist biography",
+    "url": "https://www.allmusic.com/artist/majid-jordan-mn0003153635",
+    "source": "AllMusic",
+    "note": "The Toronto duo pair Majid Al Maskati’s vocals with Jordan Ullman’s production across alternative R&B and pop."
+  },
+  {
+    "genre": "p-funk",
+    "topics": [
+      "soundsystem",
+      "groups"
+    ],
+    "title": "George Clinton and P-Funk at YouTube Theater",
+    "url": "https://www.gratefulweb.com/articles/george-clinton-leads-monumental-jam-at-the-new-youtube-theater-in-hollywood-park/",
+    "source": "Grateful Web",
+    "note": "The Inglewood concert report describes Clinton’s rotating lineup, with four bassists and a horn section, and the theatre’s L-Acoustics system."
+  },
+  {
+    "genre": "p-funk",
+    "topics": [
+      "recording"
+    ],
+    "title": "George Clinton on 50 years of Mothership Connection",
+    "url": "https://wdet.org/2026/01/29/in-the-groove-funk-legend-george-clinton-looks-back-on-50-years-of-mothership-connection/",
+    "source": "WDET",
+    "note": "Clinton’s anniversary interview looks back at United Sound, the Detroit studio behind many Parliament and Funkadelic recordings."
+  },
+  {
+    "genre": "go-go",
+    "topics": [
+      "mastering",
+      "recording",
+      "production"
+    ],
+    "title": "Trouble Funk — Trouble Over Here, Trouble Over There",
+    "url": "https://www.chartsurfer.de/artist/trouble-funk/trouble-over-here-trouble-over-there-album_fhuhfh.html",
+    "source": "Chartsurfer",
+    "note": "The album credits separate recording duties from mastering by Steve Marcussen and identify Bootsy Collins among the producers."
+  },
+  {
+    "genre": "go-go",
+    "topics": [
+      "diy",
+      "soundsystem",
+      "cables",
+      "recording"
+    ],
+    "title": "The Unauthorized Audio History of Go-Go",
+    "url": "https://www.washingtonpost.com/archive/lifestyle/2003/11/21/the-unauthorized-audio-history-of-go-go/d183e39f-4379-4922-80ef-c2975995597f/",
+    "source": "The Washington Post",
+    "note": "The article traces Washington’s PA tapes back to live soundboards and explains how recording the board feed preserved the uninterrupted dance sets."
+  },
+  {
+    "genre": "go-go",
+    "topics": [
+      "synths",
+      "sound-design"
+    ],
+    "title": "Grooves for the People",
+    "url": "https://www.historians.org/perspectives-article/grooves-for-the-people-go-go-the-musical-pride-of-dc-september-2017/",
+    "source": "American Historical Association",
+    "note": "Follow the change in go-go arrangements as bands added rototoms and used a synthesizer for parts once handled by horns."
+  },
+  {
+    "genre": "frat-rap",
+    "topics": [
+      "mixing",
+      "mastering"
+    ],
+    "title": "Sammy Adams — Driving Me Crazy",
+    "url": "https://mixandmastermysong.com/about/",
+    "source": "Matty Harris",
+    "note": "The engineer’s portfolio identifies his mixing and mastering work on the Boston’s Boy single."
+  },
+  {
+    "genre": "frat-rap",
+    "topics": [
+      "diy",
+      "vst",
+      "mixing"
+    ],
+    "title": "Matty Harris on mixing Sammy Adams",
+    "url": "https://soundbetter.com/profiles/9945-matty-harris",
+    "source": "SoundBetter",
+    "note": "Harris discusses the Sammy Adams sessions and lists his studio tools, including Kii Three monitors, a Dangerous Music compressor and Soundtoys plug-ins."
+  },
+  {
+    "genre": "frat-rap",
+    "topics": [
+      "sound-design"
+    ],
+    "title": "Chiddy Bang — Breakfast",
+    "url": "https://www.rapreviews.com/2013/02/chiddy-bang-breakfast/",
+    "source": "RapReviews",
+    "note": "The review compares the video-game textures in Run It Back with the melodic electronic effects in Baby Roulette."
+  },
+  {
+    "genre": "go-go",
+    "topics": [
+      "performance",
+      "diy",
+      "production"
+    ],
+    "title": "Washington go-go on a 4×4 pad controller",
+    "url": "https://fingerdrum.io/genres/go-go",
+    "source": "Fingerdrum",
+    "note": "Compare a Chuck Brown pocket with Rare Essence-style crank and bounce beat in three finger-drumming demonstrations."
+  },
+  {
+    "genre": "sample-drill",
+    "topics": [
+      "diy",
+      "sound-design",
+      "production"
+    ],
+    "title": "Sample drill in German rap · FL Studio 20",
+    "url": "https://www.youtube.com/watch?v=GNspZWsmz8w",
+    "source": "YouTube",
+    "note": "The German tutorial turns a sample into a drill beat in FL Studio and lists the FLkey 37 MIDI keyboard among the producer’s tools."
+  },
+  {
+    "genre": "go-go",
+    "topics": [
+      "recording",
+      "sound-design"
+    ],
+    "title": "Go-Go 101 · All 4 U in the studio",
+    "url": "https://www.amis.org/post/go-go-101",
+    "source": "American Musical Instrument Society",
+    "note": "A session at American University introduces how a Washington go-go band layers percussion around a syncopated pulse."
+  }
+]

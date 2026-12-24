@@ -6,6 +6,16 @@ import {links} from '../src/lib/catalog.ts'
 // Public credit fields only. An album name containing "Remastered", a video
 // producer or a remix title cannot identify the engineer of the recording.
 const aliases:Record<string,[string,string]>={
+  'recording second engineer':['recording','Second recording engineer'],
+  'mixing second engineer':['mixing','Second mixing engineer'],
+  'assistant recording engineer':['recording','Assistant recording engineer'],
+  'assistant mixing engineer':['mixing','Assistant mixing engineer'],
+  'assistant producer':['production','Assistant producer'],
+  'associate producer':['production','Associate producer'],
+  'co- producer':['production','Co-production'],'co producer':['production','Co-production'],
+  'additional production':['production','Additional production'],
+  'song writer':['composition','Songwriting'], 'written by':['composition','Writing'],
+  'author':['composition','Author'],
   composer:['composition','Composition'],'composer lyricist':['composition','Composition and lyrics'],
   writer:['composition','Writing'],songwriter:['composition','Songwriting'],
   arranger:['composition','Arrangement'],arrangement:['composition','Arrangement'],
@@ -32,10 +42,13 @@ export function creditFields(notes:string[]){
   for(const raw of notes){
     const row=raw.trim().replace(/\s+/g,' ')
     const m=/^([\p{L} ,&/-]{3,110}):\s*(.{2,85})$/u.exec(row)
+      ?? /^(mixed(?: & mastered)? by|recorded by|mastered by|written by) ([\p{L}\p{M} .&’'-]{3,70})$/iu.exec(row)
     if(!m||/\b(video|clip|animation|film|camera|executive|visual|artwork|graphic|remix|cover art|directed)\b/i.test(m[1]))continue
     const name=m[2].trim()
     if(!/\p{L}/u.test(name)||/[<>℗©@#]|https?:|www\.|^d\.?r\.?$|\b(?:various artists|traditional|tradizionale|traditionell|unknown|public domain|copyright control|not (?:applicable|documented|available|listed)|n\/a|uncredited|anonymous|none|pending|unspecified|non music|no data)\b/i.test(name))continue
+    if(/^(?:rr|n[.]?n[.]?)$/i.test(name))continue
     const jobs=m[1].trim().toLowerCase().replace(/^mixed (?:&|and) mastered by$/,'mixed by, mastered by')
+      .replace(/^mix \/ master$/,'mixed by, mastered by')
     for(const job of jobs.split(/,\s*/)){
       if(!Object.hasOwn(aliases,job))continue
       const [topic,label]=aliases[job]
@@ -69,7 +82,7 @@ if(import.meta.main){
   }
   // The cache is split by collection pass. Keep earlier verified credits
   // when processing additional recordings from the same listening lists.
-  const passes=['tmp/round-video.jsonl','tmp/next-video.jsonl']
+  const passes=['tmp/round-video.jsonl','tmp/next-video.jsonl','tmp/tide-video.jsonl']
   const clips=passes.flatMap(path=>read(path,'utf8').trim().split('\n').filter(Boolean))
   const rows=[]
   for(const line of clips){

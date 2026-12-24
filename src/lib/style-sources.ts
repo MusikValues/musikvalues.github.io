@@ -28,6 +28,16 @@ import next_threads from '../data/style-evidence-next-threads.json' with {type:'
 import next_african from '../data/style-evidence-next-african.json' with {type:'json'}
 import next_pop from '../data/style-evidence-next-pop.json' with {type:'json'}
 import next_latin from '../data/style-evidence-next-latin.json' with {type:'json'}
+import tideBands from '../data/style-evidence-tide-bands.json' with {type:'json'}
+import tideElectronic from '../data/style-evidence-tide-electronic.json' with {type:'json'}
+import tideWorld from '../data/style-evidence-tide-world.json' with {type:'json'}
+import tideTalk from '../data/style-evidence-tide-talk.json' with {type:'json'}
+import tideRecords from '../data/style-evidence-tide-records.json' with {type:'json'}
+import tideExtra from '../data/style-evidence-tide-extra.json' with {type:'json'}
+import tidePapers from '../data/style-evidence-tide-papers.json' with {type:'json'}
+import tideBeats from '../data/style-evidence-tide-beats.json' with {type:'json'}
+import tideDictionary from '../data/style-evidence-tide-dictionary.json' with {type:'json'}
+import shared from '../data/style-shared.json' with {type:'json'}
 import studies from '../data/style-evidence-round-studies.json' with {type:'json'}
 import local from '../data/style-evidence-round-local.json' with {type:'json'}
 import credits from '../data/style-credits.json' with {type:'json'}
@@ -40,8 +50,16 @@ import {topicNames,type Resource} from './catalog.ts'
 
 const batches=[electronic,bands,traditions,groups,tekno,dungeon,synth,ensemble,waveElectronic,waveEnsemble,stage,threads,
   acoustic,rock,dance,lessons,global,hiphop,pop,studies,local,
-  next_spatial,next_ensembles,next_electronic,next_acoustic,next_bands,next_studies,next_threads,next_african,next_pop,next_latin]
+  next_spatial,next_ensembles,next_electronic,next_acoustic,next_bands,next_studies,next_threads,next_african,next_pop,next_latin,
+  tideBands,tideElectronic,tideWorld,tideTalk,tideRecords,tideExtra,tidePapers,tideBeats,tideDictionary]
 const dedicated=batches.flat().map(({genre,...r})=>({...r,genres:[genre]}))
+// Some references cover multiple named styles. Keep one bookmark and one URL check.
+const byAddress=new Map(dedicated.map(r=>[r.url,r]))
+for(const {genre,url} of shared){
+  const record=byAddress.get(url)
+  if(!record||record.genres.includes(genre))throw Error('Invalid shared source '+genre+' '+url)
+  record.genres.push(genre)
+}
 export const editorial:Resource[]=[...dedicated,...credits,...youtube].map(r=>({
   ...r,id:'evidence-'+createHash('sha256').update(r.url).digest('hex').slice(0,20)
 }))

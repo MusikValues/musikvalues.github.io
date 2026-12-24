@@ -15,6 +15,8 @@ import lessons from '../src/data/style-evidence-round-lessons.json' with {type:'
 import {musicFor} from '../src/lib/music.ts'
 import credits from '../src/data/style-credits.json' with {type:'json'}
 import threads from '../src/data/style-evidence-wave-threads.json' with {type:'json'}
+import moreThreads from '../src/data/style-evidence-tide-talk.json' with {type:'json'}
+import shared from '../src/data/style-shared.json' with {type:'json'}
 import {contributions,scienceFor} from '../src/lib/science.ts'
 import assigned from '../src/data/style-evidence-research.json' with {type:'json'}
 
@@ -50,13 +52,31 @@ test('recording notes refer to the same track in every style and discussion link
     assert.ok([...scene,...roots,...commercial].some(p=>p.direct?.url===item.url),id)
     assert.match(item.url,/\.bandcamp\.com\/track\//)
   }
-  for(const item of threads){
+  for(const item of [...threads,...moreThreads]){
     assert.deepEqual(item.topics,['discussions'])
     assert.equal(item.url.split('#')[0],'https://en.wikipedia.org/wiki/Talk:'+entries.get(item.genre)?.wiki)
     assert.ok(new URL(item.url).hash.length>1)
   }
 })
+test('one shared destination keeps its bookmark across every cited genre',()=>{
+  for(const {genre,url} of shared){
+    const records=editorial.filter(r=>r.url===url)
+    assert.equal(records.length,1,url)
+    const [item]=records
+    assert.ok(item.genres.length>1&&item.genres.includes(genre),genre)
+    assert.equal(new Set(item.genres).size,item.genres.length)
+    const saved=evidenceLibrary.find(r=>r.id===item.id)
+    assert.deepEqual(saved?.styles,item.genres)
+  }
+  const study=editorial.find(s=>s.url.endsWith('13662716.2021.2007758#page=24'))
+  assert.ok(study?.genres.includes('euro-trance')&&study.genres.includes('vocal-trance'))
+})
 test('recording credits require named audio roles and an exact catalog link',()=>{
+  assert.deepEqual(creditFields(['Recording Second Engineer: Józef','Assistant Mixing Engineer: Pilar',
+    'Co- Producer: Noa','Mixed & Mastered by Lukinich Attila','Author: Rr']).map(r=>[r.label,r.people]),[
+      ['Second recording engineer',['Józef']],['Assistant mixing engineer',['Pilar']],
+      ['Co-production',['Noa']],['Mixing',['Lukinich Attila']],['Mastering',['Lukinich Attila']]
+    ])
   assert.deepEqual(creditFields(['Video Producer: Person','Executive producer: Person','Mastering: Unknown',
     'Mixing styles','Remaster 2022','Film director, producer: Person','Composer: Traditional',
     'Producer: Not Documented','Composer: D.R.','Writer: Traditionell','Composer: Tradizionale']),[])
