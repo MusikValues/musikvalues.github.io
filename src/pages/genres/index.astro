@@ -10,10 +10,13 @@ import {listening} from '../../lib/listening'
 import {genrePath,path} from '../../lib/path'
 const support=new Map(indexEntries.map(entry=>{
   const {selected,pointed}=listening(entry)
-  return [entry.id,{selected:selected.join(' '),pointed:pointed.join(' '),count:selected.length}]
+  const missing=selected.length>=16&&selected.length<18
+    ? Object.keys(topicNames).filter(k=>!selected.includes(k)).map(k=>topicNames[k]).join(' · ')
+    : ''
+  return [entry.id,{selected:selected.join(' '),pointed:pointed.join(' '),count:selected.length,missing}]
 }))
 const areaOf=(topic:string)=>Object.keys(sections).find(id=>Object.hasOwn(sections[id as keyof typeof sections].topics,topic))
-const shortcuts=['vst','soundsystem','diy','cables','mastering','forums','groups','discussions']
+const shortcuts=['vst','soundsystem','diy','cables','mastering','studies','innovation','forums','groups','discussions']
 ---
 <Site title="Genres" active="genres">
   <Hero title="Genres" label="Music directory">
@@ -66,6 +69,7 @@ const shortcuts=['vst','soundsystem','diy','cables','mastering','forums','groups
       <select aria-label="Coverage" id="scope-select">
         <option value="">All entries</option><option value="guide">Full guides</option><option value="index">Index entries</option>
         <option value="complete">Direct sources in all 18 topics</option>
+        <option value="near">One or two topics left</option>
         <option value="pending">Still needs direct sources</option>
       </select>
       <select aria-label="Topic" id="topic-select">
@@ -85,7 +89,11 @@ const shortcuts=['vst','soundsystem','diy','cables','mastering','forums','groups
     {fullIndex.map(g=><a href={genrePath(g.id)} data-id={g.id} data-family={g.family} data-kind={g.guide?'guide':'index'} data-subgenre={g.guide&&g.family!==g.id?'yes':undefined}
       data-direct={support.get(g.id)?.selected} data-profile={support.get(g.id)?.pointed}
       data-new={newStyles.has(g.id)?'true':'false'} data-search={[g.name,g.id,...g.aliases,groups[g.family]].join(' ')}>
-        <strong>{g.name}</strong><small>{g.id===g.family?'Genre':groups[g.family]}<span>{g.guide?'Full guide':support.get(g.id)?.count+' / 18 direct'}</span></small>
+        <strong>{g.name}</strong>
+        <small>{g.id===g.family?'Genre':groups[g.family]}
+          <span>{g.guide?'Full guide':support.get(g.id)?.count+' / 18 direct'}</span>
+          {support.get(g.id)?.missing&&<span class="needs">Needs direct sources for {support.get(g.id)?.missing}</span>}
+        </small>
       </a>)}
   </section>
   <p class="notice" id="no-results" hidden>No matching genres. <button>Clear search</button></p>
@@ -147,7 +155,9 @@ const shortcuts=['vst','soundsystem','diy','cables','mastering','forums','groups
       const {row,text,directTopics}=entry
       const guide=row.dataset.kind==='guide'
       const complete=guide||directTopics.length===18
-      const inScope=scope.value==='complete'?complete:scope.value==='pending'?!complete:!scope.value||row.dataset.kind===scope.value
+      const inScope=scope.value==='complete'?complete
+        :scope.value==='near'?!complete&&directTopics.length>=16
+        :scope.value==='pending'?!complete:!scope.value||row.dataset.kind===scope.value
       const direct=directFor(entry,topic.value)
       const profile=row.dataset.profile?.split(' ').includes(topic.value)
       const match=support.value==='direct'?direct:support.value==='profile'?profile:support.value==='missing'?!direct&&!profile:direct||profile
@@ -268,6 +278,7 @@ const shortcuts=['vst','soundsystem','diy','cables','mastering','forums','groups
   #browse-filter select{border:1px solid var(--rule);border-radius:4px;padding:8px 12px;color:var(--paper);background:var(--ink);max-width:100%}
   #alphabet small{text-align:right;font-size:14px}
   #alphabet small span{display:block;color:var(--fade);font-size:13px}
+  #alphabet small .needs{max-width:175px;color:var(--paper);overflow-wrap:anywhere}
   #alphabet [data-kind=guide] span{color:var(--mint)}
   #alphabet strong{overflow-wrap:anywhere}
   @media(max-width:500px){.viewbar .tabs{gap:0 12px}.viewbar .tabs button{font-size:15px}}

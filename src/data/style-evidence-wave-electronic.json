@@ -815,10 +815,10 @@
     "topics": [
       "studies"
     ],
-    "title": "Assessing the Impact of Music Recommendation Diversity on Listeners",
-    "url": "https://iris.uniroma1.it/retrieve/42747f3c-508c-4c8b-bd5c-0941c80e2b5f/Porcaro_Assessing_2024.pdf#page=38",
-    "source": "Sapienza University of Rome · Research archive",
-    "note": "Table 7 includes raggatek among 165 subgenres sampled to build a listening study. The researchers report effects across the recommendations as a whole."
+    "title": "Assessing the Impact of Music Recommendation Diversity on Listeners: A Longitudinal Study",
+    "url": "https://arxiv.org/pdf/2212.00592#page=45",
+    "source": "Porcaro, Gómez & Castillo · arXiv",
+    "note": "Table 7 lists this style among 165 subgenres used to sample tracks. Page 12 explains how the authors screened for popularity. The study reports listener responses across playlists, with no separate effect estimate for each style."
   },
   {
     "genre": "dance",

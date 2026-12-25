@@ -42,6 +42,13 @@ import rigStage from '../data/style-evidence-rig-stage.json' with {type:'json'}
 import rigSessions from '../data/style-evidence-rig-sessions.json' with {type:'json'}
 import rigRecords from '../data/style-evidence-rig-records.json' with {type:'json'}
 import rigCommunities from '../data/style-evidence-rig-communities.json' with {type:'json'}
+import orbitGear from '../data/style-evidence-orbit-gear.json' with {type:'json'}
+import orbitLive from '../data/style-evidence-orbit-live.json' with {type:'json'}
+import orbitRock from '../data/style-evidence-orbit-rock.json' with {type:'json'}
+import orbitElectronic from '../data/style-evidence-orbit-electronic.json' with {type:'json'}
+import orbitStudio from '../data/style-evidence-orbit-studio.json' with {type:'json'}
+import orbitPa from '../data/style-evidence-orbit-pa.json' with {type:'json'}
+import orbitScholar from '../data/style-evidence-orbit-scholar.json' with {type:'json'}
 import shared from '../data/style-shared.json' with {type:'json'}
 import studies from '../data/style-evidence-round-studies.json' with {type:'json'}
 import local from '../data/style-evidence-round-local.json' with {type:'json'}
@@ -57,7 +64,8 @@ const batches=[electronic,bands,traditions,groups,tekno,dungeon,synth,ensemble,w
   acoustic,rock,dance,lessons,global,hiphop,pop,studies,local,
   next_spatial,next_ensembles,next_electronic,next_acoustic,next_bands,next_studies,next_threads,next_african,next_pop,next_latin,
   tideBands,tideElectronic,tideWorld,tideTalk,tideRecords,tideExtra,tidePapers,tideBeats,tideDictionary,
-  rigPlugins,rigStage,rigSessions,rigRecords,rigCommunities]
+  rigPlugins,rigStage,rigSessions,rigRecords,rigCommunities,
+  orbitGear,orbitLive,orbitRock,orbitElectronic,orbitStudio,orbitPa,orbitScholar]
 const dedicated=batches.flat().map(({genre,...r})=>({...r,genres:[genre]}))
 // Some references cover multiple named styles. Keep one bookmark and one URL check.
 const byAddress=new Map(dedicated.map(r=>[r.url,r]))

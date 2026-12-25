@@ -4,6 +4,7 @@ import {indexEntries,styleProfile} from '../src/lib/genre-index.ts'
 import {links,topicNames} from '../src/lib/catalog.ts'
 import {listening} from '../src/lib/listening.ts'
 import {editorial,evidenceLibrary,profileSources} from '../src/lib/style-sources.ts'
+import liveSources from '../src/data/style-evidence-orbit-live.json' with {type:'json'}
 import {sources} from '../src/lib/source-list.ts'
 import {linkKey} from '../src/lib/source-status.ts'
 import {pointers} from '../scripts/style-sections.ts'
@@ -24,6 +25,24 @@ import assigned from '../src/data/style-evidence-research.json' with {type:'json
 
 const entries=new Map(indexEntries.map(e=>[e.id,e]))
 const checked=new Set(sources.map(s=>linkKey(s.url)))
+test('a shared listening study links to the sampled styles and explains the limits of the results',()=>{
+  const rows=editorial.filter(r=>r.url==='https://arxiv.org/pdf/2212.00592#page=45')
+  assert.equal(rows.length,1)
+  const [study]=rows
+  for(const id of ['raggatek','nitzhonot','doomcore'])assert.ok(study.genres.includes(id))
+  assert.ok(!study.genres.includes('euro-house'))
+  assert.deepEqual(study.topics,['studies'])
+  assert.match(study.note,/Table 7/)
+  assert.match(study.note,/across playlists/)
+})
+
+test('live set listings without audio credits stay in performance and archives',()=>{
+  for(const genre of ['zenonesque','slap-house','melodic-dubstep']){
+    const listing=liveSources.find(r=>r.genre===genre&&r.url.includes('youtube.com'))
+    assert.deepEqual(listing?.topics,['performance','archives'])
+  }
+})
+
 test('style-specific resources reach the right guide, bookmark index and source checker',()=>{
   const existing=new Set([...links,...contributions].map(r=>r.url))
   const ids=new Set(evidenceLibrary.map(r=>r.id))
