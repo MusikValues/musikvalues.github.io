@@ -9,11 +9,11 @@ import {fullIndex,groups,indexEntries} from '../../lib/genre-index'
 import {listening} from '../../lib/listening'
 import {genrePath,path} from '../../lib/path'
 const support=new Map(indexEntries.map(entry=>{
-  const {selected,pointed}=listening(entry)
+  const {selected,pointed,instruments}=listening(entry)
   const missing=selected.length>=16&&selected.length<18
     ? Object.keys(topicNames).filter(k=>!selected.includes(k)).map(k=>topicNames[k]).join(' · ')
     : ''
-  return [entry.id,{selected:selected.join(' '),pointed:pointed.join(' '),count:selected.length,missing}]
+  return [entry.id,{selected:selected.join(' '),pointed:pointed.join(' '),count:selected.length,missing,instruments:instruments.join(' ')}]
 }))
 const areaOf=(topic:string)=>Object.keys(sections).find(id=>Object.hasOwn(sections[id as keyof typeof sections].topics,topic))
 const shortcuts=['vst','soundsystem','diy','cables','mastering','studies','innovation','forums','groups','discussions']
@@ -38,6 +38,7 @@ const shortcuts=['vst','soundsystem','diy','cables','mastering','studies','innov
     <div>{shortcuts.map(id=><a href={path('genres/?view=all&topic='+id+'&source=direct')} data-topic={id}>
       {topicNames[id]} <sup></sup>
     </a>)}</div>
+    <a id="instrument-link" href={path('genres/?view=all&coverage=instruments')}>Compare instruments and gear →</a>
   </div>
   <section id="families" aria-label="Genre families">
     {families.map(g=><article class="family" data-id={g.id}>
@@ -70,6 +71,7 @@ const shortcuts=['vst','soundsystem','diy','cables','mastering','studies','innov
         <option value="">All entries</option><option value="guide">Full guides</option><option value="index">Index entries</option>
         <option value="complete">Direct sources in all 18 topics</option>
         <option value="near">One or two topics left</option>
+        <option value="instruments">Instrument comparisons</option>
         <option value="pending">Still needs direct sources</option>
       </select>
       <select aria-label="Topic" id="topic-select">
@@ -83,11 +85,12 @@ const shortcuts=['vst','soundsystem','diy','cables','mastering','studies','innov
         <option value="missing">Needs a source</option>
       </select>
     </div>
-    <small>Full guides cover 18 topics directly. Pick a topic to find direct sources, sections in style profiles or gaps you can help fill.</small>
+    <small>Full guides cover 18 topics directly. Instrument comparisons pair a style guide with a separate reference for gear, plug-ins or stage sound.</small>
   </div>
   <section id="alphabet" hidden aria-label="All styles">
     {fullIndex.map(g=><a href={genrePath(g.id)} data-id={g.id} data-family={g.family} data-kind={g.guide?'guide':'index'} data-subgenre={g.guide&&g.family!==g.id?'yes':undefined}
       data-direct={support.get(g.id)?.selected} data-profile={support.get(g.id)?.pointed}
+      data-instruments={support.get(g.id)?.instruments||undefined}
       data-new={newStyles.has(g.id)?'true':'false'} data-search={[g.name,g.id,...g.aliases,groups[g.family]].join(' ')}>
         <strong>{g.name}</strong>
         <small>{g.id===g.family?'Genre':groups[g.family]}
@@ -127,6 +130,15 @@ const shortcuts=['vst','soundsystem','diy','cables','mastering','studies','innov
   const directFor=({row,directTopics}:typeof rows[number],id:string)=>row.dataset.kind==='guide'||directTopics.includes(id)
   // Count the same in-scope styles as the A–Z topic filter, once the country is known.
   function prepareShortcuts(){
+    const gear=document.querySelector<HTMLAnchorElement>('#instrument-link')
+    if(gear?.href){
+      gear.hidden=!rows.some(({row})=>row.dataset.instruments)
+      const url=new URL(gear.href)
+      if(code)url.searchParams.set('country',code)
+      gear.href=url.href
+    }
+    const near=scope.querySelector<HTMLOptionElement>('option[value=near]')
+    if(near)near.hidden=!rows.some(r=>[16,17].includes(r.directTopics.length))
     for(const link of shortcuts.querySelectorAll<HTMLAnchorElement>('a[data-topic]')){
       const count=rows.filter(entry=>directFor(entry,link.dataset.topic!)).length
       link.hidden=!count
@@ -143,8 +155,13 @@ const shortcuts=['vst','soundsystem','diy','cables','mastering','studies','innov
   function filter(){
     const q=norm(find.value)
     const showGrid=!q && mode==='families'&&!family.value&&!scope.value&&!topic.value
-    support.hidden=!topic.value
-    if(!topic.value)support.value=''
+    const comparing=scope.value==='instruments'
+    support.hidden=!topic.value||comparing
+    if(support.hidden)support.value=''
+    for (const option of Array.from(topic.options)) {
+      if(option.value)option.disabled=comparing&&!['diy','vst','soundsystem','cables'].includes(option.value)
+    }
+    if(comparing&&topic.selectedOptions[0]?.disabled)topic.value=''
     const extended=!!q||mode==='all'||mode==='families'
     filters.hidden=showGrid||!extended
     grid.hidden=!showGrid
@@ -156,13 +173,14 @@ const shortcuts=['vst','soundsystem','diy','cables','mastering','studies','innov
       const guide=row.dataset.kind==='guide'
       const complete=guide||directTopics.length===18
       const inScope=scope.value==='complete'?complete
+        :comparing?!!row.dataset.instruments&&(!topic.value||row.dataset.instruments.split(' ').includes(topic.value))
         :scope.value==='near'?!complete&&directTopics.length>=16
         :scope.value==='pending'?!complete:!scope.value||row.dataset.kind===scope.value
       const direct=directFor(entry,topic.value)
       const profile=row.dataset.profile?.split(' ').includes(topic.value)
-      const match=support.value==='direct'?direct:support.value==='profile'?profile:support.value==='missing'?!direct&&!profile:direct||profile
+      const match=comparing|| (support.value==='direct'?direct:support.value==='profile'?profile:support.value==='missing'?!direct&&!profile:direct||profile)
       if(!guide){
-        const anchor=topic.selectedOptions[0]?.dataset.anchor??''
+        const anchor=topic.selectedOptions[0]?.dataset.anchor||(comparing&&row.dataset.instruments?'diy-'+row.dataset.instruments.split(' ')[0]:'')
         if(row.hash.slice(1)!==anchor)row.hash=anchor
       }else if(topic.value||row.hash==='#caption'){
         const area=topic.selectedOptions[0]?.dataset.anchor?.split('-')[0]
@@ -269,6 +287,7 @@ const shortcuts=['vst','soundsystem','diy','cables','mastering','studies','innov
   #direct-topics a{display:inline-block;padding:8px 0;white-space:nowrap}
   #direct-topics a:hover,#direct-topics a:focus-visible{text-decoration:underline;text-underline-offset:4px}
   #direct-topics sup{color:var(--mint);font-size:.75em}
+  #instrument-link{color:var(--mint)}
   @media(max-width:600px){
     #direct-topics div{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}
     #direct-topics a{white-space:normal;font-size:16px;min-height:40px}

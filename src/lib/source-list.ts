@@ -5,6 +5,7 @@ import {market} from './market.ts'
 import {references} from './science.ts'
 import {timelineStories} from './timeline.ts'
 import {editorial,profileSources} from './style-sources.ts'
+import {instrumentLibrary} from './listening.ts'
 import {linkKey,type Source} from './source-status.ts'
 
 const groups:Source[][]=[
@@ -13,6 +14,7 @@ const groups:Source[][]=[
   timelineStories.map(s=>({area:'Timeline',title:s.title,url:s.url})),
   editorial.map(c=>({area:'Style guides',title:c.title,url:c.url})),
   profileSources,
+  instrumentLibrary.map(g=>({area:'Instrument guides',title:g.title,url:g.url})),
   links.map(c=>({area:'Guides',title:c.title,url:c.url})),
   references.map(c=>({area:'Research',title:c.title,url:c.url})),
   market.map(c=>({area:'Market',title:c.name,url:c.url}))

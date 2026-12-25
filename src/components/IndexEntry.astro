@@ -12,6 +12,7 @@ import Ribbon from './Ribbon.astro'
 import StyleResearch from './StyleResearch.astro'
 import Listening from './Listening.astro'
 import {styleNews} from '../lib/news'
+import {instrumentHistory} from '../lib/style-sources'
 interface Props {entry:IndexEntry}
 const {entry:g}=Astro.props
 const refs=sources(g)
@@ -20,7 +21,7 @@ for(const pick of Object.values(musicFor(g.id)).flat()){
     name:new URL(pick.reference).hostname.replace(/^www\./,''),title:[pick.artist,pick.title].filter(Boolean).join(' — '),url:pick.reference
   })
 }
-const {guide,prompt,areas,selected,pointed}=listening(g)
+const {guide,prompt,areas,selected,pointed,instruments}=listening(g)
 const related=nearby(g)
 const i=Object.keys(groups).indexOf(g.family)
 const tint=colors[i%colors.length]
@@ -71,6 +72,7 @@ const number=Number.parseInt(g.mbid.slice(0,6),16)
     <a href={reportPath('source',g.name,genrePath(g.id))}>Suggest a source →</a>
   </div>
   <p class="explain">Direct sources include performances, research and tagged archives. Profile links point to sections of a longer guide. A listening exercise or equipment suggestion makes no claim about the artist’s setup.</p>
+  {instruments.length>0&&<p class="explain">Instrument comparisons pair a passage from the {g.name} guide with a technical reference. They are separate from the direct source count. Some tools require a purchase.</p>}
   <div class="view-options world-only">
     <label><input id="style-only" type="checkbox"/> Only topics with direct sources or profile sections</label>
     <a href={genrePath(guide.id)}>Compare with {guide.name} →</a>
@@ -84,19 +86,25 @@ const number=Number.parseInt(g.mbid.slice(0,6),16)
       </a>
     </div>
     <div class="topic-grid">
-      {area.topics.map(({search,record,exact,example,technique,techniqueTerm,direction,performance,selected:hasSource,cue})=><div
+      {area.topics.map(({search,record,exact,example,technique,techniqueTerm,direction,performance,selected:hasSource,cue,instrument})=><div
         class="topic" data-supported={hasSource||!!direction?'yes':'no'} id={area.id+'-'+search.id}>
         <h4>{search.title}</h4>
         {search.id==='performance'&&<a class="local-only" href="#listen">Check the local selection ↑</a>}
-        {exact.map(item=><div class="dedicated">
+        {exact.map(item=>{
+          const history=instrumentHistory.get(item.url)
+          return <div class="dedicated">
+          {history&&<a class="own" href={history.url} target="_blank" rel="noopener noreferrer">
+            <Thumbnail item={history}/>
+            <span><small>{g.name} · Original instrument</small>{history.title} ↗</span>
+          </a>}
           <a class="own" href={item.url} target="_blank" rel="noopener noreferrer">
             <Thumbnail item={item}/>
-            <span><small>{g.name} · {item.source}</small>{item.title} ↗
+            <span><small>{history?'Virtual counterpart':g.name} · {item.source}</small>{item.title} ↗
             <span class="context">{item.note}</span></span>
           </a>
           <Save title={item.title} url={item.url} source={item.source} kind={item.id.startsWith('paper-')?'Article':'Resource'}
             catalogId={item.id.startsWith('paper-')?undefined:item.id}/>
-        </div>)}
+        </div>})}
         {performance&&!exact.some(i=>i.url===performance.url)&&<a class="own" href={performance.url} target="_blank" rel="noopener noreferrer">
           <Thumbnail item={performance}/>
           <span><small>{g.name} · <span class="local-only">World selection · </span>Recording</small>{performance.title} ↗</span>
@@ -113,14 +121,27 @@ const number=Number.parseInt(g.mbid.slice(0,6),16)
         {cue&&<a class="exercise world-only" href={cue.url} target="_blank" rel="noopener noreferrer">
           <span><small>Listening exercise · {g.name}</small>{cue.title} ↗<span class="context">{cue.note}</span></span>
         </a>}
-        {!hasSource&&!direction&&!record&&<a class:list={['starting-point',{'local-only':cue}]} href={area.anchor.url} target="_blank" rel="noopener noreferrer">
+        {instrument&&<div class="dedicated instrument">
+          <a class="own" href={instrument.profile} target="_blank" rel="noopener noreferrer">
+            <span><small>{g.name} · Instrument comparison</small>
+              Find “{instrument.keyword}” in {instrument.heading} ↗</span>
+          </a>
+          <a href={instrument.guide.url} target="_blank" rel="noopener noreferrer">
+            <Thumbnail item={instrument.guide}/>
+            <span><small>{instrument.guide.source}</small>{instrument.guide.title} ↗
+              <span class="context">{instrument.guide.note}</span></span>
+          </a>
+          <Save title={instrument.guide.title} url={instrument.guide.url} source={instrument.guide.source}
+            catalogId={'instrument-'+instrument.guide.id} kind="Resource"/>
+        </div>}
+        {!hasSource&&!direction&&!record&&!instrument&&<a class:list={['starting-point',{'local-only':cue}]} href={area.anchor.url} target="_blank" rel="noopener noreferrer">
           <span><small>{g.name} · Background</small>{area.anchor.title} ↗</span>
         </a>}
-        {!hasSource&&!direction&&example&&<a class="world-only" href={example.url} target="_blank" rel="noopener noreferrer">
+        {!hasSource&&!direction&&!instrument&&example&&<a class="world-only" href={example.url} target="_blank" rel="noopener noreferrer">
           <Thumbnail item={example}/>
           <span><small>Compare · {guide.name}</small>{example.title} ↗</span>
         </a>}
-        {technique&&<a href={technique.url} target="_blank" rel="noopener noreferrer">
+        {technique&&(!instrument||techniqueTerm)&&<a href={technique.url} target="_blank" rel="noopener noreferrer">
           <Thumbnail item={technique}/>
           <span><small>Technical guide · {technique.source}</small>{technique.title} ↗
             {techniqueTerm&&<span class="context">Related to “{techniqueTerm}” in the {g.name} track guide.</span>}

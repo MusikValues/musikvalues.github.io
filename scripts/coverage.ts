@@ -67,5 +67,13 @@ for(const topic of topics){
   const url='https://musikvalues.github.io/genres/?view=all&coverage=index&topic='+topic+'&source=missing'
   lines.push('| '+[topicNames[topic],direct,partial,'['+(rows.length-direct-partial)+']('+url+')'].join(' | ')+' |')
 }
+lines.push('','## Instrument comparisons','',
+  'Across '+entries.filter(e=>e.instruments.length).length+' styles, '+allTopics.filter(t=>t.instrument).length+
+  ' topics pair a named instrument or technique in the style guide with a separate equipment reference. These comparisons do not increase the direct count. They can overlap with profile links.','',
+  '| Topic | Styles with comparisons |','| --- | ---: |')
+for(const topic of ['vst','soundsystem','diy','cables']){
+  const count=entries.filter(e=>e.instruments.includes(topic)).length
+  lines.push('| '+topicNames[topic]+' | ['+count+'](https://musikvalues.github.io/genres/?view=all&coverage=instruments&topic='+topic+') |')
+}
 writeFileSync('COVERAGE.md',lines.join('\n')+'\n')
 console.log('Coverage report saved for '+styles.length+' styles.')

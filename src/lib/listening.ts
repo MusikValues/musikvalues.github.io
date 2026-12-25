@@ -8,8 +8,9 @@ import {byId, links, type Resource, sections, type Section} from './catalog.ts'
 import {discovery, sources, styleProfile, type IndexEntry} from './genre-index.ts'
 import {focusFor} from './guides.ts'
 import {references} from './science.ts'
-import {directionFor,editorial,projectFor} from './style-sources.ts'
+import {directionFor,editorial,projectFor,sourceForStyle} from './style-sources.ts'
 import {musicFor} from './music.ts'
+import {buildInstrumentGuides} from './instrument-guides.ts'
 
 // A musical comparison is a listening suggestion, never a taxonomy or a credit.
 export const choices = [...bands,...regional,...electronic,...traditions]
@@ -32,7 +33,10 @@ for (const [style,key,topics] of direct as [string,string,string[]][]) {
   }
   for (const t of topics) assign(style,t,item)
 }
-for(const item of editorial)for(const id of item.genres)for(const topic of item.topics)assign(id,topic,item)
+for(const item of editorial)for(const id of item.genres){
+  const ref=sourceForStyle(item,id)
+  for(const topic of item.topics)assign(id,topic,ref)
+}
 const crossReferences=new Map((additionalTopics as [string,string,string[]][]).map(([id,url,topics])=>[id+'|'+url,topics]))
 for(const ref of references){
   if(!prompts.has(ref.genre))continue
@@ -44,6 +48,7 @@ for(const ref of references){
   crossReferences.delete(key)
 }
 if(crossReferences.size)throw Error('Missing linked research '+[...crossReferences.keys()][0])
+export const {instrumentFor,instrumentLibrary}=buildInstrumentGuides((id,topic)=>byTopic.has(id+'/'+topic))
 
 // A recording can anchor a listening exercise without documenting who mixed
 // it, which software they used, or which speaker design the artist owns.
@@ -103,16 +108,18 @@ export function listening(entry:IndexEntry) {
       if(example)seen.add(example.url)
       const performance=search.id==='performance'?tracks[0]:undefined
       const selected=!!exact.length||!!performance||search.id==='archives'&&!!record
-      const cue=!selected&&!direction&&tracks.length&&cues[search.id]
+      const instrument=!selected?instrumentFor(entry.id,search.id):undefined
+      const cue=!selected&&!direction&&!instrument&&tracks.length&&cues[search.id]
         ?{...tracks[nextTrack++%tracks.length],note:cues[search.id]}:undefined
       return {search,record:record&&uniqueRecord(record.url,exact)?record:undefined,exact,example,
         technique:technique&&uniqueRecord(technique.url,exact)?technique:undefined,
-        direction,performance,selected,cue,techniqueTerm:project?.[1]}
+        direction,performance,selected,cue,instrument,techniqueTerm:project?.[1]}
     })
     return {id,name:section.name,anchor:anchors[id as Section],topics}
   })
   const topics=areas.flatMap(a=>a.topics)
   return {guide:byId.get(guide)!,prompt,areas,
+    instruments:topics.filter(t=>t.instrument).map(t=>t.search.id),
     selected:topics.filter(t=>t.selected).map(t=>t.search.id),
     pointed:topics.filter(t=>!t.selected&&t.direction).map(t=>t.search.id)}
 }

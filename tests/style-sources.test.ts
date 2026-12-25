@@ -2,7 +2,6 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import {indexEntries,styleProfile} from '../src/lib/genre-index.ts'
 import {links,topicNames} from '../src/lib/catalog.ts'
-import {listening} from '../src/lib/listening.ts'
 import {editorial,evidenceLibrary,profileSources} from '../src/lib/style-sources.ts'
 import liveSources from '../src/data/style-evidence-orbit-live.json' with {type:'json'}
 import {sources} from '../src/lib/source-list.ts'
@@ -14,6 +13,9 @@ import {creditFields,creditRow} from '../scripts/track-credits.ts'
 import youtube from '../src/data/style-youtube-credits.json' with {type:'json'}
 import lessons from '../src/data/style-evidence-round-lessons.json' with {type:'json'}
 import {musicFor} from '../src/lib/music.ts'
+import {listening,instrumentFor,instrumentLibrary} from '../src/lib/listening.ts'
+import {instrumentMatches} from '../scripts/style-instruments.ts'
+import {instrumentHistory} from '../src/lib/style-sources.ts'
 import credits from '../src/data/style-credits.json' with {type:'json'}
 import threads from '../src/data/style-evidence-wave-threads.json' with {type:'json'}
 import moreThreads from '../src/data/style-evidence-tide-talk.json' with {type:'json'}
@@ -41,6 +43,52 @@ test('live set listings without audio credits stay in performance and archives',
     const listing=liveSources.find(r=>r.genre===genre&&r.url.includes('youtube.com'))
     assert.deepEqual(listing?.topics,['performance','archives'])
   }
+})
+
+test('virtual counterparts identify the instrument and the independent source about its role',()=>{
+  assert.equal(instrumentHistory.size,3)
+  for(const id of ['benga','mchiriku','mento']){
+    const vst=listening(entries.get(id)!).areas.flatMap(p=>p.topics).find(t=>t.search.id==='vst')!
+    const tools=vst.exact.filter(r=>instrumentHistory.get(r.url)?.genres.includes(id))
+    assert.ok(tools.length)
+    for(const tool of tools)assert.notEqual(instrumentHistory.get(tool.url)?.url,tool.url)
+  }
+})
+
+test('a shared rhythm library opens the same bookmark with a style-specific pattern name',()=>{
+  function entry(id:string){
+    return listening(entries.get(id)!).areas.flatMap(a=>a.topics).find(t=>t.search.id==='vst')!
+      .exact.find(r=>r.url.includes('handy-grooves-afro-latin-caribbean'))!
+  }
+  assert.equal(entry('chacarera').id,entry('danzon').id)
+  assert.match(entry('danzon').note,/Danzón.*18/)
+  assert.match(entry('chacarera').note,/Chacarera.*10/)
+})
+
+test('instrument comparisons require actual guide text and stay separate from direct sources',()=>{
+  assert.deepEqual(instrumentMatches([['Accordion',[]],['Setup',['Avoid accordion.', 'Without live drums.']]]),[])
+  assert.ok(!instrumentMatches([['Keys',['Use an electric piano.']]]).some(([id])=>id==='piano'))
+  assert.ok(!instrumentMatches([['Setup',['Use a kickstand.']]]).length)
+  const terms=instrumentMatches([['Band',['Try the accordion.']]])
+  assert.ok(terms.some(([id,h,w])=>id==='accordion'&&h==='Band'&&w==='accordion'))
+  assert.ok(instrumentFor('acoustic-blues','vst')?.keyword.toLowerCase()==='acoustic guitar')
+  const seen=new Set<string>()
+  for(const g of indexEntries){
+    const a=listening(g)
+    for(const t of a.areas.flatMap(p=>p.topics)){
+      assert.equal(a.instruments.includes(t.search.id),!!t.instrument)
+      if(!t.instrument)continue
+      const {guide,profile,heading}=t.instrument
+      assert.ok(!t.selected&&!t.exact.length&&!t.cue)
+      assert.ok(guide.topics.includes(t.search.id))
+      assert.equal(profile.split('#')[0],styleProfile(g))
+      assert.equal(decodeURIComponent(profile.split('#:~:text=')[1]),heading)
+      assert.ok(checked.has(linkKey(profile.split('#')[0])))
+      assert.ok(checked.has(linkKey(guide.url)))
+      seen.add(guide.url)
+    }
+  }
+  assert.deepEqual(seen,new Set(instrumentLibrary.map(t=>t.url)))
 })
 
 test('style-specific resources reach the right guide, bookmark index and source checker',()=>{

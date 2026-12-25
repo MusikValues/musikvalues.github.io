@@ -49,6 +49,20 @@ import orbitElectronic from '../data/style-evidence-orbit-electronic.json' with 
 import orbitStudio from '../data/style-evidence-orbit-studio.json' with {type:'json'}
 import orbitPa from '../data/style-evidence-orbit-pa.json' with {type:'json'}
 import orbitScholar from '../data/style-evidence-orbit-scholar.json' with {type:'json'}
+import relayPlugins from '../data/style-evidence-relay-plugins.json' with {type:'json'}
+import relayRecords from '../data/style-evidence-relay-records.json' with {type:'json'}
+import relayScholar from '../data/style-evidence-relay-scholar.json' with {type:'json'}
+import relaySignal from '../data/style-evidence-relay-signal.json' with {type:'json'}
+import relayWorld from '../data/style-evidence-relay-world.json' with {type:'json'}
+import relayBands from '../data/style-evidence-relay-bands.json' with {type:'json'}
+import relayExtras from '../data/style-evidence-relay-extras.json' with {type:'json'}
+import relayCredits from '../data/style-evidence-relay-credits.json' with {type:'json'}
+import relayStage from '../data/style-evidence-relay-stage.json' with {type:'json'}
+import relayMore from '../data/style-evidence-relay-more.json' with {type:'json'}
+import relayScenes from '../data/style-evidence-relay-scenes.json' with {type:'json'}
+import relayResearch from '../data/style-evidence-relay-research.json' with {type:'json'}
+import relayElectronic from '../data/style-evidence-relay-electronic.json' with {type:'json'}
+import instrumentProfiles from '../data/style-instruments.json' with {type:'json'}
 import shared from '../data/style-shared.json' with {type:'json'}
 import studies from '../data/style-evidence-round-studies.json' with {type:'json'}
 import local from '../data/style-evidence-round-local.json' with {type:'json'}
@@ -65,17 +79,37 @@ const batches=[electronic,bands,traditions,groups,tekno,dungeon,synth,ensemble,w
   next_spatial,next_ensembles,next_electronic,next_acoustic,next_bands,next_studies,next_threads,next_african,next_pop,next_latin,
   tideBands,tideElectronic,tideWorld,tideTalk,tideRecords,tideExtra,tidePapers,tideBeats,tideDictionary,
   rigPlugins,rigStage,rigSessions,rigRecords,rigCommunities,
-  orbitGear,orbitLive,orbitRock,orbitElectronic,orbitStudio,orbitPa,orbitScholar]
+  orbitGear,orbitLive,orbitRock,orbitElectronic,orbitStudio,orbitPa,orbitScholar,
+  relayPlugins,relayRecords,relayScholar,relaySignal,relayWorld,relayBands,relayExtras,relayCredits,relayStage,relayMore,
+  relayScenes,relayResearch,relayElectronic]
 const dedicated=batches.flat().map(({genre,...r})=>({...r,genres:[genre]}))
 // Some references cover multiple named styles. Keep one bookmark and one URL check.
 const byAddress=new Map(dedicated.map(r=>[r.url,r]))
-for(const {genre,url} of shared){
+const contextualNotes=new Map<string,string>()
+for(const {genre,url,note} of shared){
   const record=byAddress.get(url)
   if(!record||record.genres.includes(genre))throw Error('Invalid shared source '+genre+' '+url)
   record.genres.push(genre)
+  if(note)contextualNotes.set(genre+'|'+url,note)
+}
+export function sourceForStyle(item:Resource,genre:string){
+  const note=contextualNotes.get(genre+'|'+item.url)
+  return note ? {...item,note} : item
 }
 export const editorial:Resource[]=[...dedicated,...credits,...youtube].map(r=>({
   ...r,id:'evidence-'+createHash('sha256').update(r.url).digest('hex').slice(0,20)
+}))
+// A virtual counterpart needs its own reference to the real instrument.
+const originals=new Map([
+  ['benga','https://nation.africa/kenya/life-and-style/lifestyle/from-nyatiti-to-ipod-retracing-the-benga-rhythm--578472'],
+  ['mento','https://www.worldareggae.com/interviews/interview-with-dr-carl-malcolm-one-of-the-founding-fathers-of-jamaican-music/'],
+  ['mchiriku','https://recyclart.be/uploads/fichiers/evenements/bio-jagwa-music.pdf#page=2']
+])
+export const instrumentHistory=new Map(relayPlugins.flatMap(({genre,topics,url})=>{
+  if(!topics.includes('vst')||!originals.has(genre))return []
+  const original=editorial.find(s=>s.url===originals.get(genre)&&s.genres.includes(genre))
+  if(!original)throw Error('Missing instrument history for '+genre)
+  return [[url,original] as const]
 }))
 export const evidenceLibrary=editorial.map(({genres,topics,note,...r})=>({
   ...r,styles:genres,text:[note,...topics.map(t=>topicNames[t]),...genres].join(' ')
@@ -108,6 +142,14 @@ for(const [id,slug,sections] of pointers as [string,string,Record<string,Pointer
 }
 type ArticlePointer=[heading:string,keyword:string,anchor:string]
 const seenProfiles=new Set(profileSources.map(r=>r.url))
+for(const [id] of instrumentProfiles as [string,string,unknown[]][]){
+  const entry=byGenre.get(id)!
+  const url=styleProfile(entry)!
+  if(!seenProfiles.has(url)){
+    profileSources.push({title:entry.name+' · Melodigging',url,area:'Style profiles'})
+    seenProfiles.add(url)
+  }
+}
 for(const [id,sections] of articles as [string,Record<string,ArticlePointer>][]){
   const entry=byGenre.get(id)
   if(!entry)throw Error('Missing genre '+id)
