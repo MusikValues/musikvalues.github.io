@@ -13,6 +13,7 @@ const support=new Map(indexEntries.map(entry=>{
   return [entry.id,{selected:selected.join(' '),pointed:pointed.join(' '),count:selected.length}]
 }))
 const areaOf=(topic:string)=>Object.keys(sections).find(id=>Object.hasOwn(sections[id as keyof typeof sections].topics,topic))
+const shortcuts=['vst','soundsystem','diy','cables','mastering','forums','groups','discussions']
 ---
 <Site title="Genres" active="genres">
   <Hero title="Genres" label="Music directory">
@@ -28,6 +29,12 @@ const areaOf=(topic:string)=>Object.keys(sections).find(id=>Object.hasOwn(sectio
       <button data-view="new" aria-pressed="false">New <sup>{newStyles.size}</sup></button>
     </div>
     <span id="total" class="mono" aria-live="polite"></span>
+  </div>
+  <div id="direct-topics" role="navigation" aria-label="Direct sources by topic" hidden>
+    <strong>Browse direct sources</strong>
+    <div>{shortcuts.map(id=><a href={path('genres/?view=all&topic='+id+'&source=direct')} data-topic={id}>
+      {topicNames[id]} <sup></sup>
+    </a>)}</div>
   </div>
   <section id="families" aria-label="Genre families">
     {families.map(g=><article class="family" data-id={g.id}>
@@ -91,6 +98,7 @@ const areaOf=(topic:string)=>Object.keys(sections).find(id=>Object.hasOwn(sectio
   const empty=document.getElementById('no-results')!
   const params=new URLSearchParams(location.search)
   const filters=document.getElementById('browse-filter')!
+  const shortcuts=document.getElementById('direct-topics')!
   const family=document.querySelector<HTMLSelectElement>('#family-select')!
   const scope=document.querySelector<HTMLSelectElement>('#scope-select')!
   const topic=document.querySelector<HTMLSelectElement>('#topic-select')!
@@ -105,7 +113,25 @@ const areaOf=(topic:string)=>Object.keys(sections).find(id=>Object.hasOwn(sectio
   if(topic.value)mode='all'
   find.value=params.get('q')??''
   const norm=(s:string)=>s.toLowerCase().normalize('NFKD').replace(/\p{M}/gu,'').replace(/[^\p{L}\p{N}]/gu,'')
-  let rows=Array.from(list.querySelectorAll<HTMLAnchorElement>('a'),row=>({row,text:norm(row.dataset.search!)}))
+  let rows=Array.from(list.querySelectorAll<HTMLAnchorElement>('a'),row=>({
+    row,text:norm(row.dataset.search!),directTopics:row.dataset.direct?.split(' ').filter(Boolean)??[]
+  }))
+  const directFor=({row,directTopics}:typeof rows[number],id:string)=>row.dataset.kind==='guide'||directTopics.includes(id)
+  // Count the same in-scope styles as the A–Z topic filter, once the country is known.
+  function prepareShortcuts(){
+    for(const link of shortcuts.querySelectorAll<HTMLAnchorElement>('a[data-topic]')){
+      const count=rows.filter(entry=>directFor(entry,link.dataset.topic!)).length
+      link.hidden=!count
+      const number=count.toLocaleString('en'),label=link.textContent!.trim()
+      link.querySelector('sup')!.textContent=number
+      link.setAttribute('aria-label',label+' · '+number+(count===1?' style':' styles'))
+      if(code){
+        const destination=new URL(link.href)
+        destination.searchParams.set('country',code)
+        link.href=destination.href
+      }
+    }
+  }
   function filter(){
     const q=norm(find.value)
     const showGrid=!q && mode==='families'&&!family.value&&!scope.value&&!topic.value
@@ -114,13 +140,15 @@ const areaOf=(topic:string)=>Object.keys(sections).find(id=>Object.hasOwn(sectio
     const extended=!!q||mode==='all'||mode==='families'
     filters.hidden=showGrid||!extended
     grid.hidden=!showGrid
+    shortcuts.hidden=!showGrid||!rows.length
     list.hidden=showGrid
     let count=0
-    rows.forEach(({row,text})=>{
+    rows.forEach(entry=>{
+      const {row,text,directTopics}=entry
       const guide=row.dataset.kind==='guide'
-      const complete=guide||row.dataset.direct?.split(' ').filter(Boolean).length===18
+      const complete=guide||directTopics.length===18
       const inScope=scope.value==='complete'?complete:scope.value==='pending'?!complete:!scope.value||row.dataset.kind===scope.value
-      const direct=guide||row.dataset.direct?.split(' ').includes(topic.value)
+      const direct=directFor(entry,topic.value)
       const profile=row.dataset.profile?.split(' ').includes(topic.value)
       const match=support.value==='direct'?direct:support.value==='profile'?profile:support.value==='missing'?!direct&&!profile:direct||profile
       if(!guide){
@@ -217,11 +245,24 @@ const areaOf=(topic:string)=>Object.keys(sections).find(id=>Object.hasOwn(sectio
         'No styles have been documented here yet. Browse local sources above or choose another country.'
       if(!rows.length)empty.textContent='No local styles yet.'
       if(!grid.childElementCount||!totals[['families','styles','all','new'].indexOf(mode)])mode='all'
+      prepareShortcuts()
       filter()
     })
-  }else filter()
+  }else{
+    prepareShortcuts()
+    filter()
+  }
 </script>
 <style>
+  #direct-topics{display:flex;align-items:baseline;gap:8px 24px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid var(--rule)}
+  #direct-topics div{display:flex;gap:0 20px;flex-wrap:wrap}
+  #direct-topics a{display:inline-block;padding:8px 0;white-space:nowrap}
+  #direct-topics a:hover,#direct-topics a:focus-visible{text-decoration:underline;text-underline-offset:4px}
+  #direct-topics sup{color:var(--mint);font-size:.75em}
+  @media(max-width:600px){
+    #direct-topics div{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px}
+    #direct-topics a{white-space:normal;font-size:16px;min-height:40px}
+  }
   #browse-filter,.selects{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
   #browse-filter{padding:18px 0;border-bottom:1px solid var(--rule);justify-content:space-between}
   #browse-filter select{border:1px solid var(--rule);border-radius:4px;padding:8px 12px;color:var(--paper);background:var(--ink);max-width:100%}

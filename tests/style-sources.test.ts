@@ -16,6 +16,8 @@ import {musicFor} from '../src/lib/music.ts'
 import credits from '../src/data/style-credits.json' with {type:'json'}
 import threads from '../src/data/style-evidence-wave-threads.json' with {type:'json'}
 import moreThreads from '../src/data/style-evidence-tide-talk.json' with {type:'json'}
+import communityThreads from '../src/data/style-evidence-rig-communities.json' with {type:'json'}
+import plugins from '../src/data/style-evidence-rig-plugins.json' with {type:'json'}
 import shared from '../src/data/style-shared.json' with {type:'json'}
 import {contributions,scienceFor} from '../src/lib/science.ts'
 import assigned from '../src/data/style-evidence-research.json' with {type:'json'}
@@ -57,6 +59,29 @@ test('recording notes refer to the same track in every style and discussion link
     assert.equal(item.url.split('#')[0],'https://en.wikipedia.org/wiki/Talk:'+entries.get(item.genre)?.wiki)
     assert.ok(new URL(item.url).hash.length>1)
   }
+})
+test('community threads identify a single post in the credited community',()=>{
+  const posts=new Set<string>()
+  for(const entry of communityThreads){
+    const url=new URL(entry.url)
+    assert.equal(url.hostname,'www.reddit.com')
+    const [,r,group,comments,post]=url.pathname.split('/')
+    assert.equal(r,'r')
+    assert.equal(comments,'comments')
+    assert.match(post,/^[a-z0-9]+$/)
+    assert.equal(entry.source.toLowerCase(),'r/'+group.toLowerCase())
+    assert.ok(!posts.has(post),entry.url)
+    posts.add(post)
+  }
+})
+test('virtual instrument references distinguish VST tools from AUv3 and MIDI-only packs',()=>{
+  for(const id of ['songo','son-montuno','bomba']){
+    const item=plugins.find(entry=>entry.genre===id)!
+    assert.ok(item.topics.includes('performance'))
+    assert.ok(!item.topics.includes('vst'))
+  }
+  const items=listening(entries.get('gengetone')!).areas.flatMap(a=>a.topics).find(t=>t.search.id==='vst')!.exact
+  assert.ok(items.some(item=>item.note.includes('Decapitator')))
 })
 test('one shared destination keeps its bookmark across every cited genre',()=>{
   for(const {genre,url} of shared){
