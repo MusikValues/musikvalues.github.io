@@ -62,6 +62,10 @@ import relayMore from '../data/style-evidence-relay-more.json' with {type:'json'
 import relayScenes from '../data/style-evidence-relay-scenes.json' with {type:'json'}
 import relayResearch from '../data/style-evidence-relay-research.json' with {type:'json'}
 import relayElectronic from '../data/style-evidence-relay-electronic.json' with {type:'json'}
+import pulseStudio from '../data/style-evidence-pulse-studio.json' with {type:'json'}
+import pulseBands from '../data/style-evidence-pulse-bands.json' with {type:'json'}
+import pulseElectronic from '../data/style-evidence-pulse-electronic.json' with {type:'json'}
+import pulseStudies from '../data/style-evidence-pulse-studies.json' with {type:'json'}
 import instrumentProfiles from '../data/style-instruments.json' with {type:'json'}
 import shared from '../data/style-shared.json' with {type:'json'}
 import studies from '../data/style-evidence-round-studies.json' with {type:'json'}
@@ -81,7 +85,7 @@ const batches=[electronic,bands,traditions,groups,tekno,dungeon,synth,ensemble,w
   rigPlugins,rigStage,rigSessions,rigRecords,rigCommunities,
   orbitGear,orbitLive,orbitRock,orbitElectronic,orbitStudio,orbitPa,orbitScholar,
   relayPlugins,relayRecords,relayScholar,relaySignal,relayWorld,relayBands,relayExtras,relayCredits,relayStage,relayMore,
-  relayScenes,relayResearch,relayElectronic]
+  relayScenes,relayResearch,relayElectronic,pulseStudio,pulseBands,pulseElectronic,pulseStudies]
 const dedicated=batches.flat().map(({genre,...r})=>({...r,genres:[genre]}))
 // Some references cover multiple named styles. Keep one bookmark and one URL check.
 const byAddress=new Map(dedicated.map(r=>[r.url,r]))
@@ -99,14 +103,15 @@ export function sourceForStyle(item:Resource,genre:string){
 export const editorial:Resource[]=[...dedicated,...credits,...youtube].map(r=>({
   ...r,id:'evidence-'+createHash('sha256').update(r.url).digest('hex').slice(0,20)
 }))
-// A virtual counterpart needs its own reference to the real instrument.
+// Keep the evidence for the instrument next to the software or wiring example.
 const originals=new Map([
+  ['gaana','https://www.chennaifirst.in/2018/06/22/22-12/'],
   ['benga','https://nation.africa/kenya/life-and-style/lifestyle/from-nyatiti-to-ipod-retracing-the-benga-rhythm--578472'],
   ['mento','https://www.worldareggae.com/interviews/interview-with-dr-carl-malcolm-one-of-the-founding-fathers-of-jamaican-music/'],
   ['mchiriku','https://recyclart.be/uploads/fichiers/evenements/bio-jagwa-music.pdf#page=2']
 ])
-export const instrumentHistory=new Map(relayPlugins.flatMap(({genre,topics,url})=>{
-  if(!topics.includes('vst')||!originals.has(genre))return []
+export const instrumentHistory=new Map([...relayPlugins,...pulseStudio].flatMap(({genre,topics,url})=>{
+  if(!originals.has(genre)||!topics.includes('vst')&&!(genre==='gaana'&&topics.includes('cables')))return []
   const original=editorial.find(s=>s.url===originals.get(genre)&&s.genres.includes(genre))
   if(!original)throw Error('Missing instrument history for '+genre)
   return [[url,original] as const]

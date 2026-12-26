@@ -71,7 +71,7 @@ const number=Number.parseInt(g.mbid.slice(0,6),16)
     <span><b>{pointed.length}</b> more in the style profile</span>
     <a href={reportPath('source',g.name,genrePath(g.id))}>Suggest a source →</a>
   </div>
-  <p class="explain">Direct sources include performances, research and tagged archives. Profile links point to sections of a longer guide. A listening exercise or equipment suggestion makes no claim about the artist’s setup.</p>
+  <p class="explain">Direct sources include performances, research and tagged archives. Studies &amp; analysis includes academic work, interviews and editorial histories. Profile links point to sections of a longer guide. Equipment examples may differ from an artist’s setup.</p>
   {instruments.length>0&&<p class="explain">Instrument comparisons pair a passage from the {g.name} guide with a technical reference. They are separate from the direct source count. Some tools require a purchase.</p>}
   <div class="view-options world-only">
     <label><input id="style-only" type="checkbox"/> Only topics with direct sources or profile sections</label>
@@ -99,7 +99,7 @@ const number=Number.parseInt(g.mbid.slice(0,6),16)
           </a>}
           <a class="own" href={item.url} target="_blank" rel="noopener noreferrer">
             <Thumbnail item={item}/>
-            <span><small>{history?'Virtual counterpart':g.name} · {item.source}</small>{item.title} ↗
+            <span><small>{history?(search.id==='cables'?'Wiring example':'Virtual counterpart'):g.name} · {item.source}</small>{item.title} ↗
             <span class="context">{item.note}</span></span>
           </a>
           <Save title={item.title} url={item.url} source={item.source} kind={item.id.startsWith('paper-')?'Article':'Resource'}

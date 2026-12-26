@@ -19,7 +19,7 @@ A destination can cover multiple topics. Mastering includes release credits, res
 | Studio | Sound design | 216 | 0 | 0 | 0 | 0 |
 | Studio | Mixing | 216 | 0 | 0 | 0 | 0 |
 | Studio | Mastering | 216 | 0 | 0 | 0 | 0 |
-| Research | Scientific studies | 216 | 0 | 0 | 0 | 0 |
+| Research | Studies & analysis | 216 | 0 | 0 | 0 | 0 |
 | Research | Innovation | 216 | 0 | 0 | 0 | 0 |
 | Research | Archives | 216 | 0 | 0 | 0 | 0 |
 | Communities | Forums | 216 | 0 | 0 | 0 | 0 |
@@ -33,7 +33,7 @@ A destination can cover multiple topics. Mastering includes release credits, res
 
 ## Electronic
 
-| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Scientific studies | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
+| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Studies & analysis | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
 | --- | ---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Electronic](http://127.0.0.1:4386/genres/electronic/) | 25 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
 | [Techno](http://127.0.0.1:4386/genres/techno/) | 22 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
@@ -100,7 +100,7 @@ A destination can cover multiple topics. Mastering includes release credits, res
 
 ## Hip-hop
 
-| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Scientific studies | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
+| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Studies & analysis | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
 | --- | ---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Hip-hop](http://127.0.0.1:4386/genres/hip-hop/) | 26 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
 | [Boom bap](http://127.0.0.1:4386/genres/boom-bap/) | 16 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
@@ -119,7 +119,7 @@ A destination can cover multiple topics. Mastering includes release credits, res
 
 ## Jazz
 
-| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Scientific studies | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
+| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Studies & analysis | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
 | --- | ---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Jazz](http://127.0.0.1:4386/genres/jazz/) | 35 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
 | [New Orleans jazz](http://127.0.0.1:4386/genres/new-orleans-jazz/) | 13 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
@@ -136,7 +136,7 @@ A destination can cover multiple topics. Mastering includes release credits, res
 
 ## Rock
 
-| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Scientific studies | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
+| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Studies & analysis | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
 | --- | ---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Rock](http://127.0.0.1:4386/genres/rock/) | 29 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
 | [Psychedelic rock](http://127.0.0.1:4386/genres/psych-rock/) | 16 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
@@ -156,7 +156,7 @@ A destination can cover multiple topics. Mastering includes release credits, res
 
 ## Reggae & dub
 
-| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Scientific studies | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
+| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Studies & analysis | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
 | --- | ---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Reggae & dub](http://127.0.0.1:4386/genres/reggae-dub/) | 19 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
 | [Ska](http://127.0.0.1:4386/genres/ska/) | 15 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
@@ -171,7 +171,7 @@ A destination can cover multiple topics. Mastering includes release credits, res
 
 ## Classical
 
-| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Scientific studies | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
+| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Studies & analysis | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
 | --- | ---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Classical](http://127.0.0.1:4386/genres/classical/) | 24 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
 | [Gregorian chant](http://127.0.0.1:4386/genres/gregorian-chant/) | 15 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
@@ -185,7 +185,7 @@ A destination can cover multiple topics. Mastering includes release credits, res
 
 ## Pop
 
-| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Scientific studies | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
+| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Studies & analysis | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
 | --- | ---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Pop](http://127.0.0.1:4386/genres/pop/) | 20 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
 | [Synth-pop](http://127.0.0.1:4386/genres/synth-pop/) | 15 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
@@ -199,7 +199,7 @@ A destination can cover multiple topics. Mastering includes release credits, res
 
 ## Metal
 
-| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Scientific studies | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
+| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Studies & analysis | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
 | --- | ---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Metal](http://127.0.0.1:4386/genres/metal/) | 24 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
 | [Thrash metal](http://127.0.0.1:4386/genres/thrash-metal/) | 14 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
@@ -215,7 +215,7 @@ A destination can cover multiple topics. Mastering includes release credits, res
 
 ## R&B and soul
 
-| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Scientific studies | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
+| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Studies & analysis | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
 | --- | ---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | [R&B and soul](http://127.0.0.1:4386/genres/rnb-soul/) | 27 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
 | [Funk](http://127.0.0.1:4386/genres/funk/) | 16 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
@@ -227,7 +227,7 @@ A destination can cover multiple topics. Mastering includes release credits, res
 
 ## Blues
 
-| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Scientific studies | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
+| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Studies & analysis | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
 | --- | ---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Blues](http://127.0.0.1:4386/genres/blues/) | 26 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
 | [Delta blues](http://127.0.0.1:4386/genres/delta-blues/) | 14 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
@@ -239,7 +239,7 @@ A destination can cover multiple topics. Mastering includes release credits, res
 
 ## Folk
 
-| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Scientific studies | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
+| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Studies & analysis | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
 | --- | ---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Folk](http://127.0.0.1:4386/genres/folk/) | 23 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
 | [Romanian folk](http://127.0.0.1:4386/genres/romanian-folk/) | 14 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
@@ -253,7 +253,7 @@ A destination can cover multiple topics. Mastering includes release credits, res
 
 ## Latin music
 
-| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Scientific studies | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
+| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Studies & analysis | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
 | --- | ---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Latin music](http://127.0.0.1:4386/genres/latin/) | 19 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
 | [Reggaeton](http://127.0.0.1:4386/genres/reggaeton/) | 16 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
@@ -269,7 +269,7 @@ A destination can cover multiple topics. Mastering includes release credits, res
 
 ## Punk
 
-| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Scientific studies | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
+| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Studies & analysis | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
 | --- | ---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Punk](http://127.0.0.1:4386/genres/punk/) | 22 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
 | [Hardcore punk](http://127.0.0.1:4386/genres/hardcore-punk/) | 15 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
@@ -281,7 +281,7 @@ A destination can cover multiple topics. Mastering includes release credits, res
 
 ## Country
 
-| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Scientific studies | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
+| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Studies & analysis | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
 | --- | ---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Country](http://127.0.0.1:4386/genres/country/) | 27 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
 | [Bluegrass](http://127.0.0.1:4386/genres/bluegrass/) | 15 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
@@ -293,7 +293,7 @@ A destination can cover multiple topics. Mastering includes release credits, res
 
 ## African music
 
-| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Scientific studies | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
+| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Studies & analysis | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
 | --- | ---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | [African music](http://127.0.0.1:4386/genres/african/) | 19 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
 | [Amapiano](http://127.0.0.1:4386/genres/amapiano/) | 15 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
@@ -306,7 +306,7 @@ A destination can cover multiple topics. Mastering includes release credits, res
 
 ## South Asian music
 
-| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Scientific studies | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
+| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Studies & analysis | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
 | --- | ---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | [South Asian music](http://127.0.0.1:4386/genres/south-asian/) | 21 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
 | [Hindustani classical](http://127.0.0.1:4386/genres/hindustani/) | 18 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
@@ -318,7 +318,7 @@ A destination can cover multiple topics. Mastering includes release credits, res
 
 ## Experimental
 
-| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Scientific studies | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
+| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Studies & analysis | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
 | --- | ---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Experimental](http://127.0.0.1:4386/genres/experimental/) | 16 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
 | [Noise music](http://127.0.0.1:4386/genres/noise/) | 10 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
@@ -328,7 +328,7 @@ A destination can cover multiple topics. Mastering includes release credits, res
 
 ## Gospel
 
-| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Scientific studies | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
+| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Studies & analysis | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
 | --- | ---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Gospel](http://127.0.0.1:4386/genres/gospel/) | 18 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
 | [Traditional gospel](http://127.0.0.1:4386/genres/traditional-gospel/) | 12 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
@@ -336,7 +336,7 @@ A destination can cover multiple topics. Mastering includes release credits, res
 
 ## Soundtracks
 
-| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Scientific studies | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
+| Style | Direct links | Playing & performance | Composition | Recording | Production | Sound design | Mixing | Mastering | Studies & analysis | Innovation | Archives | Forums | Groups | Discussions | Studio hardware | Synths | VST plugins | Soundsystem | Cables & routing |
 | --- | ---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | [Soundtracks](http://127.0.0.1:4386/genres/soundtrack/) | 18 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
 | [Film score](http://127.0.0.1:4386/genres/film-score/) | 13 | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D | D |
@@ -344,9 +344,9 @@ A destination can cover multiple topics. Mastering includes release credits, res
 
 ## Index coverage by topic
 
-Across 1998 styles and 18 topics, 16350 of 35964 combinations have direct sources. Another 4289 point to relevant sections in a genre profile. 15325 need either kind of source. 459 index entries have direct coverage of every topic.
+Across 1998 styles and 18 topics, 16763 of 35964 combinations have direct sources. Another 4209 point to relevant sections in a genre profile. 14992 need either kind of source. 542 index entries have direct coverage of every topic.
 
-The supplementary lists contain 6159 editorial destinations and 2155 profiles with topic pointers. The [live topic filter](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=mixing&source=missing) lists gaps by style.
+The supplementary lists contain 6493 editorial destinations and 2155 profiles with topic pointers. The [live topic filter](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=mixing&source=missing) lists gaps by style.
 
 Each index entry has its own listening prompt. The comparison examples come from 195 other guides. A comparison describes a shared musical feature. It makes no claim of historical influence or shared equipment.
 
@@ -355,31 +355,31 @@ Direct sources include selected subject links, studies and findings under scient
 | Topic | Direct | Profile only | Needs a source |
 | --- | ---: | ---: | ---: |
 | Playing & performance | 1998 | 0 | [0](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=performance&source=missing) |
-| Composition | 1078 | 887 | [33](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=composition&source=missing) |
-| Recording | 613 | 267 | [1118](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=recording&source=missing) |
-| Production | 884 | 793 | [321](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=production&source=missing) |
-| Sound design | 632 | 1249 | [117](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=sound-design&source=missing) |
-| Mixing | 681 | 559 | [758](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=mixing&source=missing) |
-| Mastering | 564 | 24 | [1410](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=mastering&source=missing) |
-| Scientific studies | 1093 | 0 | [905](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=studies&source=missing) |
-| Innovation | 1812 | 0 | [186](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=innovation&source=missing) |
+| Composition | 1085 | 880 | [33](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=composition&source=missing) |
+| Recording | 646 | 265 | [1087](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=recording&source=missing) |
+| Production | 892 | 787 | [319](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=production&source=missing) |
+| Sound design | 662 | 1219 | [117](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=sound-design&source=missing) |
+| Mixing | 699 | 544 | [755](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=mixing&source=missing) |
+| Mastering | 606 | 23 | [1369](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=mastering&source=missing) |
+| Studies & analysis | 1151 | 0 | [847](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=studies&source=missing) |
+| Innovation | 1821 | 0 | [177](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=innovation&source=missing) |
 | Archives | 1998 | 0 | [0](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=archives&source=missing) |
-| Forums | 650 | 4 | [1344](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=forums&source=missing) |
-| Groups | 760 | 24 | [1214](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=groups&source=missing) |
-| Discussions | 747 | 0 | [1251](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=discussions&source=missing) |
-| Studio hardware | 546 | 125 | [1327](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=diy&source=missing) |
-| Synths | 576 | 302 | [1120](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=synths&source=missing) |
-| VST plugins | 658 | 2 | [1338](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=vst&source=missing) |
-| Soundsystem | 530 | 50 | [1418](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=soundsystem&source=missing) |
-| Cables & routing | 530 | 3 | [1465](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=cables&source=missing) |
+| Forums | 653 | 4 | [1341](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=forums&source=missing) |
+| Groups | 764 | 24 | [1210](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=groups&source=missing) |
+| Discussions | 748 | 0 | [1250](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=discussions&source=missing) |
+| Studio hardware | 580 | 120 | [1298](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=diy&source=missing) |
+| Synths | 626 | 290 | [1082](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=synths&source=missing) |
+| VST plugins | 683 | 2 | [1313](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=vst&source=missing) |
+| Soundsystem | 574 | 49 | [1375](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=soundsystem&source=missing) |
+| Cables & routing | 577 | 2 | [1419](https://musikvalues.github.io/genres/?view=all&coverage=index&topic=cables&source=missing) |
 
 ## Instrument comparisons
 
-Across 1218 styles, 3669 topics pair a named instrument or technique in the style guide with a separate equipment reference. These comparisons do not increase the direct count. They can overlap with profile links.
+Across 1164 styles, 3570 topics pair a named instrument or technique in the style guide with a separate equipment reference. These comparisons do not increase the direct count. They can overlap with profile links.
 
 | Topic | Styles with comparisons |
 | --- | ---: |
-| VST plugins | [813](https://musikvalues.github.io/genres/?view=all&coverage=instruments&topic=vst) |
-| Soundsystem | [957](https://musikvalues.github.io/genres/?view=all&coverage=instruments&topic=soundsystem) |
-| Studio hardware | [1034](https://musikvalues.github.io/genres/?view=all&coverage=instruments&topic=diy) |
-| Cables & routing | [865](https://musikvalues.github.io/genres/?view=all&coverage=instruments&topic=cables) |
+| VST plugins | [796](https://musikvalues.github.io/genres/?view=all&coverage=instruments&topic=vst) |
+| Soundsystem | [925](https://musikvalues.github.io/genres/?view=all&coverage=instruments&topic=soundsystem) |
+| Studio hardware | [1011](https://musikvalues.github.io/genres/?view=all&coverage=instruments&topic=diy) |
+| Cables & routing | [838](https://musikvalues.github.io/genres/?view=all&coverage=instruments&topic=cables) |

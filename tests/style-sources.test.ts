@@ -46,13 +46,22 @@ test('live set listings without audio credits stay in performance and archives',
 })
 
 test('virtual counterparts identify the instrument and the independent source about its role',()=>{
-  assert.equal(instrumentHistory.size,3)
-  for(const id of ['benga','mchiriku','mento']){
+  for(const id of ['benga','mchiriku','mento','gaana']){
     const vst=listening(entries.get(id)!).areas.flatMap(p=>p.topics).find(t=>t.search.id==='vst')!
     const tools=vst.exact.filter(r=>instrumentHistory.get(r.url)?.genres.includes(id))
     assert.ok(tools.length)
     for(const tool of tools)assert.notEqual(instrumentHistory.get(tool.url)?.url,tool.url)
   }
+})
+
+test('the gaana wiring example cites the instrument independently of the pickup',()=>{
+  const {areas}=listening(entries.get('gaana')!)
+  const example=areas.flatMap(p=>p.topics).find(t=>t.search.id==='cables')!.exact.find(t=>t.title.includes('Harmonium'))!
+  const evidence=instrumentHistory.get(example.url)
+  assert.ok(evidence)
+  assert.ok(evidence.genres.includes('gaana'))
+  assert.doesNotMatch(evidence.url,/reverb\.com/)
+  assert.match(example.note,/possible setup/)
 })
 
 test('a shared rhythm library opens the same bookmark with a style-specific pattern name',()=>{

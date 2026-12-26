@@ -71,6 +71,8 @@ const shortcuts=['vst','soundsystem','diy','cables','mastering','studies','innov
         <option value="">All entries</option><option value="guide">Full guides</option><option value="index">Index entries</option>
         <option value="complete">Direct sources in all 18 topics</option>
         <option value="near">One or two topics left</option>
+        <option value="equipment">Hardware, VST, sound systems and cables</option>
+        <option value="needs-equipment">Missing equipment sources</option>
         <option value="instruments">Instrument comparisons</option>
         <option value="pending">Still needs direct sources</option>
       </select>
@@ -128,6 +130,8 @@ const shortcuts=['vst','soundsystem','diy','cables','mastering','studies','innov
     row,text:norm(row.dataset.search!),directTopics:row.dataset.direct?.split(' ').filter(Boolean)??[]
   }))
   const directFor=({row,directTopics}:typeof rows[number],id:string)=>row.dataset.kind==='guide'||directTopics.includes(id)
+  const equipment=['diy','vst','soundsystem','cables']
+  const hasEquipment=(entry:typeof rows[number])=>equipment.every(id=>directFor(entry,id))
   // Count the same in-scope styles as the A–Z topic filter, once the country is known.
   function prepareShortcuts(){
     const gear=document.querySelector<HTMLAnchorElement>('#instrument-link')
@@ -159,7 +163,7 @@ const shortcuts=['vst','soundsystem','diy','cables','mastering','studies','innov
     support.hidden=!topic.value||comparing
     if(support.hidden)support.value=''
     for (const option of Array.from(topic.options)) {
-      if(option.value)option.disabled=comparing&&!['diy','vst','soundsystem','cables'].includes(option.value)
+      if(option.value)option.disabled=comparing&&!equipment.includes(option.value)
     }
     if(comparing&&topic.selectedOptions[0]?.disabled)topic.value=''
     const extended=!!q||mode==='all'||mode==='families'
@@ -173,6 +177,8 @@ const shortcuts=['vst','soundsystem','diy','cables','mastering','studies','innov
       const guide=row.dataset.kind==='guide'
       const complete=guide||directTopics.length===18
       const inScope=scope.value==='complete'?complete
+        :scope.value==='equipment'?hasEquipment(entry)
+        :scope.value==='needs-equipment'?!hasEquipment(entry)
         :comparing?!!row.dataset.instruments&&(!topic.value||row.dataset.instruments.split(' ').includes(topic.value))
         :scope.value==='near'?!complete&&directTopics.length>=16
         :scope.value==='pending'?!complete:!scope.value||row.dataset.kind===scope.value

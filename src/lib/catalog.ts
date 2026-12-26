@@ -75,7 +75,7 @@ export const sections = {
     performance:'Playing & performance', composition:'Composition', recording:'Recording',
     production:'Production', 'sound-design':'Sound design', mixing:'Mixing', mastering:'Mastering'
   }},
-  research:{name:'Research',topics:{studies:'Scientific studies', innovation:'Innovation', archives:'Archives'}},
+  research:{name:'Research',topics:{studies:'Studies & analysis', innovation:'Innovation', archives:'Archives'}},
   communities:{name:'Communities',topics:{forums:'Forums',groups:'Groups',discussions:'Discussions'}},
   diy:{name:'DIY',topics:{diy:'Studio hardware',synths:'Synths',vst:'VST plugins',soundsystem:'Soundsystem',cables:'Cables & routing'}}
 }
