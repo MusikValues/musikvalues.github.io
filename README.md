@@ -163,7 +163,9 @@ The dev server checks on startup and every 15 minutes whether six hours have pas
 
 Publishers set their own schedules. The reader keeps up to 12 recent dated headlines per source, with a link, publication and date. It filters out older material after 100 days and matches music-related titles in the general sound preprint feed. If one feed fails, its last successful results remain eligible. If all feeds fail, the saved snapshot stays intact and a scheduled deployment stops. The curated genre taxonomy and reference lists are reviewed by people.
 
-The [Pages workflow](.github/workflows/pages.yml) is dormant until the designated GitHub repository is connected, GitHub Actions is selected as the Pages source, and the repository variable `ENABLE_PAGES` is set to `true`. Push to `main` or run the workflow manually to publish a checked snapshot. Only scheduled builds contact publishers. The workflow requests a refresh and rebuild at 00:17, 06:17, 12:17 and 18:17 UTC. The workflow caches the snapshot between successful builds and deploys only `dist/`. This setup needs no publisher keys.
+The [Pages workflow](.github/workflows/pages.yml) is dormant until the designated GitHub repository is connected, GitHub Actions is selected as the Pages source, and the repository variable `ENABLE_PAGES` is set to `true`. A push to `main` or a default manual run publishes a checked snapshot. The workflow requests a refresh and rebuild at 00:17, 06:17, 12:17 and 18:17 UTC. It caches the snapshot between successful builds and deploys only `dist/`. This setup needs no publisher keys.
+
+To run the scheduled steps immediately, open **Actions → Refresh Musik Values and deploy to Pages → Run workflow** on `main`. Select **Refresh recordings, news and source checks before publishing**. This contacts the publishers and publishes the result after the tests, Astro checks and build pass. Leave the box unchecked to reuse the saved data.
 
 ## Maintain the catalog
 

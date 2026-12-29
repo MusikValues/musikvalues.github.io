@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { collect, parseFeed, type Channel } from '../scripts/feeds.ts'
-import type { Feed } from '../src/lib/feeds.ts'
+import { feeds, type Feed } from '../src/lib/feeds.ts'
+import { newsChannels } from '../src/lib/news.ts'
 
 const now = new Date('2026-03-08T12:00:00Z')
 const checked = now.toISOString()
@@ -18,15 +19,26 @@ const previous: Channel = {
 function rss(...items: string[]) {
   return `<rss version="2.0"><channel>${items.join('')}</channel></rss>`
 }
-test('a valid empty RSS edition keeps the last issue and reports no new items', async () => {
-  const xml=rss('<title>Sound</title><link>https://news.example/</link>')
-  const result=await collect(feed,previous,now,async()=>new Response(xml))
-  assert.deepEqual(result,{...previous,empty:true,checked:now.toISOString()})
-})
 
 function item({ title = story.title, url = story.url, date = published } = {}) {
   return `<item><title>${title}</title><link>${url}</link><pubDate>${date}</pubDate></item>`
 }
+
+test('a mixed news snapshot keeps fresh, cached, first-run empty and unchecked feeds distinct', async () => {
+  const [fresh, cached, firstRun, unchecked] = feeds
+  const emptyIssue = async () => new Response(rss('<title>Sound</title><link>https://news.example/</link>'))
+  const channels: (Feed & Required<Channel>)[] = newsChannels({ channels: [
+    await collect(firstRun, undefined, now, emptyIssue),
+    await collect(cached, { ...previous, source: cached.source }, now, emptyIssue),
+    await collect(fresh, undefined, now, async () => new Response(rss(item())))
+  ] })
+  assert.deepEqual(channels.slice(0, 4), [
+    { ...fresh, checked, success: checked, empty: false, items: [story] },
+    { ...cached, checked, success: previous.success, empty: true, items: previous.items },
+    { ...firstRun, checked, success: null, empty: true, items: [] },
+    { ...unchecked, checked: '', success: null, empty: false, items: [] }
+  ])
+})
 
 test('RSS converts time zones and decodes plain text from CDATA and HTML entities', () => {
   const xml = rss(item({

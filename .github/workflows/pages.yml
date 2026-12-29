@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      refresh:
+        description: Refresh recordings, news and source checks before publishing
+        type: boolean
+        default: false
   schedule:
     - cron: '17 */6 * * *'
 
@@ -81,13 +86,13 @@ jobs:
       - name: Keep the newest check per public source
         run: node scripts/source-checks.ts --merge "$RUNNER_TEMP/committed-checks.json"
 
-      # Ship the verified snapshot on a push or manual run, even if a feed is down.
+      # Pushes and ordinary manual runs publish the last verified snapshot.
       - run: pnpm refresh:romania --scheduled
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || inputs.refresh
       - run: pnpm refresh
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || inputs.refresh
       - run: pnpm check:sources
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || inputs.refresh
         timeout-minutes: 4
         continue-on-error: true
       - run: pnpm test
