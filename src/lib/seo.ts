@@ -6,7 +6,6 @@ interface PageMeta {
   pathname:string
   site?:URL
   base?:string
-  images:Record<string,{file:string;alt:string}>
   recording?:{artist:string;title?:string}
 }
 
@@ -34,7 +33,7 @@ function genreSummary(name:string,recording:PageMeta['recording']){
   return 'Explore '+name+' through listening selections, music credits and research. Follow the sources and compare related styles.'
 }
 
-export function pageMeta({pathname,site,base='/',images,title,description,recording}:PageMeta){
+export function pageMeta({pathname,site,base='/',title,description,recording}:PageMeta){
   const root=new URL(base,site??publicSite)
   if(!root.pathname.endsWith('/'))root.pathname+='/'
   // Filter state and campaign tags belong to the same static page.
@@ -44,8 +43,6 @@ export function pageMeta({pathname,site,base='/',images,title,description,record
   const route=slug?slug+'/':''
   const canonical=new URL(route,root).href
   const family=route.split('/')[0]+'/'
-  const card=images[route]??images[family]??images['']??{file:'social/cover.jpg',alt:'Musik Values independent music directory'}
-  const image=new URL(card.file,root).href
   const genre=family==='genres/'&&route!==family
   const section=sections[route]
   const heading=section?.[0]??(genre?title+' · Music guide':title)
@@ -60,12 +57,12 @@ export function pageMeta({pathname,site,base='/',images,title,description,record
   const page={
     '@type':route==='contact/'?'ContactPage':route&&route!=='donations/'?'CollectionPage':'WebPage',
     '@id':canonical+'#webpage',url:canonical,name:pageTitle,description:summary,inLanguage:'en',
-    isAccessibleForFree:true,isPartOf:{'@id':website['@id']},image,
+    isAccessibleForFree:true,isPartOf:{'@id':website['@id']},
     ...(trail.length?{breadcrumb:{'@type':'BreadcrumbList',itemListElement:trail.map(([name,item],i)=>({
       '@type':'ListItem',position:i+1,name,item
     }))}}:{})
   }
   // An artist or track title can contain markup, including a literal closing script tag.
   const jsonLd=indexable?JSON.stringify({'@context':'https://schema.org','@graph':[website,page]}).replaceAll('<','\\u003c'):undefined
-  return {canonical,pageTitle,summary,image,alt:card.alt,indexable,jsonLd}
+  return {canonical,pageTitle,summary,indexable,jsonLd}
 }

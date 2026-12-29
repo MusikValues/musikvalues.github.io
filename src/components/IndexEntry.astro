@@ -26,17 +26,9 @@ const related=nearby(g)
 const i=Object.keys(groups).indexOf(g.family)
 const tint=colors[i%colors.length]
 const parent=byId.get(g.family)
-const number=Number.parseInt(g.mbid.slice(0,6),16)
 ---
 <article class="entry" style={'--tint:'+tint}>
-  <header class="profile">
-    <svg class="sleeve" viewBox="0 0 160 160" aria-hidden="true">
-      <rect width="160" height="160" fill={tint}/>
-      <g transform={'rotate('+(number%180)+' 80 80)'}>
-        {Array.from({length:27},(_,j)=><ellipse cx={42+j*3} cy={80+16*Math.sin(j/6)} rx={28+number%30} ry="79" fill="none" stroke="#111110" stroke-width="2.4" transform={'rotate('+(j*(1+number%6))+' 80 80)'}/>)}
-      </g>
-      <circle cx="80" cy="80" r="20" fill="#f3edda"/><circle cx="80" cy="80" r="5"/>
-    </svg>
+  <header class="profile paper-wash">
     <div>
       <div class="crumbs mono"><a href={path('genres/?view=all')}>Genre index</a> / <a href={path('genres/?view=all&family='+g.family)}>{groups[g.family]}</a></div>
       <h1>{g.name}</h1>

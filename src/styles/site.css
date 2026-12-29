@@ -56,12 +56,22 @@ kbd{color:#c6c6bd;border:1px solid #494941;padding:2px 6px;border-radius:4px;fon
 #saved.has::after{content:'';position:absolute;right:-3px;top:-3px;background:var(--red);width:7px;height:7px;border-radius:50%}
 #menu,#theme-toggle[aria-pressed=false] .moon,#theme-toggle[aria-pressed=true] .sun{display:none}
 #theme-toggle{display:grid;place-items:center;min-height:44px;min-width:28px}
-.hero{position:relative;min-height:clamp(320px,26vw,392px);display:flex;align-items:center}
-.intro{position:relative;z-index:1;width:55%;padding:38px 0 42px}
+:root{--apricot:#ffc297}
+:root[data-theme=light]{--apricot:#884321}
+.paper-wash{
+  background:
+    radial-gradient(circle at 1px 1px, rgb(255 163 86 / 10%) .55px, transparent .9px) 0 0/4px 4px,
+    radial-gradient(ellipse at 87% 68%, rgb(240 113 36 / 12%), transparent 78%),
+    linear-gradient(113deg,rgb(255 182 109 / 4%),rgb(250 132 50 / 8%));
+}
+.artwork-note{font-style:italic;color:var(--apricot)}
+footer .artwork-note{flex-basis:100%;margin-top:5px}
+.hero,.profile.paper-wash{margin-top:22px;padding-inline:clamp(20px,3.5vw,52px)}
+.hero .intro{padding:42px 0}
+.hero .intro p{max-width:70ch}
 .eyebrow{display:flex;align-items:center;gap:11px;color:var(--red);letter-spacing:.115em;font-weight:700}
 .eyebrow::before{content:'';width:27px;height:11px;transform:skew(-22deg);background:repeating-linear-gradient(90deg,currentColor 0 3px,transparent 3px 6px);margin:0 2px}
 .intro p,.profile p,.pagehead p,#sources p{max-width:min(95%,510px);font-size:clamp(17px,1.29vw,20px);color:#cccbc3;line-height:1.48;letter-spacing:normal}
-#art{position:absolute;right:-1.6%;width:53%;max-height:100%;object-fit:contain;object-position:center right;pointer-events:none}
 .typebox{background:#1b1b19;border:1px solid #484841;border-radius:5px;width:min(94%,450px);padding:0 16px;gap:13px;height:49px;margin-top:24px}
 .typebox:focus-within{border-color:var(--mint)}
 .typebox input,.dialogbar input{outline:none}
@@ -89,9 +99,6 @@ input::placeholder{color:#abab9f}
 #total,#news-count{color:var(--fade)}
 #families,#alphabet,.channels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(25px,3.2vw,60px)}
 .family{display:flex;align-items:center;gap:clamp(15px,1.6vw,27px);padding:26px 0;border-bottom:1px solid var(--rule)}
-.sleeve{width:100%;aspect-ratio:1;display:block}
-.cover{width:27%;flex:none;transition:transform .18s}
-.family:hover .cover{transform:rotate(-4deg)}
 .family>div{flex:1;min-width:0}
 .family h2 a{display:flex;gap:8px;justify-content:space-between;align-items:center}
 .family h2 svg{width:20px;color:var(--fade)}
@@ -103,7 +110,6 @@ input::placeholder{color:#abab9f}
 #alphabet small{margin-left:auto}
 #alphabet .icon{width:16px}
 .profile{display:flex;align-items:center;gap:clamp(26px,4vw,70px);padding:46px 0}
-.profile .sleeve{width:clamp(142px,17vw,235px);flex:none;transform:rotate(-3deg)}
 .profile h1{font-size:clamp(48px,5.6vw,90px);overflow-wrap:anywhere}
 .crumbs{color:var(--tint)}
 .crumbs a{text-decoration:underline;text-underline-offset:4px}
@@ -193,14 +199,12 @@ dialog[open]{display:flex;flex-direction:column}
 #hits small,#shelf small{font-weight:400}
 #hits a:has(.thumb),#shelf a:has(.thumb){display:flex;align-items:center;gap:13px;overflow-wrap:anywhere}
 #hits .thumb,#shelf .thumb{width:50px}
-@media(prefers-reduced-motion:reduce){.cover{transition:none}.family:hover .cover{transform:none}}
 @media(max-width:1510px){
   .wrap{width:min(92%,1320px)}nav{font-size:15px}
   #find span,kbd{display:none}.brand img{width:38px}.tools{gap:15px}
 }
 @media(max-width:1230px){
   #families,#alphabet{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .cover{width:23%}
   .singles small{display:none}
 }
 @media(max-width:1320px){
@@ -213,7 +217,7 @@ dialog[open]{display:flex;flex-direction:column}
   .listening{flex-wrap:wrap;gap:10px 20px}
   .listening div{flex:1}
   .listening p{order:3;flex:0 0 100%;font-size:15px}
-  .hero{min-height:0}.intro{padding:32px 0}
+  .hero .intro{padding:32px 0}
   .intro p{font-size:16px}
   .record{gap:7px}.record a{grid-template-columns:26px auto 1fr 22px;gap:8px 14px;align-items:start}
   .record .thumb{grid-row:1/3;grid-column:2}
@@ -232,9 +236,9 @@ dialog[open]{display:flex;flex-direction:column}
   .listening strong{font-size:18px}
   .listening a,.listening button,#wider{font-size:14px}
   .wrap{width:90%}.brand{font-size:21px;gap:6px}.brand img{width:34px}
-  .tools{gap:15px}.hero{display:flex;flex-direction:column;align-items:flex-start}
-  #art{position:relative;width:min(93%,370px);align-self:center;right:auto;margin:1px auto 6px;max-height:210px}
-  .intro{padding:29px 0 0;width:100%}
+  .tools{gap:15px}
+  .hero,.profile.paper-wash{padding-inline:16px;margin-top:16px}
+  .hero .intro{padding:24px 0}
   .eyebrow,.mono{font-size:11px}
   h1{font-size:min(13.6vw,72px);margin:12px 0}
   .intro p{max-width:100%}
@@ -249,9 +253,8 @@ dialog[open]{display:flex;flex-direction:column}
   .directory-tabs button{font-size:clamp(12px,3.55vw,16px);min-height:48px}
   .viewbar{flex-wrap:wrap}#total:not(:empty){padding:8px 0}
   #families,#alphabet,.channels{grid-template-columns:minmax(0,1fr)}
-  .family{padding:18px 0;gap:18px}.cover{width:23%;max-width:94px}.peek{margin-top:7px}
+  .family{padding:18px 0;gap:18px}.peek{margin-top:7px}
   .profile{display:block;padding:30px 0}
-  .profile .sleeve{float:right;width:68px;margin-left:12px}
   .profile h1{font-size:clamp(36px,10vw,54px);margin-top:16px}
   .profile p{clear:right;font-size:16px}
   .children a,.topics button{font-size:15px;padding:7px 9px}
@@ -287,7 +290,7 @@ dialog[open]{display:flex;flex-direction:column}
   #find,#saved,#menu,#theme-toggle{min-width:25px}
 }
 
-/* Preserve the palette of covers, charts and vinyl illustrations. */
+/* Light mode text and controls. */
 :root[data-theme=light] :is(.skip,.typebox,dialog,nav.open,#explore-tree article,#explore){background:var(--panel)}
 :root[data-theme=light] :is(.intro p,.profile p,.pagehead p,#sources p,.listening p,.note,.release,
     #welcome .opening p:not(.lead),#recordings p,.crews p,aside[data-artist] p,
@@ -302,7 +305,7 @@ dialog[open]{display:flex;flex-direction:column}
 :root[data-theme=light] #map-hint{color:#f5f2e9}
 :root[data-theme=light] .atlas .key i{outline:1px solid #68685d}
 :root[data-theme=light] :is(#recordings a,.crews a,.filters button):hover{color:var(--paper)}
-/* Darken each genre colour for text without changing its artwork. */
+/* Darken each genre colour for text. */
 :root[data-theme=light] :is(article.entry,.profile[style])>*{--tint:var(--mint)}
 @supports (color:color-mix(in srgb,red,black)){
   :root[data-theme=light] :is(article.entry,.profile[style]){--text-tint:color-mix(in srgb,var(--tint) 38%,#111110)}

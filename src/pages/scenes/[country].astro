@@ -24,7 +24,7 @@ const highlights=styles.slice(0,8)
 const archive='https://musicbrainz.org/area/'+c.area
 ---
 <Site active="scenes" title={c.name+' · Local scenes'} description={'Browse music, artists and local archives connected with '+c.name+'.'}>
-  <Hero title={c.name} label="Local scenes" scene="soundsystem" tint="#68dcc2">
+  <Hero title={c.name} label="Local scenes">
     {local.tracks.length?<p><a class="source" href="#recordings">{local.tracks.length} {local.tracks.length===1?'recording':'recordings'} ↓</a> · {local.genres.size} {local.genres.size===1?'style':'styles'} · <a class="source" href="#artists">Artists and projects ↓</a></p>:
       <p>Local recordings are still being researched. Explore the independent catalog and regional music sources below.</p>}
     <a class="source" href={archive} target="_blank" rel="noopener noreferrer">{c.name} on MusicBrainz ↗</a>

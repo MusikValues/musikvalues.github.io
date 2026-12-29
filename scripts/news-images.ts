@@ -18,7 +18,7 @@ export async function newsImages(snapshot:Snapshot,previous:Snapshot,limit=3,loo
       const saved=cached.get(story.url)
       if(saved){story.image=saved;continue}
       if(items.length>=limit || !story.url.startsWith(origin+'/')) continue
-      if(['research','community'].includes(feed.desk)||origin==='https://forum.juce.com')continue
+      if(['research','community'].includes(feed.desk)||origin==='https://forum.juce.com'||origin==='https://www.audiosciencereview.com')continue
       items.push(story)
     }
     if(items.length)jobs.set(origin,items)

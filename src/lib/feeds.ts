@@ -57,7 +57,7 @@ export const feeds: Feed[] = [
   { source: 'MusicRadar · Plugins', url: 'https://www.musicradar.com/feeds/tag/plugins', desk: 'vst' },
   { source: 'Library of Congress', url: 'https://blogs.loc.gov/music/feed/', desk: 'archives' },
   { source: 'Elektronauts', url: 'https://www.elektronauts.com/latest.rss', desk: 'community' },
-  { source: 'Audio Science Review', url: 'https://www.audiosciencereview.com/forum/forums/diy-audio-forum.39/index.rss', desk: 'diy' },
+  { source: 'Audio Science Review', url: 'https://www.audiosciencereview.com/forum/index.php?forums/diy-audio-forum.39/index.rss', desk: 'diy' },
   { source: 'Hackaday', url: 'https://hackaday.com/tag/audio/feed/', desk: 'diy' },
   { source: 'Synthtopia', url: 'https://www.synthtopia.com/feed/', desk: 'synths' },
   { source: 'JUCE Forum', url: 'https://forum.juce.com/latest.rss', desk: 'vst' }

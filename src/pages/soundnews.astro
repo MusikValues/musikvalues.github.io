@@ -10,13 +10,6 @@ import {displayDate,timestamp} from '../lib/news'
 import {path} from '../lib/path'
 const checked=publications.flatMap(p=>p.checked?[p.checked]:[]).sort().at(-1)
 const saw='https://acoustics.org/mastering-the-song-of-the-saw-the-topological-localization-of-singing-saws-asa191/'
-// A schematic illustration of a bent blade. The paths are not experimental data.
-const paths=Array.from({length:43},(_,i)=>Array.from({length:141},(_,j)=>{
-  const t=(j-70)/70
-  const x=230+210*t+0.65*(i-21)
-  const y=114-72*Math.sin(t*2.15)+(i-21)*1.12+52*Math.exp(-5*t*t)*Math.sin(11*t+i*0.14)
-  return (j?'L':'M')+x.toFixed(1)+' '+y.toFixed(1)
-}).join(''))
 ---
 <Site title="SoundNews" active="soundnews" description="Discover new research on acoustics, instruments, hearing, sound in nature and audio technology. Read the original articles, conference reports and preprints.">
   <header class="heading">
@@ -29,13 +22,12 @@ const paths=Array.from({length:43},(_,i)=>Array.from({length:141},(_,j)=>{
     </a>
   </header>
   <p><a style="color:var(--mint)" href={path('research/styles/')}>Explore research by musical style<span class="local-only"> · <span data-place/></span> →</a></p>
-  <a class="feature" data-countries="US" href={saw} target="_blank" rel="noopener noreferrer">
-    <svg viewBox="0 0 460 228" aria-hidden="true">
-      {paths.map((d,i)=><path d={d} fill="none" stroke={i<15?'#ff643e':i<26?'#f5e4bd':'#68dcc2'} stroke-width="1.25"/>)}
-    </svg>
+  <a class="feature paper-wash" data-countries="US" href={saw} target="_blank" rel="noopener noreferrer">
     <div>
       <span class="eyebrow">In focus · Instrument acoustics</span>
       <h2>Why does a bent saw sing?</h2>
+    </div>
+    <div>
       <p>UCLA researchers used light to map the vibrations of a saw bent into an S. Standing waves gathered where the blade changed curvature and faded towards both ends.</p>
       <small>Acoustical Society of America · Conference report · <time datetime="2026-12-16">16 Dec 2026</time> ↗</small>
     </div>
@@ -139,9 +131,8 @@ const paths=Array.from({length:43},(_,i)=>Array.from({length:141},(_,j)=>{
   h1 span{color:var(--red)}
   .heading p{font-size:clamp(18px,1.6vw,23px)}
   .sources{text-align:right;color:var(--mint)}
-  .feature{display:grid;grid-template-columns:37% 1fr;align-items:center;gap:5%;border-block:1px solid var(--rule);padding:24px 0}
-  .feature svg{width:100%;max-height:228px;background:#1a1b18}
-  .feature h2{font-size:clamp(30px,3vw,49px);margin:7px 0 13px}
+  .feature{display:grid;grid-template-columns:2fr 3fr;align-items:center;gap:16px 5%;border-block:1px solid var(--rule);padding:clamp(22px,3vw,44px);margin-top:22px}
+  .feature h2{font-size:clamp(30px,3vw,49px);margin-top:10px;text-wrap:balance}
   .eyebrow,.copy small,#publications>a{color:var(--mint)}
   .feature p,#publications p,.copy p{color:#d8d6ce;max-width:68ch}
   .feature small{margin-top:12px}
@@ -165,8 +156,7 @@ const paths=Array.from({length:43},(_,i)=>Array.from({length:141},(_,j)=>{
     .reports article{display:block;padding-bottom:10px}
     .reports a{padding-bottom:6px}
     .heading{padding-top:25px}.sources{text-align:left}
-    .feature{display:flex;flex-direction:column;align-items:start;gap:18px}
-    .feature svg{height:144px}
+    .feature{grid-template-columns:1fr;padding-inline:16px}
     .reports a{grid-template-columns:64px minmax(0,1fr) 21px;gap:6px 12px;align-items:start}
     .reports :global(.thumb){width:64px;aspect-ratio:1;grid-column:1;grid-row:1/3}
     .reports time{grid-column:2;grid-row:1}

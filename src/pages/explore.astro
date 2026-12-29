@@ -34,17 +34,10 @@ const href=(id:string)=>path('explore/?genre='+id)
         <a id="research-link" href={genrePath(first.id)+'#style-research'}>Research →</a>
         <a id="timeline-link" href={path('timeline/?genre='+first.id)}>Follow through time →</a>
       </div>
-      <div id="explore-track">
-        <svg viewBox="0 0 96 96" width="82" height="82" aria-hidden="true">
-          <circle cx="48" cy="48" r="48" fill="#121210"/>
-          {Array.from({length:10},(_,i)=><circle cx="48" cy="48" r={45-i*2.7} stroke={i===5?'#68dcc2':'#66665d'} fill="none" stroke-width=".8"/>)}
-          <circle cx="48" cy="48" r="17" fill="#ff5939"/><circle cx="48" cy="48" r="3" fill="#121210"/>
-        </svg>
-        <div>
-          <small id="clip-label">{first.recording?.label} · Listen</small>
-          <a id="clip-link" href={first.recording?.url} target="_blank" rel="noopener noreferrer">{first.recording?.title} ↗</a>
-          <span id="clip-save"></span>
-        </div>
+      <div id="explore-track" class="paper-wash">
+        <small id="clip-label">{first.recording?.label} · Listen</small>
+        <a id="clip-link" href={first.recording?.url} target="_blank" rel="noopener noreferrer">{first.recording?.title} ↗</a>
+        <span id="clip-save"></span>
       </div>
     </article>
     <aside aria-label="Explore neighbouring styles">
@@ -220,8 +213,7 @@ const href=(id:string)=>path('explore/?genre='+id)
   #explore-title{font-size:clamp(38px,4.6vw,78px);font-weight:400;letter-spacing:-.04em;margin:15px 0;outline:none}
   #explore-description{font-size:20px;line-height:1.35}
   .resources{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:24px}
-  #explore-track{margin-top:24px;padding-top:22px;border-top:1px solid var(--rule);display:flex;align-items:center;gap:16px}
-  #explore-track svg{width:clamp(56px,6vw,92px);height:auto;flex:none}
+  #explore-track{margin-top:22px;padding:16px 18px;border-top:1px solid var(--rule)}
   #clip-link{display:block;font-size:19px;line-height:1.24;margin:6px 0}
   aside{border-left:1px solid #827d6d;margin-left:-11.1%;padding:0 0 0 11.1%}
   h3{margin:0 0 6px;font-size:18px;color:var(--fade);font-weight:400;font-style:italic}

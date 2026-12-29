@@ -226,6 +226,42 @@ test('a successful refresh replaces the previous items and decodes UTF-8 across 
   assert.deepEqual(result, { source: feed.source, checked, success: checked, items: [{ ...story, title }] })
 })
 
+test('Audio Science Review uses the published DIY Audio Forum RSS endpoint', () => {
+  const asr = feeds.filter(f => f.source === 'Audio Science Review')
+  assert.equal(asr.length, 1)
+  assert.equal(asr[0].url, 'https://www.audiosciencereview.com/forum/index.php?forums/diy-audio-forum.39/index.rss')
+})
+
+test('HTTP 415 retries the same feed with an XML-only Accept header', async () => {
+  const attempts: { url: string; accept: string }[] = []
+  const result = await collect(feed, previous, now, async (input, init) => {
+    const url = input instanceof Request ? input.url : String(input)
+    const accept = new Headers(init?.headers).get('accept') ?? ''
+    attempts.push({ url, accept })
+    if (attempts.length === 1) return new Response(null, { status: 415 })
+    return new Response(rss(item()))
+  })
+  assert.deepEqual(attempts.map(a => a.url), [feed.url, feed.url])
+  assert.notEqual(attempts[1].accept, attempts[0].accept)
+  for (const type of attempts[1].accept.split(',')) {
+    assert.match(type.split(';')[0].trim(), /^(?:application\/(?:rss\+xml|atom\+xml|xml)|text\/xml)$/i)
+  }
+  assert.deepEqual(result, { source: feed.source, checked, success: checked, items: [story] })
+})
+
+for (const [status, limit] of [[415, 2], [403, 1], [429, 1]]) {
+  test(`HTTP ${status} stops after ${limit === 1 ? 'one request' : 'one retry'} and preserves the previous successful edition`, async t => {
+    t.mock.method(console, 'warn', () => {})
+    let attempts = 0
+    const result = await collect(feed, previous, now, async () => {
+      attempts++
+      return new Response(rss(item()), { status: attempts <= limit ? status : 200 })
+    })
+    assert.equal(attempts, limit)
+    assert.deepEqual(result, { ...previous, checked })
+  })
+}
+
 const failures: Record<string, () => Promise<Response>> = {
   'network error': async () => { throw new Error('Offline') },
   'HTTP error': async () => new Response(rss(item()), { status: 503 }),

@@ -1,6 +1,5 @@
 ---
 import Site from '../layouts/Site.astro'
-import MarketArt from '../components/MarketArt.astro'
 import Thumbnail from '../components/Thumbnail.astro'
 import Icon from '../components/Icon.astro'
 import {market,marketByCountry,categories,kinds} from '../lib/market'
@@ -11,18 +10,19 @@ const submit=reportPath('market','',path('market/'))
 const primary=market.filter(m=>m.audit?.status!=='index')
 ---
 <Site active="market" title="Market" description="Browse instruments, new and used gear, vinyl, music software, rehearsal rooms, studios and venues by country.">
-  <div class="opening">
+  <header class="opening paper-wash">
     <div>
       <div class="eyebrow">Equipment, spaces & services</div>
       <h1>Market</h1>
+    </div>
+    <div>
       <p>Find a second-hand synth, a room for tonight’s rehearsal or an engineer to master your next record.</p>
       <div class="actions">
         <a href="#sell">Sell your gear <Icon name="right"/></a>
         <a href={submit} data-suggest>Suggest a listing <Icon name="right"/></a>
       </div>
     </div>
-    <MarketArt/>
-  </div>
+  </header>
   <form role="search" aria-label="Filter market" id="market-form">
     <label class="query"><Icon name="search"/><input type="search" name="q" placeholder="Search gear, services or cities" aria-label="Search Market"/></label>
     <select name="kind" aria-label="Type of offer">
@@ -210,9 +210,9 @@ const primary=market.filter(m=>m.audit?.status!=='index')
   filter()
 </script>
 <style>
-  .opening{display:grid;grid-template-columns:1fr 46%;align-items:center;padding:30px 0 32px;gap:4%}
+  .opening{display:grid;grid-template-columns:2fr 3fr;align-items:center;gap:16px 5%;padding:clamp(22px,3vw,44px)}
+  .opening h1{margin-bottom:0}
   .opening>div>p{max-width:48ch;font-size:clamp(18px,1.4vw,22px);line-height:1.35;color:#d4d1cb}
-  .opening> :global(svg){width:100%;max-height:300px}
   .actions,.actions a,form,.query,.summary,.entry,.entry a,.meta,.local{display:flex;align-items:center}
   .actions{gap:12px 24px;margin-top:18px;flex-wrap:wrap}
   .actions a{gap:6px;color:var(--mint)}
@@ -249,8 +249,7 @@ const primary=market.filter(m=>m.audit?.status!=='index')
   aside p{max-width:76ch;margin-top:12px}aside a{color:var(--mint)}
   #market-empty{padding-block:26px}
   @media(max-width:740px){
-    .opening{grid-template-columns:1fr;gap:15px;padding-bottom:14px}
-    .opening> :global(svg){max-height:155px}
+    .opening{grid-template-columns:1fr;padding-inline:16px}
     .query{flex-basis:100%}select{flex:1 1 140px;min-width:0}.summary span:last-child{margin-left:0}
   }
 </style>

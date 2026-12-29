@@ -126,10 +126,17 @@ export function parseFeed(xml:string, now: Date): Headline[] {
 export async function collect(feed: Feed, previous: Channel | undefined, now:Date, request = fetch): Promise<Channel> {
   const checked = now.toISOString()
   try {
-    const response = await request(feed.url, {
-      signal: AbortSignal.timeout(14000),
-      headers: { 'User-Agent':'MusikValues/0.1 (RSS reader)', Accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml, */*;q=0.1' }
+    const signal = AbortSignal.timeout(14000)
+    const xmlTypes = 'application/rss+xml, application/atom+xml, application/xml, text/xml'
+    const read = (accept: string) => request(feed.url, {
+      signal, headers: { 'User-Agent':'MusikValues/0.1 (RSS reader)', Accept: accept }
     })
+    let response = await read(xmlTypes + ', */*;q=0.1')
+    // Some publishers reject wildcard media types. Share one timeout across both requests.
+    if (response.status === 415) {
+      await response.body?.cancel()
+      response = await read(xmlTypes)
+    }
     if (!response.ok || !response.body) throw Error('HTTP ' + response.status)
     const reader = response.body.getReader()
     const decoder = new TextDecoder()

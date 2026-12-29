@@ -1,4 +1,4 @@
-import { readFile, writeFile, rename } from 'node:fs/promises'
+import { appendFile, readFile, writeFile, rename } from 'node:fs/promises'
 import { resolve } from 'node:path'
 import { feeds } from '../src/lib/feeds.ts'
 import { collect, type Snapshot } from './feeds.ts'
@@ -23,6 +23,24 @@ export async function refresh(ifDue = false) {
   }
   const fresh = snapshot.channels.filter(c=>c.success===c.checked)
   console.log(fresh.length + '/' + feeds.length + ' feeds refreshed. ' + snapshot.channels.flatMap(c=>c.items).length + ' news items.')
+  const report = [
+    '## News feed checks',
+    '',
+    `**${fresh.length} of ${feeds.length} feeds refreshed** · ${now.toISOString()}`,
+    '',
+    '| Source | Status | Most recent successful issue |',
+    '| --- | --- | --- |'
+  ]
+  for (const channel of snapshot.channels) {
+    const updated = channel.success === channel.checked
+    const state = updated ? 'Updated' : channel.empty ? 'Valid empty feed' : channel.success ? 'Cached' : 'Unavailable'
+    report.push(`| ${channel.source} | ${state} | ${channel.success ?? 'None'} |`)
+    if (!updated) console.log(`${channel.source}: ${state}. Last successful issue: ${channel.success ?? 'none'}`)
+  }
+  if (process.env.GITHUB_STEP_SUMMARY) {
+    await appendFile(process.env.GITHUB_STEP_SUMMARY, report.join('\n') + '\n')
+      .catch(error => console.warn('Could not write news feed summary', error.message))
+  }
   if (!fresh.length) throw Error('No sources available. Keeping the last snapshot.')
   await newsImages(snapshot,previous,import.meta.main&&process.argv.includes('--backfill-images')?12:3)
   console.log(snapshot.channels.flatMap(c=>c.items).filter(i=>i.image).length+' article image URLs available.')

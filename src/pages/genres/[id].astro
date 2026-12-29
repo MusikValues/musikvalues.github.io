@@ -5,7 +5,6 @@ import StyleResearch from '../../components/StyleResearch.astro'
 import Listening from '../../components/Listening.astro'
 import SoundLink from '../../components/SoundLink.astro'
 import Ribbon from '../../components/Ribbon.astro'
-import Sleeve from '../../components/Sleeve.astro'
 import {genres,familyOf,labelOf,related,tintOf, type Genre} from '../../lib/catalog'
 import {updates} from '../../lib/news'
 import {path,genrePath} from '../../lib/path'
@@ -24,8 +23,7 @@ const more=g&&parent?related(g.id).filter(k=>k!==parent.id&&!parent.children.som
 <Site active="genres" title={entry?.name??g!.name} description={entry?'Explore sources and music credits for '+entry.name+'.':g!.intro}>
   {entry&&<IndexPage entry={entry}/>}
   {g&&parent&&<>
-  <div class="profile" style={'--tint:'+tintOf(g.id)}>
-    <Sleeve id={g.id}/>
+  <div class="profile paper-wash" style={'--tint:'+tintOf(g.id)}>
     <div>
       <div class="crumbs mono"><a href={path('genres/')}>Genres</a>{!root&&<> / <a href={genrePath(parent.id)}>{parent.name}</a></>}</div>
       <h1>{g.name}</h1>

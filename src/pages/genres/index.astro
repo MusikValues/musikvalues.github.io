@@ -2,7 +2,6 @@
 import Site from '../../layouts/Site.astro'
 import Hero from '../../components/Hero.astro'
 import Ribbon from '../../components/Ribbon.astro'
-import Sleeve from '../../components/Sleeve.astro'
 import Icon from '../../components/Icon.astro'
 import { families,subgenres,genres,newStyles,sections,topicNames } from '../../lib/catalog'
 import {fullIndex,groups,indexEntries} from '../../lib/genre-index'
@@ -42,23 +41,13 @@ const shortcuts=['vst','soundsystem','diy','cables','mastering','studies','innov
   </div>
   <section id="families" aria-label="Genre families">
     {families.map(g=><article class="family" data-id={g.id}>
-      <a href={genrePath(g.id)} class="cover" aria-label={g.name}><Sleeve id={g.id}/></a>
       <div>
         <h2><a href={genrePath(g.id)}>{g.name}<Icon name="right"/></a></h2>
         <div class="peek">{g.children.slice(0,3).map(child=><a href={genrePath(child.id)}>{child.name}</a>)}{g.children.length>3&&<a class="plus" href={genrePath(g.id)} aria-label={'More '+g.name+' subgenres'}>+{g.children.length-3}</a>}</div>
       </div>
     </article>)}
-    {Object.entries(groups).filter(([id])=>!families.some(f=>f.id===id)).map(([id,name],i)=>
+    {Object.entries(groups).filter(([id])=>!families.some(f=>f.id===id)).map(([id,name])=>
       <article class="family local-only" data-id={id}>
-        <a class="cover" href={path('genres/?view=all&family='+id)} aria-label={name}>
-          <svg class="sleeve" viewBox="0 0 100 100" aria-hidden="true">
-            <rect width="100" height="100" fill={['#9cb9db','#ff744e','#74cab8','#e5b755'][i%4]}/>
-            <g stroke="#131313" fill="none" stroke-width="1.5" transform={'rotate('+(i*29)+' 50 50)'}>
-              {Array.from({length:20},(_,j)=><ellipse cx={50+18*Math.sin(j/9)} cy="50" rx={8+j*3} ry={60-j*2}/>)}
-            </g>
-            <circle cx="50" cy="50" r="13" fill="#f3edda"/><circle cx="50" cy="50" r="3" fill="#111110"/>
-          </svg>
-        </a>
         <div><h2><a href={path('genres/?view=all&family='+id)}>{name}<Icon name="right"/></a></h2><div class="peek"/></div>
       </article>)}
   </section>
@@ -250,7 +239,7 @@ const shortcuts=['vst','soundsystem','diy','cables','mastering','studies','innov
         const key=card.dataset.id!
         if(!available.has(key)){card.remove();continue}
         const link='?view=all&family='+key
-        for(const a of card.querySelectorAll<HTMLAnchorElement>('.cover,h2 a'))a.href=link
+        card.querySelector<HTMLAnchorElement>('h2 a')!.href=link
         const styles=rows.filter(({row})=>row.dataset.family===key)
         const peek=card.querySelector('.peek')!
         peek.replaceChildren()

@@ -9,12 +9,13 @@ import {desks,sectionDesks} from '../lib/feeds'
 import {path} from '../lib/path'
 import {families,sections} from '../lib/catalog'
 const successful=channels.filter(c=>c.success&&c.success===c.checked).length
+const empty=channels.filter(c=>c.empty).length
 ---
 <Site title="Latest" active="latest">
   <div class="pagehead">
     <div class="eyebrow">From the sources</div>
     <h1>Latest<span class="local-only"> · <span data-place/></span></h1>
-    <p>{successful} of {channels.length} feeds refreshed · {lastChecked?timestamp(lastChecked):'Awaiting first refresh'} · <a href="#sources">Feed status</a> · <a href={path('soundnews/')}>SoundNews ↗</a></p>
+    <p>{successful} of {channels.length} feeds refreshed{empty>0&&` · ${empty} returned no new items`} · {lastChecked?timestamp(lastChecked):'Awaiting first refresh'} · <a href="#sources">Feed status</a> · <a href={path('soundnews/')}>SoundNews ↗</a></p>
   </div>
   <p class="local-only">Stories mentioning this country, its cities or its scenes. <a href="#local-releases">Jump to recordings ↓</a></p>
   <div class="filters">
@@ -61,7 +62,9 @@ const successful=channels.filter(c=>c.success&&c.success===c.checked).length
     <h2>Feed status</h2>
     <p>We check public RSS and Atom feeds every six hours. Times are in UTC. If a feed fails, its last successful results stay available for up to 100 days from publication. Forum posts and research preprints appear alongside published work.</p>
     <div class="channels">
-      {channels.map(c=><a href={c.url} target="_blank" rel="noopener noreferrer">
+      {channels.map(c=><a href={c.url} target="_blank" rel="noopener noreferrer"
+        data-feed={c.source} data-checked={c.checked} data-success={c.success??''}
+        data-status={c.empty?'empty':c.success===c.checked&&c.success?'updated':c.success?'cached':'unavailable'}>
         <Thumbnail item={c}/>
         <span>
         <strong>{c.source} ↗</strong>

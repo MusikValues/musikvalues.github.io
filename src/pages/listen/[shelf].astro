@@ -13,7 +13,6 @@ export function getStaticPaths(){
 interface Props {shelf:Shelf}
 const {shelf}=Astro.props
 const current=shelves[shelf]
-const colours={scene:'#68dcc2',commercial:'#ff5939',roots:'#f0c04b'}
 const hasDirect=(id:string)=>musicFor(id)[shelf].some(p=>p.direct)
 const rows=fullIndex.filter(g=>musicFor(g.id)[shelf].length)
   .sort((a,b)=>Number(hasDirect(b.id))-Number(hasDirect(a.id)))
@@ -23,7 +22,7 @@ const format=(n:number)=>n.toLocaleString('en')
 const pageSize=24
 ---
 <Site active="listen" title={current.label+' · Listen'} description={current.note}>
-  <Hero title="Listen" label={current.label} scene="listen" tint={colours[shelf]}>
+  <Hero title="Listen" label={current.label}>
     <p>{current.note} Listen to recordings and performances across {format(linkedCount)} styles.</p>
     <label class="typebox"><Icon name="search"/><input type="search" id="find-pick" placeholder="Search styles, artists and recordings" aria-label="Search styles, artists and recordings" autocomplete="off"/></label>
   </Hero>

@@ -18,6 +18,7 @@ import {publicSite} from '../src/lib/seo.ts'
 
 const base = (process.env.SITE_BASE || '/').replace(/\/$/, '') + '/'
 const pages = readdirSync('dist', { recursive: true, encoding: 'utf8' }).filter(file => file.endsWith('.html'))
+if(existsSync('dist/social'))throw Error('Social artwork is not part of this release')
 const seen = new Set<string>()
 const urls=new Set<string>()
 const profile=donationProfile(process.env.PUBLIC_DONATION_URL)
@@ -44,9 +45,15 @@ for (const file of pages) {
   const expectedURL=new URL(base+route,publicSite).href
   const canonical=html.match(/<link rel="canonical" href="([^"]+)"/)?.[1]
   if(canonical!==expectedURL||!html.includes('property="og:url" content="'+canonical+'"'))throw Error('Incorrect canonical on '+file)
-  const card=html.match(/property="og:image" content="([^"]+)"/)?.[1]
-  if(!card?.startsWith(new URL(base+'social/',publicSite).href)||!html.includes('name="twitter:image" content="'+card+'"'))throw Error('Invalid sharing card on '+file)
-  check(new URL(card).pathname,file)
+  const head=html.slice(0,html.indexOf('</head>'))
+  if(!html.includes('Artwork still in progress, a real person is managing, and we like the process.')||
+      /<canvas\b[^>]*id="art"|class="(?:sleeve|sleeve-art)"/.test(html))throw Error('Unexpected artwork on '+file)
+  if(!head.includes('name="twitter:card" content="summary"')||/<meta\b[^>]*(?:og|twitter):image\b/i.test(head)){
+    throw Error('Expected a text-only sharing preview on '+file)
+  }
+  for(const key of ['og:title','og:description','twitter:title','twitter:description']){
+    if(!head.includes('"'+key+'" content="')||head.includes('"'+key+'" content=""'))throw Error('Missing '+key+' on '+file)
+  }
   const hidden=html.includes('name="robots" content="noindex')
   if(hidden!==(route==='saved/'))throw Error('Unexpected index policy on '+file)
   if(!hidden){

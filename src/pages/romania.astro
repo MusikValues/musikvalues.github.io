@@ -53,7 +53,7 @@ const directory=JSON.stringify({
 const artistPath=(name:string,scene='tekno')=>'?scene='+scene+'&artist='+encodeURIComponent(name)+'#recordings'
 ---
 <Site active="scenes" title="Romania · Underground scenes" description="Meet Romania’s free tekno crews and independent artists through recordings from Bucharest, Timișoara, Cluj-Napoca and beyond.">
-  <Hero title="Romania" label="Underground scenes" scene="soundsystem" tint="#ff5939">
+  <Hero title="Romania" label="Underground scenes">
     <p>Explore Romania’s independent scenes, from the free parties of Timișoara to the jazz clubs of Bucharest. Start with <a class="artist" href={artistPath('Solis')}>Solis</a> and <a class="artist" href={artistPath('TNTEK')}>TNTEK</a> in the tekno archive.</p>
     <div class="jumps">
       <a href="#recordings">Browse {recordings.length} recordings ↓</a>

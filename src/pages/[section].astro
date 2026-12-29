@@ -20,7 +20,7 @@ const sectionsInfo={
 const [label,text]=sectionsInfo[key]
 ---
 <Site active={key} title={sections[key].name}>
-  <Hero title={sections[key].name} label={label} scene={key==='diy'?'soundsystem':key}><p>{text}</p>{key==='research'&&<a style="color:var(--mint)" href={path('research/styles/')}>Studies, discoveries &amp; innovations by style →</a>}</Hero>
+  <Hero title={sections[key].name} label={label}><p>{text}</p>{key==='research'&&<a style="color:var(--mint)" href={path('research/styles/')}>Studies, discoveries &amp; innovations by style →</a>}</Hero>
   <Ribbon feed={stories.filter(s=>sectionDesks[key].includes(s.desk))} section={key}/>
   <Directory section={key}/>
 </Site>
