@@ -13,7 +13,7 @@ export const sectionDesks: Record<Section, Desk[]> = {
   communities: ['community'],
   diy: ['diy','synths','vst']
 }
-export type Feed = { source: string; url: string; desk: Desk; family?: string }
+export type Feed = { source: string; url: string; desk: Desk; family?: string; forumUrl?: string }
 
 export const feeds: Feed[] = [
   { source: 'A Closer Listen', url: 'https://acloserlisten.com/feed/', desk: 'music', family: 'experimental' },
@@ -57,7 +57,9 @@ export const feeds: Feed[] = [
   { source: 'MusicRadar · Plugins', url: 'https://www.musicradar.com/feeds/tag/plugins', desk: 'vst' },
   { source: 'Library of Congress', url: 'https://blogs.loc.gov/music/feed/', desk: 'archives' },
   { source: 'Elektronauts', url: 'https://www.elektronauts.com/latest.rss', desk: 'community' },
-  { source: 'Audio Science Review', url: 'https://www.audiosciencereview.com/forum/index.php?forums/diy-audio-forum.39/index.rss', desk: 'diy' },
+  { source: 'Audio Science Review', desk: 'diy',
+    url: 'https://www.audiosciencereview.com/forum/index.php?forums/diy-audio-forum.39/index.rss',
+    forumUrl: 'https://www.audiosciencereview.com/forum/index.php?forums/diy-audio-forum.39/' },
   { source: 'Hackaday', url: 'https://hackaday.com/tag/audio/feed/', desk: 'diy' },
   { source: 'Synthtopia', url: 'https://www.synthtopia.com/feed/', desk: 'synths' },
   { source: 'JUCE Forum', url: 'https://forum.juce.com/latest.rss', desk: 'vst' }

@@ -230,7 +230,49 @@ test('Audio Science Review uses the published DIY Audio Forum RSS endpoint', () 
   const asr = feeds.filter(f => f.source === 'Audio Science Review')
   assert.equal(asr.length, 1)
   assert.equal(asr[0].url, 'https://www.audiosciencereview.com/forum/index.php?forums/diy-audio-forum.39/index.rss')
+  assert.equal(asr[0].forumUrl, 'https://www.audiosciencereview.com/forum/index.php?forums/diy-audio-forum.39/')
 })
+
+function fetchFailure(code: string) {
+  const cause = Object.assign(new Error('private transport details'), { code })
+  return new TypeError('fetch failed', { cause })
+}
+
+test('a transient connection reset recovers once within the same request deadline', async t => {
+  const warn = t.mock.method(console, 'warn', () => {})
+  const attempts: RequestInit[] = []
+  const result = await collect(feed, previous, now, async (_, init = {}) => {
+    attempts.push(init)
+    if (attempts.length === 1) throw fetchFailure('ECONNRESET')
+    return new Response(rss(item()))
+  })
+  assert.equal(attempts.length, 2)
+  assert.ok(attempts[0].signal instanceof AbortSignal)
+  assert.equal(attempts[1].signal, attempts[0].signal)
+  assert.deepEqual(attempts[1].headers, attempts[0].headers)
+  assert.deepEqual(result, { source: feed.source, checked, success: checked, items: [story] })
+  const log = warn.mock.calls.flatMap(call => call.arguments).join(' ')
+  assert.match(log, /ECONNRESET/)
+  assert.doesNotMatch(log, /private transport details/)
+})
+
+for (const sequence of [['EAI_AGAIN', '415'], ['415', 'UND_ERR_SOCKET'], ['ETIMEDOUT', 'ECONNRESET']]) {
+  test(`${sequence.join(' then ')} never causes a third request`, async t => {
+    const warn = t.mock.method(console, 'warn', () => {})
+    let attempts = 0
+    const result = await collect(feed, previous, now, async () => {
+      const code = sequence[attempts++]
+      if (!code) return new Response(rss(item()))
+      if (code === '415') return new Response(null, { status: 415 })
+      throw fetchFailure(code)
+    })
+    assert.equal(attempts, 2)
+    assert.deepEqual(result, { ...previous, checked })
+    const log = warn.mock.calls.flatMap(call => call.arguments).join(' ')
+    assert.ok(log.includes(sequence[1]))
+    assert.doesNotMatch(log, /private transport details/)
+  })
+}
 
 test('HTTP 415 retries the same feed with an XML-only Accept header', async () => {
   const attempts: { url: string; accept: string }[] = []
@@ -264,6 +306,9 @@ for (const [status, limit] of [[415, 2], [403, 1], [429, 1]]) {
 
 const failures: Record<string, () => Promise<Response>> = {
   'network error': async () => { throw new Error('Offline') },
+  'caller abort': async () => { throw new DOMException('Aborted', 'AbortError') },
+  'certificate failure': async () => { throw fetchFailure('CERT_HAS_EXPIRED') },
+  'unknown fetch failure': async () => { throw new TypeError('fetch failed') },
   'HTTP error': async () => new Response(rss(item()), { status: 503 }),
   'missing body': async () => new Response(null, { status: 204 }),
   'no recent items': async () => new Response(rss(item({ date: '2020-01-01' }))),
@@ -274,7 +319,9 @@ const failures: Record<string, () => Promise<Response>> = {
 for (const [reason, request] of Object.entries(failures)) {
   test(`a failed refresh preserves the last successful snapshot on ${reason}`, async t => {
     t.mock.method(console, 'warn', () => {})
-    assert.deepEqual(await collect(feed, previous, now, request), { ...previous, checked })
+    const once = t.mock.fn(request)
+    assert.deepEqual(await collect(feed, previous, now, once), { ...previous, checked })
+    assert.equal(once.mock.callCount(), 1)
   })
 }
 

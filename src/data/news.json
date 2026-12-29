@@ -1688,68 +1688,68 @@
     },
     {
       "source": "arXiv · Sound preprints",
-      "checked": "2026-12-19T10:47:44.927Z",
-      "success": "2026-12-19T00:52:31.884Z",
+      "checked": "2026-12-29T22:27:36.651Z",
+      "success": "2026-12-29T22:27:36.651Z",
       "items": [
         {
-          "title": "Gemjev-EG2: Extensible Single-Pass Audio Decisions with Typed Decision Tokens on EmbeddingGemma 2",
-          "url": "https://arxiv.org/abs/2612.27526",
-          "date": "2026-12-18T05:00:00.000Z"
+          "title": "Lightweight Audio Deepfake Detection with Robust Cross-Dataset Generalization",
+          "url": "https://arxiv.org/abs/2612.41698",
+          "date": "2026-12-29T05:00:00.000Z"
         },
         {
-          "title": "Blind audio effects estimation with parameter-domain flow matching",
-          "url": "https://arxiv.org/abs/2612.27650",
-          "date": "2026-12-18T05:00:00.000Z"
+          "title": "PMA: Tool-Augmented Programmatic Music Production with a General-Purpose LLM Agent",
+          "url": "https://arxiv.org/abs/2612.41971",
+          "date": "2026-12-29T05:00:00.000Z"
         },
         {
-          "title": "Improving Model Expressivity and Speaker Matching in Low-Latency Voice Conversion",
-          "url": "https://arxiv.org/abs/2612.28111",
-          "date": "2026-12-18T05:00:00.000Z"
+          "title": "LongSpeak: Mitigating Error Accumulation in Continuous Autoregressive Models for Long-Form TTS",
+          "url": "https://arxiv.org/abs/2612.42061",
+          "date": "2026-12-29T05:00:00.000Z"
         },
         {
-          "title": "Audio-NSP: Data-Centric Semi-Autoregressive Generation for Large Audio-Language Models",
-          "url": "https://arxiv.org/abs/2612.28142",
-          "date": "2026-12-18T05:00:00.000Z"
+          "title": "LTX2.5-SVS: Toward Streaming Joint Singing and Video Generation",
+          "url": "https://arxiv.org/abs/2612.42539",
+          "date": "2026-12-29T05:00:00.000Z"
         },
         {
-          "title": "Ungrounded Spans and Unverified Claims: Auditing and Aligning Explain-then-Decide Models for Partial Audio Deepfake Detection",
-          "url": "https://arxiv.org/abs/2612.28147",
-          "date": "2026-12-18T05:00:00.000Z"
+          "title": "ASPEN: Verified-Latency Speech Enhancement from Zero to Eight Milliseconds",
+          "url": "https://arxiv.org/abs/2612.44109",
+          "date": "2026-12-29T05:00:00.000Z"
         },
         {
-          "title": "Complete audio-to-lead-sheet transcription using modular and end-to-end approaches on the new SheetSage-A2LS dataset",
-          "url": "https://arxiv.org/abs/2612.28192",
-          "date": "2026-12-18T05:00:00.000Z"
+          "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+          "url": "https://arxiv.org/abs/2612.44721",
+          "date": "2026-12-29T05:00:00.000Z"
         },
         {
-          "title": "What Sounds Are Actually There? Source-Level Counterfactual Evaluation for Audio-Visual Editing Inventories",
-          "url": "https://arxiv.org/abs/2612.28599",
-          "date": "2026-12-18T05:00:00.000Z"
+          "title": "REFRAIN: Recognition-Guided Supervision Curation from Diverse Speech Enhancement Teachers",
+          "url": "https://arxiv.org/abs/2612.44976",
+          "date": "2026-12-29T05:00:00.000Z"
         },
         {
-          "title": "Music Emotion Recognition Using Interpretable MIDI Features: An Empirical Study of 6,000 XMIDI Files",
-          "url": "https://arxiv.org/abs/2612.28653",
-          "date": "2026-12-18T05:00:00.000Z"
+          "title": "OMNIVIA Technical Report",
+          "url": "https://arxiv.org/abs/2612.45296",
+          "date": "2026-12-29T05:00:00.000Z"
         },
         {
-          "title": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
-          "url": "https://arxiv.org/abs/2612.28911",
-          "date": "2026-12-18T05:00:00.000Z"
+          "title": "From Zero-Shot to Fine-Tuned: Speech-in-Noise Intelligibility Benefits Across Open-Source Voice-Cloning Systems",
+          "url": "https://arxiv.org/abs/2612.40385",
+          "date": "2026-12-29T05:00:00.000Z"
         },
         {
-          "title": "SelFoley: Turning Audio-Conditioned Video-to-Audio Models into Text-Guided Source Selectors",
-          "url": "https://arxiv.org/abs/2612.28992",
-          "date": "2026-12-18T05:00:00.000Z"
+          "title": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+          "url": "https://arxiv.org/abs/2612.41603",
+          "date": "2026-12-29T05:00:00.000Z"
         },
         {
-          "title": "Streaming Contextual Biasing for On-Device Speech LLMs",
-          "url": "https://arxiv.org/abs/2612.27663",
-          "date": "2026-12-18T05:00:00.000Z"
+          "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+          "url": "https://arxiv.org/abs/2612.41890",
+          "date": "2026-12-29T05:00:00.000Z"
         },
         {
-          "title": "Stem Fission: Source Separation Using Pre-learned Embeddings",
-          "url": "https://arxiv.org/abs/2612.27694",
-          "date": "2026-12-18T05:00:00.000Z"
+          "title": "Generating PCG from ECG Using a Diffusion Transformer Trained via Latent Flow Matching",
+          "url": "https://arxiv.org/abs/2612.41938",
+          "date": "2026-12-29T05:00:00.000Z"
         }
       ]
     },
@@ -2238,68 +2238,72 @@
     },
     {
       "source": "Audio Science Review",
-      "checked": "2026-12-19T10:47:44.927Z",
-      "success": "2026-12-19T10:47:44.927Z",
+      "checked": "2026-12-29T22:27:36.651Z",
+      "success": "2026-12-29T22:27:36.651Z",
       "items": [
         {
           "title": "Introducing DSPi | A powerful, user friendly and open source DSP for less than a cup of coffee",
           "url": "https://www.audiosciencereview.com/forum/index.php?threads/introducing-dspi-a-powerful-user-friendly-and-open-source-dsp-for-less-than-a-cup-of-coffee.69343/",
-          "date": "2026-12-19T03:05:22.000Z"
+          "date": "2026-12-29T22:16:23.000Z"
         },
         {
-          "title": "I built a network streaming app over the weekend",
-          "url": "https://www.audiosciencereview.com/forum/index.php?threads/i-built-a-network-streaming-app-over-the-weekend.70675/",
-          "date": "2026-12-18T23:51:36.000Z"
+          "title": "Project 3Body - another modular 3D printed Satori-based loudspeaker",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/project-3body-another-modular-3d-printed-satori-based-loudspeaker.75271/",
+          "date": "2026-12-29T20:23:47.000Z"
         },
         {
-          "title": "Best Resin for SLA 3D Printing of 18\" Diameter Horn?d",
-          "url": "https://www.audiosciencereview.com/forum/index.php?threads/best-resin-for-sla-3d-printing-of-18-diameter-horn-d.71147/",
-          "date": "2026-12-18T23:15:31.000Z"
-        },
-        {
-          "title": "hypex nc252 with Ghent audio case",
-          "url": "https://www.audiosciencereview.com/forum/index.php?threads/hypex-nc252-with-ghent-audio-case.72761/",
-          "date": "2026-12-18T20:44:07.000Z"
+          "title": "need some insight on using a MINIDSP2X4HD",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/need-some-insight-on-using-a-minidsp2x4hd.75254/",
+          "date": "2026-12-29T18:37:31.000Z"
         },
         {
           "title": "2-way with wide dispersion and low distortion. Linear CTA-2034. Mechano26",
           "url": "https://www.audiosciencereview.com/forum/index.php?threads/2-way-with-wide-dispersion-and-low-distortion-linear-cta-2034-mechano26.69485/",
-          "date": "2026-12-18T00:36:55.000Z"
+          "date": "2026-12-29T17:05:25.000Z",
+          "image": "https://www.audiosciencereview.com/forum/data/attachments/510/510402-17cf08c8b371fa8f3d40b959d5d450ce.jpg?hash=wYgMMgSJ44"
         },
         {
-          "title": "SEAS KingRo4y MK3 Kit",
-          "url": "https://www.audiosciencereview.com/forum/index.php?threads/seas-kingro4y-mk3-kit.16240/",
-          "date": "2026-12-17T12:48:12.000Z"
+          "title": "DeSPico - Modular audio DSP platform",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/despico-modular-audio-dsp-platform.75191/",
+          "date": "2026-12-29T11:31:47.000Z",
+          "image": "https://www.audiosciencereview.com/forum/index.php?attachments/despico-1-jpg.581415/"
         },
         {
-          "title": "A modular DSPi motherboard : feedback welcome",
-          "url": "https://www.audiosciencereview.com/forum/index.php?threads/a-modular-dspi-motherboard-feedback-welcome.74097/",
-          "date": "2026-12-17T07:48:00.000Z"
+          "title": "Project KOAN - 3-way 3D printed cabinet using Satori drivers",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/project-koan-3-way-3d-printed-cabinet-using-satori-drivers.73710/",
+          "date": "2026-12-29T09:58:51.000Z",
+          "image": "https://www.audiosciencereview.com/forum/index.php?attachments/koan_5mb-gif.562092/"
         },
         {
-          "title": "PCB-mount speaker wire terminals with least amount of distortion",
-          "url": "https://www.audiosciencereview.com/forum/index.php?threads/pcb-mount-speaker-wire-terminals-with-least-amount-of-distortion.75035/",
-          "date": "2026-12-16T10:50:05.000Z"
+          "title": "York DSP devices",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/york-dsp-devices.70254/",
+          "date": "2026-12-28T18:04:38.000Z"
         },
         {
-          "title": "Electro-acoustic notes: dB/mW vs dB/V, amplifier output impedance, and rear-chamber damping in micro dynamic drivers",
-          "url": "https://www.audiosciencereview.com/forum/index.php?threads/electro-acoustic-notes-db-mw-vs-db-v-amplifier-output-impedance-and-rear-chamber-damping-in-micro-dynamic-drivers.75036/",
-          "date": "2026-12-16T01:54:39.000Z"
+          "title": "Multichannel DSP for eARC audio",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/multichannel-dsp-for-earc-audio.74174/",
+          "date": "2026-12-28T04:00:39.000Z"
         },
         {
-          "title": "Compact 5\" Studio Coax with DSP",
-          "url": "https://www.audiosciencereview.com/forum/index.php?threads/compact-5-studio-coax-with-dsp.74620/",
-          "date": "2026-12-15T17:43:28.000Z"
+          "title": "Toodeloo - a streamer for live show collections",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/toodeloo-a-streamer-for-live-show-collections.75138/",
+          "date": "2026-12-27T21:49:03.000Z"
         },
         {
-          "title": "Small 2-way speakers with linear on-axis and power response characteristics (Scan Speak and SB Acoustics drivers). H&V off-axis measurements included",
-          "url": "https://www.audiosciencereview.com/forum/index.php?threads/small-2-way-speakers-with-linear-on-axis-and-power-response-characteristics-scan-speak-and-sb-acoustics-drivers-h-v-off-axis-measurements-included.41757/",
-          "date": "2026-12-15T11:12:40.000Z"
+          "title": "Recap c516",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/recap-c516.75220/",
+          "date": "2026-12-27T14:52:01.000Z"
         },
         {
-          "title": "3d Printed Speakerenclosure 2 Way",
-          "url": "https://www.audiosciencereview.com/forum/index.php?threads/3d-printed-speakerenclosure-2-way.63869/",
-          "date": "2026-12-14T18:20:30.000Z"
+          "title": "Subwoofer / TV stand",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/subwoofer-tv-stand.46623/",
+          "date": "2026-12-27T13:12:44.000Z",
+          "image": "https://www.audiosciencereview.com/forum/index.php?attachments/tv-jpg.300799/"
+        },
+        {
+          "title": "HALS - Holographic Acoustic Loudspeaker Scanner",
+          "url": "https://www.audiosciencereview.com/forum/index.php?threads/hals-holographic-acoustic-loudspeaker-scanner.73575/",
+          "date": "2026-12-27T00:20:10.000Z"
         }
       ]
     },

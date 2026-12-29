@@ -62,12 +62,13 @@ const empty=channels.filter(c=>c.empty).length
     <h2>Feed status</h2>
     <p>We check public RSS and Atom feeds every six hours. Times are in UTC. If a feed fails, its last successful results stay available for up to 100 days from publication. Forum posts and research preprints appear alongside published work.</p>
     <div class="channels">
-      {channels.map(c=><a href={c.url} target="_blank" rel="noopener noreferrer"
+      {channels.map(c=><a href={c.forumUrl??c.url} target="_blank" rel="noopener noreferrer"
         data-feed={c.source} data-checked={c.checked} data-success={c.success??''}
         data-status={c.empty?'empty':c.success===c.checked&&c.success?'updated':c.success?'cached':'unavailable'}>
         <Thumbnail item={c}/>
         <span>
         <strong>{c.source} ↗</strong>
+        {c.forumUrl&&<small>Open current forum discussions</small>}
         <small>{c.checked?'Checked '+timestamp(c.checked):'Awaiting first check'}</small>
         <small class:list={{warn:!c.empty&&c.success!==c.checked}}>{c.empty?'No new items'+(c.success?' · Last items from '+timestamp(c.success):''):c.success===c.checked&&c.success?'Updated':c.success?'Cached from '+timestamp(c.success):'Unavailable'}</small>
         </span>

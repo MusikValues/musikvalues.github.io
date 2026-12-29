@@ -1,4 +1,5 @@
 import {newsCountries} from '../src/lib/news-regions.ts'
+import { setTimeout as delay } from 'node:timers/promises'
 import { XMLParser } from 'fast-xml-parser'
 import type { Feed } from '../src/lib/feeds.ts'
 
@@ -123,20 +124,50 @@ export function parseFeed(xml:string, now: Date): Headline[] {
   return [...stories.values()].sort((a,b) => b.date.localeCompare(a.date)).slice(0,12)
 }
 
+const temporaryConnections = new Set([
+  'EAI_AGAIN', 'ECONNRESET', 'ETIMEDOUT', 'EPIPE', 'ENETUNREACH', 'EHOSTUNREACH',
+  'UND_ERR_CONNECT_TIMEOUT', 'UND_ERR_HEADERS_TIMEOUT', 'UND_ERR_SOCKET'
+])
+
+// Node wraps transport errors. Log only the code, never addresses or the underlying message.
+function fetchCode(error: unknown) {
+  if (!(error instanceof TypeError) || error.message !== 'fetch failed') return
+  const cause = error.cause
+  if (!cause || typeof cause !== 'object' || !('code' in cause)) return
+  if (typeof cause.code === 'string' && /^[A-Z][A-Z0-9_]{1,63}$/.test(cause.code)) return cause.code
+}
+
+async function requestFeed(feed: Feed, request: typeof fetch) {
+  // Both retry paths share one deadline and return the second result directly.
+  const signal = AbortSignal.timeout(14000)
+  const xmlTypes = 'application/rss+xml, application/atom+xml, application/xml, text/xml'
+  const accept = xmlTypes + ', */*;q=0.1'
+  const read = (types: string) => request(feed.url, {
+    signal, headers: { 'User-Agent':'MusikValues/0.1 (RSS reader)', Accept: types }
+  })
+  let response: Response
+  try {
+    response = await read(accept)
+  } catch (error) {
+    const code = fetchCode(error)
+    if (signal.aborted || !code || !temporaryConnections.has(code)) throw error
+    const wait = new URL(feed.url).hostname === 'rss.arxiv.org' ? 3000 : 300
+    console.warn(feed.source, 'Retrying once after ' + code)
+    await delay(wait, undefined, {signal})
+    signal.throwIfAborted()
+    return read(accept)
+  }
+  if (response.status !== 415) return response
+  // Some publishers reject wildcard media types.
+  await response.body?.cancel()
+  signal.throwIfAborted()
+  return read(xmlTypes)
+}
+
 export async function collect(feed: Feed, previous: Channel | undefined, now:Date, request = fetch): Promise<Channel> {
   const checked = now.toISOString()
   try {
-    const signal = AbortSignal.timeout(14000)
-    const xmlTypes = 'application/rss+xml, application/atom+xml, application/xml, text/xml'
-    const read = (accept: string) => request(feed.url, {
-      signal, headers: { 'User-Agent':'MusikValues/0.1 (RSS reader)', Accept: accept }
-    })
-    let response = await read(xmlTypes + ', */*;q=0.1')
-    // Some publishers reject wildcard media types. Share one timeout across both requests.
-    if (response.status === 415) {
-      await response.body?.cancel()
-      response = await read(xmlTypes)
-    }
+    const response = await requestFeed(feed, request)
     if (!response.ok || !response.body) throw Error('HTTP ' + response.status)
     const reader = response.body.getReader()
     const decoder = new TextDecoder()
@@ -161,7 +192,8 @@ export async function collect(feed: Feed, previous: Channel | undefined, now:Dat
     if (!items.length) throw Error('No recent, dated entries')
     return {source:feed.source,checked,success:checked,items}
   } catch (e) {
-    console.warn(feed.source, e instanceof Error ? e.message : 'Feed unavailable')
+    const code = fetchCode(e)
+    console.warn(feed.source, code ? 'fetch failed (' + code + ')' : e instanceof Error ? e.message : 'Feed unavailable')
     return {source:feed.source,checked,success:previous?.success ?? null,items:previous?.items ?? []}
   }
 }
